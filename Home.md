@@ -1,1 +1,3 @@
-Welcome to the AppDynamics.DEX# TER wiki!
+Welcome to the AppDynamics.DEXTER wiki!
+
+![](/blob/master/Images/EntityDetailsApplication.png)
