@@ -1,3 +1,4 @@
 Welcome to the AppDynamics.DEXTER wiki!
 
-![](/blob/master/Images/EntityDetailsApplication.png)
+
+![Alt text](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/Images/EntityDetailsApplication.png?raw=true)
