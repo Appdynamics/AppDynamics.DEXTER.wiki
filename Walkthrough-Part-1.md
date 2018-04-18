@@ -106,7 +106,7 @@ Opening up the Detected Entities report, we are presented with series of sheets,
 ![Detected Entities TOC](../blob/master/docs/walkthrough/part1/DetectedEntitiesTOC.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesTOC.png?raw=true)
 
-Jumping to the _6.Nodes.Type.AppAgent_ sheet, we use an Excel PivotTable and its associated bar chart to explore APM agent information from the table in 6.Nodes sheet. Here we can see that a couple of Applications are still running on AppDynamics version 4.2 and should probably be upgraded. Although the data came from two different Controllers, our report spans them both:
+Jumping to the _6.Nodes.Type.AppAgent_ sheet, we use an Excel PivotTable and its associated bar chart to explore APM agent information from the table in _6.Nodes_ sheet. Here we can see that a couple of Applications are still running on AppDynamics version 4.2 and should probably be upgraded. Although the data came from two different Controllers, our report spans them both:
 
 ![](../blob/master/docs/walkthrough/part1/DetectedEntitiesNodesAppAgent.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesNodesAppAgent.png?raw=true)
