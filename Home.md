@@ -1,6 +1,7 @@
 # Welcome to the AppDynamics.DEXTER wiki!
 
 # Walkthrough
+[Wakthroug](Getting-Started-Walkthrough)
 
 ![Walkthrough](Getting-Started-Walkthrough)
 
