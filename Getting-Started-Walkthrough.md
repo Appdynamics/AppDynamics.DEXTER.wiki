@@ -21,3 +21,6 @@ In [Walkthrough Part 2](Walkthrough-Part-2), we dig deep into application perfor
 
 ## Part 3 - Advanced Snapshot and Exit Call Exploration
 In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced reports that allow you to focus on your application performance and application configuration utilizing Flame Graphs, Sankey flow diagrams and visual data analysis tools.
+
+![](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
+[Full Size](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
