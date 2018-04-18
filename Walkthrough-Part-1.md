@@ -51,9 +51,15 @@ In the example below, we specify that we want all AppDynamics APM Applications d
                 "PHP_WEB": false, "PHP_MVC": false, "PHP_DRUPAL": false, "PHP_WORDPRESS": false, "PHP_CLI": false, "PHP_WEB_SERVICE": false, "NODEJS_WEB": false, "NATIVE": false, "WEB": false, "PYTHON_WEB": false, "RUBY_WEB": false, "RUBY_RAILS": false, "BINARY_REMOTING": false
             },
             "UserExperience": {
-                "Normal": true, "Slow": true, "VerySlow": true, "Stall": true, "Error": true},
+                "Normal": true, 
+                "Slow": true, 
+                "VerySlow": true, 
+                "Stall": true, 
+                "Error": true},
             "SnapshotType": { 
-                "Full": true, "Partial": true, "None": true
+                "Full": true, 
+                "Partial": true, 
+                "None": true
             }
         }
     },
