@@ -106,3 +106,16 @@ Jumping to the _6.Nodes.Type.AppAgent_ sheet, we use an Excel PivotTable and its
 
 ![](../blob/master/docs/walkthrough/part1/DetectedEntitiesNodesAppAgent.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesNodesAppAgent.png?raw=true)
+
+Using the 8.BTs.Type sheet, we discover and compare the configuration of Business Transactions across multiple Applications. In this environment, each of the two Controllers has an "ECommerce" Application that monitors the same app in two distinct environments. The resulting configuration should be the same; however, the report shows more Business Transactions of WEB_SERVICE in one Controller (demo2):
+
+![](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsType.png?raw=true)
+[Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsType.png?raw=true)
+ 
+To find out which transactions are different, we can either use the PivotTable above or switch to the _8.BTs.Location_ sheet below, which uses the same data table from 8.BTs sheet but reorients the query to discovery summary data by different criteria. By adding a couple of filters, we see the Business Transaction count in the Total column. Excel’s Pivot Table Drilldown feature allows us to see exactly which tier the Business Transaction is registered to:
+
+![](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsLocation.png?raw=true)
+[Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsLocation.png?raw=true)
+ 
+Now that we’ve identified configuration differences, we can decide if the differences are worth fixing and, if yes, apply relevant rules to create the desired configuration.
+
