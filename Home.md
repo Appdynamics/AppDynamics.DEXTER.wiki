@@ -7,10 +7,16 @@ If you are new to AppDynamics DEXTER and want to learn, consider reading through
 TODO link to Install section
 
 ## Getting Support
-Support is provided by the author. Contact me via GitHub or at "daniel dot odievich at appdynamics.com"
-![Blah blah](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/docs/default-logo.png?raw=true)
+Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
 
-![Blah blah](../blob/master/docs/test1.png?raw=true)
-[Raw](../blob/master/docs/test1.png?raw=true)
+Please provide your job file and logs from `/logs` subfolder.
 
-[AAAA](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/DefaultJob.json)
+## Future Roadmap
+Here are the things I am considering to add to future versions of AppDynamics DEXTER:
+* Server Visibility metadata and metrics
+* End User Monitoring metadata and maybe metrics
+* Dashboards metadata
+* Controller Audit log, when that API catches up with good data
+* User, Group and Role configuration
+* Configuration comparison report of the selected dataset (like https://github.com/Appdynamics/ConfigurationComparer only better)
+* Compare releases report
