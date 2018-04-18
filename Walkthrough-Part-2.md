@@ -115,11 +115,12 @@ One of the Method Call measurements created by AppDynamics DEXTER during the Tra
 
 # Conclusion
 
-To recap, if you have invested in the deployment and configuration of AppDynamics APM agents, you’ve seen the value that even a single Snapshot can provide when you’re diagnosing performance problems. 
+If you have invested in the deployment and configuration of AppDynamics APM agents, you’ve seen the value that even a single Snapshot can provide when you’re diagnosing performance problems. 
 
 AppDynamics DEXTER provides access to all Snapshots, allowing you to turn your application data into valuable insights. In addition, you can analyze this data in popular data warehousing applications such as Power BI and Tableau, and combine it with additional data to produce your own reports.
 
 # Next
+
 Return to [Getting Started](Getting-Started-Walkthrough)
 
 Return to [Walkthrough Part 2](Walkthrough-Part-2)
