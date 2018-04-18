@@ -1,6 +1,8 @@
 # Introduction
 
-In [Walkthrough Part 1](Walkthrough-Part-1) we discovered how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use. In this article, we’ll dig deep into application performance analysis with Snapshot data. When exploring as opposed to going into immediate triage, it can be beneficial to analyze code snapshots en masse. 
+In [Walkthrough Part 1](Walkthrough-Part-1) we discovered how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use. 
+
+In this article, we’ll dig deep into application performance analysis with Snapshot data. When exploring as opposed to going into immediate triage, it can be beneficial to analyze code snapshots en masse. 
 
 # Investigating Performance Details of Calls with Snapshots Report
 In the Entity Details report (reviewed in Part One), we saw Oracle database slowdowns in the ECommerce application. Let’s learn more about those slowdowns. 
