@@ -157,3 +157,35 @@ In addition, DEXTER exports and graphs core CPU, Memory, Network, Disk, JVM, JMX
 [Full Size](../blob/master/docs/walkthrough/part1/EntityMetricGraphsTiersGraphsJVMGC.png?raw=true)
  
 The AppDynamics Controller will roll up this detail by default, but DEXTER provides an option for preserving this data offline for future analysis.
+
+# Visualizing Activity in Timeline View with Entity Details Report
+
+Now let’s take a look at activity in the ECommerce application in our requested time range. The Entity Details report combines Metric graph data with a timeline overlay of Events and Snapshots. The Entity Details report is linked from the Detected Entities and Entity Metrics reports, and is stored in `Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP>\EntityDetails.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
+
+By switching to the _6.Timeline_ sheet, we’re able to view this fairly complex report:
+
+![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)
+[Full Size](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)
+
+Do not be alarmed. This will all make sense shortly!
+
+Since we requested two hours’ worth of data, we now have two vertical sections for each hour, each exactly 60 cells wide, one for each minute. The one-minute resolution metrics are overlaid on top of the table of minutes in an hour.
+Events and Snapshots are displayed in two tables below the graphs. Events come first, showing Error, Warning and Informational incidents. By hovering the cursor over an event, you’ll see details in popup, allowing you to review patterns rapidly. If there’s more than one event per minute, the events are stacked vertically. In the example below, minute 38 has three APPLICATION_ERROR messages:
+
+![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineEvents.png?raw=true)
+[Full Size](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineEvents.png?raw=true)
+
+Now let’s investigate Application Snapshots by collapsing the Events table, and then filtering the Snapshots table to show only “Slow” and “Very Slow” user experiences. 
+
+Immediately, a visible pattern emerges of slow Snapshots associated with "Checkout" and "Checkout - Mobile" Business Transactions—two of the most important revenue-generating activities in our ECommerce application. 
+
+By hovering over one representative Snapshot, we see the delay is likely due to the slow execution of queries against an Oracle database backend. And by previewing other Snapshots in the same time range, we can confirm this pattern without having to open each Snapshot individually:
+
+![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineSnapshots.png?raw=true)
+[Full Size](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineSnapshots.png?raw=true)
+
+# Conclusion 
+
+To recap, DEXTER provides the ability to unlock data stored in the AppDynamics APM platform and rapidly turn it into valuable insights. The clean data it produces can be used in data warehousing applications and—when combined with your own data—to create customized reports.
+
+ 
