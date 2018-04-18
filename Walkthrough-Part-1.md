@@ -186,7 +186,7 @@ By hovering over one representative Snapshot, we see the delay is likely due to 
 
 # Conclusion 
 
-To recap, DEXTER provides the ability to unlock data stored in the AppDynamics APM platform and rapidly turn it into valuable insights. The clean data it produces can be used in data warehousing applications and - when combined with your own data - to create customized reports.
+AppDynamics DEXTER provides the ability to unlock data stored in the AppDynamics APM platform and rapidly turn it into valuable insights. The clean data it produces can be used in data warehousing applications and - when combined with your own data - to create customized reports.
 
 # Next
 Return to [Getting Started](Getting-Started-Walkthrough)
