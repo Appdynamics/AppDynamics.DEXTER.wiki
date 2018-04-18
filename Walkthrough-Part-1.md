@@ -1,4 +1,4 @@
-# Platform Overview
+# Introduction
 
 The AppDynamics interface is built upon the concept of "Applications" - logical groups for organizing individual executables (Nodes) into roles of execution (Tiers). All discovery in AppDynamics is scoped to the Applications. If your app spans multiple AppD Applications, or if you have multiple instances of your application serving, say, multiple customers or data centers, or if you’re using blue-green deployment, etc., you must manage those environments individually.
 
