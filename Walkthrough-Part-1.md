@@ -24,6 +24,7 @@ One common scenario is to identify the time of interest—say, a load test, an a
 To give DEXTER instructions on what to report, first create a job parameter file in simple JSON format. 
 In the example below, we specify that we want all AppDynamics APM Applications data from two Controllers in a two-hour time range, and instruct DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots:
 
+```
 {
     "Input": {
         "TimeRange": {
@@ -83,3 +84,4 @@ In the example below, we specify that we want all AppDynamics APM Applications d
         }
     ]
 }
+```
