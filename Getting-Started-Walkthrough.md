@@ -8,10 +8,10 @@ AppDynamics DEXTER (Data Extraction and Enhanced Reporting) can make this proces
 This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER
 
 ## Part 1 - Entities, Metrics and Snapshots Visualizations
-In [Part 1](Walkthrough-Part-1) of this series, we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use.  
+In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use.  
 
 ## Part 2 - Data Mining Snapshots
-In [Part 2](Walkthrough-Part-2), we dig deep into application performance analysis with Snapshot data using data mining and visual data analysis tools.
+In [Walkthrough Part 2](Walkthrough-Part-2), we dig deep into application performance analysis with Snapshot data using data mining and visual data analysis tools.
 
 ## Part 3 - Advanced Snapshot and Exit Call Exploration
-In [Part 3](Walkthrough-Part-3), we look at the more advanced reports that allow you to focus on your application performance and application configuration utilizing Flame Graphs, Sankey flow diagrams and visual data analysis tools.
+In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced reports that allow you to focus on your application performance and application configuration utilizing Flame Graphs, Sankey flow diagrams and visual data analysis tools.
