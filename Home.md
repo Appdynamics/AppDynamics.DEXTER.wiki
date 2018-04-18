@@ -1,4 +1,4 @@
-#Welcome to the AppDynamics.DEXTER wiki!
+# Welcome to the AppDynamics.DEXTER wiki!
 
 
 ![Blah blah](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/Images/EntityDetailsApplication.png?raw=true)
