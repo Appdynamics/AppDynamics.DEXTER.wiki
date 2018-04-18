@@ -3,6 +3,9 @@
 ## Walkthrough
 If you are new to AppDynamics DEXTER and want to learn, consider reading through [Walkthrough](Getting-Started-Walkthrough).
 
+## Installing Dexter
+TODO link to Install section
+
 ## Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
 
@@ -18,6 +21,3 @@ Here are the things I am considering to add to future versions of AppDynamics DE
 * Configuration comparison report of the selected dataset (like https://github.com/Appdynamics/ConfigurationComparer only better)
 * Compare releases report
 
-# Documentation
-## Installing Dexter
-TODO link to Install section
