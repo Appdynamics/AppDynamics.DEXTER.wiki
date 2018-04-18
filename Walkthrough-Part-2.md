@@ -125,6 +125,6 @@ AppDynamics DEXTER provides access to all Snapshots, allowing you to turn your a
 
 Return to [Getting Started](Getting-Started-Walkthrough)
 
-Return to [Walkthrough Part 2](Walkthrough-Part-2)
+Return to [Walkthrough Part 1](Walkthrough-Part-1)
 
 Proceed to [Walkthrough Part 3](Walkthrough-Part-3)
