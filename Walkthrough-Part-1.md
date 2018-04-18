@@ -1,8 +1,8 @@
 # Platform Overview
 
-The AppDynamics interface is built upon the concept of "Applications"—logical groups for organizing individual executables (Nodes) into roles of execution (Tiers). All discovery in AppDynamics is scoped to the Applications. If your app spans multiple AppD Applications, or if you have multiple instances of your application serving, say, multiple customers or data centers, or if you’re using blue-green deployment, etc., you must manage those environments individually.
+The AppDynamics interface is built upon the concept of "Applications" - logical groups for organizing individual executables (Nodes) into roles of execution (Tiers). All discovery in AppDynamics is scoped to the Applications. If your app spans multiple AppD Applications, or if you have multiple instances of your application serving, say, multiple customers or data centers, or if you’re using blue-green deployment, etc., you must manage those environments individually.
 
-Sometimes reviewing information in aggregate can be easier than tracking individual snapshots. AppDynamics is often configured to focus on data relevant to the immediate past—aggregating older data to provide more trend-based information rather than keeping everything for extended time periods. But when you want to perform more detailed, long-term analysis of a particular time range, DEXTER can help with that capture.
+Sometimes reviewing information in aggregate can be easier than tracking individual snapshots. AppDynamics is often configured to focus on data relevant to the immediate past - aggregating older data to provide more trend-based information rather than keeping everything for extended time periods. But when you want to perform more detailed, long-term analysis of a particular time range, DEXTER can help with that capture.
 
 # Data Extraction and Reporting
 
@@ -18,7 +18,7 @@ The data, once extracted, is yours to mine. DEXTER provides Microsoft Excel and 
 
 Should you have additional data-mining needs, DEXTER provides clean, well-formatted CSV files for use in other data warehousing and enhanced query systems, such as Tableau and Power BI.
 
-One common scenario is to identify the time of interest—say, a load test, an application outage, or a reported customer bug—and preserve this data for careful analysis and/or future comparison against a similar incident.
+One common scenario is to identify the time of interest - say, a load test, an application outage, or a reported customer bug - and preserve this data for careful analysis and/or future comparison against a similar incident.
 
 # Create Reports from Your Data
 
@@ -126,7 +126,7 @@ Now that we’ve identified configuration differences, we can decide if the diff
 # Reviewing Performance Data with Entity Metrics and Entity Metrics Graph Report
 
 Let’s take a look at the core performance data that DEXTER has on the Applications’ logical entities. 
-The Entity Metrics report (`Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) provides a linked table of contents for fast access to all components of the AppDynamics APM logical model. When generating this report, we requested two hours’ worth of data. For each of the entities—Application, Tier, Node, Business Transactions, and so on—the Entity Metrics report provides:
+The Entity Metrics report (`Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) provides a linked table of contents for fast access to all components of the AppDynamics APM logical model. When generating this report, we requested two hours’ worth of data. For each of the entities - Application, Tier, Node, Business Transactions, and so on - the Entity Metrics report provides:
 * Average Response Time (ART), Calls per Minute (CPM) and Errors per Minute (EPM) for the entire time range.
 * ART, CPM and EPM for each hour in the time range (here we have two hours).
 * A flow map of the time range.
@@ -177,7 +177,7 @@ Events and Snapshots are displayed in two tables below the graphs. Events come f
 
 Now let’s investigate Application Snapshots by collapsing the Events table, and then filtering the Snapshots table to show only "Slow" and "Very Slow" user experiences. 
 
-Immediately, a visible pattern emerges of slow Snapshots associated with "Checkout" and "Checkout - Mobile" Business Transactions—two of the most important revenue-generating activities in our ECommerce application. 
+Immediately, a visible pattern emerges of slow Snapshots associated with "Checkout" and "Checkout - Mobile" Business Transactions - two of the most important revenue-generating activities in our ECommerce application. 
 
 By hovering over one representative Snapshot, we see the delay is likely due to the slow execution of queries against an Oracle database backend. And by previewing other Snapshots in the same time range, we can confirm this pattern without having to open each Snapshot individually:
 
@@ -186,7 +186,7 @@ By hovering over one representative Snapshot, we see the delay is likely due to 
 
 # Conclusion 
 
-To recap, DEXTER provides the ability to unlock data stored in the AppDynamics APM platform and rapidly turn it into valuable insights. The clean data it produces can be used in data warehousing applications and—when combined with your own data—to create customized reports.
+To recap, DEXTER provides the ability to unlock data stored in the AppDynamics APM platform and rapidly turn it into valuable insights. The clean data it produces can be used in data warehousing applications and - when combined with your own data - to create customized reports.
 
 # Next
 Return to [Getting Started](Getting-Started-Walkthrough)
