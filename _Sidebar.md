@@ -1,3 +1,5 @@
-* [Link1](https://github.com/Appdynamics/AppDynamics.DEXTER)
-* [Link2](https://github.com/Appdynamics/AppDynamics.DEXTER)
-  * [Link2](https://github.com/Appdynamics/AppDynamics.DEXTER)
+* [Home](/wiki)
+* [Walkthrough](Getting-Started-Walkthrough)
+  * [Part 1](Walkthrough-Part-1)
+  * [Part 2](Walkthrough-Part-2)
+  * [Part 3](Walkthrough-Part-3)
