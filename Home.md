@@ -5,3 +5,5 @@
 
 Blah
 ![Blah blah](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/docs/default-logo.png?raw=true)
+
+![Blah blah](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/docs/test1.png)
