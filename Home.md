@@ -1,7 +1,8 @@
 # Welcome to the AppDynamics.DEXTER wiki!
 
+# Walkthrough
 
-![Blah blah](../blob/master/Images/EntityDetailsApplication.png?raw=true)
+![Walkthrough](Getting-Started-Walkthrough)
 
 Blah
 ![Blah blah](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/docs/default-logo.png?raw=true)
