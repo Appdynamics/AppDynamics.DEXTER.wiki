@@ -111,12 +111,12 @@ Jumping to the _6.Nodes.Type.AppAgent_ sheet, we use an Excel PivotTable and its
 ![](../blob/master/docs/walkthrough/part1/DetectedEntitiesNodesAppAgent.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesNodesAppAgent.png?raw=true)
 
-Using the 8.BTs.Type sheet, we discover and compare the configuration of Business Transactions across multiple Applications. In this environment, each of the two Controllers has an ECommerce Application that monitors the same app in two distinct environments. The resulting configuration should be the same; however, the report shows more Business Transactions of WEB_SERVICE in one Controller (demo2):
+Using the _8.BTs.Type_ sheet, we discover and compare the configuration of Business Transactions across multiple Applications. In this environment, each of the two Controllers has an ECommerce Application that monitors the same app in two distinct environments. The resulting configuration should be the same; however, the report shows more Business Transactions of WEB_SERVICE in one Controller (demo2):
 
 ![](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsType.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsType.png?raw=true)
  
-To find out which transactions are different, we can either use the PivotTable above or switch to the _8.BTs.Location_ sheet below, which uses the same data table from 8.BTs sheet but reorients the query to discovery summary data by different criteria. By adding a couple of filters, we see the Business Transaction count in the Total column. Excel’s Pivot Table Drilldown feature allows us to see exactly which tier the Business Transaction is registered to:
+To find out which transactions are different, we can either use the PivotTable above or switch to the _8.BTs.Location_ sheet below, which uses the same data table from _8.BTs_ sheet but reorients the query to discovery summary data by different criteria. By adding a couple of filters, we see the Business Transaction count in the Total column. Excel’s Pivot Table Drilldown feature allows us to see exactly which tier the Business Transaction is registered to:
 
 ![](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsLocation.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/DetectedEntitiesBTsLocation.png?raw=true)
@@ -134,12 +134,12 @@ The Entity Metrics report (`Report\EntityMetrics.<Job File Name>.<Start Date and
 ![Entity Metrics TOC](../blob/master/docs/walkthrough/part1/EntityMetricsTOC.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/EntityMetricsTOC.png?raw=true)
 
-Now let’s compare the performance of the ECommerce application tiers across two environments, as reported from two different Controllers. Using the 5.Tiers.Hourly sheet, we filter to the desired application (_ApplicationName=ECommerce_), including only active tiers (_HasActivity=TRUE_) and the first hour of the exported range (_From=01/31/2018 19:00:00_). The ART/CPM scatterplot above the detailed table shows us that the transaction characteristics of ECommerce Applications are largely identical, except for the ECommerce-Services Tier, which is 200ms faster in demo1 than demo2 Controllers:
+Now let’s compare the performance of the ECommerce application tiers across two environments, as reported from two different Controllers. Using the _5.Tiers.Hourly_ sheet, we filter to the desired application (_ApplicationName=ECommerce_), including only active tiers (_HasActivity=TRUE_) and the first hour of the exported range (_From=01/31/2018 19:00:00_). The ART/CPM scatterplot above the detailed table shows us that the transaction characteristics of ECommerce Applications are largely identical, except for the ECommerce-Services Tier, which is 200ms faster in demo1 than demo2 Controllers:
 
 ![](../blob/master/docs/walkthrough/part1/EntityMetricsTiersHourly.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/EntityMetricsTiersHourly.png?raw=true)
 
-By opening the Entity Metric Graphs report (Report\<Controller>\<Application>\EntityMetricGraphs.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx) for demo2, and switching to the 5.Tiers.Graphs sheet, we see one-minute metric data for each of the two time ranges that we exported. We also see that Average Response Time (green) seems to spike up at the start of each hour for 15 to 18 minutes. We’ll dig into this deeper shortly.
+By opening the Entity Metric Graphs report (Report\<Controller>\<Application>\EntityMetricGraphs.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx) for demo2, and switching to the _5.Tiers.Graphs_ sheet, we see one-minute metric data for each of the two time ranges that we exported. We also see that Average Response Time (green) seems to spike up at the start of each hour for 15 to 18 minutes. We’ll dig into this deeper shortly.
 
 ![](../blob/master/docs/walkthrough/part1/EntityMetricGraphsTiersGraphsTransaction.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/EntityMetricGraphsTiersGraphsTransaction.png?raw=true)
@@ -175,7 +175,7 @@ Events and Snapshots are displayed in two tables below the graphs. Events come f
 ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineEvents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineEvents.png?raw=true)
 
-Now let’s investigate Application Snapshots by collapsing the Events table, and then filtering the Snapshots table to show only “Slow” and “Very Slow” user experiences. 
+Now let’s investigate Application Snapshots by collapsing the Events table, and then filtering the Snapshots table to show only "Slow" and "Very Slow" user experiences. 
 
 Immediately, a visible pattern emerges of slow Snapshots associated with "Checkout" and "Checkout - Mobile" Business Transactions—two of the most important revenue-generating activities in our ECommerce application. 
 
