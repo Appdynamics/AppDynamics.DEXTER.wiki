@@ -93,5 +93,6 @@ In the example below, we specify that we want all AppDynamics APM Applications d
 ```
 
 After DEXTER runs, the reports are available in the user-selected Reports subfolder:
+
 ![Blah blah](../blob/master/docs/walkthrough/part1/ReportContents.png?raw=true)
-[Raw](../AppDynamics.DEXTER/blob/master/docs/walkthrough/part1/ReportContents.png?raw=true)
+[Raw](../blob/master/docs/walkthrough/part1/ReportContents.png?raw=true)
