@@ -99,5 +99,5 @@ After DEXTER runs, the reports are available in the user-selected Reports subfol
 
 # Examine What is Detected with the Detected Entities Report
 
-The Detected Entities report (Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx) lets you rapidly review the logical model of as many AppDynamics Applications as you want. It helps identify areas to improve involving agent versions, Business Transaction management with rules, and Backend detection.
+The Detected Entities report (`Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) lets you rapidly review the logical model of as many AppDynamics Applications as you want. It helps identify areas to improve involving agent versions, Business Transaction management with rules, and Backend detection.
 Opening up the Detected Entities report, we are presented with series of sheets, each linked to the 2.Contents sheet. The report (below) shows the full logical model of AppDynamics’ APM model: Applications that contain Tiers, Nodes that report to Tiers, detected Backends, Business Transactions (both automatically detected and configured explicitly), detected errors, and so on.
