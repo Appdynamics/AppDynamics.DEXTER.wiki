@@ -9,7 +9,7 @@ DEXTER comes with [DefaultJob.json](../blob/master/DefaultJob.json). Make a copy
 AppDynamics DEXTER job input file contains 3 sections:
 
 Section | Purpose
-- | -
+-- | --
 Target | specifies what Controller(s) and Applications(s) to query
 Input | specifies what to get, including time range and what to select
 Output | Specifies which reports to produce using input data
