@@ -1,33 +1,20 @@
-TODO TODO TODO
+Metrics that are extracted by AppDynamics DEXTER from Controller are selected by specifying the name of the Metric Set in the [Job File](Job-File). 
 
-Metrics that are extracted by AppDynamics DEXTER from Controller are selected by specifying the name of the Metric Set in the Job file. Metric Sets are defined in EntityMetricsExtractMapping.csv mapping file, in column MetricSet.
-Column	Data Type	Purpose
-EntityType	String	Type of AppDynamics Entity this metric applies to
-Can be:
-Application
-Node
-Tier
-Backend
-Business Transaction
-Service Endpoint
-Error
-Information Point
-MetricPath	String	Metric Path in the controller, including wildcards if necessary
-MetricName	String	Metric name to display, which his Metric Path without the Entity Name
-FolderName	Integer	Name of the folder which will be used to store the metrics on the file system
-RangeRollupType	String	Type of rollup for an hourly range to use in the Metric Graphs report
-Can be:
-AVERAGE
-SUM
-Graph	String	Name of the Sheet in Metric Graphs report which displays this metric
-If Empty, the metric is not graphed anywhere, but it is still converted
-Axis	String	Which axis to graph this metric on
-Can be:
-PRIMARY
-SECONDARY
-LineColor	String	Color to use when graphic the metric on Metric Graphs report, in RGB format
-MetricSet	String	Name of the set of metrics this metric falls under
-Figure 30 EntityMetricsExtractMapping.csv metric set definition file columns
+Metric Sets are defined in EntityMetricsExtractMapping.csv mapping file, in column MetricSet.
+
+# Structure of Metrics Extract Mapping file
+Column | Data Type | Purpose
+-- | -- | -- 
+EntityType | String | Type of AppDynamics Entity this metric applies to<br/><br/>Can be: Application, Node, Tier, Backend, Business Transaction, Service Endpoint, Error, Information Point
+MetricPath | String | Metric Path in the controller, including wildcards if necessary
+MetricName | String | Metric name to display, which his Metric Path without the Entity Name
+FolderName | Integer | Name of the folder which will be used to store the metrics on the file system
+RangeRollupType | String | Type of rollup for an hourly range to use in the Metric Graphs report<br/><br/>Can be: AVERAGE, SUM
+Graph | String | Name of the Sheet in Metric Graphs report which displays this metric. If Empty, the metric is not graphed anywhere, but it is still converted
+Axis | String | Which axis to graph this metric on<br/><br/>Can be: PRIMARY, SECONDARY
+LineColor | String | Color to use when graphic the metric on Metric Graphs report, in RGB format
+MetricSet | String | Name of the set of metrics this metric falls under
+
 Here is an example that extracts Calls per Minute for Application and tiers
 EntityType	MetricPath	MetricName	FolderName	RangeRollupType	Graph	Axis	LineColor	MetricSet
 Application	Overall Application Performance|Average Response Time (ms)	Average Response Time (ms)	ART	AVERAGE	CallsAndResponse	SECONDARY	108000	Transaction
