@@ -12,6 +12,8 @@ Understand default and add your own [Metric-Sets](Metric-Sets) to extract metric
 
 Review all available in [Command Line Parameters](Command-Line-Parameters).
 
+Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps).
+
 ## Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
 
