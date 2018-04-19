@@ -262,3 +262,28 @@ DEXTER to extract and report on the logical model, configuration rules, performa
     },
 }
 ```
+
+### DetectedEntities (Boolean)
+Specifies whether to render [Detected Entities](TODO/TODO) report
+
+### EntityMetrics (Boolean)
+Specifies whether to render [Entity Metrics](TODO/TODO) report
+
+### EntityMetricGraphs (Boolean)
+Specifies whether to render [Entity Metrics Graphs](TODO/TODO) report
+
+### EntityDetails (Boolean)
+Specifies whether to render [Entity Details](TODO/TODO) report for Entities that have some metric activity
+
+### EntityDetails (Boolean)
+Specifies whether to render [Events](TODO/TODO) report
+
+### Configuration  (Boolean)
+Specifies whether to render [Configuration](TODO/TODO) report
+
+### Snapshots (Boolean)
+Specifies whether to render [Snapshots](TODO/TODO) and [Snapshots Method Calls](TODO/TODO) reports
+
+### FlameGraphs (Boolean)
+Specifies whether to render [Flame Graphs and Flame Charts](TODO/TODO) reports for Applications, Tiers, Nodes, Business Transactions and All individual Snapshots 
+
