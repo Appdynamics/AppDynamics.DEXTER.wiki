@@ -14,7 +14,7 @@ Input | What to get, including time range and what to select, and what to conver
 Output | What reports to produce using input data
 
 ## Target Section
-Target parameter is a JSON array containing custom object pointing at Controller. Here is an example pointing at 2 Controllers:
+Target parameter is a JSON array of custom JSON object pointing at Controller and specifying which Applications to process. Here is an example pointing at 2 Controllers:
 
 ```JSON
     "Target": [
@@ -74,10 +74,8 @@ Data Type | Boolean
 Purpose | Specifies whether Application is interpreted as Regular Expression or not
 Example | true
 
-
-
 ## Input Section
-DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots
+Input section is a JSON object specifying what to extract (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
 
 ```JSON
     "Input": {
@@ -118,8 +116,30 @@ DEXTER to extract and report on the logical model, configuration rules, performa
         }
     },
 ```
+### TimeRange
+Name | Value
+-- | --
+Name | TimeRange
+Data Type | Object
+Purpose | Contains the time range
+Example | 
+
+### TimeRange\From
+Name | Value
+-- | --
+Name | From
+Data Type | DateTime
+Purpose | Specifies beginning of the time range to retrieve data from.
+Example | The value must conform to any standard .NET DateTime string<br/>
+<br/>https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
+<br/>Both local or GMT times are supported
+<br/>2017-09-19T07:00:00 == September 19, 7:00 AM local time
+2017-09-19T14:00:00Z == == September 19, 14:00 PM GMT (same as 7am Pacific)
+
 
 ## Output Section
+Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
+
 DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots
 
 ```JSON
@@ -135,4 +155,3 @@ DEXTER to extract and report on the logical model, configuration rules, performa
     },
 }
 ```
-
