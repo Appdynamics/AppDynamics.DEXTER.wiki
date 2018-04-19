@@ -16,6 +16,8 @@ Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). Y
 
 Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
+# Controller impact
+
 ## Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
 
