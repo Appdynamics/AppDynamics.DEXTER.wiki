@@ -11,7 +11,14 @@ Phase | Purpose
 The phases run sequentially. The phases are broken out into multiple steps, also ran in certain sequence. Some steps run multiple threads in parallel to speed things up.
 
 # Validation Phase
-blah
+Validates job file for validity
+Prompts for Controller credentials
+Connects to Controller(s) and retrieves list of Applications
+Chooses Applications from the list based on what is asked for in Job File
+Saves results in an expanded copy of job file in output folder called jobparameters.json
+
+REST API used:
+* controller/rest/applications
 
 # Extract Phase
 blah
