@@ -82,8 +82,7 @@ Extracts all Events and Health Rule Violations in each Application in each of th
 
 Runs only if Input\Events=true
 
-These subsets of events are supported:
-[EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs)
+These subsets of events are supported: [EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs)
 
 REST API used:
 
@@ -92,27 +91,95 @@ controller/rest/applications/{0}/events
 
 
 ## ExtractSnapshots (6)
+Extracts all snapshots in each Application in each of the time ranges
+
+Runs only if Input\Snapshot=true
+
+RESTUI API used:
+
+controller/restui/snapshot/snapshotListDataWithFilterHandle (list of snapshots)
+controller/restui/snapshot/getFilteredRSDListData (list of segments)
+controller/restui/snapshot/getRequestSegmentById (segment detail)
+controller/restui/snapshot/getErrorsForRsd (segment error detail
+controller/restui/snapshot/getCallGraphRoot (segment call graph)
 
 
 # Index Phase
 ## IndexControllersApplicationsAndEntities (11)
-## IndexControllerAndApplicationConfiguration (12)
-## IndexApplicationAndEntityMetrics (13)
-## IndexApplicationAndEntityFlowmaps (14)
-## IndexEventsAndHealthRuleViolations (15)
-## IndexSnapshots (16)
+Converts lists of Entities into data warehouse CSV format
 
+Runs always
+
+## IndexControllerAndApplicationConfiguration (12)
+Converts Controller and Application configuration into data warehouse CSV format
+
+Runs only if Input\Configuration=true
+
+## IndexApplicationAndEntityMetrics (13)
+Converts Metric data for all Entities into data warehouse CSV format
+
+Runs only if Input\Metrics=true
+
+## IndexApplicationAndEntityFlowmaps (14)
+Converts flowmap data for all Entities into data warehouse CSV format
+
+Runs only if Input\Flowmaps=true
+
+## IndexEventsAndHealthRuleViolations (15)
+Converts Event data for all Entities into data warehouse CSV format
+
+Runs only if Input\Events=true
+
+## IndexSnapshots (16)
+Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into data warehouse CSV format, enriching data along the way
+
+Runs only if Input\Snapshot=true
 
 # Report Phase
 ## ReportControlerApplicationsAndEntities (21)
+Creates "Detected Entities" report for all Entities in each Application
+
+Runs only if Output\DetectedEntities=true
+
 ## ReportControllerAndApplicationConfiguration (22)
+Creates "Detected Configuration" report for all Applications
+
+Runs only if Input\Configuration=true and Output\Configuration=true
+
 ## ReportApplicationAndEntityMetrics (23)
+Creates "Entity Metrics" report with Calls Per Minute/Average Response Time/Errors Per Minute information for all time range and hourly breakdowns for all Entities in each Application
+
+Runs only if Input\Metrics=true and Output\EntityMetrics=true
+
 ## ReportApplicationAndEntityMetricGraphs (24)
+Created "Entity Metric Graphs" Report with Calls Per Minute/Average Response Time/Errors Per Minute information as well as all other metric information for all time ranges and hourly breakdowns for all Entities in each Application, including metric detail and visual graphs
+
+Runs only if Input\Metrics=true and Output\EntityMetricGraphs=true
+
 ## ReportEventsAndHealthRuleViolations (25)
+Creates "Detected Events" report for all Applications 
+
+Runs only if Input\Events=true and Output\Events=true
+
 ## ReportSnapshots (26)
+Creates "Snapshots" report for all Applications, including Snapshot, Segment, Exit Call, Service Endpoint, Business Data and Error data
+
+Runs only if Input\Snapshot=true and Output\Snapshot=true
+
 ## ReportSnapshotsMethodCallLines (27)
+Creates "Snapshot Method Calls" report for all Applications, including including Method Call and Method Call Frequency sheets
+
+Runs only if Input\Snapshot=true and Output\Snapshot=true
+
 ## ReportIndividualApplicationAndEntityDetails (28)
+Creates "Entity Details" Report for each Entity in each Application
+
+Runs only if (Input\Flowmaps=true, Input\Metrics=true, Input\Snapshots or Input\Events=true) and Output\EntityDetails=true
+
 ## ReportFlameGraphs (29)
+Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions and all Snapsthos
+
+Runs only if Input\Snapshots=true and Output\FlameGraphs =true
 
 # End
 ##Done (30)
