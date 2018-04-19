@@ -14,7 +14,7 @@ Input | What to get, including time range and what to select, and what to conver
 Output | What reports to produce using input data
 
 ## Target Section
-Target parameter is an array containing custom object pointing at Controller. Here is an example pointing at 2 Controllers:
+Target parameter is a JSON array containing custom object pointing at Controller. Here is an example pointing at 2 Controllers:
 
 ```JSON
     "Target": [
@@ -42,11 +42,19 @@ Data Type | String
 Purpose | URL of the controller
 Notes | https://yourcontroller.saas.appdynamics.com/<br/>Carefully observe HTTP or HTTPS
 
+### Controller
+Name | Value
+-- | --
+Name | UserName 
+Data Type | String
+Purpose | Username of the user to use to connect to Controller in <username>@<tenant> format
+Notes |  appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller<br/><br/>appddexter@saastenant for user named appdexter in SaaS Controller
+
+
 Parameter | Data Type | Purpose | Notes
 -- | -- | -- | -- 
 Controller | String | URL of the controller | https://yourcontroller.saas.appdynamics.com/
-UserName | String | Username of the user to use to connect to Controller in <username>@<tenant> format | appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller<br/><br/>appddexter@saastenant for user named appdexter in SaaS Controller
-UserPassword | String | Password of the user to connect to Controller| Leave blank to be prompted for password when extraction begins
+| String | UserPassword | String | Password of the user to connect to Controller| Leave blank to be prompted for password when extraction begins
 Application | String | Application or Applications to query in the Controller
 If NameRegex is "true", interpreted as Regular Expression.
 If NameRegex is "false", interpreted as text.
