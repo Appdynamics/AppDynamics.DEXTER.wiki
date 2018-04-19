@@ -233,3 +233,34 @@ This is the final status if no errors occur
 
 ## Error (100)
 This is the final status if errors occur
+
+# Step Durations
+The timing report is output to Reports folder as StepTimings.csv.
+
+## Duration of Extract
+The duration of the Extract phase depends on:
+* The number of Applications to query 
+  * More Applications => More work to retrieve anything)
+* The complexity of Applications being queried
+  * More Tiers, Business Transactions, Configuration rules and so on => More time to retrieve Metrics and Flowmaps
+* The busy-ness of Applications being queriedo	More Snapshots => More time to retrieve Snapshots
+  * More Events => More time to retrieve Events
+* Whether sequential or parallel mode is chosen
+  * Sequential => Longer
+* Ability of Controller to respond to queries in timely interval, especially for Snapshot retrieval
+  * Slower Controller => Longer
+* Your network connection
+  * Slower => Longer
+
+Phase | Duration
+-- | --
+ExtractControllerApplicationsAndEntities (1) | 1-4 seconds per Application
+ExtractControllerAndApplicationConfiguration (2) | 10-40 seconds per Application
+ExtractApplicationAndEntityMetrics (3) | 5-20 seconds per Entity Type (Tier, Node, Backend, etc.), depending on number of metric sets requested and number of time ranges
+ExtractApplicationAndEntityFlowmaps (4)  | 1-2 minutes for each 200 Entities per Application
+Or
+~100 ms per entity (Tier, Node, Backend, etc.)
+ExtractEventsAndHealthRuleViolations (5) | 10-30 seconds for each Application
+ExtractSnapshots (6) | 0.5-5 seconds per Snapshot, depending on Snapshot size 
+
+
