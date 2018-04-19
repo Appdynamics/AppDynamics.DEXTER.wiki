@@ -37,9 +37,24 @@ Target parameter is an array containing custom object pointing at Controller. He
 
 Parameter | Data Type | Purpose | Example Value
 -- | -- | -- | -- 
+Controller | String | URL of the controller | 
+UserName | String | Username of the user to use to connect to Controller in <username>@<tenant> format
+ appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller 
+ appddexter@saastenant for user named appdexter in SaaS Controller
+ UserPassword | String | Password of the user to connect to Controller
+Leave blank to be prompted for password when extraction begins
+Application | String | Application or Applications to query in the Controller
+If NameRegex is "true", interpreted as Regular Expression.
+If NameRegex is "false", interpreted as text.
+The more Applications you specify, the longer it takes to extract data. | 
+MyAwesomeProduction == Matches just that Application
+ECommerce|Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
+CRMLIVE-NAM-S(G|B)69*|CRMLIVE-NAM-SW == Matches CRMLIVE-NAM-SW, CRMLIVE-NAM-SB690 and CRMLIVE-NAM-SG690 Applications
+.* == Matches all applications in Controller
+NameRegex | Boolean | Specifies whether Application is interpreted as Regular Expression or not. | True
 
 
-In the example below, we specify that we want all AppDynamics APM Applications data from two Controllers in a two-hour time range, and instruct DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots:
+
 
 ## Input Section
 DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots
