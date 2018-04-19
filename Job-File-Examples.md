@@ -297,7 +297,11 @@ Use the following example to retrieve only Snapshots that match the following cr
                 "PYTHON_APP_AGENT" : false,
                 "RUBY_APP_AGENT" : false
             },
-            "BusinessTransactions" : [ "/api/data", "Login-AuthenticationEngine", "Web-List-.*", "Async-Svc.SendEmailActivityService" ],
+            "BusinessTransactions" : [ 
+                 "/api/data", 
+                 "Login-AuthenticationEngine", 
+                 "Web-List-.*", 
+                 "Async-Svc.SendEmailActivityService" ],
             "BusinessTransactionType": {
                 "All": false,
                 "SERVLET" : false, "HTTP" : false, "WEB_SERVICE" : false, "POJO" : false, "JMS" : false, "EJB" : false, "SPRING_BEAN" : false, "STRUTS_ACTION" : false,
