@@ -34,6 +34,10 @@ Target parameter is an array containing custom object pointing at Controller. He
         }
     ]
 ```
+### Controller
+URL of the controller 
+Example: `https://yourcontroller.saas.appdynamics.com/`
+
 
 Parameter | Data Type | Purpose | Notes
 -- | -- | -- | -- 
