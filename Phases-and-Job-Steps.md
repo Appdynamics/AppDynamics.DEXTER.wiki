@@ -18,6 +18,7 @@ Chooses Applications from the list based on what is asked for in Job File
 Saves results in an expanded copy of job file in output folder called jobparameters.json
 
 REST API used:
+
 controller/rest/applications
 
 # Extract Phase
@@ -27,6 +28,8 @@ Extracts list of Applications in each Controller and Entities in each Applicatio
 Runs always
 
 REST API used:
+
+controller/rest/serverstatus
 controller/rest/applications
 controller/rest/applications/{0}
 controller/rest/applications/{0}/tiers
@@ -36,6 +39,7 @@ controller/rest/applications/{0}/backends
 controller/rest/applications/{0}/metric-data
 
 RESTUI API used:
+
 controller/auth?action=login
 controller/restui/backendUiService/backendListViewData/{0}/false
 controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
@@ -47,12 +51,46 @@ Extracts Controller settings, and configuration of each Application in each Cont
 Runs only if Input\Configuration=true
 
 REST API used:
+
 controller/rest/configuration
 controller/ConfigObjectImportExportServlet?applicationId={0}
 
 ## ExtractApplicationAndEntityMetrics (3)
+Extracts metrics for each Entity in each of the time ranges, with rollup true and false for each of the time ranges
+
+Runs only if Input\Metrics=true
+
+REST API used:
+
+controller/rest/applications/{0}/metric-data
+
 ## ExtractApplicationAndEntityFlowmaps (4)
+Extracts Flowmaps for each Entity in each of the time ranges
+
+Runs only if Input\Flowmaps=true
+
+RESTUI API used:
+
+controller/restui/applicationFlowMapUiService/application/{0}
+controller/restui/componentFlowMapUiService/component/{0}
+controller/restui/nodeFlowMapUiService/node/{0}
+controller/restui/btFlowMapUiService/businessTransaction/{0}
+controller/restui/backendFlowMapUiService/backend/{0}
+
 ## ExtractEventsAndHealthRuleViolations (5)
+Extracts all Events and Health Rule Violations in each Application in each of the time ranges
+
+Runs only if Input\Events=true
+
+These subsets of events are supported:
+[EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs)
+
+REST API used:
+
+controller/rest/applications/{0}/problems/healthrule-violations
+controller/rest/applications/{0}/events
+
+
 ## ExtractSnapshots (6)
 
 
