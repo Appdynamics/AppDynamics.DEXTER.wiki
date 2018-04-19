@@ -64,13 +64,8 @@ ECommerce&#124;Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tic
 
 SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
 
-### NameRegex
-Name | Value
--- | --
-Name | NameRegex
-Data Type | Boolean
-Purpose | Specifies whether Application is interpreted as Regular Expression or not
-Example | true
+### NameRegex (Boolean)
+Specifies whether Application is interpreted as Regular Expression or not
 
 ## Input Section
 Input section is a JSON object specifying what to extract (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
@@ -114,25 +109,35 @@ Input section is a JSON object specifying what to extract (logical model, Config
         }
     },
 ```
-### TimeRange
-Name | Value
--- | --
-Name | TimeRange
-Data Type | Object
-Purpose | Contains the time range
-Example | 
 
-### TimeRange\From
-Name | Value
--- | --
-Name | From
-Data Type | DateTime
-Purpose | Specifies beginning of the time range to retrieve data from.
-Example | The value must conform to any standard .NET DateTime string<br/>
-<br/>https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
-<br/>Both local or GMT times are supported
-<br/>2017-09-19T07:00:00 == September 19, 7:00 AM local time
+### TimeRange\From and TimeRange\To (DateTime) 
+Specifies beginning and end of the time range to retrieve data from.
+
+The value must conform to any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
+
+Both local or GMT times are supported
+
+2017-09-19T07:00:00 == September 19, 7:00 AM local time
 2017-09-19T14:00:00Z == == September 19, 14:00 PM GMT (same as 7am Pacific)
+
+### Flowmaps (Boolean)
+Specifies whether to extract and index flow maps for Entities (Application, Tier, Node, Business Transaction and Backend) 
+
+### Metrics (Boolean)
+Specified whether to extract and index summary and detail metrics for all Entities, which are used in Entity Metrics, Entity Metric Graphs and Entity Details report
+
+Used in conjunction with MetricsSelectionCriteria http://link-to-do
+
+### Configuration (Boolean)
+Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors)
+
+### Events (Boolean)
+Specifies whether to extract and index Events and Health Rule Violations
+
+### Snaphots (Boolean)
+Specifies whether to retrieve Snapshots all Business Transactions
+
+Used in conjunction with SnapshotSelectionCriteria http://link-to-do
 
 
 ## Output Section
