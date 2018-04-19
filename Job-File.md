@@ -133,7 +133,7 @@ Selects which sets of metrics export.
 
 Empty [] array means no metrics will be extracted
 
-Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See Metric Set https://github.com/Appdynamics/AppDynamics.DEXTER/wiki/Metric-Sets for details on how to add your own metrics and customize graphs
+Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Set](Metric-Sets) for details on how to add your own metrics and customize graphs
 
 ### Snaphots (Boolean)
 Specifies whether to retrieve Snapshots all Business Transactions
