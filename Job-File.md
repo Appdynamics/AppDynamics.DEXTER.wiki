@@ -38,8 +38,8 @@ Target parameter is an array containing custom object pointing at Controller. He
 Parameter | Data Type | Purpose | Example Value
 -- | -- | -- | -- 
 Controller | String | URL of the controller | 
-UserName | String | Username of the user to use to connect to Controller in <username>@<tenant> format appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller 
-appddexter@saastenant for user named appdexter in SaaS Controller
+UserName | String | Username of the user to use to connect to Controller in <username>@<tenant> format <br/>appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller 
+<br/>appddexter@saastenant for user named appdexter in SaaS Controller
 UserPassword | String | Password of the user to connect to Controller
 Leave blank to be prompted for password when extraction begins
 Application | String | Application or Applications to query in the Controller
