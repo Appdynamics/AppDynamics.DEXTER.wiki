@@ -21,7 +21,14 @@ REST API used:
 * controller/rest/applications
 
 # Extract Phase
-blah
+## ExtractControllerApplicationsAndEntities (1)
+
+## ExtractControllerAndApplicationConfiguration (2)
+## ExtractApplicationAndEntityMetrics (3)
+## ExtractApplicationAndEntityFlowmaps (4)
+## ExtractEventsAndHealthRuleViolations (5)
+## ExtractSnapshots (6)
+
 
 # Index Phase
 blah
