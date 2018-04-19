@@ -259,8 +259,7 @@ DEXTER to extract and report on the logical model, configuration rules, performa
         "Configuration": true,
         "Snapshots": true,
         "FlameGraphs": true
-    },
-}
+    }
 ```
 
 ### DetectedEntities (Boolean)
