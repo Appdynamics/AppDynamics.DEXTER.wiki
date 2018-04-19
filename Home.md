@@ -6,6 +6,8 @@ If you are new to AppDynamics DEXTER and want to learn, consider reading through
 ## Using DEXTER
 Specify data to operate on using [Job File](Job-File).
 
+Review some of the [Job File Examples](Job-File-Examples).
+
 Adjust default metric sets to extract using [Metric-Sets](Metric-Sets)
 
 
