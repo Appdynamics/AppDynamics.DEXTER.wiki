@@ -126,30 +126,42 @@ Converts lists of Entities into data warehouse CSV format
 
 Runs always
 
+Runs sequentially on 1 thread.
+
 ## IndexControllerAndApplicationConfiguration (12)
 Converts Controller and Application configuration into data warehouse CSV format
 
 Runs only if Input\Configuration=true
+
+Runs sequentially on 1 thread.
 
 ## IndexApplicationAndEntityMetrics (13)
 Converts Metric data for all Entities into data warehouse CSV format
 
 Runs only if Input\Metrics=true
 
+Runs parallel with 1 thread per entity type, 8 threads total.
+
 ## IndexApplicationAndEntityFlowmaps (14)
 Converts flowmap data for all Entities into data warehouse CSV format
 
 Runs only if Input\Flowmaps=true
+
+Runs parallel with 1 thread per entity type, 5 threads total.
 
 ## IndexEventsAndHealthRuleViolations (15)
 Converts Event data for all Entities into data warehouse CSV format
 
 Runs only if Input\Events=true
 
+Runs sequential.
+
 ## IndexSnapshots (16)
 Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into data warehouse CSV format, enriching data along the way
 
 Runs only if Input\Snapshot=true
+
+Runs parallel with each thread processing 100 snapshots at a time. Can be overridden with --sequential command line switch
 
 # Report Phase
 ## ReportControlerApplicationsAndEntities (21)
@@ -157,45 +169,63 @@ Creates "Detected Entities" report for all Entities in each Application
 
 Runs only if Output\DetectedEntities=true
 
+Runs sequential.
+
 ## ReportControllerAndApplicationConfiguration (22)
 Creates "Detected Configuration" report for all Applications
 
 Runs only if Input\Configuration=true and Output\Configuration=true
+
+Runs sequential.
 
 ## ReportApplicationAndEntityMetrics (23)
 Creates "Entity Metrics" report with Calls Per Minute/Average Response Time/Errors Per Minute information for all time range and hourly breakdowns for all Entities in each Application
 
 Runs only if Input\Metrics=true and Output\EntityMetrics=true
 
+Runs sequential.
+
 ## ReportApplicationAndEntityMetricGraphs (24)
 Created "Entity Metric Graphs" Report with Calls Per Minute/Average Response Time/Errors Per Minute information as well as all other metric information for all time ranges and hourly breakdowns for all Entities in each Application, including metric detail and visual graphs
 
 Runs only if Input\Metrics=true and Output\EntityMetricGraphs=true
+
+Runs parallel with 1 thread per entity type, 8 threads total.
 
 ## ReportEventsAndHealthRuleViolations (25)
 Creates "Detected Events" report for all Applications 
 
 Runs only if Input\Events=true and Output\Events=true
 
+Runs sequential.
+
 ## ReportSnapshots (26)
 Creates "Snapshots" report for all Applications, including Snapshot, Segment, Exit Call, Service Endpoint, Business Data and Error data
 
 Runs only if Input\Snapshot=true and Output\Snapshot=true
+
+Runs sequential.
 
 ## ReportSnapshotsMethodCallLines (27)
 Creates "Snapshot Method Calls" report for all Applications, including including Method Call and Method Call Frequency sheets
 
 Runs only if Input\Snapshot=true and Output\Snapshot=true
 
+Runs sequential.
+
 ## ReportIndividualApplicationAndEntityDetails (28)
 Creates "Entity Details" Report for each Entity in each Application
 
 Runs only if (Input\Flowmaps=true, Input\Metrics=true, Input\Snapshots or Input\Events=true) and Output\EntityDetails=true
 
+Runs parallel with 1 thread per entity type, 7 threads total.
+
 ## ReportFlameGraphs (29)
 Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions and all Snapsthos
 
 Runs only if Input\Snapshots=true and Output\FlameGraphs =true
+
+Runs parallel with 1 thread per entity type, 5 threads total.
 
 # End
 ##Done (30)
@@ -203,6 +233,3 @@ This is the final status if no errors occur
 
 ## Error (100)
 This is the final status if errors occur
-
-
-
