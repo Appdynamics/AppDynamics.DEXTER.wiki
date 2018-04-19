@@ -3,8 +3,11 @@
 ## Walkthrough
 If you are new to AppDynamics DEXTER and want to learn, consider reading through [Walkthrough](Getting-Started-Walkthrough).
 
-## Installing Dexter
-TODO link to Install section
+## Using DEXTER
+Specify data to operate on using [Job File](Job-File).
+
+Adjust default metric sets to extract using [Metric-Sets](Metric-Sets)
+
 
 ## Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
