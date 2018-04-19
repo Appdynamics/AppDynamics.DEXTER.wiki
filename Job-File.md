@@ -126,7 +126,18 @@ Specifies whether to extract and index flow maps for Entities (Application, Tier
 ### Metrics (Boolean)
 Specified whether to extract and index summary and detail metrics for all Entities, which are used in Entity Metrics, Entity Metric Graphs and Entity Details report
 
-Used in conjunction with MetricsSelectionCriteria http://link-to-do
+Used in conjunction with MetricsSelectionCriteria
+
+### MetricsSelectionCriteria (Array of Strings)
+Selects which sets of metrics export. 
+
+Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Set Definition](Metric-Set-Definition)
+
+Empty [] array means no metrics will be extracted
+
+See 
+
+
 
 ### Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors)
