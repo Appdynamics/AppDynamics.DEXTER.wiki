@@ -40,25 +40,36 @@ Name | Value
 Name | Controller
 Data Type | String
 Purpose | URL of the controller
-Notes | https://yourcontroller.saas.appdynamics.com/<br/>Carefully observe HTTP or HTTPS
+Example | https://yourcontroller.saas.appdynamics.com/<br/>Carefully observe HTTP or HTTPS
 
-### Controller
+### UserName
 Name | Value
 -- | --
-Name | UserName 
+Name | UserName
 Data Type | String
 Purpose | Username of the user to use to connect to Controller in <username>@<tenant> format
-Notes |  appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller<br/><br/>appddexter@saastenant for user named appdexter in SaaS Controller
+Example | appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller<br/><br/>appddexter@saastenant for user named appdexter in SaaS Controller
+
+### UserPassword
+Name | Value
+-- | --
+Name | UserPassword
+Data Type | String
+Purpose | Password of the user to connect to Controller
+Example | Leave blank to be prompted for password when extraction begins
+
+### Application
+Name | Value
+-- | --
+Name | Application
+Data Type | String
+Purpose | Application or Applications to query in the Controller
+Example | If NameRegex is "true", interpreted as Regular Expression.<br/>If NameRegex is "false", interpreted as text.<br/><br/>MyAwesomeProduction == Matches just that Application<br/><br/>ECommerce|Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications<br/><br/>CRMLIVE-NAM-S(G|B)69*|CRMLIVE-NAM-SW == Matches CRMLIVE-NAM-SW, CRMLIVE-NAM-SB690 and CRMLIVE-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
 
 
 Parameter | Data Type | Purpose | Notes
--- | -- | -- | -- 
-Controller | String | URL of the controller | https://yourcontroller.saas.appdynamics.com/
-| String | UserPassword | String | Password of the user to connect to Controller| Leave blank to be prompted for password when extraction begins
-Application | String | Application or Applications to query in the Controller
-If NameRegex is "true", interpreted as Regular Expression.
-If NameRegex is "false", interpreted as text.
-The more Applications you specify, the longer it takes to extract data. | 
+ | String | Application or Applications to query in the Controller
+ | 
 MyAwesomeProduction == Matches just that Application
 ECommerce|Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
 CRMLIVE-NAM-S(G|B)69*|CRMLIVE-NAM-SW == Matches CRMLIVE-NAM-SW, CRMLIVE-NAM-SB690 and CRMLIVE-NAM-SG690 Applications
