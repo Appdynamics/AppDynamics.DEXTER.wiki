@@ -138,20 +138,22 @@ Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". 
 ### SnapshotSelectionCriteria\Tiers (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Tiers
 
-If Tiers array is empty [], all Tiers will be considered
-
 Regular expressions are supported
 
 [] Empty array means all Tiers will be matched
 
-["ECommerce"] -  specifies that ECommerce Tier will match
+["ECommerce"] - specifies that ECommerce Tier will match
 
-["ECommerce.*"] – specified that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
+["ECommerce.*"] - specifies that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
+
 ["Web", "App", "Middle.*"] – array of settings mixing exact match and Regex match, such as Web, App and Middleware
 
-### SnapshotSelectionCriteria\TierType\_Setting_ (Boolean)
-Contains settings for filtering by Tier Type. Each of the settings specifies the type of Tier which will be included. If All is set to "true",  all the other settings are ignored
+### SnapshotSelectionCriteria\TierType\[Setting] (Boolean)
+Contains settings for filtering by Tier Type. Each of the settings specifies the type of Tier which will be included. 
 
+If "All" is set to "true",  all the other settings are ignored. If "All" is set to "false", other settings for specific Tier Types are checked.
+
+Values:
 * All
 * APP_AGENT
 * DOT_NET_APP_AGENT
@@ -164,10 +166,54 @@ Contains settings for filtering by Tier Type. Each of the settings specifies the
 * PYTHON_APP_AGENT
 * RUBY_APP_AGENT
 
+### SnapshotSelectionCriteria\Tiers (Array of Strings)
+Filters Snapshots to be extracted to only ones originating from these Tiers
 
-On by default, which means all the other settings are ignored
+Regular expressions are supported
 
-When set to false, other settings for specific Tier Types are checked
+[] Empty array means all Business Transactions will be matched
+
+[] Empty array means all Business Transactions will be matched
+["Web-Main"] -  specifies that only "Web-Main" Business Transaction will match
+["Web-.*"] – specified that any Business Transactions that match specified Regex will match
+["Web.*", "SomeService", "XYX.*"] – array of settings mixing exact match and Regex match
+
+### SnapshotSelectionCriteria\BusinessTransactionType\[Setting] (Boolean)
+Contains settings for filtering by Business Transaction Type. Each of the settings specifies the type of Business Transaction which will be included. 
+
+If "All" is set to "true",  all the other settings are ignored. If "All" is set to "false", other settings for specific Tier Types are checked.
+
+
+* All
+* SERVLET
+* HTTP
+* WEB_SERVICE
+* POJO
+* JMS
+* EJB
+* SPRING_BEAN 
+* STRUTS_ACTION
+* ASP_DOTNET 
+* ASP_DOTNET_WEB_SERVICE 
+* DOTNET_REMOTING 
+* WCF 
+* DOTNET_JMS 
+* POCO
+* PHP_WEB
+* PHP_MVC
+* PHP_DRUPAL
+* PHP_WORDPRESS
+* PHP_CLI
+* PHP_WEB_SERVICE
+* NODEJS_WEB
+* NATIVE
+* WEB
+* PYTHON_WEB
+* RUBY_WEB
+* RUBY_RAILS
+* BINARY_REMOTING
+
+
 
 
 
