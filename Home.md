@@ -21,6 +21,21 @@ Support is provided by the author. Contact me via GitHub or at "daniel.odievich 
 
 Please provide your job file and logs from `/logs` subfolder.
 
+DEXTER generates bunch of logs in the `\logs` subfolder to the executable
+
+There are 3 log files:
+
+Log file | Purpose
+-- | -- 
+AppDynamics.Dexter.Console.YYYY-MM-DD.log | Logs what is output to Console window
+AppDynamics.Dexter.Controller.YYYY-MM-DD.log | Logs duration and detail of all HTTP calls to the Controller 
+AppDynamics.Dexter.Main.YYYY-MM-DD.log | Logs main application activity
+
+Log configuration is in NLog format managed by NLog.config.
+Logs will roll over every day and after reaching size of 50MB.
+
+
+
 ## Future Roadmap
 Here are the things I am considering to add to future versions of AppDynamics DEXTER:
 * Server Visibility metadata and metrics
