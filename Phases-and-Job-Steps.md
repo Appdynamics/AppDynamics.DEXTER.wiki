@@ -8,7 +8,11 @@ Phase | Purpose
 [Index](#index-phase) | Data is converted into data warehouse format (mostly CSV files)
 [Report](#report-phase) | Excel, Flame Graph and other reports are generated
 
-The phases run sequentially. The phases are broken out into multiple steps, also ran in certain sequence. Some steps run multiple threads in parallel to speed things up.
+The phases run sequentially Validate->Extract>Index->Report. 
+
+The phases are broken out into multiple steps, also ran in certain sequence. 
+
+Some steps run multiple threads in parallel to speed things up.
 
 # Validation Phase
 Validates job file for validity
@@ -25,7 +29,9 @@ controller/rest/applications
 ## ExtractControllerApplicationsAndEntities (1)
 Extracts list of Applications in each Controller and Entities in each Application
 
-Runs always
+Runs always. 
+
+Runs sequentially on 1 thread.
 
 REST API used:
 
@@ -50,6 +56,8 @@ Extracts Controller settings, and configuration of each Application in each Cont
 
 Runs only if Input\Configuration=true
 
+Runs sequentially on 1 thread.
+
 REST API used:
 
 controller/rest/configuration
@@ -60,6 +68,8 @@ Extracts metrics for each Entity in each of the time ranges, with rollup true an
 
 Runs only if Input\Metrics=true
 
+Runs parallel with 1 thread per entity type, 8 threads total.
+
 REST API used:
 
 controller/rest/applications/{0}/metric-data
@@ -68,6 +78,8 @@ controller/rest/applications/{0}/metric-data
 Extracts Flowmaps for each Entity in each of the time ranges
 
 Runs only if Input\Flowmaps=true
+
+Runs parallel with 1 thread per entity type, 5 threads total.
 
 RESTUI API used:
 
@@ -82,6 +94,10 @@ Extracts all Events and Health Rule Violations in each Application in each of th
 
 Runs only if Input\Events=true
 
+Runs sequentially on 1 thread for Health Rules
+
+Runs parallel for Events with 1 thread per event type, max 5 at a time.
+
 These subsets of events are supported: [EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs)
 
 REST API used:
@@ -89,11 +105,12 @@ REST API used:
 controller/rest/applications/{0}/problems/healthrule-violations
 controller/rest/applications/{0}/events
 
-
 ## ExtractSnapshots (6)
 Extracts all snapshots in each Application in each of the time ranges
 
 Runs only if Input\Snapshot=true
+
+Runs parallel with 8 threads extracting data. Can be overridden with --sequential command line switch
 
 RESTUI API used:
 
@@ -102,7 +119,6 @@ controller/restui/snapshot/getFilteredRSDListData (list of segments)
 controller/restui/snapshot/getRequestSegmentById (segment detail)
 controller/restui/snapshot/getErrorsForRsd (segment error detail
 controller/restui/snapshot/getCallGraphRoot (segment call graph)
-
 
 # Index Phase
 ## IndexControllersApplicationsAndEntities (11)
