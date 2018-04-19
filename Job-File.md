@@ -64,14 +64,14 @@ Name | Value
 Name | Application
 Data Type | String
 Purpose | Application or Applications to query in the Controller
-Example | If NameRegex is "true", interpreted as Regular Expression.<br/>If NameRegex is "false", interpreted as text.<br/><br/>MyAwesomeProduction == Matches just that Application<br/><br/>ECommerce|Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications<br/><br/>CRMLIVE-NAM-S(G|B)69*|CRMLIVE-NAM-SW == Matches CRMLIVE-NAM-SW, CRMLIVE-NAM-SB690 and CRMLIVE-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
+Example | If NameRegex is "true", interpreted as Regular Expression.<br/>If NameRegex is "false", interpreted as text.<br/><br/>`MyAwesomeProduction` == Matches just that Application<br/><br/>`ECommerce|Movie.*` == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications<br/><br/>`SOMETHING-NAM-S(G|B)69*|SOMETHING-NAM-SW` == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
 
 
 Parameter | Data Type | Purpose | Notes
  | String | Application or Applications to query in the Controller
  | 
-MyAwesomeProduction == Matches just that Application
-ECommerce|Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
+`MyAwesomeProduction` == Matches just that Application
+`ECommerce|Movie.*` == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
 CRMLIVE-NAM-S(G|B)69*|CRMLIVE-NAM-SW == Matches CRMLIVE-NAM-SW, CRMLIVE-NAM-SB690 and CRMLIVE-NAM-SG690 Applications
 .* == Matches all applications in Controller
 NameRegex | Boolean | Specifies whether Application is interpreted as Regular Expression or not. | True
