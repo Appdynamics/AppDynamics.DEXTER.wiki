@@ -19,7 +19,7 @@ It is possible to add your own metrics to the list, such as JMX metrics from MBe
 
 Some examples of customizations are already in the file, such as BackendCallsSpecificCustom1, CustomMetricCustom1, JMXStatsCustom1 and InformationPointCustom1. 
 
-When adding a new metrics:
+When adding a new metric to extract and optionally graph:
 * Specify name of metric set in MetricSet column
 * Select unique FolderName within specific EntityType
 * Specify short, unique Graph name within specific EntityType
