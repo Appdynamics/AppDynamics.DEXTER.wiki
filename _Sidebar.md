@@ -4,4 +4,5 @@
   * [Part 2](Walkthrough-Part-2) Data Mining Snapshots
   * [Part 3](Walkthrough-Part-3) Advanced Snapshot and Exit Call Exploration
 * [Job File](Job-File)
+* [Job File Examples](Job-File-Examples)
 * [Metric Sets](Metric-Sets)
