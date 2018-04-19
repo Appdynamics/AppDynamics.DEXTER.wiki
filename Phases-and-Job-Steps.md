@@ -1,5 +1,6 @@
 # Phases
 AppDynamics DEXTER has 4 phases:
+
 Phase | Purpose
 -- | -- 
 [Validation](#input-validation-phase) | Validate input, request and folder list of Applications
