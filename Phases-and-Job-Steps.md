@@ -12,7 +12,7 @@ The phases run sequentially Validate->Extract>Index->Report.
 
 The phases are broken out into multiple steps, also ran in certain sequence. 
 
-Some steps run multiple threads in parallel to speed things up.
+Some steps run multiple threads in parallel to speed things up. 
 
 # Validation Phase
 Validates job file for validity
