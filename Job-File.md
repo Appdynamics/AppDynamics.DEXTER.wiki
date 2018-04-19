@@ -64,7 +64,7 @@ Name | Value
 Name | Application
 Data Type | String
 Purpose | Application or Applications to query in the Controller
-Example | If NameRegex is "true", interpreted as Regular Expression.<br/>If NameRegex is "false", interpreted as text.<br/><br/>`MyAwesomeProduction` == Matches just that Application<br/><br/>ECommerce&#124;Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications<br/><br/>SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
+Example | If NameRegex is "true", interpreted as Regular Expression.<br/>If NameRegex is "false", interpreted as text.<br/><br/>MyAwesomeProduction == Matches just that Application<br/><br/>ECommerce&#124;Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications<br/><br/>SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
 
 
 
