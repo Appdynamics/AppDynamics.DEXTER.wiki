@@ -36,41 +36,33 @@ Target parameter is a JSON array of custom JSON object pointing at Controller an
 ```
 ### Controller (String) 
 URL of the controller
-Carefully observe HTTP or HTTPS
 
-Example:
 https://yourcontroller.saas.appdynamics.com/
 
-Name | Value
--- | --
-Name | Controller
-Data Type | String
-Purpose | URL of the controller
-Example | https://yourcontroller.saas.appdynamics.com/<br/>
+### UserName (String)
+Username of the user to use to connect to Controller in <username>@<tenant> format
 
-### UserName
-Name | Value
--- | --
-Name | UserName
-Data Type | String
-Purpose | Username of the user to use to connect to Controller in <username>@<tenant> format
-Example | appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller<br/><br/>appddexter@saastenant for user named appdexter in SaaS Controller
+appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller
 
-### UserPassword
-Name | Value
--- | --
-Name | UserPassword
-Data Type | String
-Purpose | Password of the user to connect to Controller
-Example | Leave blank to be prompted for password when extraction begins
+appddexter@saastenant for user named appdexter in SaaS Controller
 
-### Application
-Name | Value
--- | --
-Name | Application
-Data Type | String
-Purpose | Application or Applications to query in the Controller
-Example | If NameRegex is "true", interpreted as Regular Expression.<br/>If NameRegex is "false", interpreted as text.<br/><br/>MyAwesomeProduction == Matches just that Application<br/><br/>ECommerce&#124;Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications<br/><br/>SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
+### UserPassword (String)
+Password of the user to connect to Controller
+
+Leave blank to be prompted for password when extraction begins
+
+### Application (String)
+Application or Applications to query in the Controller
+
+If NameRegex is "true", interpreted as Regular Expression
+
+If NameRegex is "false", interpreted as text.
+
+MyAwesomeProduction == Matches just that Application
+
+ECommerce&#124;Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
+
+SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
 
 ### NameRegex
 Name | Value
