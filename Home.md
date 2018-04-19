@@ -4,12 +4,13 @@
 If you are new to AppDynamics DEXTER and want to learn, consider reading through [Walkthrough](Getting-Started-Walkthrough).
 
 ## Using DEXTER
-Specify data to operate on using [Job File](Job-File).
+Specify data to operate on with [Job File](Job-File).
 
 Review some of the [Job File Examples](Job-File-Examples).
 
-Adjust default metric sets to extract using [Metric-Sets](Metric-Sets)
+Understand default and add your own [Metric-Sets](Metric-Sets) to extract metrics.
 
+Review all available in [Command Line Parameters](Command-Line-Parameters).
 
 ## Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
