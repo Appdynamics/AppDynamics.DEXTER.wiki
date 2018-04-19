@@ -12,7 +12,7 @@ Understand default and add your own [Metric Sets](Metric-Sets) to extract metric
 
 Review all available in [Command Line Parameters](Command-Line-Parameters).
 
-Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps).
+Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). You can stop the job and [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
 
 Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
