@@ -10,9 +10,9 @@ AppDynamics DEXTER job input file contains 3 sections:
 
 Section | Purpose
 -- | --
-Target | specifies what Controller(s) and Applications(s) to query
-Input | specifies what to get, including time range and what to select
-Output | Specifies which reports to produce using input data
+Target | What Controller(s) and Applications(s) to query
+Input | What to get, including time range and what to select, and what to convert to data warehouse CSVs
+Output | What reports to produce using input data
 
 
 
