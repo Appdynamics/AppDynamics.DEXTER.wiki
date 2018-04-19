@@ -4,7 +4,7 @@ To give DEXTER instructions on what to report, you create a job parameter file i
 
 DEXTER comes with [DefaultJob.json](../blob/master/DefaultJob.json). Make a copy and edit that to produce job file suitable for your needs.
 
-# Job File Location
+# Job File Sections
 AppDynamics DEXTER job input file contains 3 sections:
 
 Section | Purpose
@@ -13,12 +13,38 @@ Target | What Controller(s) and Applications(s) to query
 Input | What to get, including time range and what to select, and what to convert to data warehouse CSVs
 Output | What reports to produce using input data
 
+## Target Section
+Target parameter is an array containing custom object pointing at Controller. Here is an example pointing at 2 Controllers:
+
+```JSON
+    "Target": [
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": ".*",
+            "NameRegex": true
+        },
+        {
+            "Controller": "http://demo2.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": ".*",
+            "NameRegex": true
+        }
+    ]
+```
+
+Parameter | Data Type | Purpose | Example Value
+-- | -- | -- | -- 
 
 
 In the example below, we specify that we want all AppDynamics APM Applications data from two Controllers in a two-hour time range, and instruct DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots:
 
+## Input Section
+DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots
+
 ```JSON
-{
     "Input": {
         "TimeRange": {
             "From": "2018-01-31T19:00:00",
@@ -56,6 +82,12 @@ In the example below, we specify that we want all AppDynamics APM Applications d
             }
         }
     },
+```
+
+## Output Section
+DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots
+
+```JSON
     "Output": {
         "DetectedEntities": true,
         "EntityMetrics": true,
@@ -66,22 +98,6 @@ In the example below, we specify that we want all AppDynamics APM Applications d
         "Snapshots": true,
         "FlameGraphs": true
     },
-    "Target": [
-        {
-            "Controller": "http://demo1.appdynamics.com/",
-            "UserName": "username@customer1",
-            "UserPassword": "",
-            "Application": ".*",
-            "NameRegex": true
-        },
-        {
-            "Controller": "http://demo2.appdynamics.com/",
-            "UserName": "username@customer1",
-            "UserPassword": "",
-            "Application": ".*",
-            "NameRegex": true
-        }
-    ]
 }
 ```
 
