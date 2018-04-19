@@ -135,6 +135,11 @@ Empty [] array means no metrics will be extracted
 
 Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Set Definition](Metric-Set-Definition) for details on how to add your own metrics and customize graphs
 
+### Snaphots (Boolean)
+Specifies whether to retrieve Snapshots all Business Transactions
+
+Used in conjunction with SnapshotSelectionCriteria http://link-to-do
+
 ### SnapshotSelectionCriteria\Tiers (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Tiers
 
@@ -173,9 +178,10 @@ Regular expressions are supported
 
 [] Empty array means all Business Transactions will be matched
 
-[] Empty array means all Business Transactions will be matched
 ["Web-Main"] -  specifies that only "Web-Main" Business Transaction will match
+
 ["Web-.*"] – specified that any Business Transactions that match specified Regex will match
+
 ["Web.*", "SomeService", "XYX.*"] – array of settings mixing exact match and Regex match
 
 ### SnapshotSelectionCriteria\BusinessTransactionType\[Setting] (Boolean)
@@ -183,7 +189,7 @@ Contains settings for filtering by Business Transaction Type. Each of the settin
 
 If "All" is set to "true",  all the other settings are ignored. If "All" is set to "false", other settings for specific Tier Types are checked.
 
-
+Values:
 * All
 * SERVLET
 * HTTP
@@ -213,20 +219,29 @@ If "All" is set to "true",  all the other settings are ignored. If "All" is set 
 * RUBY_RAILS
 * BINARY_REMOTING
 
+### SnapshotSelectionCriteria\UserExperience\[Setting] (Boolean)
+Contains settings for filtering by User Experience
 
+Values:
+* Normal
+* Slow
+* VerySlow
+* Stall
+* Error
 
+### SnapshotSelectionCriteria\SnapshotType\[Setting] (Boolean)
+Contains settings for filtering by Snapshot Type
 
+Values:
+* Full
+* Partial
+* None
 
 ### Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors)
 
 ### Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations
-
-### Snaphots (Boolean)
-Specifies whether to retrieve Snapshots all Business Transactions
-
-Used in conjunction with SnapshotSelectionCriteria http://link-to-do
 
 
 ## Output Section
