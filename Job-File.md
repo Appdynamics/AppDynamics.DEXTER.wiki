@@ -1,11 +1,10 @@
-# Specifying What to Do in Job File 
+# Job File Location
 
-# Create Reports from Your Data
+To give DEXTER instructions on what to report, you create a job parameter file in simple JSON format. 
 
-To give DEXTER instructions on what to report, first create a job parameter file in simple JSON format. 
+DEXTER comes with [DefaultJob.json](../blob/master/DefaultJob.json). Make a copy and edit that to produce job file suitable for your needs.
 
-DEXTER comes with [DefaultJob.json](../blob/master/DefaultJob.json). Make a copy and edit that.
-
+# Job File Location
 AppDynamics DEXTER job input file contains 3 sections:
 
 Section | Purpose
