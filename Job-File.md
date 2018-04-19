@@ -4,6 +4,8 @@ To give DEXTER instructions on what to report, you create a job parameter file i
 
 DEXTER comes with [DefaultJob.json](../blob/master/DefaultJob.json). Make a copy and edit that to produce job file suitable for your needs.
 
+Here are some [Job File Examples](Job File Examples).
+
 # Job File Sections
 AppDynamics DEXTER job input file contains 3 sections:
 
