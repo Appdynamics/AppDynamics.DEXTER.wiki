@@ -34,13 +34,16 @@ Target parameter is a JSON array of custom JSON object pointing at Controller an
         }
     ]
 ```
-### Controller
+### Controller (String) URL of the controller
+Carefully observe HTTP or HTTPS
+https://yourcontroller.saas.appdynamics.com/
+
 Name | Value
 -- | --
 Name | Controller
 Data Type | String
 Purpose | URL of the controller
-Example | https://yourcontroller.saas.appdynamics.com/<br/>Carefully observe HTTP or HTTPS
+Example | https://yourcontroller.saas.appdynamics.com/<br/>
 
 ### UserName
 Name | Value
