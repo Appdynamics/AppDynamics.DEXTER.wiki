@@ -131,11 +131,43 @@ Used in conjunction with MetricsSelectionCriteria
 ### MetricsSelectionCriteria (Array of Strings)
 Selects which sets of metrics export. 
 
-Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Set Definition](Metric-Set-Definition)
-
 Empty [] array means no metrics will be extracted
 
-See 
+Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Set Definition](Metric-Set-Definition) for details on how to add your own metrics and customize graphs
+
+### SnapshotSelectionCriteria\Tiers (Array of Strings)
+Filters Snapshots to be extracted to only ones originating from these Tiers
+
+If Tiers array is empty [], all Tiers will be considered
+
+Regular expressions are supported
+
+[] Empty array means all Tiers will be matched
+
+["ECommerce"] -  specifies that ECommerce Tier will match
+
+["ECommerce.*"] – specified that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
+["Web", "App", "Middle.*"] – array of settings mixing exact match and Regex match, such as Web, App and Middleware
+
+### SnapshotSelectionCriteria\TierType\_Setting_ (Boolean)
+Contains settings for filtering by Tier Type. Each of the settings specifies the type of Tier which will be included. If All is set to "true",  all the other settings are ignored
+
+* All
+* APP_AGENT
+* DOT_NET_APP_AGENT
+* NATIVE_APP_AGENT
+* NATIVE_DYNAMIC
+* NATIVE_SDK
+* NATIVE_WEB_SERVER
+* NODEJS_APP_AGENT
+* PHP_APP_AGENT
+* PYTHON_APP_AGENT
+* RUBY_APP_AGENT
+
+
+On by default, which means all the other settings are ignored
+
+When set to false, other settings for specific Tier Types are checked
 
 
 
