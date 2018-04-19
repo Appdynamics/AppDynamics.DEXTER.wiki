@@ -7,8 +7,8 @@ To give DEXTER instructions on what to report, first create a job parameter file
 DEXTER comes with [DefaultJob.json](../blob/master/DefaultJob.json). Make a copy and edit that.
 
 AppDynamics DEXTER job input file contains 3 sections:
-Section|Purpose
--|-
+Section | Purpose
+-- | --
 Target|specifies what Controller(s) and Applications(s) to query
 Input|specifies what to get, including time range and what to select
 Output|Specifies which reports to produce using input data
