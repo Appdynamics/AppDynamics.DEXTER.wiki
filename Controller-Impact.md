@@ -1,0 +1,6 @@
+
+The number of parallel threads used in each of the extraction steps has been arrived by experimentation and is designed to emulate moderate, but not excessive load from the users. 
+
+Metadata, Configuration, Event and Metric extractions provide fairly negligible impact on the Controller. Snapshots are considerably more expensive and can be slow. 
+
+Avoid running multiple AppDynamics DEXTER extracts against the same Controller because the load is multiplied.
