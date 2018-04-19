@@ -9,9 +9,9 @@ AppDynamics DEXTER job input file contains 3 sections:
 
 Section | Purpose
 -- | --
-Target | What Controller(s) and Applications(s) to query
-Input | What to get, including time range and what to select, and what to convert to data warehouse CSVs
-Output | What reports to produce using input data
+[Target](#target-section) | What Controller(s) and Applications(s) to query
+[Input](#input-section) | What to get, including time range and what to select, and what to convert to data warehouse CSVs
+[Output](#output-section) | What reports to produce using input data
 
 ## Target Section
 Target parameter is a JSON array of custom JSON object pointing at Controller and specifying which Applications to process. Here is an example pointing at 2 Controllers:
@@ -138,7 +138,7 @@ Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". 
 ### Snaphots (Boolean)
 Specifies whether to retrieve Snapshots all Business Transactions
 
-Used in conjunction with SnapshotSelectionCriteria http://link-to-do
+Used in conjunction with SnapshotSelectionCriteria
 
 ### SnapshotSelectionCriteria\Tiers (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Tiers
