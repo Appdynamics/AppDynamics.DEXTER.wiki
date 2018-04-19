@@ -8,7 +8,7 @@ Specify data to operate on with [Job File](Job-File).
 
 Review some of the [Job File Examples](Job-File-Examples).
 
-Understand default and add your own [Metric-Sets](Metric-Sets) to extract metrics.
+Understand default and add your own [Metric Sets](Metric-Sets) to extract metrics.
 
 Review all available in [Command Line Parameters](Command-Line-Parameters).
 
