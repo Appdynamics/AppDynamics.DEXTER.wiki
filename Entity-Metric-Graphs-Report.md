@@ -8,7 +8,6 @@ The sets of metrics are driven by EntityMetricsExtractMapping.csv. See [Metric S
 # Report File Locations
 Entity Metric Graphs report is produced when Input\Metrics=True and Output.EntityMetrics=True.
 
-
 Entity Metric Graphs report has the following file format `Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>\MetricGraphs.<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
 
 For example, `APP\MetricGraphs.APP.demo1.appdynamics.com.ECommerce.66.2017111020-2017111022.xlsx`
