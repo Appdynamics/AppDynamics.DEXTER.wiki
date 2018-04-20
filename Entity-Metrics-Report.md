@@ -66,10 +66,10 @@ Data | Pivot
 [6.Nodes.Activity Flow](#6nodesactivity-flow) | 
 [7.Backends](#7backends), [7.Backends.Hourly](#7backendshourly) | [7.Backends.Pivot](#7backendspivot)
 [7.Backends.Activity Flow](#7backendsactivity-flow) | 
-[8.BTs](#7bts), [8.BTs.Hourly](#7btshourly) | [8.BTs.Pivot](#7btspivot)
+[8.BTs](#8bts), [8.BTs.Hourly](#8btshourly) | [8.BTs.Pivot](#8btspivot)
 [8.BTs.Activity Flow](#8btsactivity-flow) | 
-[9.SEPs](#seps), [9.SEPs.Hourly](#sepshourly) | [9.SEPs.Pivot](#sepspivot)
-[10.Errors](#blah), [10.Errors.Hourly](#blah) | [10.Errors.Pivot](#blah)
+[9.SEPs](#9seps), [9.SEPs.Hourly](#9sepshourly) | [9.SEPs.Pivot](#9sepspivot)
+[10.Errors](#10errors), [10.Errors.Hourly](#10errorshourly) | [10.Errors.Pivot](#10errorspivot)
 [11.Information Points](#11information-points), [11.Information Points.Hourly](#11information-pointshourly) | [11.Information Points.Pivot](#11information-pointspivot)
 
 ## 1.Parameters
