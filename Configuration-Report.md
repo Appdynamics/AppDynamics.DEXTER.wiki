@@ -37,20 +37,23 @@ Data | Pivot
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
-[4.Applications](#4applications), [4.Applications.Hourly](#4applicationshourly) | [4.Applications.Pivot](#4applicationspivot)
-[4.Applications.Activity Flow](#4applicationsactivity-flow) | 
-[5.Tiers](#5tiers) [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot)
-[5.Tiers.Activity Flow](#5tiersactivity-flow) | 
-[6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot)
-[6.Nodes.Activity Flow](#6nodesactivity-flow) | 
-[7.Backends](#7backends), [7.Backends.Hourly](#7backendshourly) | [7.Backends.Pivot](#7backendspivot)
-[7.Backends.Activity Flow](#7backendsactivity-flow) | 
-[8.BTs](#8bts), [8.BTs.Hourly](#8btshourly) | [8.BTs.Pivot](#8btspivot)
-[8.BTs.Activity Flow](#8btsactivity-flow) | 
-[9.SEPs](#9seps), [9.SEPs.Hourly](#9sepshourly) | [9.SEPs.Pivot](#9sepspivot)
-[10.Errors](#10errors), [10.Errors.Hourly](#10errorshourly) | [10.Errors.Pivot](#10errorspivot)
-[11.Information Points](#11information-points), [11.Information Points.Hourly](#11information-pointshourly) | [11.Information Points.Pivot](#11information-pointspivot)
-
+[4.Controller Settings](#4controller-settings) |
+[5.Application Configuration](#5application-configuration) |
+[6.BT Discovery Rules](#6bt-discovery-rules) |
+[7.BT Entry Rules](#7bt-entry-rules) |
+[8.BT Scopes](#8bt-scopes) |
+[9.BT Discovery Rules 2.0](#9bt-discovery-rules-20) |
+[10.BT Entry Rules 2.0](#10bt-entry-rules-20) | [9.BT Entry Rules 2.0.Type](#9bt-entry-rules-20type), [9.BT Entry Rules 2.0.Location](#9bt-entry-rules-20location)
+[11.Backend Discovery Rules](#11backend-discovery-rules) | [11.Backend Discovery Rules.Type](#11backend-discovery-rulestype)
+[12.Custom Exit Rules](#12custom-exit-rules) | [12.Custom Exit Rules.Type](#12custom-exit-rulestype)
+[13.Health Rules](#13health-rules) | [13.Health Rules.Type](#13.health-rulestype)
+[14.Tier Settings](#14tier-settings) |
+[15.BT Settings](#15bt-settings) |
+[16.Agent Properties](#16agent-properties) | [16.Agent Properties.Type](#16agent-propertiestype)
+[17.Information Points](#17information-points) |
+[18.MIDCs](#18.midcs) |
+[19.HTTP DCs](#19http-dcs) |
+[20.Call Graph Settings](#20call-graph-settings) |
 ## 1.Parameters
 
 This sheet describes the parameters of the extraction and reporting job that produced this report.
@@ -83,7 +86,7 @@ Version | String | Version of the Controller
 NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-# 4.Controller Settings
+## 4.Controller Settings
 This sheet provides Controller settings information in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -98,7 +101,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 
-# 5.Application Configuration
+## 5.Application Configuration
 This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -148,8 +151,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-
-# 6.BT Discovery Rules
+## 6.BT Discovery Rules
 This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -168,7 +170,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 7.BT Entry Rules
+## 7.BT Entry Rules
 This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -196,7 +198,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 8.BT Scopes
+## 8.BT Scopes
 This sheet provides Business Transaction Scopes information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -215,7 +217,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 6.BT Discovery Rules 2.0
+## 9.BT Discovery Rules 2.0
 This sheet provides Business Transaction Discovery 2.0 rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -238,7 +240,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 9.BT Entry Rules 2.0
+## 10.BT Entry Rules 2.0
 This sheet provides Business Transaction Entry 2.0 rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -265,9 +267,12 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 9.BT Entry Rules 2.0.Type
+## 10.BT Entry Rules 2.0.Type
+
 This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of BT Entry by Entry Point Type, groups them by their Agent Type and Tier Name.
+
 Column | Location | Purpose
 Controller | Row | 
 ApplicationName | Row | 
@@ -282,9 +287,11 @@ RuleName | Values | Count
 Here is an example showing variety of rules for various APM agent types:
  
 `TODO`
-# 9.BT Entry Rules 2.0.Location
+## 10.BT Entry Rules 2.0.Location
 This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
+
 Column | Location | Purpose
 AgentType | Row | 
 EntryPointType | Row | 
@@ -304,7 +311,7 @@ Here is an example of detail showing the rule that is unassigned to a Scope:
  
 `TODO`
 
-# 10.Backend Discovery Rules
+## 11.Backend Discovery Rules
 This sheet provides Backend Discovery rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -328,7 +335,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 10.Backend Discovery Rules.Type
+## 11.Backend Discovery Rules.Type
 This sheet uses data in 8.Backend Discovery Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 Default configuration provides breakdown of Backend Discovery by Exit Type, groups them by their Agent Type and Tier Name.
 Column | Location | Purpose
@@ -349,7 +356,7 @@ Here is an example showing variety of non-default rules set by the agent types f
  
 `TODO`
 
-# 11.Custom Exit Rules
+## 12.Custom Exit Rules
 This sheet provides Custom Exit rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -371,8 +378,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-
-# 11.Custom Exit Rules.Type
+## 12.Custom Exit Rules.Type
 This sheet uses data in 9.Custom Exit Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 Default configuration provides breakdown of Custom Exit rules by Exit Type, groups them by their Agent Type and Tier Name.
 Column | Location | Purpose
@@ -388,7 +394,7 @@ Here is an example showing couple of custom POCO rules set in an Application:
  
 `TODO`
 
-# 12.Health Rules
+## 13.Health Rules
 
 This sheet provides Health Rule information in all Applications in all Controllers covered by this report.
 
@@ -437,7 +443,7 @@ The section for Crit1 is repeated 5 times for Critical and 5 times for Warning.
 
 If your health rule has more than 5 criteria, they are going to be in the CriticalConditionRawValue and WarningConditionRawValue
 
-# 12.Health Rules.Type
+## 13.Health Rules.Type
 This sheet uses data in 10.Health Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 Default configuration provides count of Health Rules, grouping them by their Rule Type and Rule Name.
 Column | Location | Purpose
@@ -454,7 +460,7 @@ Here is an example showing all non-default, enabled Health Rules in 3 Controller
  
 `TODO`
 
-# 13.Tier Settings
+## 14.Tier Settings
 This sheet provides Tier Settings information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -474,8 +480,8 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 14.BT Settings
-This sheet provides Business Transaction Settings information in all Applications in all Controllers covered by this report. |  |  |  |  | 
+## 15.BT Settings
+This sheet provides Business Transaction Settings information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -502,7 +508,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 15.Agent Properties
+## 16.Agent Properties
 This sheet provides Agent Property information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -531,7 +537,7 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 `TODO`
 
-# 15.Agent Properties.Type
+## 16.Agent Properties.Type
 This sheet uses data in 15.Agent Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 Default configuration provides view into Agent Properties, grouping them by their Tier Name and Agent Type.
 Column | Location | Purpose
@@ -547,7 +553,7 @@ Here is an example showing non-default Agent Properties in multiple Applications
  
 `TODO`
 
-# 16.Information Points
+## 17.Information Points
 This sheet provides Information Point rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -567,7 +573,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 17.MIDCs
+## 18.MIDCs
 This sheet provides Method Invocation Data Collector rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -595,7 +601,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 18.HTTP DCs
+## 19.HTTP DCs
 This sheet provides HTTP Data Collector rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -619,7 +625,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 19.Call Graph Settings
+## 20.Call Graph Settings
 This sheet provides Call Graph Settings information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
