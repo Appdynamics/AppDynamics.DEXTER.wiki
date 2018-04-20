@@ -46,14 +46,14 @@ DEXTER includes templates for [Tableau](https://www.tableau.com) which needs a p
 
 Report | Purpose
 -- | -- 
-Detected Entities | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
-Entity Metrics | Entity Metrics report shows summary and graphs for all Metrics for each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
-Entity Metric Graphs | Entity Metric Graphs report combines information about detected Entities with their Metric data to show all entities with activity in the requested time ranges, and provides visual graphs of all of the metrics that were requested
-Entity Details | Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
-Events | Events report provides information about Events and Health Rule Violations in the requested time range in all Applications
-Configuration | Configuration report provides information about Controller Settings and Application configuration
-Snapshots | Snapshots Report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints, Business Data and Call Graphs for all Snapshots
-Flame Graph and Chart | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
+[Detected Entities](Detected-Entities-Report) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
+[Entity Metrics](Entity-Metrics-Report) | Entity Metrics report shows summary and graphs for all Metrics for each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
+[Entity Metric Graphs](Entity-Metric-Graphs-Report) | Entity Metric Graphs report combines information about detected Entities with their Metric data to show all entities with activity in the requested time ranges, and provides visual graphs of all of the metrics that were requested
+[Entity Details](Entity-Details-Report) | Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
+[Events](Events-and-Health-Rule-Violations-Report) | Events report provides information about Events and Health Rule Violations in the requested time range in all Applications
+[Configuration](Configuration-Report) | Configuration report provides information about Controller Settings and Application configuration
+[Snapshots](Snapshots-Report) | Snapshots Report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints, Business Data and Call Graphs for all Snapshots
+[Flame Graph and Chart](Flame-Graph-Report) | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
 
 # Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
