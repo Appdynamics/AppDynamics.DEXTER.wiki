@@ -43,17 +43,18 @@ Data | Pivot
 [7.BT Entry Rules](#7bt-entry-rules) |
 [8.BT Scopes](#8bt-scopes) |
 [9.BT Discovery Rules 2.0](#9bt-discovery-rules-20) |
-[10.BT Entry Rules 2.0](#10bt-entry-rules-20) | [9.BT Entry Rules 2.0.Type](#9bt-entry-rules-20type), [9.BT Entry Rules 2.0.Location](#9bt-entry-rules-20location)
+[10.BT Entry Rules 2.0](#10bt-entry-rules-20) | [10.BT Entry Rules 2.0.Type](#10bt-entry-rules-20type), [10.BT Entry Rules 2.0.Location](#10bt-entry-rules-20location)
 [11.Backend Discovery Rules](#11backend-discovery-rules) | [11.Backend Discovery Rules.Type](#11backend-discovery-rulestype)
 [12.Custom Exit Rules](#12custom-exit-rules) | [12.Custom Exit Rules.Type](#12custom-exit-rulestype)
-[13.Health Rules](#13health-rules) | [13.Health Rules.Type](#13.health-rulestype)
+[13.Health Rules](#13health-rules) | [13.Health Rules.Type](#13health-rulestype)
 [14.Tier Settings](#14tier-settings) |
 [15.BT Settings](#15bt-settings) |
 [16.Agent Properties](#16agent-properties) | [16.Agent Properties.Type](#16agent-propertiestype)
 [17.Information Points](#17information-points) |
-[18.MIDCs](#18.midcs) |
+[18.MIDCs](#18midcs) |
 [19.HTTP DCs](#19http-dcs) |
 [20.Call Graph Settings](#20call-graph-settings) |
+
 ## 1.Parameters
 
 This sheet describes the parameters of the extraction and reporting job that produced this report.
