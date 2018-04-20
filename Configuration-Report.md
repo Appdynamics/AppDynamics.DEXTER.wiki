@@ -426,15 +426,16 @@ Crit1Expression | String | Expression used to compare, if used
 Crit1BaselineUsed | String | Which baseline is used for comparison
 Crit1TriggerOnNoData | String | Should this condition trigger on no data
 Crit1MetricExpressionConfig | String | Raw value of this condition in XML
-… repeated for Crit1-Crit5
-… repeated for Warn1-Warn5 | String | The section for Crit1 is repeated 5 times for Critical and 5 times for Warning
-If your health rule has more than 5 criteria, they are going to be in the CriticalConditionRawValue and WarningConditionRawValue
 AffectedEntitiesRawValue | String | Raw value of the Affected entities of this health rule in XML
 CriticalConditionRawValue | String | Raw value of the Critical Condition entities of this health rule in XML
 WarningConditionRawValue | String | Raw value of the Warning Condition of this health rule in XML
 ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
+
+The section for Crit1 is repeated 5 times for Critical and 5 times for Warning. 
+
+If your health rule has more than 5 criteria, they are going to be in the CriticalConditionRawValue and WarningConditionRawValue
 
 # 12.Health Rules.Type
 This sheet uses data in 10.Health Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
