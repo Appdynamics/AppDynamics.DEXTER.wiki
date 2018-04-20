@@ -230,6 +230,26 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Tier for this time 
 The same structure as 5.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 5.Tiers.
 
+## 5.Tiers.Hourly.Pivot
+This sheet uses data in 5.Tiers.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | AgentType | | 
+ | | TierName | | 
+ | | | ART (Average) | 
+ | | | Time (Sum) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | Errors (Sum) | 
+ | | | Exceptions (Sum) | 
+ | | | EPM (Average) | 
+ | | | Errors % (Average) | 
+
 ## 5.Tiers.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Tiers in all Applications in all Controllers covered by this report.
 
