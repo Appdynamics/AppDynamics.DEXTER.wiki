@@ -1,5 +1,5 @@
 # Walkthrough
-If you are new to AppDynamics DEXTER and want to learn, consider reading through [Walkthrough](Getting-Started-Walkthrough).
+If you are new to AppDynamics DEXTER and want an introduction, read through this 3 part [Walkthrough](Getting-Started-Walkthrough).
 
 # Extract Data and Create a Report
 Specify data to operate on with [Job File](Job-File).
