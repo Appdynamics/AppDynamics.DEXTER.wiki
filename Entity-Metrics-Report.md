@@ -144,9 +144,7 @@ Column | Data Type | Purpose
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call
-Exit – this row represents calls from one Entity to another
-Total – this row represents total calls for Entity
+CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
 FromName | String | Name of the Entity making the call
 FromType | String | Type of the Entity making the call
 FromEntityID | Integer | ID of the Entity making the call
@@ -223,9 +221,7 @@ Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
 CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call
-Exit – this row represents calls from one Entity to another
-Total – this row represents total calls for Entity
+CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
 FromName | String | Name of the Entity making the call
 FromType | String | Type of the Entity making the call
 FromEntityID | Integer | ID of the Entity making the call
@@ -306,9 +302,7 @@ ApplicationName | String | Name of Application
 TierName | String | Name of Tier
 NodeName | String | Name of Node
 CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call
-Exit – this row represents calls from one Entity to another
-Total – this row represents total calls for Entity
+CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
 FromName | String | Name of the Entity making the call
 FromType | String | Type of the Entity making the call
 FromEntityID | Integer | ID of the Entity making the call
@@ -337,6 +331,7 @@ MetricLink | URL | Link to Metric Browser for all Metrics for this call for this
 
 ## 7.Backends
 This sheet provides Metric information about all Backends in all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
@@ -383,9 +378,7 @@ Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 BackendName | String | Name of Backend
 CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call
-Exit – this row represents calls from one Entity to another
-Total – this row represents total calls for Entity
+CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
 FromName | String | Name of the Entity making the call
 FromType | String | Type of the Entity making the call
 FromEntityID | Integer | ID of the Entity making the call
@@ -462,9 +455,7 @@ ApplicationName | String | Name of Application
 TierName | String | Name of Tier
 BTName | String | Name of Business Transaction
 CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call
-Exit – this row represents calls from one Entity to another
-Total – this row represents total calls for Entity
+CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
 FromName | String | Name of the Entity making the call
 FromType | String | Type of the Entity making the call
 FromEntityID | Integer | ID of the Entity making the call
