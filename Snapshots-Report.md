@@ -1,8 +1,6 @@
 # Overview
 Snapshots Report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots.
 
-Because of the large volume of data, the report is split into two Excel files. All Call Graph data is in [Snapshot Method Calls](Snapshot-Method-Calls) report.
-
 # Report File Locations
 Snapshot report is produced when Input\Snapshots=True and Output.Snapshots=True. 
 
