@@ -199,8 +199,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-
-# 7.BT Entry Rules.Type
+## 7.BT Entry Rules.Type
 This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of BT Entry Rules by Entry Point Type, groups them by their Agent Type and Tier Name.
@@ -221,7 +220,7 @@ Here is an example showing variety of rules for various APM agent types:
  
 `TODO`
 
-# 7.BT Entry Rules.Location
+## 7.BT Entry Rules.Location
 This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
@@ -287,7 +286,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-# 9.BT Entry Rules 2.0.Type
+## 9.BT Entry Rules 2.0.Type
 This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of BT Entry by Entry Point Type, groups them by their Agent Type and Tier Name.
@@ -307,7 +306,7 @@ Columns | Rows | Values | Filters
 Here is an example showing variety of rules for various APM agent types:
 `TODO`
 
-# 9.BT Entry Rules 2.0.Location
+## 9.BT Entry Rules 2.0.Location
 This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
@@ -359,47 +358,47 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 ## 10.BT Entry Rules 2.0.Type
-
-This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 10.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of BT Entry by Entry Point Type, groups them by their Agent Type and Tier Name.
 
-Column | Location | Purpose
-Controller | Row | 
-ApplicationName | Row | 
-AgentType | Row | 
-ScopeName | Row | 
-RuleName | Row | 
-IsExclusion | Filter | 
-IsEnabled | Filter | 
-EntryPointType | Column | 
-RuleName | Values | Count
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsExclusion
+ | | | | IsEnabled
+ | EntryPointType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | AgentType | | 
+ | | ScopeName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
 
 Here is an example showing variety of rules for various APM agent types:
- 
 `TODO`
+
 ## 10.BT Entry Rules 2.0.Location
-This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 10.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
 
-Column | Location | Purpose
-AgentType | Row | 
-EntryPointType | Row | 
-ScopeName | Row | 
-RuleName | Row | 
-Controller | Row | 
-ApplicationName | Row | 
-IsExclusion | Filter | 
-IsEnabled | Filter | 
-Number of Detected BTs | Values | Sum
-Number of Rules | Values | Count
-`TODO`
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsExclusion
+ | | | | IsEnabled
+ | | AgentType | | 
+ | | EntryPointType | | 
+ | | ScopeName | | 
+ | | RuleName | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | | RuleName (Count) | 
+ | | | NumDetectedBTs (Count) | 
+
 Here is an example of report showing some rule under the Default Scope registered in  2 controllers and 2 Applications, and various detected Business Transactions:
- 
 `TODO`
+
 Here is an example of detail showing the rule that is unassigned to a Scope:
- 
 `TODO`
 
 ## 11.Backend Discovery Rules
@@ -427,24 +426,25 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 ## 11.Backend Discovery Rules.Type
-This sheet uses data in 8.Backend Discovery Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-Default configuration provides breakdown of Backend Discovery by Exit Type, groups them by their Agent Type and Tier Name.
-Column | Location | Purpose
-Controller | Row | 
-ApplicationName | Row | 
-AgentType | Row | 
-TierName | Row | 
-RuleName | Row | 
-IsEnabled | Filter | 
-ExitType | Column | 
-RuleName | Values | Count
+This sheet uses data in 11.Backend Discovery Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-`TODO`
+Default configuration provides breakdown of Backend Discovery by Exit Type, groups them by their Agent Type and Tier Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsEnabled
+ | ExitType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | AgentType | | 
+ | | TierName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
+
 Here is an example showing variety of non-default rules set by the agent types:
- 
 `TODO`
+
 Here is an example showing variety of non-default rules set by the agent types for 3 Controllers:
- 
 `TODO`
 
 ## 12.Custom Exit Rules
@@ -470,23 +470,25 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 ## 12.Custom Exit Rules.Type
-This sheet uses data in 9.Custom Exit Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 12.Custom Exit Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Custom Exit rules by Exit Type, groups them by their Agent Type and Tier Name.
-Column | Location | Purpose
-Controller | Row | 
-ApplicationName | Row | 
-AgentType | Row | 
-TierName | Row | 
-RuleName | Row | 
-ExitType | Column | 
-RuleName | Values | Count
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | ExitType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | AgentType | | 
+ | | TierName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
 
 Here is an example showing couple of custom POCO rules set in an Application:
  
 `TODO`
 
 ## 13.Health Rules
-
 This sheet provides Health Rule information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -535,14 +537,20 @@ The section for Crit1 is repeated 5 times for Critical and 5 times for Warning.
 If your health rule has more than 5 criteria, they are going to be in the CriticalConditionRawValue and WarningConditionRawValue
 
 ## 13.Health Rules.Type
-This sheet uses data in 10.Health Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 13.Health Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides count of Health Rules, grouping them by their Rule Type and Rule Name.
-Column | Location | Purpose
-Controller | Row | 
-ApplicationName | Row | 
-RuleType | Row | 
-RuleName | Row | 
-RuleName | Values | Count
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsEnabled
+ | | | | IsDefault
+ | | | | IsAlwaysEnabled
+ | RoleType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
 
 Here is an example showing non-default Health Rules in multiple Applications:
  
@@ -626,23 +634,24 @@ IsRequired | Boolean | Is this property required. Not sure where it is set
 ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
+
 `TODO`
 
 ## 16.Agent Properties.Type
-This sheet uses data in 15.Agent Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 16.Agent Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides view into Agent Properties, grouping them by their Tier Name and Agent Type.
-Column | Location | Purpose
-Controller | Row | 
-ApplicationName | Row | 
-TierName | Row | 
-AgentType | Row | 
-PropertyName | Row | 
-PropertyType | Column | 
-PropertyName | Values | Count
-`TODO`
-Here is an example showing non-default Agent Properties in multiple Applications and/or Tiers:
- 
-`TODO`
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsDefault
+ | PropertyType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | AgentType | | 
+ | | TierName | | 
+ | | PropertyName | | 
+ | | | PropertyName (Count) | 
 
 ## 17.Information Points
 This sheet provides Information Point rules information in all Applications in all Controllers covered by this report.
@@ -735,4 +744,3 @@ IsHotSpotEnabled | Boolean | Is Hot Spot collection enabled
 ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
-
