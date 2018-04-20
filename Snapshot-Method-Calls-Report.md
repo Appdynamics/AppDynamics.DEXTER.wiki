@@ -98,8 +98,7 @@ NumExits | Integer | Number of Exit Calls made by this method
 HasErrors | Boolean | Whether any Exit Calls made by this method resulted in error
 SEPs | String | List of Service Endpoints that were applied to this method
 NumSEPs | Integer | Number of Service Endpoints that were applied to this method
-MIDCs | String | List of Business Data captured via MIDCs
-Only available if Input\Configuration=true, and obviously if MIDCs are configured
+MIDCs | String | List of Business Data captured via MIDCs. Only available if Input\Configuration=true, and if MIDCs are configured
 NumMIDCs | Integer | Number of MIDCs configured on this method
 NumChildren | Integer | Number of child method calls for this method
 ElementType | String | Type of the call graph element, one of the following: <br/>Root – beginning of call graph<br/>Stem – middle of call graph, only 1 child<br/>Branch – middle of the call graph, more than 1 child<br/>Leaf – end of the call graph. Likely an exit, but may be non-trivial burn of time doing something
