@@ -211,7 +211,6 @@ Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
 ErrorName | String | Name of Error, raw
-Can be quite long, such as “CannotCreateTransactionException : DatabaseException : SQLNestedException : NoSuchElementException”
 ErrorType | String | Type of error (Error, Exception, HTTP)
 HttpCode | Integer | HTTP Error Code, if ErrorType=HTTP
 ErrorDepth | Integer | Depth of wrapped Exception, if ErrorType=Exception
