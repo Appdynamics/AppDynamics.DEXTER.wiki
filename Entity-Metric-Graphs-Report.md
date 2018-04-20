@@ -25,15 +25,6 @@ Data | Pivot
 [4.Applications](#4applications), [4.Applications.Hourly](#4applicationshourly) | [4.Applications.Pivot](#4applicationspivot)
 [4.Applications.Activity Flow](#4applicationsactivity-flow) | 
 [5.Tiers](#5tiers) [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot)
-[5.Tiers.Activity Flow](#5tiersactivity-flow) | 
-[6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot)
-[6.Nodes.Activity Flow](#6nodesactivity-flow) | 
-[7.Backends](#7backends), [7.Backends.Hourly](#7backendshourly) | [7.Backends.Pivot](#7backendspivot)
-[7.Backends.Activity Flow](#7backendsactivity-flow) | 
-[8.BTs](#8bts), [8.BTs.Hourly](#8btshourly) | [8.BTs.Pivot](#8btspivot)
-[8.BTs.Activity Flow](#8btsactivity-flow) | 
-[9.SEPs](#9seps), [9.SEPs.Hourly](#9sepshourly) | [9.SEPs.Pivot](#9sepspivot)
-[10.Errors](#10errors), [10.Errors.Hourly](#10errorshourly) | [10.Errors.Pivot](#10errorspivot)
 [11.Information Points](#11information-points), [11.Information Points.Hourly](#11information-pointshourly) | [11.Information Points.Pivot](#11information-pointspivot)
 
 ## 1.Parameters
@@ -80,6 +71,13 @@ Each hour range is represented with the graph with the relevant metrics.
 It is possible to see other graphs, like on this JVM GC graph for Nodes:
 `TODO`
 
+## 4.App\|5.Tiers\|6.Nodes\|7.Backends\|8.BTs\|9.SEPs\|11.IPs.Calls Scatter
+This sheet provides ART vs CPM and ART vs EPM scatter plots using Metrics available for this Entity
+
+Each Entity that had activity has a series of rows.
+
+Each hour range is represented with the graph with the relevant metrics.
+`TODO`
+
 ## Entity.Metrics
 All data for the metric graphs specified in the mapping file is stored in this sheet.
-
