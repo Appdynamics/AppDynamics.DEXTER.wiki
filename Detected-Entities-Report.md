@@ -111,11 +111,11 @@ Default configuration provides breakdown of APM Agents by AgentType in all Contr
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | AgentType
- | Controller | | 
- | ApplicationName | | 
- | TierName | | 
- | | TierName (Count) | 
+ AgentType | | | 
+  | Controller | | 
+  | ApplicationName | | 
+  | | TierName (Count) | 
+
 
 ## 6.Nodes
 This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
