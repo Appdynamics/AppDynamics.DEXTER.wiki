@@ -150,8 +150,11 @@ Columns | Rows | Values | Filters
  | | | Calls (Sum) | 
  | | | CPM (Average) | 
  | | | Errors (Sum) | 
- | | | Exceptions (Sum) | 
  | | | EPM (Average) | 
+ | | | Exceptions (Sum) | 
+ | | | EXCPM (Average) | 
+ | | | HttpErrors (Sum) | 
+ | | | HTTPEPM (Average) | 
  | | | Errors % (Average) | 
 
 ## 4.Applications.Activity Flow
@@ -230,7 +233,7 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Tier for this time 
 The same structure as 5.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 5.Tiers.
 
-## 5.Tiers.Hourly.Pivot
+## 5.Tiers.Pivot
 This sheet uses data in 5.Tiers.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -246,8 +249,11 @@ Columns | Rows | Values | Filters
  | | | Calls (Sum) | 
  | | | CPM (Average) | 
  | | | Errors (Sum) | 
- | | | Exceptions (Sum) | 
  | | | EPM (Average) | 
+ | | | Exceptions (Sum) | 
+ | | | EXCPM (Average) | 
+ | | | HttpErrors (Sum) | 
+ | | | HTTPEPM (Average) | 
  | | | Errors % (Average) | 
 
 ## 5.Tiers.Activity Flow
@@ -330,6 +336,30 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Node for this time 
 The same structure as 6.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 6.Tiers.
 
+## 6.Nodes.Pivot
+This sheet uses data in 6.Nodes.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | AgentType | | 
+ | | TierName | | 
+ | | NodeName | | 
+ | | | ART (Average) | 
+ | | | Time (Sum) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | Errors (Sum) | 
+ | | | EPM (Average) | 
+ | | | Exceptions (Sum) | 
+ | | | EXCPM (Average) | 
+ | | | HttpErrors (Sum) | 
+ | | | HTTPEPM (Average) | 
+ | | | Errors % (Average) | 
+
 ## 6.Nodes.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all Applications in all Controllers covered by this report.
 
@@ -407,6 +437,25 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Backend for this ti
 The same structure as 7.Backends, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 7.Backends.
 
+## 7.Backends.Pivot
+This sheet uses data in 7.Backends.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | BackendType | | 
+ | | BackendName | | 
+ | | | ART (Average) | 
+ | | | Time (Sum) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | Errors (Sum) | 
+ | | | EPM (Average) | 
+ | | | Errors % (Average) | 
+
 ## 7.Backends.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Backends in all Applications in all Controllers covered by this report.
 
@@ -482,6 +531,26 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Business Transactio
 ## 8.BTs.Hourly
 The same structure as 8.BTs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 8.BTs.
+
+## 8.BTs.Pivot
+This sheet uses data in 8.BTs.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | TierName | | 
+ | | BTType | | 
+ | | BTName | | 
+ | | | ART (Average) | 
+ | | | Time (Sum) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | Errors (Sum) | 
+ | | | EPM (Average) | 
+ | | | Errors % (Average) | 
 
 ## 8.BTs.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
@@ -559,6 +628,26 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint fo
 The same structure as 9.SEPs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 9.SEPs.
 
+## 9.SEPs.Pivot
+This sheet uses data in 9.SEPs.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | TierName | | 
+ | | SEPType | | 
+ | | SEPName | | 
+ | | | ART (Average) | 
+ | | | Time (Sum) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | Errors (Sum) | 
+ | | | EPM (Average) | 
+ | | | Errors % (Average) | 
+
 ## 10.Errors
 This sheet provides Metric information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
 
@@ -591,6 +680,21 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Error for this time
 ## 10.Errors.Hourly
 The same structure as 10.Errors, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 10.Errors.
+
+## 10.Errors.Pivot
+This sheet uses data in 10.Errors.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | TierName | | 
+ | | ErrorType | | 
+ | | ErrorName | | 
+ | | | Errors (Sum) | 
+ | | | EPM (Average) | 
 
 ## 11.Information Points
 This sheet provides Metric information about all Information Points in all Applications in all Controllers covered by this report.
@@ -627,3 +731,22 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint fo
 ## 11.Information Points.Hourly
 The same structure as 11.Information Points, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 11.Information Points.
+
+## 11.Information Points.Pivot
+This sheet uses data in 11.Information Points.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | IPType | | 
+ | | IPName | | 
+ | | | ART (Average) | 
+ | | | Time (Sum) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | Errors (Sum) | 
+ | | | EPM (Average) | 
+ | | | Errors % (Average) | 
