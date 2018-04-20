@@ -35,7 +35,7 @@ Let’s expand the Hours column to include per-minute transaction activity. A ne
 ![](../blob/master/docs/walkthrough/part2/SnapshotsTimelineExpanded.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part2/SnapshotsTimelineExpanded.png?raw=true)
  
-In the (Entity Details)[Entity-Details-Report] report from Part 1 of this series, we saw evidence that database calls to Oracle were causing slowdowns in application performance. Let’s find out exactly which queries are to blame. 
+In the [Entity Details](Entity-Details-Report) report from Part 1 of this series, we saw evidence that database calls to Oracle were causing slowdowns in application performance. Let’s find out exactly which queries are to blame. 
 
 Switching to the _7.Exit Calls.Type_ sheet, we again filter to Application (_ApplicationName=ECommerce_) and desired Business Transactions (_BTName=Checkout and Checkout - Mobile_). Immediately, we see the main offenders: first, a SQL statement calling the JDBC Backend (Oracle database); and second, a frequent web service call:
 
