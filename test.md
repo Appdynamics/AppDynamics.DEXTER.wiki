@@ -7,7 +7,7 @@ Columns | Rows | Values | Filters
 -- | -- | -- | --
  AgentType | | | 
  AgentVersion | | | 
- | a | Controller | | 
+ | | Controller | a | a 
  | | ApplicationName | | 
  | | TierName | | 
  | | NodeName | | 
