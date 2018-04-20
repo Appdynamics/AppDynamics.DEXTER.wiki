@@ -119,8 +119,6 @@ Columns | Rows | Values | Filters
 Example report showing Application with Node.js, Java and .NET APM agents:
 `TODO`
 
-
-
 ## 6.Nodes
 This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
 
@@ -152,6 +150,45 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 NodeLink | URL | Link to Node in Controller
+
++## 6.Nodes.Type.AppAgent
+This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ AgentType | | | 
+ AgentVersion | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | NodeName | | 
+ | | | TierName (Count) | 
+ | | | | AgentPresent
+
+Example report showing Application with Java and .NET APM agents and their versions. This customer needs to upgrade those old agents:
+`TODO`
+
+
+## 6.Nodes.Type.MachineAgent
+This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Machine Agents by AgentVersion in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ AgentType | | | 
+ MachineAgentVersion | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | MachineName | | 
+ | | | TierName (Count) | 
+ | | | | MachineAgentPresent
+
+Example report showing Application with Machine Agents of various ages:
+`TODO`
 
 ## 7.Backends
 This sheet provides information about all Backends in all Applications in all Controllers covered by this report.
