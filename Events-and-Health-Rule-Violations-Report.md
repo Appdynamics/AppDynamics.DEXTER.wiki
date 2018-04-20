@@ -22,7 +22,7 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Appplications](#4applications) | 
-[5.Events](#5events) | [5.Events.Type](#5eventsstype), [5.Events.Timeline](#5eventsstimeline)
+[5.Events](#5events) | [5.Events.Type](#5eventstype), [5.Events.Timeline](#5eventstimeline)
 [6.HR Violations](#6hr-violations) | [6.HR Violations.Type](#6hr-violationstype)
 
 ## 1.Parameters
