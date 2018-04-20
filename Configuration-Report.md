@@ -287,6 +287,50 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
+# 9.BT Entry Rules 2.0.Type
+This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of BT Entry by Entry Point Type, groups them by their Agent Type and Tier Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsExclusion
+ | | | | IsEnabled
+ | EntryPointType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | AgentType | | 
+ | | ScopeName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
+
+Here is an example showing variety of rules for various APM agent types:
+`TODO`
+
+# 9.BT Entry Rules 2.0.Location
+This sheet uses data in 9.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsExclusion
+ | | | | IsEnabled
+ | | AgentType | | 
+ | | EntryPointType | | 
+ | | ScopeName | | 
+ | | RuleName | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | | RuleName (Count) | 
+ | | | NumDetectedBTs (Count) | 
+
+Here is an example of report showing some rule under the Default Scope registered in  2 controllers and 2 Applications, and various detected Business Transactions:
+`TODO`
+
+Here is an example of detail showing the rule that is unassigned to a Scope:
+`TODO`
+
 ## 10.BT Entry Rules 2.0
 This sheet provides Business Transaction Entry 2.0 rules information in all Applications in all Controllers covered by this report.
 
