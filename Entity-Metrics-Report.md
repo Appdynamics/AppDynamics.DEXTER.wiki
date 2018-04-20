@@ -136,6 +136,24 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Application for thi
 The same structure as 4.Application, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 4.Application.
 
+## 4.Applications.Pivot
+This sheet uses data in 4.Applications.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | HasActivity
+ | | | | From
+ | | Controller | | 
+ | | Application | | 
+ | | | ART (Average) | 
+ | | | Time (Average) | 
+ | | | Calls (Average) | 
+ | | | CPM (Average) | 
+ | | | Errors (Average) | 
+ | | | EPM (Average) | 
+ | | | Errors % (Average) | 
+
+
 ## 4.Applications.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Applications in all Controllers covered by this report.
 
