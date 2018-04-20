@@ -10,7 +10,7 @@ For example, `Report\demo2.appdynamics.com\ECommerce.41\APP\Flame.Application.de
 
 Flame Graph report for Snapshots has the following file format `Report\<Controller>\<Application>\<SNAP>\<TierName>\<BTName>\Flame.Snapshot.<User Experience>.<Request ID>.<Start Date and Time>.svg`
 
-## What is Flame Graph
+# What is Flame Graph
 
 A Flame Graph visualizes a collection of stack traces (aka call stacks), shown as an adjacency diagram with an inverted icicle layout. Flame Graphs are commonly used to visualize CPU profiler output, where stack traces are collected using sampling. 
 
@@ -20,18 +20,16 @@ Flame Graphs and Flame Charts (a type of Flame Graph with time dimension on the 
 
 For example, `Report\demo2.appdynamics.com\ECommerce.41\SNAP\ECommerce-Se.108\Confirm Orde.593\Flame.Snapshot.NORMAL.20171230010623.ba3c2d7e-e927-4116-8e71-4c09ef263926.svg`
 
-## Accessing Flame Graph Reports
+# Accessing Flame Graph Reports
 Flame Graphs and Flame Charts reports for Application, Tiers, Nodes and Business Transactions are linked to from [Detected Entity](Detected-Entity-Report) and [Entity Metrics](Entity-Metrics-Report) reports from FlameGraphLink and FlameGraphChart columns.
 `TODO`
 
 Flame Graph reports for Snapshots are linked to from the [Snapshots](Snapshots-Report) report from FlameGraphLink column.
 `TODO`
 
-
-# Viewing Flame Graph and Flame Chart Reports
 Flame Graphs and Flame Chart reports are SVG files that are best viewed in your favorite internet browser. 
 
-## Interacting with Report
+# Interacting with Report
 The vertical arrangement shows depth of stack calls, starting at the bottom. The topmost stack is on CPU.
 
 Stack frame color-codes certain frameworks (Java, Sun, Oracle, Google, Amazon, Microsoft) with some colors, leaving default colors range from burnt orange at Stack depth 0 to yellow at maximum stack depth.
@@ -58,7 +56,7 @@ Figure 187 Flame Graph for Business Transaction
  
 Figure 188 Flame Graph for a single Snapshot
 
-## Visualization of Duration of Calls
+# Visualization of Duration of Calls
 The red border around the frame indicates ranges of the average duration of the call (calculated by dividing the total time by number of samples):
 
 Duration From | Duration To | Line thickness
@@ -71,7 +69,7 @@ Duration From | Duration To | Line thickness
 5000 | 10000 | 5
 10000 | Infinity | 6
 
-## Zooming 
+# Zooming 
 Clicking a single block trims the report to just that element:
  
 Figure 190 Flame Graph for Application, filtered to the child element at depth 2
