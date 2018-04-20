@@ -42,7 +42,7 @@ This sheet provides quick access to the contents of this report and provides at-
 Column | Data Type | Purpose
 -- | -- | -- 
 Sheet Name | String | Name of the sheet in the report
-# Entities | Integer | Number of Entities in that sheet
+Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
 ## 3.Controllers
