@@ -164,16 +164,21 @@ Here is an example of 5K+ Snapshots grouped by Business Transaction and broken o
 
 ## 5.Snapshots.Timeline
 This sheet uses data in 5.Snapshots sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides per-minute summary of Snapshots by User Experience. 
-Column | Location | Purpose
-Occurred | Row | Days Hours and Minutes of Occurred
-HasErrors | Filter | 
-HasErrors | Filter | 
-CallGraphType | Filter | 
-DurationRange | Filter | 
-BTName | Filter | 
-UserExperience | Column | 
-Duration | Values | Average
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | Controller
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | | | | HasErrors
+ | | | | CallGraphType
+ | | | | DurationRange
+ | UserExperience | | | 
+ | | Occurred | | 
+ | | | Duration (Average) | 
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
 `TODO`
@@ -211,7 +216,6 @@ BlockDuration | Integer | Time spent blocked by something else
 E2ELatency | Integer | End to end latency, for times when you have async invocations
 URL | String | URL of original request, if it was a web transaction
 CallChains | String | Multi-line representation of all the calls to Tiers, Backends and Applications that occurred in this Segment
-Blank if there were no external calls made during this Segment
 ExitTypes | String | List of Exit Types and number of calls made by this Segments during execution
 UserPrincipal | String | User that was associated with this execution
 HTTPSessionID | String | HTTP Session ID, if this call was HTTP based and it was available
@@ -267,15 +271,21 @@ Here is an example of 13K+ Segments grouped by Business Transaction and broken o
 
 ## 6.Segments.Timeline
 This sheet uses data in 6.Segments sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides per-minute summary of Snapshots by User Experience. 
-Column | Location | Purpose
-Occurred | Row | Days Hours and Minutes of Occurred
-HasErrors | Filter | 
-CallGraphType | Filter | 
-DurationRange | Filter | 
-BTName | Filter | 
-UserExperience | Column | 
-Duration | Values | Average
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | Controller
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | | | | HasErrors
+ | | | | CallGraphType
+ | | | | DurationRange
+ | UserExperience | | | 
+ | | Occurred | | 
+ | | | Duration (Average) | 
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
 `TODO`
@@ -374,15 +384,22 @@ Here is an example showing JDBC calls of type Query with Average duration, Total
 
 ## 7.Exit Calls.Timeline
 This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides per-minute summary of calls by the Exit Type. 
-Column | Location | Purpose
-Occurred | Row | 
-ToEntityType | Filter | 
-Detail | Filter | 
-DurationRange | Filter | 
-BTName | Filter | 
-ExitType | Column | 
-Duration | Values | Average
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | Controller
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | | | | ToEntityType
+ | | | | ToEntityName
+ | | | | DurationRange
+ | | | | Detail
+ | ExitType | | | 
+ | | Occurred | | 
+ | | | Duration (Average) | 
 
 Once you do, here is an example showing Average duration of all types of exit call calls in 2 hour range:
 `TODO`
@@ -444,12 +461,18 @@ And here is comparison of number of calls to specific Service Endpoint between 2
 
 ## 8.SEP Calls.Timeline
 This sheet uses data in 8.SEP Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides per-minute summary of count of Service Endpoint Types.
-Column | Location | Purpose
-Occurred | Row | Days Hours and Minutes of Occurred
-BTName | Filter | 
-SEPType | Column | 
-SegmentID | Values | Count
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | Controller
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | SEPType | | | 
+ | | Occurred | | 
+ | | | SegmentID (Count) | 
 
 Once you do, here is an example showing Average duration of all types of Service Endpoint Calls that occurred in 2 hour range:
 `TODO`
@@ -509,14 +532,21 @@ Here is an example of Errors summarized by message:
 
 ## 9.Errors.Timeline
 This sheet uses data in 9.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides per-minute summary of count of Errors.
-Column | Location | Purpose
-Occurred | Row | Days Hours and Minutes of Occurred
-ErrorName | Filter | 
-ErrorDetail | Filter | 
-BTName | Filter | 
-ErrorType | Column | 
-SegmentID | Values | Count
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | Controller
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | | | | ErrorName
+ | | | | ErrorMessage
+ | | | | ErrorDetail
+ | ErrorType | | | 
+ | | Occurred | | 
+ | | | SegmentID (Count) | 
 
 Here is an example showing Errors in Checkout transaction across multiple Applications in multiple Controllers:
 `TODO`
@@ -569,14 +599,20 @@ Here is an example of Business Data, filtered to only show MIDCs (Code), and to 
 
 ## 10.Business Data.Timeline
 This sheet uses data 10.Business Data sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides per-minute summary of count of Business Data.
-Column | Location | Purpose
-Occurred | Row | Days Hours and Minutes of Occurred
-DataName | Filter | 
-DataValue | Filter | 
-BTName | Filter | 
-DataType | Column | 
-SegmentID | Values | Count
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | Controller
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | | | | DataName
+ | | | | DataValue
+ | DataType | | | 
+ | | Occurred | | 
+ | | | SegmentID (Count) | 
 
 Here is an example showing all types of Business Data across multiple Applications in multiple Controllers in 2 hours:
 `TODO`
@@ -584,7 +620,7 @@ Here is an example showing all types of Business Data across multiple Applicatio
 Filtering on DataType=Code, DataName=customerCity and BTName=Checkout, we can see how frequently this occurred in the 2 hour range:
 `TODO`
 
-## How to read Call Chain 
+## Call Chains
 Call chains are displayed for Segments and Snapshots (which as sums of Segments).
 
 Here is an example Call Chain:
@@ -599,7 +635,7 @@ Here is an example Call Chain:
 (ECommerce-Services)->[WEB_SERVICE]->(Inventory-Services)->[JDBC]/[13 ms]-><INVENTORY-MySQL DB-DB-5.7.13-0ubuntu0.16.04.2>;
 ```
 
-How to read Call Graph:
+How to read Call Chain:
 * Tiers are in parenthesis ()
   * (ECommerce-Services) is a Tier
 * Backends are in angle brackets <>
@@ -637,7 +673,9 @@ How to read Timeline:
 * Other segments are shown below in the waterfall
 
 ## Ranges
-The ExecRange column in Snapshot, Segment and Exit Call is calculated using the Duration of the event. It is one of the following values:
+The ExecRange column in Snapshot, Segment and Exit Call is calculated using the Duration of the event. 
+
+The dimension calculates using the value of time using the following values:
 * -1: t<0
 * 00: t=0
 * 01: 0<t<=10
