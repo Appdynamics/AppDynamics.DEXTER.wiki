@@ -30,7 +30,7 @@ The data for the report is in the following files:
 * [6.Nodes](#6nodes), [6.Nodes.Type.AppAgent](#6nodestypeappagent), [6.Nodes.Type.MachineAgent](#6nodestypemachineagent)
 * [7.Backends](#7backends), [7.Backends.Type](#7backendstype)
 * [8.BTs](#8bts), [8.BTs.Type](#8btstype), [8.BTs.Location](#8btslocation)
-* [9.SEPs](#8seps), [9.SEPs.Type](#8sepstype), [9.SEPs.Location](#8sepslocation)
+* [9.SEPs](#9seps), [9.SEPs.Type](#9sepstype), [9.SEPs.Location](#9sepslocation)
 * [10.Errors](#10errors), [10.Errors.Type](#10errorstype), [10.Errors.Location](#10errorslocation)
 * [11.Information Points](#11-information-points), [11.Information Points.Type](#11-information-pointstype)
 
