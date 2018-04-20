@@ -42,6 +42,16 @@ DEXTER includes templates for [PowerBI](https://powerbi.microsoft.com/), which y
 
 DEXTER includes templates for [Tableau](https://www.tableau.com) which needs a paid license.
 
+## Report Descriptions
+
+Report | Purpose
+-- | -- 
+Detected Entities | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
+Entity Metrics | Entity Metrics report shows summary and graphs for all Metrics for each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
+Entity Metric Graphs | Entity Metric Graphs report combines information about detected Entities with their Metric data to show all entities with activity in the requested time ranges, and provides visual graphs of all of the metrics that were requested
+Events | Events report provides information about Events and Health Rule Violations in the requested time range in all Applications
+Configuration | Configuration report provides information about Controller Settings and Application configuration
+
 # Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
 
