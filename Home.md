@@ -59,7 +59,7 @@ Report | Image | Purpose
 # Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
 
-Please provide your job file and include your [Log Files](Find-Log-Files).
+Please provide your job file and include your [Log Files](Log-Files).
 
 # Future Roadmap
 Here are the things I am considering to add to future versions of AppDynamics DEXTER:
