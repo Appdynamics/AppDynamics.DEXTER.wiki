@@ -11,14 +11,14 @@ For example, `demo2Ecommerce.2017091914-2017091916.DetectedEntities.xlsx`
 # Data File Locations
 The data for the report is in the following files:
 
-* "Report\ENT\applications.csv"
-* "Report\ENT\backends.csv"
-* "Report\ENT\businesstransactions.csv"
-* "Report\ENT\controllers.csv"
-* "Report\ENT\errors.csv"
-* "Report\ENT\nodes.csv"
-* "Report\ENT\serviceendpoints.csv"
-* "Report\ENT\tiers.csv"
+* "Report\ENT\applications.csv
+* "Report\ENT\backends.csv
+* "Report\ENT\businesstransactions.csv
+* "Report\ENT\controllers.csv
+* "Report\ENT\errors.csv
+* "Report\ENT\nodes.csv
+* "Report\ENT\serviceendpoints.csv
+* "Report\ENT\tiers.csv
 
 # Report Contents
 Data | Pivot
