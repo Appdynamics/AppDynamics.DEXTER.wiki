@@ -112,7 +112,7 @@ EndToEndDuration | Interger | Calculated duration of snapshot from beginning of 
 DurationEndToEndRange | String | String representing bucket into which EndToEndDuration fits
 IsEndToEndDurationDifferent | Boolean | Whether EndToEndDuration is different than Duration
 URL | String | URL of original request, if it was a web transaction
-CallChains | String | Multi-line representation of all the calls between Tiers, Backends and Applications that occurred
+CallChains | String | Multi-line representation of all the calls between Tiers, Backends and Applications that occurred. See [Call Chains](#call-chains)
 ExitTypes | String | List of Exit Types and number of calls made by all Segments during entire execution of Snapshot
 CallGraphType | String | Type of Call Graph (FULL, PARTIAL, NONE)
 IsArchived | Boolean | Whether Snapshot is archived
