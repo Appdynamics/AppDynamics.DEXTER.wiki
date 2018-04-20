@@ -112,9 +112,13 @@ Default configuration provides breakdown of APM Agents by AgentType in all Contr
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  AgentType | | | 
-  | Controller | | 
-  | ApplicationName | | 
-  | | TierName (Count) | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | | TierName (Count) | 
+
+Example report showing Application with Node.js, Java and .NET APM agents:
+`TODO`
+
 
 
 ## 6.Nodes
