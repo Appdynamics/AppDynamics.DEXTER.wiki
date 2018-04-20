@@ -40,7 +40,7 @@ Data | Pivot
 [4.Controller Settings](#4controller-settings) |
 [5.Application Configuration](#5application-configuration) |
 [6.BT Discovery Rules](#6bt-discovery-rules) |
-[7.BT Entry Rules](#7bt-entry-rules) |
+[7.BT Entry Rules](#7bt-entry-rules) | [7.BT Entry Rules.Type](#7bt-entry-rulestype), [7.BT Entry Rules.Location](#7bt-entry-ruleslocation)
 [8.BT Scopes](#8bt-scopes) |
 [9.BT Discovery Rules 2.0](#9bt-discovery-rules-20) |
 [10.BT Entry Rules 2.0](#10bt-entry-rules-20) | [10.BT Entry Rules 2.0.Type](#10bt-entry-rules-20type), [10.BT Entry Rules 2.0.Location](#10bt-entry-rules-20location)
@@ -198,6 +198,24 @@ DetectedBTs | String | List of Business Transactions detected by this rule
 ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
+
+# 7.BT Entry Rules.Type
+This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of BT Entry Rules by Entry Point Type, groups them by their Agent Type and Tier Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsExclusion
+ | | | | IsEnabled
+ | EntryPointType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | AgentType | | 
+ | | TierName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
+
 
 ## 8.BT Scopes
 This sheet provides Business Transaction Scopes information in all Applications in all Controllers covered by this report.
