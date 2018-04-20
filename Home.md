@@ -52,7 +52,8 @@ Report | Image | Purpose
 [Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration
 [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) | ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/ReportThumbnail.png?raw=true) | Events report provides information about Events and Health Rule Violations in the requested time range in all Applications
 [Entity Details](Entity-Details-Report) | ![](../blob/master/docs/reports/EntityDetails/ReportThumbnail.png?raw=true) | Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
-[Snapshots](Snapshots-Report) | ![](../blob/master/docs/reports/Snapshots/ReportThumbnail.png?raw=true) | Snapshots Report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints, Business Data and Call Graphs for all Snapshots
+[Snapshots](Snapshots-Report) | ![](../blob/master/docs/reports/Snapshots/ReportThumbnail.png?raw=true) | Snapshots Report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots
+[Snapshot Method Calls](Snapshot-Method-Calls-Report) | ![](../blob/master/docs/reports/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls Report provides information about Snapshot Call Graphs for all Snapshots
 [Flame Graph and Chart](Flame-Graph-Report) | ![](../blob/master/docs/reports/FlameGraphs/ReportThumbnail.png?raw=true) | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
 
 # Getting Support
