@@ -60,3 +60,153 @@ UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
 NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
+
+## 4.Applications
+
+This sheet provides Event summary information about all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+NumEvents | Integer | Total number of Events
+NumEventsInfo | Integer | Total number of Events with Info severity
+NumEventsWarning | Integer | Total number of Events with Warning severity
+NumEventsError | Integer | Total number of Events with Error severity
+NumHRViolations | Integer | Total number of Health Rule Violations
+NumHRViolationsWarning | Integer | Total number of Health Rule Violations in Warning state
+NumHRViolationsCritical | Integer | Total number of Health Rule Violations in Critical state
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+DetailLink | Hyperlink | Link to the Entity Details report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+
+## 5.Events
+This sheet lists all Events that occurred in the specified time range in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+EventID | Integer | ID of the Event
+Occurred | DateTime | When Event occurred, local time
+OccurredUtc | DateTime | When Event occurred, UTC time
+Summary | String | Summary of the Event
+Type | String | Type of the Event. See [this](Phases-and-Job-Steps#extracteventsandhealthruleviolations-5) for types of Events supported
+SubType | String | Subtype of the Event as reported by Controller
+Severity | String | Severity of the Event (INFO, WARN, ERROR)
+TierName | String | Name of Tier to which this Event applies, if applicable
+NodeName | String | Name of Node to which this Event applies, if applicable
+BTName | String | Name of Business Transaction to which this Event applies, if applicable
+TriggeredEntityType | String | Type of Entity that triggered this Event
+TriggeredEntityName | String | Name of Entity that triggered this Event
+TriggeredEntityID | Integer | ID of Entity that triggered this Event
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application if this Event applies to it
+NodeID | Integer | ID of Node in Application if this Event applies to it
+MachineID | Integer | ID of Machine in Application if this Event applies to it
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+TierLink | URL | Link to Tier in Controller for this time range
+NodeLink | URL | Link to Node in Controller for this time range
+BTLink | URL | Link to Business Transaction in Controller for this time range
+EventLink | URL | Link to Event in Controller
+
+
+## 5.Events.Type
+This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Events by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | Severity | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | Type | | 
+ | | SubType | | 
+ | | TierName | | 
+ | | BTName | | 
+ | | NodeName | | 
+ | | | EventID (Count) | 
+
+Example report showing a fairly busy Controller with lots of Event types happening:
+`TODO`
+
+## 5.Events.Timeline
+This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides per-minute summary of events by Severity, Type and SubType. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | | | | TriggeredEntityName
+ | Severity | | | 
+ | Type | | | 
+ | Subtype | | | 
+ | | Occurred | | 
+ | | | EventID (Count) | 
+
+In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
+ 
+`TODO`
+Filtering on Severity=WARN and Type=POLICY_OPEN_WARNING, we can see results per hour, seeing that 6PM has more BUSINESS_TRANSACTION events than 7PM:
+`TODO`
+
+## 6.HR Violations
+This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+EventID | Integer | ID of the Event
+Severity | String | Severity of the Event (INFO, WARN, ERROR)
+Status | String | Status of the Event
+Description | String | Summary of the Event
+From | DateTime | Beginning of Health Rule Violation, local time
+To | DateTime | Beginning of Health Rule Violation, local time
+FromUtc | DateTime | Beginning of Health Rule Violation, UTC time
+ToUtc | DateTime | Beginning of Health Rule Violation, UTC time
+HealthRuleName | String | Name of Health Rule that caused this Event
+EntityType | String | Type of Entity that this Health Rule is tied to
+EntityName | String | Name of Entity that this Health Rule is tied to
+EntityID | Integer | ID of Entity that this Health Rule is tied to
+ApplicationID | Integer | ID of Application in Controller
+HealthRuleID | String | ID of Health Rule that triggered this Health Rule Violation
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+HealthRuleLink | URL | Link to Heath Rules in Controller for this Application
+EntityLink | URL | Link to Entity in Controller for this time range
+EventLink | URL | Link to Event in Controller
+
+## 6.HR Violations.Type
+This sheet uses data in 6.HR Violations sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Health Rule Violations by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | Severity | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | Status | | 
+ | | HealthRuleName | | 
+ | | EntityType | | 
+ | | BTName | | 
+ | | EntityName | | 
+ | | | EventID (Count) | 
+
+Example report showing a fairly busy Controller with lots of Health Rule Violations happening:
+`TODO`
+Here is the drill down to one of the Health Rule Violations where we see it triggering in multiple Applications:
+`TODO` 
