@@ -24,40 +24,45 @@ The data for the report is in the following files:
 
 # Report Contents
 
+# Report Contents
+
 ## 1.Parameters
 
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
 Status | String | Whether Application was successfully queried
-Figure 40 Report table structure
 
 ## 2.Contents
 This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Sheet Name | String | Name of the sheet in the report
 # Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
-Figure 41 Report table structure
 
 ## 3.Controllers
 This sheet provides information about Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
 NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
-Figure 42 Report table structure
 
 
 ## 4.Applications
 This sheet provides information about all Applications in all Controllers covered by this report.
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 Description | String | Description of Application, if set
@@ -78,19 +83,19 @@ Can be 0 if Application wasn’t in the list of Applications to query
 ApplicationID | Integer | ID of Application in Controller
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 FlameGraphLink | Hyperlink | Link to the Flame Graph report
 Works only if Flame Graph was rendered
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
-Figure 43 Report table structure
 
 
 ## 5.Tiers
 This sheet provides information about all Tiers in all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
@@ -105,7 +110,6 @@ ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 FlameGraphLink | Hyperlink | Link to the Flame Graph report
@@ -117,21 +121,25 @@ Figure 44 Report table structure
 
 ## 5.Tiers.Pivot
 This sheet uses data in 5.Tiers sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
+
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
 AgentType | Column | 
 TierName | Values | 
-Figure 45 Report pivot structure
+
 Example report showing Application with Node.js, Java and .NET APM agents:
- 
-Figure 46 Example report
 
 ## 6.Nodes
+
 This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
@@ -152,7 +160,6 @@ NodeID | Integer | ID of APM Agent in Application
 MachineID | Integer | ID of Machine Agent in Application
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 FlameGraphLink | Hyperlink | Link to the Flame Graph report
@@ -161,12 +168,13 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 NodeLink | URL | Link to Node in Controller
-Figure 47 Report table structure
 
 ## 6.Nodes.Type.AppAgent
 This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
@@ -175,14 +183,17 @@ AgentPresent | Filter | Set filter to only show APM-enabled Nodes AgentPresent=T
 AgentType | Column | First level of grouping
 AgentVersion | Column | Second level of grouping
 TierName | Values | Count
-Figure 48 Report pivot structure
+
 Example report showing Application with Java and .NET APM agents and their versions. This customer needs to upgrade those old agents:
- 
-Figure 49 Example report
+
+
 ## 6.Nodes.Type.MachineAgent
 This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Machine Agents by AgentVersion in all Controllers, Applications and Tiers.
+
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
@@ -190,13 +201,14 @@ MachineName | Row |
 MachineAgentPresent | Filter | Set filter to only show Machine Agent-enabled Nodes MachineAgentPresent=True
 MachineAgentVersion | Column | 
 TierName | Values | Count
-Figure 50 Report pivot structure
+
 Example report showing Application with Machine Agents of various ages:
  
-Figure 51 Example report
 ## 7.Backends
 This sheet provides information about all Backends in all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 BackendName | String | Name of Backend
@@ -212,48 +224,53 @@ NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 BackendID | Integer | ID of Backend in Application
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 BackendLink | URL | Link to Backend in Controller
-Figure 52 Report table structure
+
 
 ## 7.Backends.Type
 This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Backends by Type in all Controllers, Applications and Tiers.
+
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 BackendName | Row | 
 BackendType | Column | 
 BackendName | Values | Count
-Figure 53 Report pivot structure
+
 Example report showing fairly complex application with a lot of various Backends registered:
- 
-Figure 54 Example report
+
+
 Further drill-down shows Custom backends. Notice how one of the exits is defined by Custom Correlation setting, great place to start investigating:
- 
-Figure 55 Example report
+
 
 ## 7.Backends.Location
 This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Backends by location in all Controllers, Applications and Tiers. This is useful when finding Backends with same name registered in multiple places.
+
 Column | Location | Purpose
+-- | -- | -- 
 BackendType | Row | 
 BackendName | Row | 
 Controller | Row | 
 ApplicationName | Row | 
 BackendName | Values | Count
-Figure 56 Report pivot structure
+
 An example of Backend registered in multiple Applications:
  
-Figure 57 Example report
 
 ## 8.BTs
 This sheet provides information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
@@ -264,7 +281,6 @@ TierID | Integer | ID of Tier in Application
 BTID | Integer | ID of Business Transaction in Application
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 FlameGraphLink | Hyperlink | Link to the Flame Graph report
@@ -273,12 +289,15 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 BTLink | URL | Link to Business Transaction in Controller
-Figure 58 Report table structure
+
 
 ## 8.BTs.Type
 This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Business Transactions by Type in all Controllers, Applications and Tiers.
+
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
@@ -288,29 +307,31 @@ BTName | Values | Count
 Figure 59 Report pivot structure
 Example report of fairly complex Application with lots of Business Transactions of various types, including BT Overflow:
  
-Figure 60 Example report
+
 Drilling down deeper into POJO Business Transactions, we can see what they are:
- 
-Figure 61 Example report
 
 ## 8.BTs.Location
 This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Business Transactions with same name registered in multiple places.
+
 Column | Location | Purpose
+-- | -- | -- 
 BTType | Row | 
 BTName | Row | 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
 BTName | Values | Count
-Figure 62 Report pivot structure
+
 Example report showing custom POJO registered in multiple Application in two Controllers:
- 
-Figure 63 Example report
+
 
 ## 9.SEPs
 This sheet provides information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
@@ -321,48 +342,49 @@ TierID | Integer | ID of Tier in Application
 SEPID | Integer | ID of Service Endpoint in Application
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 SEPLink | URL | Link to Service Endpoint in Controller
-Figure 64 Report table structure
+
 
 ## 9.SEPs.Type
 This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 Default configuration provides breakdown of Service Endpoints by Type in all Controllers, Applications and Tiers.
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
 SEPName | Row | 
 SEPType | Column | 
 SEPName | Values | Count
-Figure 65 Report pivot structure
+
 Example report of Application with a LOT of Service Endpoints:
  
-Figure 66 Example report
 
 ## 9.SEPs.Location
 This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Service Endpoints with same name registered in multiple places.
 Column | Location | Purpose
+-- | -- | -- 
 SEPType | Row | 
 SEPName | Row | 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
 SEPName | Values | Count
-Figure 67 Report pivot structure
+
 Here is an example of Servlet Service Endpoint that should probably be ignored, shown in multiple Applications in multiple Controllers:
  
-Figure 68 Example report
 
 ## 10.Errors
 This sheet provides information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
@@ -377,7 +399,6 @@ TierID | Integer | ID of Tier in Application
 ErrorID | Integer | ID of Error in Application
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 ControllerLink | URL | Link to Controller
@@ -388,37 +409,45 @@ Figure 69 Report table structure
 
 ## 10.Errors.Type
 This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
+
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
 ErrorName | Row | 
 ErrorType | Column | 
 ErrorName | Values | Count
-Figure 70 Report pivot structure
+
 Example report showing Application with many types of Errors:
  
-Figure 71 Example report
+
 
 ## 10.Errors.Location
 This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Errors with same name registered in multiple places.
+
 Column | Location | Purpose
+-- | -- | -- 
 ErrorType | Row | 
 ErrorName | Row | 
 Controller | Row | 
 ApplicationName | Row | 
 TierName | Row | 
 ErrorName | Values | Count
-Figure 72 Report pivot structure
+
 Example report showing interestingly unique Exception showing up across multiple Applications in multiple Controllers:
  
-Figure 73 Example report
+
 
 ## 10. Information Points
 This sheet provides information about all Information Points all Applications in all Controllers covered by this report.
+
 Column | Data Type | Purpose
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 IPName | String | Name of Information Point
@@ -427,24 +456,25 @@ ApplicationID | Integer | ID of Application in Controller
 IPID | Integer | ID of Information Point in Application
 DetailLink | Hyperlink | Link to the Entity Details report
 Works only if Entity Details was rendered (see 2.3 Specifying What to Do)
-
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 Works only if Entity Metric Graphs report was rendered
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 IPLink | URL | Link to Information Point in Controller
-Figure 74 Report table structure
 
 ## 11.Information Points.Type
 This sheet uses data in 10. Information Points sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
 Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
+
 Column | Location | Purpose
+-- | -- | -- 
 Controller | Row | 
 ApplicationName | Row | 
 IPName | Row | 
 IPType | Column | 
 IPName | Values | Count
-Figure 75 Report pivot structure
+
 Example report showing Application with some Information Points:
  
-Figure 76 Example report
+
