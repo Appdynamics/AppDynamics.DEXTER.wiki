@@ -17,7 +17,7 @@ Understand [Durations of Job Steps](Durations-of-Job-Steps).
 Review [Controller Impact](Controller-Impact).
 
 # Review Reports
-## Folder Structure
+## Output Folder Structure
 DEXTER outputs data into Output folder specified in `--outputfolder` command-line parameter. If not specified:
 * `"C:\AppD.Dexter.Out"` is assumed on Windows
 * `"%HOME%\AppD.Dexter.Out"` is assumed on Mac and Linux
