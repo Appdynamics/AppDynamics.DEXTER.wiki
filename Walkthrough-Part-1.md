@@ -100,7 +100,7 @@ After DEXTER runs, the reports are available in the user-selected Reports subfol
 
 # Examine What is Detected with the Detected Entities Report
 
-The Detected Entities report (`Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) lets you rapidly review the logical model of as many AppDynamics Applications as you want. It helps identify areas to improve involving agent versions, Business Transaction management with rules, and Backend detection.
+The [Detected Entities](Detected-Entities-Report) report (`Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) lets you rapidly review the logical model of as many AppDynamics Applications as you want. It helps identify areas to improve involving agent versions, Business Transaction management with rules, and Backend detection.
 Opening up the Detected Entities report, we are presented with series of sheets, each linked to the _2.Contents_ sheet. The report (below) shows the full logical model of AppDynamics’ APM model: Applications that contain Tiers, Nodes that report to Tiers, detected Backends, Business Transactions (both automatically detected and configured explicitly), detected errors, and so on.
 
 ![Detected Entities TOC](../blob/master/docs/walkthrough/part1/DetectedEntitiesTOC.png?raw=true)
@@ -126,7 +126,7 @@ Now that we’ve identified configuration differences, we can decide if the diff
 # Reviewing Performance Data with Entity Metrics and Entity Metrics Graph Report
 
 Let’s take a look at the core performance data that DEXTER has on the Applications’ logical entities. 
-The Entity Metrics report (`Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) provides a linked table of contents for fast access to all components of the AppDynamics APM logical model. When generating this report, we requested two hours’ worth of data. For each of the entities - Application, Tier, Node, Business Transactions, and so on - the Entity Metrics report provides:
+The [Entity Metrics](Entity-Metrics-Report) report (`Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) provides a linked table of contents for fast access to all components of the AppDynamics APM logical model. When generating this report, we requested two hours’ worth of data. For each of the entities - Application, Tier, Node, Business Transactions, and so on - the Entity Metrics report provides:
 * Average Response Time (ART), Calls per Minute (CPM) and Errors per Minute (EPM) for the entire time range.
 * ART, CPM and EPM for each hour in the time range (here we have two hours).
 * A flow map of the time range.
@@ -139,7 +139,7 @@ Now let’s compare the performance of the ECommerce application tiers across tw
 ![](../blob/master/docs/walkthrough/part1/EntityMetricsTiersHourly.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/EntityMetricsTiersHourly.png?raw=true)
 
-By opening the Entity Metric Graphs report (Report\<Controller>\<Application>\EntityMetricGraphs.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx) for demo2, and switching to the _5.Tiers.Graphs_ sheet, we see one-minute metric data for each of the two time ranges that we exported. We also see that Average Response Time (green) seems to spike up at the start of each hour for 15 to 18 minutes. We’ll dig into this deeper shortly.
+By opening the [Entity Metric Graphs](Entity-Metric-Graphs-Report) report (Report\<Controller>\<Application>\EntityMetricGraphs.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx) for demo2, and switching to the _5.Tiers.Graphs_ sheet, we see one-minute metric data for each of the two time ranges that we exported. We also see that Average Response Time (green) seems to spike up at the start of each hour for 15 to 18 minutes. We’ll dig into this deeper shortly.
 
 ![](../blob/master/docs/walkthrough/part1/EntityMetricGraphsTiersGraphsTransaction.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/EntityMetricGraphsTiersGraphsTransaction.png?raw=true)
@@ -160,7 +160,7 @@ The AppDynamics Controller will roll up this detail by default, but DEXTER provi
 
 # Visualizing Activity in Timeline View with Entity Details Report
 
-Now let’s take a look at activity in the ECommerce application in our requested time range. The Entity Details report combines Metric graph data with a timeline overlay of Events and Snapshots. The Entity Details report is linked from the Detected Entities and Entity Metrics reports, and is stored in `Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP>\EntityDetails.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
+Now let’s take a look at activity in the ECommerce application in our requested time range. The [Entity Details](Entity-Details-Report) report combines Metric graph data with a timeline overlay of Events and Snapshots. The Entity Details report is linked from the Detected Entities and Entity Metrics reports, and is stored in `Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP>\EntityDetails.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
 
 By switching to the _6.Timeline_ sheet, we’re able to view this fairly complex report:
 
