@@ -74,7 +74,6 @@ NumIPs | Integer | Number of Information Points in Application. Can be 0 if Appl
 ApplicationID | Integer | ID of Application in Controller
 DetailLink | Hyperlink | Link to the Entity Details report
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-Works only if Entity Metric Graphs report was rendered
 FlameGraphLink | Hyperlink | Link to the Flame Graph report
 FlameChartLink | Hyperlink | Link to the Flame Chart report
 ControllerLink | URL | Link to Controller
