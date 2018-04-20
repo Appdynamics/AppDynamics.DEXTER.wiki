@@ -114,7 +114,6 @@ NodeLink | URL | Link to Node in Controller for this time range
 BTLink | URL | Link to Business Transaction in Controller for this time range
 EventLink | URL | Link to Event in Controller
 
-
 ## 5.Events.Type
 This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
