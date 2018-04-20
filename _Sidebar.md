@@ -18,7 +18,7 @@
   * [Entity Metrics](Entity-Metrics-Report)
   * [Entity Metric Graphs](Entity-Metric-Graphs-Report)
   * [Configuration](Configuration-Report) 
-  * [Events](Events-and-Health-Rule-Violations-Report)
+  * [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report)
   * [Entity Details](Entity-Details-Report) 
   * [Snapshots](Snapshots-Report)
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report)
