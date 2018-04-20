@@ -554,15 +554,15 @@ Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
-AgentType |  | 
-RuleName |  | 
-MatchClass |  | 
-MatchMethod |  | 
-MatchType |  | 
-MatchParameterTypes |  | 
-MatchCondition |  | 
-InfoPointsConfig |  | 
-RuleRawValue |  | 
+AgentType | String | Type of Agent
+RuleName | String | Name of Rule
+MatchClass | String | Class to match
+MatchMethod | String | Method to Match
+MatchType | String | Type of the match
+MatchParameterTypes | String | Parameters for the overloaded methods
+MatchCondition | String | Match conditions
+InfoPointsConfig | String | Information Point metric definition
+RuleRawValue | String | Raw rule configuration in XML
 ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
