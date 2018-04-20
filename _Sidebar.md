@@ -13,7 +13,7 @@
   * [Durations of Job Steps](Durations-of-Job-Steps)
   * [Controller Impact](Controller-Impact)
   * [Log Files](Log-Files)
-* Understand Reports
+* [Understand Reports](#report-descriptions)
   * [Detected Entities](Detected-Entities-Report)
   * [Entity Metrics](Entity-Metrics-Report)
   * [Entity Metric Graphs](Entity-Metric-Graphs-Report)
