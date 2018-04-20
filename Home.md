@@ -30,9 +30,8 @@ Data that is produced during [Index](Phases-and-Job-Steps#index-phase) phase is 
 
 Reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output]\Report` folder 
 
-
-
-
+![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
+[Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
 # Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
