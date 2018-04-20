@@ -170,7 +170,6 @@ Columns | Rows | Values | Filters
 Example report showing Application with Java and .NET APM agents and their versions. This customer needs to upgrade those old agents:
 `TODO`
 
-
 ## 6.Nodes.Type.MachineAgent
 This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
@@ -249,7 +248,6 @@ Columns | Rows | Values | Filters
 An example of Backend registered in multiple Applications:
 `TODO`
 
-
 ## 8.BTs
 This sheet provides information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
 
@@ -272,6 +270,44 @@ ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 BTLink | URL | Link to Business Transaction in Controller
 
+
+## 8.BTs.Type
+This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Business Transactions by Type in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ BTType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | BTName | | 
+ | | | BTName (Count) | 
+
+Example report of fairly complex Application with lots of Business Transactions of various types, including BT Overflow:
+`TODO`
+
+Drilling down deeper into POJO Business Transactions, we can see what they are:
+`TODO`
+
+## 8.BTs.Location
+This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Business Transactions with same name registered in multiple places.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | BTType | | 
+ | | BTName | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | | BTName (Count) | 
+
+Example report showing custom POJO registered in multiple Application in two Controllers:
+`TODO`
+
 ## 9.SEPs
 This sheet provides information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
 
@@ -291,6 +327,40 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 SEPLink | URL | Link to Service Endpoint in Controller
+
+## 9.SEPs.Type
+This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Service Endpoints by Type in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ SEPType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | SEPName | | 
+ | | | SEPName (Count) | 
+
+Example report of Application with a LOT of Service Endpoints:
+`TODO`
+
+## 9.SEPs.Location
+This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Service Endpoints with same name registered in multiple places.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | SEPType | | 
+ | | SEPName | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | | SEPName (Count) | 
+
+Here is an example of Servlet Service Endpoint that should probably be ignored, shown in multiple Applications in multiple Controllers:
+`TODO`
 
 ## 10.Errors
 This sheet provides information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
@@ -315,6 +385,40 @@ ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 ErrorLink | URL | Link to Error in Controller
 
+## 10.Errors.Type
+This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ ErrorType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | ErrorName | | 
+ | | | ErrorName (Count) | 
+
+Example report showing Application with many types of Errors:
+`TODO`
+
+## 10.Errors.Location
+This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Errors with same name registered in multiple places.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | ErrorType | | 
+ | | ErrorName | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | | ErrorName (Count) | 
+
+Example report showing interestingly unique Exception showing up across multiple Applications in multiple Controllers:
+`TODO`
+
 ## 10. Information Points
 This sheet provides information about all Information Points all Applications in all Controllers covered by this report.
 
@@ -331,3 +435,20 @@ MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 IPLink | URL | Link to Information Point in Controller
+
+## 11.Information Points.Type
+This sheet uses data in 10. Information Points sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ IPType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | IPName | | 
+ | | | IPName (Count) | 
+
+
+Example report showing Application with some Information Points:
+`TODO`
