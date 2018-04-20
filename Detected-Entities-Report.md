@@ -128,7 +128,9 @@ Columns | Rows | Values | Filters
  | | | TierName (Count) | 
 
 Example report showing Application with Node.js, Java and .NET APM agents:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/5.Tiers.Type.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/5.Tiers.Type.png?raw=true)
 
 ## 6.Nodes
 This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
@@ -179,7 +181,9 @@ Columns | Rows | Values | Filters
  | | | | AgentPresent
 
 Example report showing Application with Java and .NET APM agents and their versions. This customer needs to upgrade those old agents:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
 
 ## 6.Nodes.Type.MachineAgent
 This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -198,7 +202,9 @@ Columns | Rows | Values | Filters
  | | | | MachineAgentPresent
 
 Example report showing Application with Machine Agents of various ages:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
 
 ## 7.Backends
 This sheet provides information about all Backends in all Applications in all Controllers covered by this report.
@@ -238,10 +244,14 @@ Columns | Rows | Values | Filters
  | | | BackendName (Count) | 
 
 Example report showing fairly complex application with a lot of various Backends registered:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/7.Backends.Type.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/7.Backends.Type.png?raw=true)
 
 Further drill-down shows Custom backends. Notice how one of the exits is defined by Custom Correlation setting, great place to start investigating:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/7.Backends.Type.Drilldown.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/7.Backends.Type.Drilldown.png?raw=true)
 
 ## 7.Backends.Location
 This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -257,7 +267,9 @@ Columns | Rows | Values | Filters
  | | | BackendName (Count) | 
 
 An example of Backend registered in multiple Applications:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/7.Backends.Location.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/7.Backends.Location.png?raw=true)
 
 ## 8.BTs
 This sheet provides information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
@@ -281,7 +293,6 @@ ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 BTLink | URL | Link to Business Transaction in Controller
 
-
 ## 8.BTs.Type
 This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
@@ -297,10 +308,14 @@ Columns | Rows | Values | Filters
  | | | BTName (Count) | 
 
 Example report of fairly complex Application with lots of Business Transactions of various types, including BT Overflow:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/8.BTs.Type.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/8.BTs.Type.png?raw=true)
 
 Drilling down deeper into POJO Business Transactions, we can see what they are:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/8.BTs.Type.Drilldown.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/8.BTs.Type.Drilldown.png?raw=true)
 
 ## 8.BTs.Location
 This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -317,7 +332,9 @@ Columns | Rows | Values | Filters
  | | | BTName (Count) | 
 
 Example report showing custom POJO registered in multiple Application in two Controllers:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/8.BTs.Location.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/8.BTs.Location.png?raw=true)
 
 ## 9.SEPs
 This sheet provides information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
@@ -354,7 +371,9 @@ Columns | Rows | Values | Filters
  | | | SEPName (Count) | 
 
 Example report of Application with a LOT of Service Endpoints:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/9.SEPs.Type.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/9.SEPs.Type.png?raw=true)
 
 ## 9.SEPs.Location
 This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -371,7 +390,9 @@ Columns | Rows | Values | Filters
  | | | SEPName (Count) | 
 
 Here is an example of Servlet Service Endpoint that should probably be ignored, shown in multiple Applications in multiple Controllers:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/9.SEPs.Location.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/9.SEPs.Location.png?raw=true)
 
 ## 10.Errors
 This sheet provides information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
@@ -411,7 +432,9 @@ Columns | Rows | Values | Filters
  | | | ErrorName (Count) | 
 
 Example report showing Application with many types of Errors:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/10.Errors.Type.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/10.Errors.Type.png?raw=true)
 
 ## 10.Errors.Location
 This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -428,7 +451,9 @@ Columns | Rows | Values | Filters
  | | | ErrorName (Count) | 
 
 Example report showing interestingly unique Exception showing up across multiple Applications in multiple Controllers:
-`TODO`
+
+![](../blob/master/docs/report/DetectedEntities/10.Errors.Location.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/10.Errors.Location.png?raw=true)
 
 ## 11. Information Points
 This sheet provides information about all Information Points all Applications in all Controllers covered by this report.
@@ -460,6 +485,6 @@ Columns | Rows | Values | Filters
  | | IPName | | 
  | | | IPName (Count) | 
 
-
 Example report showing Application with some Information Points:
-`TODO`
+![](../blob/master/docs/report/DetectedEntities/11.IPs.Type.png?raw=true)
+[Full Size](../blob/master/docs/report/DetectedEntities/11.IPs.Type.png?raw=true)
