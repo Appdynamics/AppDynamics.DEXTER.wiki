@@ -149,3 +149,41 @@ FlameGraphLink | Hyperlink | Link to the Flame Graph report
 ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Application for this time range
+
+## 4.Applications
+This sheet provides Metric information about all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+Exceptions | Integer | Total Exceptions for Entity
+EXCPM | Integer | Exceptions per Minute for Entity
+HTTPErrors | Integer | Total HTTP Errors for Entity
+HTTPEPM | Integer | HTTP Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+FlameChartLink | Hyperlink | Link to the Flame Chart report
+FlameChartLink | Hyperlink | Link to the Flame Chart report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Application for this time range
+
+## 4.Applications.Hourly
+The same structure as 4.Application, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 4.Application.
