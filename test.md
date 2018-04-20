@@ -1,6 +1,6 @@
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  AgentType | | | 
- | | Controller | | 
+ | Controller | | 
  | | ApplicationName | | 
  | | | TierName (Count) | 
