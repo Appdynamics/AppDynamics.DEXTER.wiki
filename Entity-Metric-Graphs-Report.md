@@ -22,7 +22,7 @@ Data | Pivot
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
-[\<Entity Type\> Graphs](##4app5tiers6nodes7backends8bts9seps10errors11ipsgraphname) | 
+[\<Entity Type\> Graphs](#4app5tiers6nodes7backends8bts9seps10errors11ipsgraphname) | 
 [\<Entity Type\>Calls Scatter](#4app5tiers6nodes7backends8bts9seps11ipscalls-scatter) | 
 [Entity Metrics](#entitymetrics) | 
 
