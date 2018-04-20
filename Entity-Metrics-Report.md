@@ -36,8 +36,6 @@ Detected Entities report shows information about each and every detected Entity 
 # Report File Locations
 Detected Entities report is produced when Output.DetectedEntities=True. It uses detected metadata data that is always extracted. 
 
-Detected 
-
 Detected Entities report has the following file format `Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
 For example, `demo2Ecommerce.2017091914-2017091916.DetectedEntities.xlsx`
@@ -99,3 +97,55 @@ UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
 NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
+
+## 4.Applications
+This sheet provides Metric information about all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits. One of the following values:<br/>
+* -1: t<0
+* 00: t=0
+* 01: 0<t<=10
+* 02: 10<t<=50
+* 03: 50<t<=100
+* 04: 100<t<=200
+* 05: 200<t<=500
+* 06: 500<t<=1000
+* 07: 1000<t<=2000
+* 08: 2000<t<=5000
+* 09: 5000<t<=10000
+* 10: 10000<t<=15000
+* 11: 15000<t<=20000
+* 12: 20000<t<=50000
+* 13: 50000<t<=100000
+* 14: 100000<t<=150000
+* 15: 150000<t<=200000
+* 16: 200000<t<=300000
+* 17: t>300000
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+Exceptions | Integer | Total Exceptions for Entity
+EXCPM | Integer | Exceptions per Minute for Entity
+HTTPErrors | Integer | Total HTTP Errors for Entity
+HTTPEPM | Integer | HTTP Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+FlameGraphLink | Hyperlink | Link to the Flame Graph report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Application for this time range
