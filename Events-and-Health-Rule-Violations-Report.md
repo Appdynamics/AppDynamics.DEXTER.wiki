@@ -132,7 +132,9 @@ Columns | Rows | Values | Filters
  | | | EventID (Count) | 
 
 Example report showing a fairly busy Controller with lots of Event types happening:
-`TODO`
+
+![](../blob/master/docs/reports/EntityMetrics/5.Events.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/5.Events.Type.png?raw=true)
 
 ## 5.Events.Timeline
 This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -153,9 +155,13 @@ Columns | Rows | Values | Filters
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
  
-`TODO`
+![](../blob/master/docs/reports/EntityMetrics/5.Events.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/5.Events.Timeline.png?raw=true)
+
 Filtering on Severity=WARN and Type=POLICY_OPEN_WARNING, we can see results per hour, seeing that 6PM has more BUSINESS_TRANSACTION events than 7PM:
-`TODO`
+
+![](../blob/master/docs/reports/EntityMetrics/5.Events.Timeline.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/5.Events.Timeline.Filtered.png?raw=true)
 
 ## 6.HR Violations
 This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
@@ -202,6 +208,12 @@ Columns | Rows | Values | Filters
  | | | EventID (Count) | 
 
 Example report showing a fairly busy Controller with lots of Health Rule Violations happening:
-`TODO`
+
+![](../blob/master/docs/reports/EntityMetrics/6.HRViolations.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/6.HRViolations.Type.png?raw=true)
+
 Here is the drill down to one of the Health Rule Violations where we see it triggering in multiple Applications:
-`TODO` 
+
+![](../blob/master/docs/reports/EntityMetrics/6.HRViolations.Type.Drilldown.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/6.HRViolations.Type.Drilldown.png?raw=true)
+
