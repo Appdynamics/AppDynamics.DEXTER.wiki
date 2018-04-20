@@ -30,7 +30,7 @@ Data | Pivot
 [6.Segments](#6segments) | [6.Segments.Type](#6segmentstype), [6.Segments.Timeline](#6segmentstimeline)
 [7.Exit Calls](#7exit-calls) | [7.Exit Calls.Type](#7exit-callstype), [7.Exit Calls.Timeline](#7exit-callstimeline)
 [8.SEP Calls](#8sep-calls) | [8.SEP Calls.Type](#8sep-callstype), [8.SEP Calls.Timeline](#8sep-callstimeline)
-[9.Errors](#9errors) | [9.Errors.Type](#5tier9errorstype), [9.Errors.Timeline](#9errorstimeline)
+[9.Errors](#9errors) | [9.Errors.Type](#9errorstype), [9.Errors.Timeline](#9errorstimeline)
 [10.Business Data](#10business-data) | [10.Business Data.Type](#10business-datatype), [10.Business Data.Timeline](#10business-datatimeline)
 
 ## 1.Parameters
@@ -107,7 +107,7 @@ RequestID | GUID | Unique ID of this Snapshot
 Occurred | DateTime | When Snapshot was taken, local time
 OccurredUtc | DateTime | When Snapshot was taken, UTC time
 Duration | Interger | Total duration of Snapshot, in milliseconds
-DurationRange | String | String representing bucket into which Duration fits. 
+DurationRange | String | String representing bucket into which Duration fits. See [Duration Ranges](#duration-ranges)
 EndToEndDuration | Interger | Calculated duration of snapshot from beginning of the earliest Segment to end of Last one
 DurationEndToEndRange | String | String representing bucket into which EndToEndDuration fits
 IsEndToEndDurationDifferent | Boolean | Whether EndToEndDuration is different than Duration
@@ -205,7 +205,7 @@ SegmentID | Integer | Unique ID of this Segment in this Snapshot
 ParentSegmentID | Integer | The Segment that initiated call to this Segment. 0 if this Segment is the originating Segment
 Occurred | DateTime | When Segment was taken, local time
 OccurredUtc | DateTime | When Segment was taken, UTC time
-Timeline | String | Execution timeline 
+Timeline | String | Execution timeline. See [Segment Timeline](#segment-timeline)
 TimelineResolution | Integer | Duration of one character in Timeline in milliseconds. One of the following values: 10, 50, 100, 250, 500, 1000
 Duration | Integer | Duration of Segment, in milliseconds
 DurationRange | String | String representing bucket into which Duration fits
@@ -646,7 +646,7 @@ How to read Call Chain:
 * Multiple calls are counted explicity
   * [WEB_SERVICE]/[10:(20 ms, 19 ms, 21 ms, 20 ms, 19 ms, 30 ms, 21 ms, 27 ms, 29 ms, 23 ms)] is a a result of one segment maning 10 WEB_SERVICE calls during this Snapshot
 
-## Understanding Timeline
+## Segment Timeline
 The Timeline column in Segments is a string representation of the waterfall.
 
 * Every character in the timeline represents an interval of time
@@ -671,7 +671,7 @@ How to read Timeline:
 * First line represents first segment duration of 50304 ms, with 10, 20, 30 and 40 representing seconds, ^ signs showing Exit Calls early in the call, right before 10 seconds, between 20 and 30 seconds and 30 and 40 seconds
 * Other segments are shown below in the waterfall
 
-## Ranges
+## Duration Ranges
 The ExecRange column in Snapshot, Segment and Exit Call is calculated using the Duration of the event. 
 
 The dimension calculates using the value of time using the following values:
