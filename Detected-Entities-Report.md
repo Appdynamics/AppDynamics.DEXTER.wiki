@@ -103,3 +103,142 @@ FlameChartLink | Hyperlink | Link to the Flame Chart report
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
+
+## 6.Nodes
+This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+NodeName | String | Name of Node
+AgentType | String | Type of APM Agent
+AgentVersion | String | Version of APM Agent, parsed to #.#.#.#
+AgentVersionRaw | String | Version of APM Agent as reported to Controller
+AgentPresent | Boolean | Whether APM Agent is present
+MachineName | String | Machine Name as reported by Machine Agent
+MachineAgentVersion | String | Version of Machine Agent, parsed to #.#.#.#
+MachineAgentVersionRaw | String | Version of Machine Agent as reported to Controller
+MachineAgentPresent | Boolean | Whether Machine Agent is present
+MachineOSType | String | Type of the OS where Machine Agent is running
+MachineType | String | Type of the Machine where Machine Agent is running
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+NodeID | Integer | ID of APM Agent in Application
+MachineID | Integer | ID of Machine Agent in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+FlameGraphLink | Hyperlink | Link to the Flame Graph report
+FlameChartLink | Hyperlink | Link to the Flame Chart report
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+TierLink | URL | Link to Tier in Controller
+NodeLink | URL | Link to Node in Controller
+
+## 7.Backends
+This sheet provides information about all Backends in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+BackendName | String | Name of Backend
+BackendType | String | Type of Backend
+NumProps | Integer | Number of properties in Backend
+Prop#Name (1-7) | String | Name of the N’th property
+Prop#Value (1-7) | String | Value of the N’th property
+TierName | String | Name of Tier that this Backend may be resolved to
+NodeName | String | Have no idea when this is set, but it is in the schema of the REST API call
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application that TierName refers to
+NodeID | Integer | ID of APM Agent in Application that NodeName refers to
+BackendID | Integer | ID of Backend in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+BackendLink | URL | Link to Backend in Controller
+
+## 8.BTs
+This sheet provides information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+BTName | String | Name of Business Transaction
+BTType | String | Type of Business Transaction
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+BTID | Integer | ID of Business Transaction in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+FlameGraphLink | Hyperlink | Link to the Flame Graph report
+FlameChartLink | Hyperlink | Link to the Flame Chart report
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+TierLink | URL | Link to Tier in Controller
+BTLink | URL | Link to Business Transaction in Controller
+
+## 9.SEPs
+This sheet provides information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+SEPName | String | Name of Service Endpoint
+SEPType | String | Type of Service Endpoint
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+SEPID | Integer | ID of Service Endpoint in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+TierLink | URL | Link to Tier in Controller
+SEPLink | URL | Link to Service Endpoint in Controller
+
+## 10.Errors
+This sheet provides information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+ErrorName | String | Name of Error, raw
+Can be quite long, such as “CannotCreateTransactionException : DatabaseException : SQLNestedException : NoSuchElementException”
+ErrorType | String | Type of error (Error, Exception, HTTP)
+HttpCode | Integer | HTTP Error Code, if ErrorType=HTTP
+ErrorDepth | Integer | Depth of wrapped Exception, if ErrorType=Exception
+ErrorLevel# (1-5) | String | N’th portion of the Exception, if it was nested
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+ErrorID | Integer | ID of Error in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+TierLink | URL | Link to Tier in Controller
+ErrorLink | URL | Link to Error in Controller
+
+## 10. Information Points
+This sheet provides information about all Information Points all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+IPName | String | Name of Information Point
+IPType | String | Type of Information Point (Java, .NET)
+ApplicationID | Integer | ID of Application in Controller
+IPID | Integer | ID of Information Point in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+IPLink | URL | Link to Information Point in Controller
