@@ -32,7 +32,7 @@ The data for the report is in the following files:
 * [8.BTs](#8bts), [8.BTs.Type](#8btstype), [8.BTs.Location](#8btslocation)
 * [9.SEPs](#9seps), [9.SEPs.Type](#9sepstype), [9.SEPs.Location](#9sepslocation)
 * [10.Errors](#10errors), [10.Errors.Type](#10errorstype), [10.Errors.Location](#10errorslocation)
-* [11.Information Points](#11-information-points), [11.Information Points.Type](#11-information-pointstype)
+* [11.Information Points](#11-information-points), [11.Information Points.Type](#11information-pointstype)
 
 ## 1.Parameters
 
