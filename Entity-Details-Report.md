@@ -6,8 +6,6 @@ It provides a single-pane view into many things, including:
 * Filterable list of Events and Health Rule Violations, arranged in the timeline of that hour, with details of the Event
 * Filterable list of Snapshots, broken by Business Transaction and User Experience, arranged in the timeline of that hour, and hotlinked to the specific Snapshot
 
-The sets of metrics are driven by EntityMetricsExtractMapping.csv. See [Metric Sets](Metric-Sets) for more information.
-
 # Report File Locations
 Entity Details reports are produced when any of the Input\Snapshots|Flowmaps|Metrics|Events=True and Output.EntityDetails=True. 
 
@@ -58,10 +56,10 @@ NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
 ## 4.Calls and Response
-This sheet provides full range and hourly breakdowns identical to those in [Entity Metrics] (Entity-Metrics-Report) report, only for this specific Entity.
+This sheet provides full range and hourly breakdowns identical to those in [Entity Metrics](Entity-Metrics-Report) report, only for this specific Entity.
 
 ## 5.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller identical to those in [Entity Metrics] (Entity-Metrics-Report) report, only for this specific Entity.
+This sheet represents the Grid View of the Flow Map in the Controller identical to those in [Entity Metrics](Entity-Metrics-Report) report, only for this specific Entity.
 
 ## 6.Timeline
 
