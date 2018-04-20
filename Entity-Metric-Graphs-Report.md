@@ -61,13 +61,16 @@ ControllerLink | URL | Link to Controller
 This sheet provides consolidated view of all Metrics available for this Entity for this metric Graph. Each Graph defined in the EntityMetricsExtractMapping.csv is on a separate sheet
 
 Each Entity that had activity has a series of rows.
-`TODO`
 
 Each hour range is represented with the graph with the relevant metrics.
-`TODO`
+
+![](../blob/master/docs/reports/EntityMetricGraphs/4.Applications.CallsAndResponse.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetricGraphs/4.Applications.CallsAndResponse.png?raw=true)
 
 It is possible to see other graphs, like on this JVM GC graph for Nodes:
-`TODO`
+
+![](../blob/master/docs/reports/EntityMetricGraphs/6.Nodes.JVMGCGCMemPool.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetricGraphs/6.Nodes.JVMGCGCMemPool.png?raw=true)
 
 ## 4.App\|5.Tiers\|6.Nodes\|7.Backends\|8.BTs\|9.SEPs\|11.IPs.Calls Scatter
 This sheet provides ART vs CPM and ART vs EPM scatter plots using Metrics available for this Entity
@@ -75,7 +78,9 @@ This sheet provides ART vs CPM and ART vs EPM scatter plots using Metrics availa
 Each Entity that had activity has a series of rows.
 
 Each hour range is represented with the graph with the relevant metrics.
-`TODO`
+
+![](../blob/master/docs/reports/EntityMetricGraphs/4.Applications.CallsScatter.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetricGraphs/4.Applications.CallsScatter.png?raw=true)
 
 ## Entity.Metrics
 All data for the metric graphs specified in the mapping file is stored in this sheet.
