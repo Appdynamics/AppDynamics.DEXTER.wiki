@@ -106,58 +106,6 @@ Column | Data Type | Purpose
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 ART | Integer | Average Response Time (ms) for Entity
-ARTRange | String | String representing bucket into which ART fits. One of the following values:<br/>
-* -1: t<0
-* 00: t=0
-* 01: 0<t<=10
-* 02: 10<t<=50
-* 03: 50<t<=100
-* 04: 100<t<=200
-* 05: 200<t<=500
-* 06: 500<t<=1000
-* 07: 1000<t<=2000
-* 08: 2000<t<=5000
-* 09: 5000<t<=10000
-* 10: 10000<t<=15000
-* 11: 15000<t<=20000
-* 12: 20000<t<=50000
-* 13: 50000<t<=100000
-* 14: 100000<t<=150000
-* 15: 150000<t<=200000
-* 16: 200000<t<=300000
-* 17: t>300000
-TimeTotal | Integer | Total Response Time for Entity
-Calls | Integer | Total Calls for Entity
-CPM | Integer | Calls per Minute for Entity
-Errors | Integer | Total Errors for Entity 
-EPM | Integer | Errors per Minute for Entity
-Exceptions | Integer | Total Exceptions for Entity
-EXCPM | Integer | Exceptions per Minute for Entity
-HTTPErrors | Integer | Total HTTP Errors for Entity
-HTTPEPM | Integer | HTTP Errors per Minute for Entity
-ErrorsPercentage | Double | Percentage of Error transactions against the total calls
-HasActivity | Boolean | Whether this Entity had any activity
-From | DateTime | Beginning of time range queried, local time
-To | DateTime | End of time range queried, local time
-FromUtc | DateTime | Beginning of time range queried, UTC time
-ToUtc | DateTime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
-ApplicationID | Integer | ID of Application in Controller
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
-MetricLink | URL | Link to Metric Browser for all Metrics in Application for this time range
-
-## 4.Applications
-This sheet provides Metric information about all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-ART | Integer | Average Response Time (ms) for Entity
 ARTRange | String | String representing bucket into which ART fits
 TimeTotal | Integer | Total Response Time for Entity
 Calls | Integer | Total Calls for Entity
@@ -187,3 +135,505 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Application for thi
 ## 4.Applications.Hourly
 The same structure as 4.Application, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 4.Application.
+
+## 4.Applications.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+CallType | String | Type of the call between Entities
+CallDirection | String | Direction of the call
+Exit – this row represents calls from one Entity to another
+Total – this row represents total calls for Entity
+FromName | String | Name of the Entity making the call
+FromType | String | Type of the Entity making the call
+FromEntityID | Integer | ID of the Entity making the call
+ToName | String | Name of the Entity being called
+ToType | String | Type of the Entity being called
+ToEntityID | Integer | ID of the Entity being called
+ART | Integer | Average Response Time (ms) for this call
+Calls | Integer | Total Calls for this call
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of the Application
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+FromLink | URL | Link to the Entity making the call for this time range
+ToLink | URL | Link to the Entity being called for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
+
+## 5.Tiers
+This sheet provides Metric information about all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+TierType | String | Type of Tier
+AgentType | String | Type of Agent reporting to this Tier
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+Exceptions | Integer | Total Exceptions for Entity
+EXCPM | Integer | Exceptions per Minute for Entity
+HTTPErrors | Integer | Total HTTP Errors for Entity
+HTTPEPM | Integer | HTTP Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+FlameGraphLink | Hyperlink | Link to the Flame Graph report
+FlameChartLink | Hyperlink | Link to the Flame Chart report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+TierLink | URL | Link to Tier in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Tier for this time range
+
+## 5.Tiers.Hourly
+The same structure as 5.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 5.Tiers.
+
+## 5.Tiers.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+CallType | String | Type of the call between Entities
+CallDirection | String | Direction of the call
+Exit – this row represents calls from one Entity to another
+Total – this row represents total calls for Entity
+FromName | String | Name of the Entity making the call
+FromType | String | Type of the Entity making the call
+FromEntityID | Integer | ID of the Entity making the call
+ToName | String | Name of the Entity being called
+ToType | String | Type of the Entity being called
+ToEntityID | Integer | ID of the Entity being called
+ART | Integer | Average Response Time (ms) for this call
+Calls | Integer | Total Calls for this call
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of the Application
+TierID | Integer | ID of the Tier
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+FromLink | URL | Link to the Entity making the call for this time range
+ToLink | URL | Link to the Entity being called for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
+
+## 6.Nodes
+This sheet provides Metric information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+NodeName | String | Name of Node
+AgentType | String | Type of APM Agent
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+Exceptions | Integer | Total Exceptions for Entity
+EXCPM | Integer | Exceptions per Minute for Entity
+HTTPErrors | Integer | Total HTTP Errors for Entity
+HTTPEPM | Integer | HTTP Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+NodeID | Integer | ID of APM Agent in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+FlameGraphLink | Hyperlink | Link to the Flame Graph report
+FlameChartLink | Hyperlink | Link to the Flame Chart report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+TierLink | URL | Link to Tier in Controller for this time range
+NodeLink | URL | Link to Node in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Node for this time range
+
+## 6.Nodes.Hourly
+The same structure as 6.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 6.Tiers.
+
+## 6.Nodes.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+NodeName | String | Name of Node
+CallType | String | Type of the call between Entities
+CallDirection | String | Direction of the call
+Exit – this row represents calls from one Entity to another
+Total – this row represents total calls for Entity
+FromName | String | Name of the Entity making the call
+FromType | String | Type of the Entity making the call
+FromEntityID | Integer | ID of the Entity making the call
+ToName | String | Name of the Entity being called
+ToType | String | Type of the Entity being called
+ToEntityID | Integer | ID of the Entity being called
+ART | Integer | Average Response Time (ms) for this call
+Calls | Integer | Total Calls for this call
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of the Application
+TierID | Integer | ID of the Tier
+NodeID | Integer | ID of the Node
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+FromLink | URL | Link to the Entity making the call for this time range
+ToLink | URL | Link to the Entity being called for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
+
+## 7.Backends
+This sheet provides Metric information about all Backends in all Applications in all Controllers covered by this report.
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+BackendName | String | Name of Backend
+BackendType | String | Type of Backend
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+Exceptions | Integer | Total Exceptions for Entity
+EXCPM | Integer | Exceptions per Minute for Entity
+HTTPErrors | Integer | Total HTTP Errors for Entity
+HTTPEPM | Integer | HTTP Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+BackendID | Integer | ID of Backend in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+BackendLink | URL | Link to Backend in Controller
+MetricLink | URL | Link to Metric Browser for all Metrics in Backend for this time range
+
+## 7.Backends.Hourly
+The same structure as 7.Backends, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 7.Backends.
+
+## 7.Backends.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Backends in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+BackendName | String | Name of Backend
+CallType | String | Type of the call between Entities
+CallDirection | String | Direction of the call
+Exit – this row represents calls from one Entity to another
+Total – this row represents total calls for Entity
+FromName | String | Name of the Entity making the call
+FromType | String | Type of the Entity making the call
+FromEntityID | Integer | ID of the Entity making the call
+ToName | String | Name of the Entity being called
+ToType | String | Type of the Entity being called
+ToEntityID | Integer | ID of the Entity being called
+ART | Integer | Average Response Time (ms) for this call
+Calls | Integer | Total Calls for this call
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of the Application
+BackendID | Integer | ID of the Backend
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+FromLink | URL | Link to the Entity making the call for this time range
+ToLink | URL | Link to the Entity being called for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
+
+## 8.BTs
+This sheet provides Metric information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+BTName | String | Name of Business Transaction
+BTType | String | Type of Business Transaction
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+BTID | Integer | ID of Business Transaction in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+FlameGraphLink | Hyperlink | Link to the Flame Graph report
+FlameChartLink | Hyperlink | Link to the Flame Chart report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+TierLink | URL | Link to Tier in Controller for this time range
+BTLink | URL | Link to Business Transaction in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Business Transaction for this time range
+
+## 8.BTs.Hourly
+The same structure as 8.BTs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 8.BTs.
+
+## 8.BTs.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+BTName | String | Name of Business Transaction
+CallType | String | Type of the call between Entities
+CallDirection | String | Direction of the call
+Exit – this row represents calls from one Entity to another
+Total – this row represents total calls for Entity
+FromName | String | Name of the Entity making the call
+FromType | String | Type of the Entity making the call
+FromEntityID | Integer | ID of the Entity making the call
+ToName | String | Name of the Entity being called
+ToType | String | Type of the Entity being called
+ToEntityID | Integer | ID of the Entity being called
+ART | Integer | Average Response Time (ms) for this call
+Calls | Integer | Total Calls for this call
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of the Application
+TierID | Integer | ID of the Tier
+BTID | Integer | ID of the Business Transaction
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+FromLink | URL | Link to the Entity making the call for this time range
+ToLink | URL | Link to the Entity being called for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
+
+## 9.SEPs
+This sheet provides Metric information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+SEPName | String | Name of Service Endpoint
+SEPType | String | Type of Service Endpoint
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+SEPID | Integer | ID of Service Endpoint in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+TierLink | URL | Link to Tier in Controller for this time range
+SEPLink | URL | Link to Service Endpoint in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint for this time range
+
+## 9.SEPs.Hourly
+The same structure as 9.SEPs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 9.SEPs.
+
+## 9.SEPs.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Service Endpoin ts in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+SEPName | String | Name of Business Transaction
+CallType | String | Type of the call between Entities
+CallDirection | String | Direction of the call
+Exit – this row represents calls from one Entity to another
+Total – this row represents total calls for Entity
+FromName | String | Name of the Entity making the call
+FromType | String | Type of the Entity making the call
+FromEntityID | Integer | ID of the Entity making the call
+ToName | String | Name of the Entity being called
+ToType | String | Type of the Entity being called
+ToEntityID | Integer | ID of the Entity being called
+ART | Integer | Average Response Time (ms) for this call
+Calls | Integer | Total Calls for this call
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of the Application
+TierID | Integer | ID of the Tier
+SEPID | Integer | ID of the Business Transaction
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+FromLink | URL | Link to the Entity making the call for this time range
+ToLink | URL | Link to the Entity being called for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
+
+## 10.Errors
+This sheet provides Metric information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+ErrorName | String | Name of Error
+ErrorType | String | Type of Error
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+ErrorID | Integer | ID of Error in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+TierLink | URL | Link to Tier in Controller for this time range
+ErrorLink | URL | Link to Error in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Error for this time range
+
+## 10.Errors.Hourly
+The same structure as 10.Errors, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 10.Errors.
+
+## 11.Information Points
+This sheet provides Metric information about all Information Points in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+IPName | String | Name of Information Point
+IPType | String | Type of Information Point
+ART | Integer | Average Response Time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response Time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+Errors | Integer | Total Errors for Entity 
+EPM | Integer | Errors per Minute for Entity
+ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+IPID | Integer | ID of Information Point in Application
+DetailLink | Hyperlink | Link to the Entity Details report
+MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+IPLink | URL | Link to Information Point in Controller for this time range
+MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint for this time range
+
+## 11.Information Points.Hourly
+The same structure as 11.Information Points, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+If only 1 hour range was specified, this sheet is identical to 11.Information Points.
