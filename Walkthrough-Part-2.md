@@ -7,7 +7,7 @@ In this article, we’ll dig deep into application performance analysis with Sna
 # Investigating Performance Details of Calls with Snapshots Report
 In the Entity Details report (reviewed in Part One), we saw Oracle database slowdowns in the ECommerce application. Let’s learn more about those slowdowns. 
 
-The Snapshots report (`Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) contains information about all Snapshots in a given time range, including:
+The [Snapshots](Snapshots-Report) report (`Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) contains information about all Snapshots in a given time range, including:
 * Snapshot summary 
 * Segments that Snapshots consist of, representing separate threads and/or executables
 * Exit Calls in all Segments, such as database queries and HTTP calls
@@ -35,7 +35,7 @@ Let’s expand the Hours column to include per-minute transaction activity. A ne
 ![](../blob/master/docs/walkthrough/part2/SnapshotsTimelineExpanded.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part2/SnapshotsTimelineExpanded.png?raw=true)
  
-In the Entity Details report from Part 1 of this series, we saw evidence that database calls to Oracle were causing slowdowns in application performance. Let’s find out exactly which queries are to blame. 
+In the (Entity Details)[Entity-Details-Report] report from Part 1 of this series, we saw evidence that database calls to Oracle were causing slowdowns in application performance. Let’s find out exactly which queries are to blame. 
 
 Switching to the _7.Exit Calls.Type_ sheet, we again filter to Application (_ApplicationName=ECommerce_) and desired Business Transactions (_BTName=Checkout and Checkout - Mobile_). Immediately, we see the main offenders: first, a SQL statement calling the JDBC Backend (Oracle database); and second, a frequent web service call:
 
@@ -51,7 +51,7 @@ By taking a closer look at the _7.Exit Calls.Timeline_ sheet - filtered to the t
 
 Let’s do a wider cast here and use alternative exploration tools to review all Snapshot data in every Application, not just ECommerce. 
 
-Since the Snapshots report is provided in clean, well-formatted CSV files, we can easily analyze it using powerful data visualization utilities such as Tableau and Microsoft Power BI Studio.
+Since the [Snapshots](Snapshots-Report) report is provided in clean, well-formatted CSV files, we can easily analyze it using powerful data visualization utilities such as Tableau and Microsoft Power BI Studio.
 
 With the same data we used in Excel, let’s create a scatter plot in Power BI, one that graphs all Exit Calls by call duration vs. frequency. The resulting data is filtered to show items > a one-second duration, and color-coded to the type of Exit Call. One simple screen shows us a summary of all 287K calls:
 
@@ -72,7 +72,7 @@ With just a few clicks, here is the same visualization in Tableau:
 
 In AppDynamics APM monitoring, Call Graphs are often the most valuable component of Snapshots. Their detailed method call information is very beneficial for analyzing the performance of application code not directly related to database queries and HTTP calls. 
 
-AppDynamics DEXTER provides a Snapshot Method Calls report (`Report\Snapshots.MethodCallLines<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`), allowing for aggregate call graph analysis. This added capability is beneficial, as the AppDynamics UI currently focuses on digging into individual snapshots.
+AppDynamics DEXTER provides a [Snapshot Method Calls](Snapshot-Method-Calls-Report) report (`Report\Snapshots.MethodCallLines<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`), allowing for aggregate call graph analysis. This added capability is beneficial, as the AppDynamics UI currently focuses on digging into individual snapshots.
 
 Our data extraction resulted in a Method Calls report containing 760K call graph elements from 73K snapshots:
 
