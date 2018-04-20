@@ -68,3 +68,34 @@ Data | Pivot
 [10.Errors](#10errors) | [10.Errors.Type](#10errorstype)<br/>[10.Errors.Location](#10errorslocation)
 [11.Information Points](#11-information-points) | [11.Information Points.Type](#11information-pointstype)
 
+## 1.Parameters
+
+This sheet describes the parameters of the extraction and reporting job that produced this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+UserName | String | User that was used to retrieve data from the Controller
+Application | String | Name of Application that was queried
+ApplicationID | Integer | ID of Application in Controller
+Status | String | Whether Application was successfully queried
+
+## 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Sheet Name | String | Name of the sheet in the report
+Num Entities | Integer | Number of Entities in that sheet
+Link | Hyperlink | Link to the sheet in the report
+
+## 3.Controllers
+This sheet provides information about Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+UserName | String | User that was used to retrieve data from the Controller
+Version | String | Version of the Controller
+NumApps | Integer | Number of APM Applications registered in the Controller
+ControllerLink | URL | Link to Controller
