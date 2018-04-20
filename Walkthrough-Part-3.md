@@ -18,7 +18,7 @@ Flame Graphs and Flame Charts (a type of Flame Graph with time dimension on the 
 
 ## Flame Graph visualizations of many Call Stacks
 
-AppDynamics DEXTER tool generates Flame Graphs and Flame Chart reports for Application, Tiers, Nodes, Business Transactions and Flame Graphs for all individual Snapshots. The reports are linked to from the Detected Entity, Entity Metrics and Snapshots report. They are SVG files that are best viewed in your favorite internet browser. 
+AppDynamics DEXTER tool generates [Flame Graphs and Flame Chart](Flame-Graph-Report) reports for Application, Tiers, Nodes, Business Transactions and Flame Graphs for all individual Snapshots. The reports are linked to from the Detected Entity, Entity Metrics and Snapshots report. They are SVG files that are best viewed in your favorite internet browser. 
 
 Let’s review Flame Graph for entire ECommerce Application. It shows us distribution of frameworks (_color coded – Bright Green=Java, Green=Spring, Lilac=Apache, Purple=AppDynamics, Orange-ish=everything else_) and frequency of calls to them (width of the call graph element box). In Flame Graph, there is no concept of time, all call graphs in time region are represented together on one screen. The height of the call stack is not particularly important. But the thickness of the red border around the call graph element is. The thicker the red band, the slower the call:
 
@@ -87,7 +87,7 @@ The customers who wish to see a bit more detail, can switch to the Grid View ver
 ![](../blob/master/docs/walkthrough/part3/FlowmapGrid.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part3/FlowmapGrid.png?raw=true)
  
-AppDynamics DEXTER Entity Metrics and Entity Details report include the AppDynamics Flow Map rendered in tabular form shown above. It is included both Excel and CSV format in Entity Metrics in _5.Applications.Activity Flow_ Excel sheet and Entity Details report in _5.Activity Flow_ Excel sheet:
+AppDynamics DEXTER [Entity Metrics](Entity-Metrics-Report) and [Entity Details](Entity-Details-Report) reports include the AppDynamics Flow Map rendered in tabular form shown above. It is included both Excel and CSV format in Entity Metrics in _5.Applications.Activity Flow_ Excel sheet and Entity Details report in _5.Activity Flow_ Excel sheet:
 
 ![](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
