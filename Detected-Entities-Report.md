@@ -26,7 +26,7 @@ The data for the report is in the following files:
 * [1.Parameters](#1parameters)
 * [2.Contents](#2contents)
 * [3.Controllers](#3controllers)
-* [5.Tiers](#5tiers), [5.Tiers.Type](#5tierspivot)
+* [5.Tiers](#5tiers), [5.Tiers.Type](#5tierstype)
 * [6.Nodes](#6nodes), [6.Nodes.Type.AppAgent](#6nodestypeappagent), [6.Nodes.Type.MachineAgent](#6nodestypemachineagent)
 * [7.Backends](#7backends), [7.Backends.Type](#7backendstype)
 * [8.BTs](#8bts), [8.BTs.Type](#8btstype), [8.BTs.Location](#8btslocation)
@@ -114,7 +114,7 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 
-## 5.Tiers.Pivot
+## 5.Tiers.Type
 This sheet uses data in 5.Tiers sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
