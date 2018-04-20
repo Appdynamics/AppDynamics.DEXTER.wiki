@@ -12,7 +12,7 @@
   * [Restart Job From Specific Step](Restart-Job-From-Specific-Step)
   * [Durations of Job Steps](Durations-of-Job-Steps)
   * [Controller Impact](Controller-Impact)
-  * [Log Files](Find-Log-Files)
+  * [Log Files](Log-Files)
 * Understand Reports
   * [Detected Entities](Detected-Entities-Report)
   * [Entity Metrics](Entity-Metrics-Report)
