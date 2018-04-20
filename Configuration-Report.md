@@ -199,6 +199,7 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
+
 # 7.BT Entry Rules.Type
 This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
@@ -216,6 +217,33 @@ Columns | Rows | Values | Filters
  | | RuleName | | 
  | | | RuleName (Count) | 
 
+Here is an example showing variety of rules for various APM agent types:
+ 
+`TODO`
+
+# 7.BT Entry Rules.Location
+This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsExclusion
+ | | | | IsEnabled
+ | | AgentType | | 
+ | | EntryPointType | | 
+ | | TierName | | 
+ | | RuleName | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | | RuleName (Count) | 
+ | | | NumDetectedBTs (Count) | 
+
+Here is an example of report showing single rule registered in 3 controllers, 116 Applications, and various detected Business Transactions:
+`TODO`
+
+Here is an example of detail showing the rule registered in multiple Applications:
+`TODO`
 
 ## 8.BT Scopes
 This sheet provides Business Transaction Scopes information in all Applications in all Controllers covered by this report.
