@@ -104,6 +104,19 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 
+## 5.Tiers.Pivot
+This sheet uses data in 5.Tiers sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+AgentType | | | 
+ | Controller | | 
+ | ApplicationName | | 
+ | TierName | | 
+ | | TierName (Count) | 
+
 ## 6.Nodes
 This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
 
