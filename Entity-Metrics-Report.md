@@ -116,8 +116,12 @@ ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Application for this time range
 
+![](../blob/master/docs/reports/EntityMetrics/4.Applications.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/4.Applications.png?raw=true)
+
 ## 4.Applications.Hourly
 The same structure as 4.Application, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
+
 If only 1 hour range was specified, this sheet is identical to 4.Application.
 
 ## 4.Applications.Pivot
@@ -212,6 +216,9 @@ ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 TierLink | URL | Link to Tier in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Tier for this time range
+
+![](../blob/master/docs/reports/EntityMetrics/5.Tiers.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/5.Tiers.png?raw=true)
 
 ## 5.Tiers.Hourly
 The same structure as 5.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
@@ -316,6 +323,9 @@ TierLink | URL | Link to Tier in Controller for this time range
 NodeLink | URL | Link to Node in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Node for this time range
 
+![](../blob/master/docs/reports/EntityMetrics/6.Nodes.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/6.Nodes.png?raw=true)
+
 ## 6.Nodes.Hourly
 The same structure as 6.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 6.Tiers.
@@ -417,6 +427,9 @@ ApplicationLink | URL | Link to Application in Controller for this time range
 BackendLink | URL | Link to Backend in Controller
 MetricLink | URL | Link to Metric Browser for all Metrics in Backend for this time range
 
+![](../blob/master/docs/reports/EntityMetrics/7.Backends.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/7.Backends.png?raw=true)
+
 ## 7.Backends.Hourly
 The same structure as 7.Backends, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 7.Backends.
@@ -511,6 +524,9 @@ ApplicationLink | URL | Link to Application in Controller for this time range
 TierLink | URL | Link to Tier in Controller for this time range
 BTLink | URL | Link to Business Transaction in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Business Transaction for this time range
+
+![](../blob/master/docs/reports/EntityMetrics/8.BTs.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/8.BTs.png?raw=true)
 
 ## 8.BTs.Hourly
 The same structure as 8.BTs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
@@ -607,6 +623,9 @@ ApplicationLink | URL | Link to Application in Controller for this time range
 TierLink | URL | Link to Tier in Controller for this time range
 SEPLink | URL | Link to Service Endpoint in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint for this time range
+
+![](../blob/master/docs/reports/EntityMetrics/9.SEPs.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/9.SEPs.png?raw=true)
 
 ## 9.SEPs.Hourly
 The same structure as 9.SEPs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
@@ -711,6 +730,9 @@ ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 IPLink | URL | Link to Information Point in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint for this time range
+
+![](../blob/master/docs/reports/EntityMetrics/11.IPs.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/11.IPs.png?raw=true)
 
 ## 11.Information Points.Hourly
 The same structure as 11.Information Points, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
