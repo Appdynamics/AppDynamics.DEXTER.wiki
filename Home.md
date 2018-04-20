@@ -1,7 +1,7 @@
 # Walkthrough
 If you are new to AppDynamics DEXTER and want to learn, consider reading through [Walkthrough](Getting-Started-Walkthrough).
 
-# Using DEXTER
+# Extract Data and Create a Report
 Specify data to operate on with [Job File](Job-File).
 
 Review some of the [Job File Examples](Job-File-Examples).
@@ -15,6 +15,24 @@ Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). Y
 Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
 Review [Controller Impact](Controller-Impact).
+
+# Review Reports
+## Folder Structure
+DEXTER outputs data into Output folder specified in `--outputfolder` command-line parameter. If not specified:
+* `"C:\AppD.Dexter.Out"` is assumed on Windows
+* `"%HOME%\AppD.Dexter.Out"` is assumed on Mac and Linux
+
+For example, if you specified `mycontroller.json`, the Output folder is `C:\AppD.Dexter.Out\mycontroller`.
+
+Data from Controller that is extracted during [Extract](Phases-and-Job-Steps#extract-phase) phase to `[Output]\Data` folder.
+
+Data that is produced during [Index](Phases-and-Job-Steps#index-phase) phase is stored in `[Output]\Index` folder.
+
+Reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output]\Report` folder 
+
+
+
+
 
 # Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
