@@ -19,11 +19,11 @@ Data | Pivot
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
-[4.Calls and Response](#calls-and-response)
-[5.Activity Flow](#activity-flow)
-[6.Timeline](#timeline)
-[7.Events](#events)
-[8.Snapshots](#snapshots)
+[4.Calls and Response](#4calls-and-response) | 
+[5.Activity Flow](#5activity-flow) | 
+[6.Timeline](#6timeline) | 
+[7.Events](#7events) | 
+[8.Snapshots](#8snapshots) | 
 
 ## 1.Parameters
 
