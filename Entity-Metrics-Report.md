@@ -146,13 +146,13 @@ Columns | Rows | Values | Filters
  | | Controller | | 
  | | Application | | 
  | | | ART (Average) | 
- | | | Time (Average) | 
- | | | Calls (Average) | 
+ | | | Time (Sum) | 
+ | | | Calls (Sum) | 
  | | | CPM (Average) | 
- | | | Errors (Average) | 
+ | | | Errors (Sum) | 
+ | | | Exceptions (Sum) | 
  | | | EPM (Average) | 
  | | | Errors % (Average) | 
-
 
 ## 4.Applications.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Applications in all Controllers covered by this report.
