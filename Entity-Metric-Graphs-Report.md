@@ -68,4 +68,8 @@ Version | String | Version of the Controller
 NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
+## 4.App&#124;5.Tiers&#124;6.Nodes&#124;7.Backends&#124;8.BTs&#124;9.SEPs&#124;10.Errors&#124;11.IPs.<GraphName>
+
+## Entity.Metrics
+All data for the metric graphs specified in the mapping file is stored in this sheet.
 
