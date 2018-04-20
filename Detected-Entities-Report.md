@@ -31,10 +31,10 @@ Data | Pivot
 [5.Tiers](#5tiers) | [5.Tiers.Type](#5tierstype)
 [6.Nodes](#6nodes) | [6.Nodes.Type.AppAgent](#6nodestypeappagent)<br/>[6.Nodes.Type.MachineAgent](#6nodestypemachineagent)
 [7.Backends](#7backends) | [7.Backends.Type](#7backendstype)
-[8.BTs](#8bts) | [8.BTs.Type](#8btstype), [8.BTs.Location](#8btslocation)
-[9.SEPs](#9seps) |  [9.SEPs.Type](#9sepstype), [9.SEPs.Location](#9sepslocation)
-[10.Errors](#10errors) |  [10.Errors.Type](#10errorstype), [10.Errors.Location](#10errorslocation)
-[11.Information Points](#11-information-points) |  [11.Information Points.Type](#11information-pointstype)
+[8.BTs](#8bts) | [8.BTs.Type](#8btstype)<br/>[8.BTs.Location](#8btslocation)
+[9.SEPs](#9seps) | [9.SEPs.Type](#9sepstype)<br/>[9.SEPs.Location](#9sepslocation)
+[10.Errors](#10errors) | [10.Errors.Type](#10errorstype)<br/>[10.Errors.Location](#10errorslocation)
+[11.Information Points](#11-information-points) | [11.Information Points.Type](#11information-pointstype)
 
 ## 1.Parameters
 
