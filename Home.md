@@ -33,14 +33,14 @@ Reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are
 ![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
-## Viewing Reports
+## Software Necessary for Viewing Reports
 You will need install of Office locally to open the Excel reports. Many get quite complex. Office 2016 and/or Office 365 are recommended. Office Online works too.
 
 Google Sheets doesn’t handle these spreadsheets very well.
 
-DEXTER includes templates for [PowerBI](https://powerbi.microsoft.com/), which you can install for free for local desktop use.
-
-DEXTER includes templates for [Tableau](https://www.tableau.com) which needs a paid license.
+DEXTER includes templates for:
+* [PowerBI](https://powerbi.microsoft.com/), which you can install for free for local desktop use.
+* [Tableau](https://www.tableau.com) which needs a paid license.
 
 ## Report Descriptions
 
