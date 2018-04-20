@@ -62,6 +62,52 @@ This sheet provides full range and hourly breakdowns identical to those in [Enti
 This sheet represents the Grid View of the Flow Map in the Controller identical to those in [Entity Metrics](Entity-Metrics-Report) report, only for this specific Entity.
 
 ## 6.Timeline
+This sheet provides consolidated view of Metrics, Events and Snapshots for this Entity.
+
+Each hour range is represented with 60 columns, one per minute, with Metric graph above it. 
+
+Each hourly range can be collapsed with outline feature:
+
+The Events table selector allows filtering of events with following columns:
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Type | String | Type of the Event
+SubType | String | Subtype of the Event as reported by Controller
+Tier | String | Name of Tier to which this Event applies, if applicable
+BT | String | Name of Business Transaction to which this Event applies, if applicable
+TriggeredEntityType | String | Type of Entity that triggered this Event
+
+The Events are listed in the minute ranges. Multiple Events in single minute result in multiple vertical entries stacked up on top of each other. 
+
+Each Event can be Error (E), Warning (W) or Info (I)
+
+If there are multiple Events in the row, there is a grouping collapse area on the left. The first row also contains UNDERLINE under the letter.
+
+Clicking on Event takes you to the 7.Events sheet.
+
+In this example, the multiple rows of the APPLICATION_ERROR for ECommerce-Services are collapsed. Note the single Warning (W) event for diagnostic session for Fetch Data at minute 0 and another one for Login at minute 4, without any underlines. Compare with Application Error having multiple Events per minute, and Custom Service Availability events, 2 Error and 2 Info per minute:
+ 
+
+The Snapshots table selector allows filtering of events with following columns:
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Tier | String | Name of Tier for Snapshot
+BT | String | Name of Business Transaction for Snapshot
+Experience | String | User Experience of Snapshot
+
+The Snapshots are listed in the minute ranges. Multiple Snapshots in single minute result in multiple vertical entries stacked up on top of each other. 
+
+Each Snapshot can be Normal (N), Slow (S) or Very Slow (V), Stall (X) or Error (E).
+
+If there are multiple Snapshots in the row, there is a grouping collapse area on the left. The first row also contains UNDERLINE under the letter.
+
+Each Snapshot has a Flyout comment that can be seen when hovering over it with more details.
+
+Clicking on Snapshot takes you to the 8.Snapshots sheet.
+
+In this example the table is filtered to Checkout and to remove Normal snapshots, and Very Slow transaction is shown with the Call Graphs (Flow Map):
 
 
 ## 7.Events
