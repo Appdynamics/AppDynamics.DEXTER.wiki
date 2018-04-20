@@ -111,7 +111,7 @@ Default configuration provides breakdown of APM Agents by AgentType in all Contr
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
-AgentType | | | 
+ | | | AgentType
  | Controller | | 
  | ApplicationName | | 
  | TierName | | 
