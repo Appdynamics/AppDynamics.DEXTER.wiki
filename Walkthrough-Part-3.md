@@ -9,7 +9,6 @@ In this article, we will look at the more advanced reports that allow you to foc
 # Single Pane At-A-Glance Application Performance with Flame Graph and Flame Chart Reports
 
 ## What is Flame Graph
-
 A Flame Graph visualizes a collection of stack traces (aka call stacks), shown as an adjacency diagram with an inverted icicle layout. Flame Graphs are commonly used to visualize CPU profiler output, where stack traces are collected using sampling. 
 
 Brendan Gregg’s website http://www.brendangregg.com/flamegraphs.html and his talk https://queue.acm.org/detail.cfm?id=2927301 are excellent in helping understand the concepts behind Flame Graphs. Couple other essential reads on using Flame Graphs are https://medium.com/netflix-techblog/java-in-flames-e763b3d32166 and https://medium.com/netflix-techblog/node-js-in-flames-ddd073803aa4. 
@@ -17,7 +16,6 @@ Brendan Gregg’s website http://www.brendangregg.com/flamegraphs.html and his t
 Flame Graphs and Flame Charts (a type of Flame Graph with time dimension on the X axis) provide an excellent tool to understand the frequent execution paths your application is taking, visualize dependencies between various frameworks and identify performance problems.
 
 ## Flame Graph visualizations of many Call Stacks
-
 AppDynamics DEXTER tool generates [Flame Graphs and Flame Chart](Flame-Graph-Report) reports for Application, Tiers, Nodes, Business Transactions and Flame Graphs for all individual Snapshots. The reports are linked to from the Detected Entity, Entity Metrics and Snapshots report. They are SVG files that are best viewed in your favorite internet browser. 
 
 Let’s review Flame Graph for entire ECommerce Application. It shows us distribution of frameworks (_color coded – Bright Green=Java, Green=Spring, Lilac=Apache, Purple=AppDynamics, Orange-ish=everything else_) and frequency of calls to them (width of the call graph element box). In Flame Graph, there is no concept of time, all call graphs in time region are represented together on one screen. The height of the call stack is not particularly important. But the thickness of the red border around the call graph element is. The thicker the red band, the slower the call:
