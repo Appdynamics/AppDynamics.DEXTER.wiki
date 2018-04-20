@@ -82,3 +82,116 @@ UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
 NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
+
+# 4.Controller Settings
+This sheet provides Controller settings information in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+Name | String | Name of Controller Setting
+Value | Various | Value of Controller Setting
+Description | String | Description of Controller Setting
+Scope | String | Not sure what this is
+Updateable | Boolean | Not sure what this is
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+
+# 5.Application Configuration
+This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+ApplicationDescription | String | Description of Application
+NumBTDiscoveryRules | Integer | Number of BT Discovery Rules (6. BT Discovery Rules)
+NumBTEntryRules | Integer | Number of BT Entry Rules (7. BT Entry Rules)
+NumBTExcludeRules | Integer | Number of BT Entry Exclude Rules (7. BT Entry Rules)
+NumBackendRules | Integer | Number of Backend Discovery Rules (8.Backend Discovery Rules)
+NumInfoPointRules | Integer | Number of Information Point Rules (14.Information Points)
+NumAgentProps | Integer | Number of Agent Properties (13.Agent Properties)
+NumHealthRules | Integer | Number of Health Rules (10.Health Rules)
+NumErrorRules | Integer | Number of Error Rules
+NumHTTPDCVariablesCollected | Integer | Number of HTTP Data Collector variables collected (16.HTTP DCs)
+NumMIDCVariablesCollected | Integer | Number of Method Invocation Data Collector variables collected (15.MIDCs)
+NumHTTPDCs | Integer | Number of HTTP Data Collector settings (16.HTTP DCs)
+NumMIDCs | Integer | Number of Method Invocation Data Collector settings (15.MIDCs)
+NumBaselines | Integer | Number of Baselines
+NumMDSScopes | Integer | Number of MDS scopes (not implemented yet)
+NumMDSRules | Integer | Number of MDS rules (not implemented yet)
+NumTiers | Integer | Number of detected Tiers with configuration settings (11.Tier Settings)
+NumBTs | Integer | Number of detected Business Transactions with configuration settings (12.BT Settings)
+IsMDSEnabled | Boolean | Is MDS enabled at the application
+IsHREngineEnabled | Boolean | Are health rules enabled in this application
+IsDeveloperModeEnabled | Boolean | Is Developer mode on
+IsBTLockdownEnabled | Boolean | Is BT Lockdown mode on
+IsAsyncSupported | Boolean | Not sure what this is
+SnapshotEvalInterval | Integer | Not sure what this is
+SnapshotQuietTime | Integer | Not sure what this is
+BTSLAConfig | String | Not sure where those are defined in the UI
+BTSnapshotCollectionConfig | String | Diagnostic session settings for user BTs
+BTRequestThresholdConfig | String | Slow transaction thresholds for user BTs
+BTBackgroundSnapshotCollectionConfig | String | Diagnostic session settings for background BTs
+BTBackgroundRequestThresholdConfig | String | Slow transaction thresholds for background BTs
+EUMConfigExclude | String | EUM excludes
+EUMConfigMobilePage | String | EUM mobile page rules
+EUMConfigMobileAgent | String | EUM mobile agent rules
+AnalyticsConfig | String | Analytics configuration. Not sure where it is defined
+WorkflowsConfig | String | Workflows configuration. Not sure where it is defined
+TasksConfig | String | Tasks configuration. Not sure where it is defined
+BTGroupsConfig | String | Business Transaction groups configuration
+MetricBaselinesConfig | String | Metric baseline definitions
+ErrorAgentConfig | String | Error configuration rules
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+
+
+# 6.BT Discovery Rules
+This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier, if overridden
+AgentType | String | Type of APM agent
+EntryPointType | String | Type of entry point
+NamingConfigType | String | Configuration naming strategy
+IsMonitoringEnabled | Bool | Is transaction monitoring enabled
+DiscoveryType | String | Type of discovery type
+IsDiscoveryEnabled | Bool | Is automatic transaction naming enabled
+RuleRawValue | String | Raw value of the rule in XML
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+
+# 7.BT Entry Rules
+This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier, if overridden
+AgentType | String | Type of APM agent
+EntryPointType | String | Type of entry point
+RuleName | String | Name of the rule
+Priority | Integer | Priority of the rule
+IsEnabled | Boolean | Is the rule enabled
+IsBackground | Boolean | Is transaction considered background task
+IsExcluded | Boolean | Is the rule excluded. Not clear when this is ever set
+IsExclusion | Boolean | Is the rule considered an exclusion rule
+MatchClass | String | Class to match and rules to match it with
+MatchMethod | String | Method to match and rules to match it with
+MatchURI | String | URI to match and rules to match it with
+Parameters | String | Parameters to match and rules to match them with
+SplitConfig | String | Transaction splitting configuration
+RuleRawValue | String | Raw value of rule in XML
+NumDetectedBTs | Integer | Number of Business Transactions detected by this rule
+DetectedBTs | String | List of Business Transactions detected by this rule
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
