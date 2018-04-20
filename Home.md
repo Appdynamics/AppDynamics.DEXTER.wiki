@@ -44,7 +44,7 @@ DEXTER includes templates for [Tableau](https://www.tableau.com) which needs a p
 
 ## Report Descriptions
 
-Report | Purpose
+Report | Image | Purpose
 -- | -- | -- 
 [Detected Entities](Detected-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
 [Entity Metrics](Entity-Metrics-Report) | ![](../blob/master/docs/reports/EntityMetrics/ReportThumbnail.png?raw=true) | Entity Metrics report shows summary and graphs for all Metrics for each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
