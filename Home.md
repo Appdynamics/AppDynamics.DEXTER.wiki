@@ -51,7 +51,7 @@ Report | Purpose
 [Entity Metric Graphs](Entity-Metric-Graphs-Report) | Entity Metric Graphs report combines information about detected Entities with their Metric data to show all entities with activity in the requested time ranges, and provides visual graphs of all of the metrics that were requested
 [Configuration](Configuration-Report) | Configuration report provides information about Controller Settings and Application configuration
 [Events](Events-and-Health-Rule-Violations-Report) | Events report provides information about Events and Health Rule Violations in the requested time range in all Applications
-[Entity Details](Entity-Details-Report) | Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
+[Entity Details](Entity-Details-Report) | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true) Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
 [Snapshots](Snapshots-Report) | Snapshots Report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints, Business Data and Call Graphs for all Snapshots
 [Flame Graph and Chart](Flame-Graph-Report) | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
 
