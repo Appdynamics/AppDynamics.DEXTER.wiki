@@ -214,6 +214,42 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 BackendLink | URL | Link to Backend in Controller
 
+## 7.Backends.Type
+This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Backends by Type in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ BackendType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | BackendName | | 
+ | | | BackendName (Count) | 
+
+Example report showing fairly complex application with a lot of various Backends registered:
+`TODO`
+
+Further drill-down shows Custom backends. Notice how one of the exits is defined by Custom Correlation setting, great place to start investigating:
+`TODO`
+
+## 7.Backends.Location
+This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Backends by location in all Controllers, Applications and Tiers. This is useful when finding Backends with same name registered in multiple places.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | BackendType | | | 
+ | | BackendName | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | | BackendName (Count) | 
+
+An example of Backend registered in multiple Applications:
+`TODO`
+
+
 ## 8.BTs
 This sheet provides information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
 
