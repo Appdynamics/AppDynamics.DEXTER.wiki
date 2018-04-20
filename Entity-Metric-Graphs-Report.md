@@ -14,7 +14,5 @@ Entity Metric Graphs report has the following file format `Report\<Controller>\<
 For example, `APP\MetricGraphs.APP.demo1.appdynamics.com.ECommerce.66.2017111020-2017111022.xlsx`
 
 # Data File Locations
-The data for the report is in the following files:
-
-* Report\METR\<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>.<Metric Folder Name>.metricvalues.csv
+The data for the report is in the following files: `Report\METR\<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>.<Metric Folder Name>.metricvalues.csv`
 
