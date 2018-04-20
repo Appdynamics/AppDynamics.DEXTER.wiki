@@ -22,10 +22,9 @@ Data | Pivot
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
-[4.Applications](#4applications), [4.Applications.Hourly](#4applicationshourly) | [4.Applications.Pivot](#4applicationspivot)
-[4.Applications.Activity Flow](#4applicationsactivity-flow) | 
-[5.Tiers](#5tiers) [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot)
-[11.Information Points](#11information-points), [11.Information Points.Hourly](#11information-pointshourly) | [11.Information Points.Pivot](#11information-pointspivot)
+[\<Entity Type\> Graphs](##4app5tiers6nodes7backends8bts9seps10errors11ipsgraphname) | 
+[\<Entity Type\>Calls Scatter](#4app5tiers6nodes7backends8bts9seps11ipscalls-scatter) | 
+[Entity Metrics](#entitymetrics) | 
 
 ## 1.Parameters
 
