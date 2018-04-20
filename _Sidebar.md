@@ -3,7 +3,7 @@
   * [Part 1](Walkthrough-Part-1) Entities, Metrics and Snapshots Visualizations
   * [Part 2](Walkthrough-Part-2) Data Mining Snapshots
   * [Part 3](Walkthrough-Part-3) Advanced Snapshot and Exit Call Exploration
-* Run 
+* [Run](Home#extract-data-and-create-a-report)
   * [Job File](Job-File)
   * [Job File Examples](Job-File-Examples)
   * [Metric Sets](Metric-Sets)
