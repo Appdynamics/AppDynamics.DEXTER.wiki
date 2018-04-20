@@ -21,4 +21,5 @@
   * [Events](Events-and-Health-Rule-Violations-Report)
   * [Entity Details](Entity-Details-Report) 
   * [Snapshots](Snapshots-Report)
+  * [Snapshot Method Calls](Snapshot-Method-Calls-Report)
   * [Flame Graph and Chart](Flame-Graph-Report)
