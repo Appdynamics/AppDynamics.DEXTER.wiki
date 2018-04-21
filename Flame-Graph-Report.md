@@ -22,10 +22,14 @@ For example, `Report\demo2.appdynamics.com\ECommerce.41\SNAP\ECommerce-Se.108\Co
 
 # Accessing Flame Graph Reports
 Flame Graphs and Flame Charts reports for Application, Tiers, Nodes and Business Transactions are linked to from [Detected Entity](Detected-Entity-Report) and [Entity Metrics](Entity-Metrics-Report) reports from FlameGraphLink and FlameGraphChart columns.
-`TODO`
+
+![](../blob/master/docs/reports/FlameGraphs/LinkFromEntityMetricsReport.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/LinkFromEntityMetricsReport.png?raw=true)
 
 Flame Graph reports for Snapshots are linked to from the [Snapshots](Snapshots-Report) report from FlameGraphLink column.
-`TODO`
+
+![](../blob/master/docs/reports/FlameGraphs/LinkFromSnapshotsReport.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/LinkFromSnapshotsReport.png?raw=true)
 
 Flame Graphs and Flame Chart reports are SVG files that are best viewed in your favorite internet browser. 
 
@@ -46,15 +50,20 @@ Hovering mouse over any block gives you its contents as tooltip.
 
 The top line specifies which Entity you are looking at.
  
-Figure 184 Flame Graph for Application
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphApplication.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphApplication.png?raw=true)
  
-Figure 185 Flame Graph for Tier
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphTier.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphTier.png?raw=true)
+
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphNode.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphNode.png?raw=true)
  
-Figure 186 Flame Graph for Node
- 
-Figure 187 Flame Graph for Business Transaction
- 
-Figure 188 Flame Graph for a single Snapshot
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphBusinessTransaction.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphBusinessTransaction.png?raw=true)
+
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphSnapshot.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphSnapshot.png?raw=true)
 
 # Visualization of Duration of Calls
 The red border around the frame indicates ranges of the average duration of the call (calculated by dividing the total time by number of samples):
@@ -72,20 +81,30 @@ Duration From | Duration To | Line thickness
 # Zooming 
 Clicking a single block trims the report to just that element:
  
-Figure 190 Flame Graph for Application, filtered to the child element at depth 2
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphZoom1.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphZoom1.png?raw=true)
+
 You can continue to filter by clicking anywhere.
  
-Figure 191 Flame Graph for Application, filtered to the child element at depth 6
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphZoom2.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphZoom2.png?raw=true)
+
 Use Reset Zoom to go back to full view.
 
 ## Search for and Highlight Frame
 Click Search or Ctrl-F to open search dialog, type your query (regex is supported):
  
-Figure 192 Search for method in Flame Graph
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphSearchStart.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphSearchStart.png?raw=true)
+
 Results are highlighted in purple. The Matched % is number of samples against total number of samples in all call stacks.
- 
-Figure 193 Search results for method in Flame Graph
+
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphSearchResult.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphSearchResult.png?raw=true)
+
 You can zoom in:
  
-Figure 194 Search results for method in Flame Graph, zoomed in
+![](../blob/master/docs/reports/FlameGraphs/FlameGraphSearchResultZoom.png?raw=true)
+[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphSearchResultZoom.png?raw=true)
+
 Use Reset Search to remove search highlights.
