@@ -387,8 +387,8 @@ Columns | Rows | Values | Filters
 
 Here is an example showing variety of rules for various APM agent types:
 
-![](../blob/master/docs/reports/Configuration/10.BTEntryRules 2.0.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/10.BTEntryRules 2.0.Type.png?raw=true)
+![](../blob/master/docs/reports/Configuration/10.BTEntryRules2.0.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration10.BTEntryRules2.0.Type.png?raw=true)
 
 ## 10.BT Entry Rules 2.0.Location
 This sheet uses data in 10.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
