@@ -530,7 +530,7 @@ Here is an example showing non-default Health Rules in multiple Applications:
 [Full Size](../blob/master/docs/reports/Configuration/13.HealthRules.Type1.png?raw=true)
 
 Here is an example showing all non-default, enabled Health Rules in 3 Controllers:
- 
+
 ![](../blob/master/docs/reports/Configuration/13.HealthRules.Type2.png?raw=true)
 [Full Size](../blob/master/docs/reports/Configuration/13.HealthRules.Type2.png?raw=true)
 
@@ -609,7 +609,6 @@ IsRequired | Boolean | Is this property required. Not sure where it is set
 ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
-
 
 ## 16.Agent Properties.Type
 This sheet uses data in 16.Agent Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
