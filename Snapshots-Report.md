@@ -160,8 +160,8 @@ Columns | Rows | Values | Filters
 
 Here is an example of 5K+ Snapshots grouped by Business Transaction and broken out by User Experience:
 
-![](../blob/master/docs/reports/Snapshots/5.Snapshots.Type?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Type?raw=true)
+![](../blob/master/docs/reports/Snapshots/5.Snapshots.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Type.png?raw=true)
 
 ## 5.Snapshots.Timeline
 This sheet uses data in 5.Snapshots sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -183,13 +183,13 @@ Columns | Rows | Values | Filters
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
 
-![](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline?raw=true)
+![](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.png?raw=true)
 
 Filtering on UserExperience=VERY_SLOW and DurationRange:12: 20000<t<=50000, we can see results per hour, clearly showing that those kinds of events are happening in early minutes of 6PM:
 
-![](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered?raw=true)
+![](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered.png?raw=true)
 
 ## 6.Segments
 This sheet provides summary information about all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
@@ -273,8 +273,8 @@ Columns | Rows | Values | Filters
 
 Here is an example of 13K+ Segments grouped by Business Transaction and broken out by User Experience:
 
-![](../blob/master/docs/reports/Snapshots/6.Segments.Type?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Type?raw=true)
+![](../blob/master/docs/reports/Snapshots/6.Segments.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Type.png?raw=true)
 
 ## 6.Segments.Timeline
 This sheet uses data in 6.Segments sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -296,13 +296,13 @@ Columns | Rows | Values | Filters
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
 
-![](../blob/master/docs/reports/Snapshots/6.Segments.Timeline?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Timeline?raw=true)
+![](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.png?raw=true)
 
 Filtering on UserExperience=ERROR, HasErrors=TRUE and CallGraphType=PARTIAL, we can see results per hour, clearly showing that those kinds of events are happening in early minutes of 6PM:
 
-![](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered?raw=true)
+![](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered.png?raw=true)
 
 ## 7.Exit Calls
 This sheet provides summary information about all Exit Calls made by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
@@ -392,8 +392,8 @@ Columns | Rows | Values | Filters
 
 Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
 
-![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type?raw=true)
+![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
 
 ## 7.Exit Calls.Timeline
 This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -416,13 +416,13 @@ Columns | Rows | Values | Filters
 
 Once you do, here is an example showing Average duration of all types of exit call calls in 2 hour range:
 
-![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline?raw=true)
+![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.png?raw=true)
 
 Filtering on the JDBC exit type and expanding the time, the report looks a bit more detailed:
 
-![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered?raw=true)
-[Full Size]](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered?raw=true)
+![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
+[Full Size]](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
 
 ## 8.SEP Calls
 This sheet provides summary information about all Service Endpoints crossed by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
@@ -469,18 +469,18 @@ Columns | Rows | Values | Filters
 
 Here is an example showing Service Endpoint Calls across multiple Controllers:
 
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type1?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type1?raw=true)
+![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type1.png?raw=true)
 
 Here are all the SERVLET Service Endpoint across 10 Applications across 2 Controllers, broken out by frequency of calls:
 
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type2?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type2?raw=true)
+![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type2.png?raw=true)
 
 And here is comparison of number of calls to specific Service Endpoint between 2 Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3?raw=true)
+![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3.png?raw=true)
 
 ## 8.SEP Calls.Timeline
 This sheet uses data in 8.SEP Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -499,13 +499,13 @@ Columns | Rows | Values | Filters
 
 Once you do, here is an example showing Average duration of all types of Service Endpoint Calls that occurred in 2 hour range:
 
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline?raw=true)
+![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.png?raw=true)
 
 Filtering on SERVLET type, and expanding the time ranges, we see the following:
 
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded?raw=true)
+![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded.png?raw=true)
 
 ## 9.Errors
 This sheet provides summary information about all Errors that occurred in all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
@@ -556,8 +556,8 @@ Columns | Rows | Values | Filters
 
 Here is an example of Errors summarized by message:
 
-![](../blob/master/docs/reports/Snapshots/9.Errors.Type?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Type?raw=true)
+![](../blob/master/docs/reports/Snapshots/9.Errors.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Type.png?raw=true)
 
 ## 9.Errors.Timeline
 This sheet uses data in 9.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -579,8 +579,8 @@ Columns | Rows | Values | Filters
 
 Here is an example showing Errors in Checkout transaction across multiple Applications in multiple Controllers:
 
-![](../blob/master/docs/reports/Snapshots/9.Errors.Timeline?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Timeline?raw=true)
+![](../blob/master/docs/reports/Snapshots/9.Errors.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Timeline.png?raw=true)
 
 ## 10.Business Data
 This sheet provides summary information about all Business Data (Data Collectors) that were collected by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
@@ -627,8 +627,8 @@ Columns | Rows | Values | Filters
 
 Here is an example of Business Data, filtered to only show MIDCs (Code), and to only show something starting with "customer, summarized by number of occurrences:
 
-![](../blob/master/docs/reports/Snapshots/10.BusinessData.Type?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Type?raw=true)
+![](../blob/master/docs/reports/Snapshots/10.BusinessData.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Type.png?raw=true)
 
 ## 10.Business Data.Timeline
 This sheet uses data 10.Business Data sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -649,13 +649,13 @@ Columns | Rows | Values | Filters
 
 Here is an example showing all types of Business Data across multiple Applications in multiple Controllers in 2 hours:
 
-![](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline?raw=true)
+![](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.png?raw=true)
 
 Filtering on DataType=Code, DataName=customerCity and BTName=Checkout, we can see how frequently this occurred in the 2 hour range:
 
-![](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered?raw=true)
+![](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered.png?raw=true)
 
 ## Call Chains
 Call chains are displayed for Segments and Snapshots (which as sums of Segments).
