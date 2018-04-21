@@ -70,8 +70,8 @@ Each hour range is represented with 60 columns, one per minute, with Metric grap
 
 Each hourly range can be collapsed with outline feature:
 
-![](../blob/master/docs/reports/EntityDetails/TrasnsactionMetricGraphs.png?raw=true)
-[Full Size](../blob/master/docs/reports/EntityDetails/TrasnsactionMetricGraphs.png?raw=true)
+![](../blob/master/docs/reports/EntityDetails/6.Timeline.TransactionMetricGraphs.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityDetails/6.Timeline.TransactionMetricGraphs.png?raw=true)
 
 The Events table selector allows filtering of events with following columns:
 
@@ -93,8 +93,8 @@ Clicking on Event takes you to the 7.Events sheet.
 
 In this example, the multiple rows of the APPLICATION_ERROR for ECommerce-Services are collapsed. Note the single Warning (W) event for diagnostic session for Fetch Data at minute 0 and another one for Login at minute 4, without any underlines. Compare with Application Error having multiple Events per minute, and Custom Service Availability events, 2 Error and 2 Info per minute:
  
-![](../blob/master/docs/reports/EntityDetails/EventsTable.png?raw=true)
-[Full Size](../blob/master/docs/reports/EntityDetails/EventsTable.png?raw=true)
+![](../blob/master/docs/reports/EntityDetails/6.Timeline.EventsTable.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityDetails/6.Timeline.EventsTable.png?raw=true)
 
 The Snapshots table selector allows filtering of events with following columns:
 
@@ -116,8 +116,8 @@ Clicking on Snapshot takes you to the 8.Snapshots sheet.
 
 In this example the table is filtered to Checkout and to remove Normal snapshots, and Very Slow transaction is shown with the Call Graphs (Flow Map):
 
-![](../blob/master/docs/reports/EntityDetails/SnapshotsTable.png?raw=true)
-[Full Size](../blob/master/docs/reports/EntityDetails/SnapshotsTable.png?raw=true)
+![](../blob/master/docs/reports/EntityDetails/6.Timeline.SnapshotsTable.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityDetails/6.Timeline.SnapshotsTable.png?raw=true)
 
 ## 7.Events
 This sheet provides data identical to that in [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report, filtered to Events applicable to this Entity.
