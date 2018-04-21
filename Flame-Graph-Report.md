@@ -49,18 +49,28 @@ The timing data for each frame is included. Methods with execution time higher t
 Hovering mouse over any block gives you its contents as tooltip.
 
 The top line specifies which Entity you are looking at.
- 
+
+This is Flame Graph for Application:
+
 ![](../blob/master/docs/reports/FlameGraphs/FlameGraphApplication.png?raw=true)
 [Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphApplication.png?raw=true)
- 
+
+This is Flame Graph for Tier:
+
 ![](../blob/master/docs/reports/FlameGraphs/FlameGraphTier.png?raw=true)
 [Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphTier.png?raw=true)
 
+This is Flame Graph for Node:
+
 ![](../blob/master/docs/reports/FlameGraphs/FlameGraphNode.png?raw=true)
 [Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphNode.png?raw=true)
- 
+
+This is Flame Graph for Business Transaction: 
+
 ![](../blob/master/docs/reports/FlameGraphs/FlameGraphBusinessTransaction.png?raw=true)
 [Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphBusinessTransaction.png?raw=true)
+
+This is Flame Graph for single Snapshot:
 
 ![](../blob/master/docs/reports/FlameGraphs/FlameGraphSnapshot.png?raw=true)
 [Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphSnapshot.png?raw=true)
