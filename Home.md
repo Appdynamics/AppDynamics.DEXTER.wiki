@@ -62,7 +62,7 @@ Support is provided by the author. Contact me via GitHub or at "daniel.odievich 
 Please provide your job file and include your [Log Files](Log-Files).
 
 # Future Roadmap
-Here are the things I am considering to add to future versions of AppDynamics DEXTER:
+Here are the things I am planning on adding to future versions of AppDynamics DEXTER:
 * Server Visibility metadata and metrics
 * End User Monitoring metadata and maybe metrics
 * Dashboards metadata
