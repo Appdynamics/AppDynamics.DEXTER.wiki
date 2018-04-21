@@ -422,7 +422,7 @@ Once you do, here is an example showing Average duration of all types of exit ca
 Filtering on the JDBC exit type and expanding the time, the report looks a bit more detailed:
 
 ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
-[Full Size]](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
 
 ## 8.SEP Calls
 This sheet provides summary information about all Service Endpoints crossed by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
