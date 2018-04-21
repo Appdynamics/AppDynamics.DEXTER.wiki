@@ -130,13 +130,19 @@ Columns | Rows | Values | Filters
  | | | Exec (Average) | 
 
 Here is an example showing all the method calls that have no exits, and fall into range of 2000-5000ms:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type1.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type1.png?raw=true)
 
 Expanding that report shows all the calls to java.lang.Thread:Sleep:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type2.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type2.png?raw=true)
 
 Here is another example of all method calls with 2 exits that fall into 10000 to 15000 ms range:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type3.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type3.png?raw=true)
 
 ## 11.Calls.Location
 This sheet uses data in 11.Method Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -161,13 +167,19 @@ Columns | Rows | Values | Filters
  | | | Exec (Count) | 
 
 Here is an example showing breakdown of all the calls in Execution Duration buckets grouped by Type and Framework across 2 Applications across 2 Controllers:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location1.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location1.png?raw=true)
 
 Drilling down to specific Framework, we can have breakdown of the types of the code that may be slow:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location2.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location2.png?raw=true)
 
 The detail can be filtered further, here looking into bucket between 1000 and 2000 milliseconds:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location3.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location3.png?raw=true)
 
 ## 11.Calls.Timeline
 This sheet uses data in 11.Method Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -191,16 +203,23 @@ Columns | Rows | Values | Filters
  | | | Exec (Average) | 
 
 Here is an example showing all types of method calls across 3 hours. JS is clearly the slowest:
-`TODO`
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline1.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline1.png?raw=true)
 
 Filtering down to Type=JS, we can see that the slowest calls happened during the 7PM hour:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline2.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline2.png?raw=true)
 
 Filtering on Type=POJO and Framework=AppDynamics, we can see how the distribution of method calls to this type of calls looks like across 3 hours:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline3.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline3.png?raw=true)
 
 Filtering on Method Call elements with 1 child, but no exits, falling in the range between 2000 and 5000 milliseconds, we can see them occurring early in 7 and 8 am:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline4.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline4.png?raw=true)
 
 ## 12.Call Occurrences
 This sheet provides information about how many times every method was called across all Segments in all Snapshots the specified time range in all Applications in all Controllers covered by this report.
@@ -261,10 +280,15 @@ Columns | Rows | Values | Filters
  | | | Exec (Average) | 
 
 Here is an example showing count of all the method calls that fall into range of 5000-10000ms:
-`TODO`
+![](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type1.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type1.png?raw=true)
 
 Filtering above report on Type=POJO and Framework=AppDynamics, we see that offending method was called 14 times total, each time only once per Snapshot:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type2.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type2.png?raw=true)
 
 Here we see all methods that were of Type=SPRING_BEAN and Framework=AppDynamics that were called 2 times per Snapshot, and how often:
-`TODO`
+
+![](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type3.png?raw=true)
+[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type3.png?raw=true)
