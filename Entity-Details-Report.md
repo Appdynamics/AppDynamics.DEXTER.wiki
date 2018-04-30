@@ -1,6 +1,8 @@
 # Overview
 "Entity Timeline View" is part of Entity Details report that is generated for Application and all of its Tiers, Nodes, Business Transactions, Backends, Service Endpoints and Errors. 
 
+Entity Timeline provides a chronological visualization of Events and Snapshots, enabling identification of re-occurring or persistent issues.
+
 It provides a single-pane view into many things, including:
 * 1-minute granularity Metrics in the 1 hour time frame for each hour in the exported range
 * Filterable list of Events and Health Rule Violations, arranged in the timeline of that hour, with details of the Event
