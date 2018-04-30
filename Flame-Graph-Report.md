@@ -76,7 +76,7 @@ This is Flame Graph for single Snapshot:
 [Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphSnapshot.png?raw=true)
 
 # Visualization of Duration of Calls
-The red border around the frame indicates ranges of the average duration of the call (calculated by dividing the total time by number of samples):
+The red border around the frame indicates ranges of the average duration of the call in milliseconds. It is calculated by dividing the total time by number of samples:
 
 Duration From | Duration To | Line thickness
 -- | -- | --
