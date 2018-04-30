@@ -682,7 +682,7 @@ How to read Call Chain:
 * Calls between are in square brackets []
   * [HTTP]/[469 ms] is an HTTP call that took 469 ms
 * Multiple calls are counted explicity
-  * [WEB_SERVICE]/[10:(20 ms, 19 ms, 21 ms, 20 ms, 19 ms, 30 ms, 21 ms, 27 ms, 29 ms, 23 ms)] is a a result of one segment maning 10 WEB_SERVICE calls during this Snapshot
+  * [WEB_SERVICE]/[10:(20 ms, 19 ms, 21 ms, 20 ms, 19 ms, 30 ms, 21 ms, 27 ms, 29 ms, 23 ms)] is a a result of one segment making 10 WEB_SERVICE calls during this Snapshot
 
 ## Segment Timeline
 The Timeline column in Segments is a string representation of the waterfall.
