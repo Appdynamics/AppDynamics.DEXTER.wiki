@@ -4,8 +4,6 @@ Entity Metrics report shows summary for all Metrics for each transactional metri
 
 This makes it very valuable in times when you want to rapidly assess hundreds of Applications, Tiers and Business Transactions and see which ones need your attention.
 
-The scatter plot chart above each table provides description of Calls vs Response for each row. As the table is filtered, the data in the chart will change.
-
 # Report File Locations
 Configuration report is produced when Input\Configuration=True and Output.Configuration=True. 
 
