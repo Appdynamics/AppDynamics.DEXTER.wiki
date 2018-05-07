@@ -1,8 +1,5 @@
 # Overview
-Configuration report provides information about Controller Settings and Application configuration.
-Entity Metrics report shows summary for all Metrics for each transactional metrics for every detected Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point. 
-
-This makes it very valuable in times when you want to rapidly assess hundreds of Applications, Tiers and Business Transactions and see which ones need your attention.
+Configuration report provides information about Controller Settings and per-Application configuration.
 
 # Report File Locations
 Configuration report is produced when Input\Configuration=True and Output.Configuration=True. 
