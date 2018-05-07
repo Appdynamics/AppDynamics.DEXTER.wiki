@@ -685,7 +685,7 @@ This sheet provides HTTP Data Collector rules information in all Applications in
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-3ApplicationName | String | Name of Application
+ApplicationName | String | Name of Application
 CollectorName | String | Name of the rule
 DataGathererName | String | Display name of the HTTP Data Collector to capture
 DataGathererValue | String | Name of the HTTP Data Collector to capture
