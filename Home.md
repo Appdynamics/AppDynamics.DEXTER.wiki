@@ -4,7 +4,7 @@ AppDynamics provides a rich source of information about your monitored applicati
 AppDynamics DEXTER (Data Extraction and Enhanced Reporting) can make this process even faster and simpler. DEXTER provides new ways to unlock the data stored in the AppDynamics platform. You can analyze this information in a number of data warehousing and visualization applications, and combine it with your own data to generate customized reports.
 
 # Walkthrough 
-This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER
+This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER.
 
 ## Part 1 - Entities, Metrics and Snapshots Visualizations
 In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use.  
