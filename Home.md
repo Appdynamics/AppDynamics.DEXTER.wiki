@@ -35,7 +35,7 @@ Final CSV files and Excel reports that are produced during [Report](Phases-and-J
 # Viewing Reports in Excel
 Use Office 2016/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables
 
-Regretfully, Google Sheets doesn’t handle these spreadsheets very well.
+Regretfully, Google Sheets doesn’t handle these spreadsheets very well, but the CSV files can be loaded into them quite easily.
 
 # Creating and Viewing Reports in PowerBI
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
