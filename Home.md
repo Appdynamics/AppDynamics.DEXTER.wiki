@@ -43,13 +43,13 @@ AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.mi
 
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
 
-![Available PowerBI Templates](../blob/master/docs/reports/PowerBI/ListOfAvailableTempates.png?raw=true)
-[Full Size](../blob/master/docs/reports/PowerBI/ListOfAvailableTempates.png?raw=true)
+![Available PowerBI Templates](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
 
 To create a PowerBI report with the data, you open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. 
 
-![Specify Path to Report Data](../blob/master/docs/reports/PowerBI/SpecifyPathToReportFolderInTemplate.png?raw=true)
-[Full Size](../blob/master/docs/reports/PowerBI/SpecifyPathToReportFolderInTemplate.png?raw=true)
+![Specify Path to Report Data](../blob/master/docs/powerbi/SpecifyPathToReportFolderInTemplate.png?raw=true)
+[Full Size](../blob/master/docs/reports/SpecifyPathToReportFolderInTemplate.png?raw=true)
 
 You can then save resulting the resulting report as *.pbix file
 
