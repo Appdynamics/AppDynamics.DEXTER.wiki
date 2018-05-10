@@ -1,5 +1,4 @@
 # Introduction
-
 AppDynamics provides a rich source of information about your monitored applications, including the performance of individual business activities, dependency flow between application components, and details on every business transaction in an instrumented environment. We provide a rich toolkit for turning the vast corpus of data captured by AppDynamics into valuable insights. 
 
 AppDynamics DEXTER (Data Extraction and Enhanced Reporting) can make this process even faster and simpler. DEXTER provides new ways to unlock the data stored in the AppDynamics platform. You can analyze this information in a number of data warehousing and visualization applications, and combine it with your own data to generate customized reports.
@@ -61,7 +60,7 @@ Use Office 2016/Office 365 or Office Online to open the Excel reports. You will 
 
 Regretfully, Google Sheets doesn’t handle these spreadsheets very well, but the CSV files can be loaded into them quite easily.
 
-# Creating and Viewing Reports in PowerBI
+# Creating and Viewing Reports
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
 
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
@@ -92,12 +91,12 @@ Report | Image | Purpose
 # Power BI Report Descriptions
 Report | Image | Purpose
 -- | -- | -- 
-[Detected Entities in PowerBI](Detected-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report in PowerBI offers interactive visual exploration of detected entity data
-[Entity Metrics in PowerBI](Entity-Metrics-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EntityMetrics/ReportThumbnail.png?raw=true) | Entity Metrics report in PowerBI offers interactive visual exploration of CPM, ART and EPM metrics
-[Entity Flowmaps in PowerBI](Entity-Flowmaps-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EntityFlowmaps/ReportThumbnail.png?raw=true) | Entity Flowmaps report in PowerBI shows interactive visuals for Flow Maps of Applications, Tiers, Nodes, Business Transactions and Backends using flow diagrams
-[Events and Health Rule Violations in PowerBI](Events-and-Health-Rule-Violations-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/ReportThumbnail.png?raw=true) | Events report in PowerBI offers interactive visual exploration of Event and Health Rule Violation data
-[Snapshots in PowerBI](Snapshots-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report in PowerBI offers interactive visual exploration of all Snapshot data
-[Snapshot Method Calls in PowerBI](Snapshot-Method-Calls-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report in PowerBI offers interactive visual exploration of all Snapshot Call Graphs
+[Detected Entities](Detected-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
+[Entity Metrics](Entity-Metrics-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EntityMetrics/ReportThumbnail.png?raw=true) | Entity Metrics report offers interactive visual exploration of CPM, ART and EPM metrics
+[Entity Flowmaps](Entity-Flowmaps-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EntityFlowmaps/ReportThumbnail.png?raw=true) | Entity Flowmaps report shows interactive visuals for Flow Maps of Applications, Tiers, Nodes, Business Transactions and Backends using flow diagrams
+[Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/ReportThumbnail.png?raw=true) | Events report offers interactive visual exploration of Event and Health Rule Violation data
+[Snapshots](Snapshots-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
+[Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 
 # Other Report Descriptions
 Report | Image | Purpose
