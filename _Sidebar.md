@@ -1,5 +1,5 @@
 * [Home](.)
-* [Getting Started Walkthrough](Getting-Started-Walkthrough)
+* [Getting Started Walkthrough](Home#walkthrough)
   * [Part 1](Walkthrough-Part-1) Entities, Metrics and Snapshots Visualizations
   * [Part 2](Walkthrough-Part-2) Data Mining Snapshots
   * [Part 3](Walkthrough-Part-3) Advanced Snapshot and Exit Call Exploration
