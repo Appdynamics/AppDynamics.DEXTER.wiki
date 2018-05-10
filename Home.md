@@ -16,29 +16,28 @@ Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
 Review [Controller Impact](Controller-Impact).
 
-# Review Reports
-## Output Folder Structure
-DEXTER outputs data into Output folder specified in `--outputfolder` command-line parameter. If not specified:
+# Output Folder Structure
+AppDynamics DEXTER outputs data into Output folder specified in `--outputfolder` command-line parameter. If not specified:
 * `"C:\AppD.Dexter.Out"` is assumed on Windows
 * `"%HOME%\AppD.Dexter.Out"` is assumed on Mac and Linux
 
 For example, if you specified `mycontroller.json`, the Output folder is `C:\AppD.Dexter.Out\mycontroller`.
 
-Data from Controller that is extracted during [Extract](Phases-and-Job-Steps#extract-phase) phase to `[Output]\Data` folder.
+Data from Controller that is extracted during [Extract](Phases-and-Job-Steps#extract-phase) phase is saved to `[Output]\Data` folder.
 
-Data that is produced during [Index](Phases-and-Job-Steps#index-phase) phase is stored in `[Output]\Index` folder.
+Converted data that is produced during [Index](Phases-and-Job-Steps#index-phase) phase is saved to `[Output]\Index` folder.
 
-## Viewing Reports in Excel
-Excel Reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output]\Report` folder 
+Final CSV files and Excel reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output]\Report` folder 
 
 ![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
-You will need install of Office locally to open the Excel reports. Many get quite complex. Office 2016 and/or Office 365 are recommended. Office Online works too.
+# Viewing Reports in Excel
+Use Office 2016/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables
 
-Google Sheets doesn’t handle these spreadsheets very well.
+Regretfully, Google Sheets doesn’t handle these spreadsheets very well.
 
-## Creating and Viewing Reports in PowerBI
+# Creating and Viewing Reports in PowerBI
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
 
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
@@ -46,14 +45,14 @@ PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplat
 ![Available PowerBI Templates](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
 
-To create a PowerBI report with the data, you open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. 
+To create a PowerBI report with the data, open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. 
 
 ![Specify Path to Report Data](../blob/master/docs/powerbi/SpecifyPathToReportFolderInTemplate.png?raw=true)
 [Full Size](../blob/master/docs/reports/SpecifyPathToReportFolderInTemplate.png?raw=true)
 
 You can then save resulting the resulting report as *.pbix file
 
-## Report Descriptions
+# Report Descriptions
 
 Report | Image | Purpose
 -- | -- | -- 
