@@ -60,7 +60,7 @@ Use Office 2016/Office 365 or Office Online to open the Excel reports. You will 
 
 Regretfully, Google Sheets doesn’t handle these spreadsheets very well, but the CSV files can be loaded into them quite easily.
 
-# Creating and Viewing Reports
+# Creating and Viewing PowerBI
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
 
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
