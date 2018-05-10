@@ -31,7 +31,7 @@ Review some of the [Job File Examples](Job-File-Examples).
 
 Understand which metrics are extracted by default and add your own [Metric Sets](Metric-Sets) to extract more.
 
-Review all available in [Command Line Parameters](Command-Line-Parameters).
+Review all available [Command Line Parameters](Command-Line-Parameters).
 
 Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). You can stop the job and [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
 
