@@ -28,25 +28,27 @@ Data from Controller that is extracted during [Extract](Phases-and-Job-Steps#ext
 
 Data that is produced during [Index](Phases-and-Job-Steps#index-phase) phase is stored in `[Output]\Index` folder.
 
-Reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output]\Report` folder 
+## Viewing Reports in Excel
+Excel Reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output]\Report` folder 
 
 ![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
-## Software Necessary for Viewing Reports
 You will need install of Office locally to open the Excel reports. Many get quite complex. Office 2016 and/or Office 365 are recommended. Office Online works too.
 
 Google Sheets doesn’t handle these spreadsheets very well.
 
-DEXTER includes templates for:
-* [PowerBI](https://powerbi.microsoft.com/), which you can install for free for local desktop use.
-* [Tableau](https://www.tableau.com) which needs a paid license.
+## Creating and Viewing Reports in PowerBI
+AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
+
+PowerBI report templates are provided with AppDynamics DEXTER. To create a report with your data, you must Open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. You can then save resulting the resulting report as *.pbix file
 
 ## Report Descriptions
 
 Report | Image | Purpose
 -- | -- | -- 
 [Detected Entities](Detected-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
+[Detected Entities in PowerBI](Detected-Entities-Report-in-PowerBI) | ![](../blob/master/docs/reports/DetectedEntitiesPowerBI/ReportThumbnail.png?raw=true) | Detected Entities Report in PowerBI
 [Entity Metrics](Entity-Metrics-Report) | ![](../blob/master/docs/reports/EntityMetrics/ReportThumbnail.png?raw=true) | Entity Metrics report shows summary and graphs for all Metrics for each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
 [Entity Metric Graphs](Entity-Metric-Graphs-Report) | ![](../blob/master/docs/reports/EntityMetricGraphs/ReportThumbnail.png?raw=true) | Entity Metric Graphs report combines information about detected Entities with their Metric data to show all entities with activity in the requested time ranges, and provides visual graphs of all of the metrics that were requested
 [Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration
