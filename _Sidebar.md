@@ -29,5 +29,5 @@
   * [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report-in-PowerBI)
   * [Snapshots](Snapshots-Report-in-PowerBI)
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI)
-* [Other Reports](Home#excel-report-descriptions)
+* [Other Reports](Home#other-report-descriptions)
   * [Flame Graph and Chart](Flame-Graph-Report)
