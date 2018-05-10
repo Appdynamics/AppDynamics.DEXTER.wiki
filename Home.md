@@ -41,7 +41,17 @@ Google Sheets doesn’t handle these spreadsheets very well.
 ## Creating and Viewing Reports in PowerBI
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
 
-PowerBI report templates are provided with AppDynamics DEXTER. To create a report with your data, you must Open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. You can then save resulting the resulting report as *.pbix file
+PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
+
+![Available PowerBI Templates](../blob/master/docs/reports/PowerBI/ListOfAvailableTempates.png?raw=true)
+[Full Size](../blob/master/docs/reports/PowerBI/ListOfAvailableTempates.png?raw=true)
+
+To create a PowerBI report with the data, you open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. 
+
+![Specify Path to Report Data](../blob/master/docs/reports/PowerBI/SpecifyPathToReportFolderInTemplate.png?raw=true)
+[Full Size](../blob/master/docs/reports/PowerBI/SpecifyPathToReportFolderInTemplate.png?raw=true)
+
+You can then save resulting the resulting report as *.pbix file
 
 ## Report Descriptions
 
