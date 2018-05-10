@@ -106,7 +106,7 @@ Let’s filter everything except for _"com.appdynamics"_ and _"com.appdynamicspi
 ![](../blob/master/docs/walkthrough/part2/SnapshotMethodCallsLocationFiltered.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part2/SnapshotMethodCallsLocationFiltered.png?raw=true)
 
-# Visualizing a Large Number of Call Graph with Snapshots Report Data
+# Visualizing Large Number of Call Graphs with Snapshots Report Data
 
 By loading the CSV files from our PivotTable into Microsoft Power BI, we can plot the 760K rows of Call Graph data in a single, compact, interactive scatter plot. Here we plot Execution time vs Frequency of Calls, and color-code by type of Framework, filtering to show only methods with an execution time > 50 ms.
 
