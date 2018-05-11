@@ -26,6 +26,10 @@ Data | Pivot
 ![Report Image](../blob/master/docs/powerbi/Snapshots/SnapshotsCountsTimelineMatrix.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/Snapshots/SnapshotsCountsTimelineMatrix.png?raw=true)
 
+# Snapshots
+![Report Image](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
+
 # Exits 1 - BT/UX Counts and Distribution
 ![Report Image](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
