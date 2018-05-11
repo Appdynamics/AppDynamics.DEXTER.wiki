@@ -15,6 +15,7 @@ Data | Pivot
 [Business Transaction Type](#business-transaction-type) |
 [Service Endpoint Type](#service-endpoint-type) |
 [Error Type](#error-type) |
+[Information Point Type](#information-point-type) |
 
 # App, Tier, Node, BT and Backend Types
 ![Report Folder Contents](../blob/master/docs/powerbi/DetectedEntities/AppTierNodeBTBackendTypes.png?raw=true)
@@ -51,3 +52,7 @@ Data | Pivot
 # Error Type
 ![Report Folder Contents](../blob/master/docs/powerbi/DetectedEntities/ErrorType.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/DetectedEntities/ErrorType.png?raw=true)
+
+# Information Point Type
+![Report Folder Contents](../blob/master/docs/powerbi/DetectedEntities/InformationPointType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntities/InformationPointType.png?raw=true)
