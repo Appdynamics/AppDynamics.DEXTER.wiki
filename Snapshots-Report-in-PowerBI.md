@@ -6,17 +6,17 @@ This PowerBI report provides visual exploration tools for navigating the same da
 # Report Contents
 Data | Pivot
 -- | -- 
-[Snapshots](#TODO) |
-[Snapshots Counts Timeline Matrix](#TODO) |
-[Segments](#TODO) |
-[Exits 1 - BT/UX Counts and Distribution](#TODO) |
-[Exits 2 - Type Counts and Duration](#TODO) |
-[Exits 3 - Type Counts and Distribution](#TODO) |
-[Exits Type Counts Timeline Matrix](#TODO) |
-[Exits 4 - Flowmap](#TODO) |
-[Service Endpoints](#TODO) |
-[Errors](#TODO) |
-[Business Data](#TODO) |
+[Snapshots](#snapshots) |
+[Snapshots Counts Timeline Matrix](#snapshots-counts-timeline-matrix) |
+[Segments](#segments) |
+[Exits 1 - BT/UX Counts and Distribution](#exits-1---btux-counts-and-distribution) |
+[Exits 2 - Type Counts and Duration](#exits-2---type-counts-and-duration) |
+[Exits 3 - Type Counts and Distribution](#exits-3---type-counts-and-distribution) |
+[Exits Type Counts Timeline Matrix](#exits-type-counts-timeline-matrix) |
+[Exits 4 - Flowmap](#exits-4---flowmap) |
+[Service Endpoints](#service-endpoints) |
+[Errors](#errors) |
+[Business Data](#business-data) |
 
 # Snapshots
 ![Report Image](../blob/master/docs/powerbi/Snapshots/Snapshots.png?raw=true)
@@ -55,7 +55,7 @@ Data | Pivot
 [Full Size](../blob/master/docs/powerbi/Snapshots/ServiceEndpoints.png?raw=true)
 
 # Errors
-[Report Image](../blob/master/docs/powerbi/Snapshots/Errors.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/Snapshots/Errors.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/Snapshots/Errors.png?raw=true)
 
 # Business Data
