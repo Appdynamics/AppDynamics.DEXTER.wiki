@@ -6,22 +6,28 @@ This PowerBI report provides visual exploration tools for navigating the same da
 # Report Contents
 Data | Pivot
 -- | -- 
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
+[Events (Except Health Rule Violations)](#TODO) |
+[Events (Only Health Rule Violations)](#TODO) |
+[Events Type](#TODO) |
+[Health Rule Violations](#TODO) |
+[Health Rule Violations Type](#TODO) |
 
-# TODO
-TODO
+# Events (Except Health Rule Violations)
+![Report Image](../blob/master/docs/powerbi/EventsAndHealthRuleViolations\EventsExceptHealthRuleViolations.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/EventsExceptHealthRuleViolations.png?raw=true)
 
-# TODO
-TODO
+# Events (Only Health Rule Violations)
+![Report Image](../blob/master/docs/powerbi/EventsAndHealthRuleViolations\EventsOnlyHealthRuleViolations.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/EventsOnlyHealthRuleViolations.png?raw=true)
 
-# TODO
-TODO
+# Events Type
+![Report Image](../blob/master/docs/powerbi/EventsAndHealthRuleViolations\EventsType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/EventsType.png?raw=true)
+
+# Health Rule Violations
+![Report Image](../blob/master/docs/powerbi/EventsAndHealthRuleViolations\HealthRuleViolations.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/HealthRuleViolations.png?raw=true)
+
+# Health Rule Violations Type
+![Report Image](../blob/master/docs/powerbi/EventsAndHealthRuleViolations\HealthRuleViolationsType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/HealthRuleViolationsType.png?raw=true)
