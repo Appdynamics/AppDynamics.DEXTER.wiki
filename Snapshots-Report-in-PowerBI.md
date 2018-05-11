@@ -26,7 +26,7 @@ Data | Pivot
 ![Report Image](../blob/master/docs/powerbi/Snapshots/SnapshotsCountsTimelineMatrix.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/Snapshots/SnapshotsCountsTimelineMatrix.png?raw=true)
 
-# Snapshots
+# Segments
 ![Report Image](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
 
