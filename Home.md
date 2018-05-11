@@ -70,7 +70,6 @@ Report | Image | Purpose
 [Entity Details](Entity-Details-Report) | ![](../blob/master/docs/reports/EntityDetails/ReportThumbnail.png?raw=true) | Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
 [Snapshots](Snapshots-Report) | ![](../blob/master/docs/reports/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots
 [Snapshot Method Calls](Snapshot-Method-Calls-Report) | ![](../blob/master/docs/reports/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report provides information about Snapshot Call Graphs for all Snapshots
-[Flame Graph and Chart](Flame-Graph-Report) | ![](../blob/master/docs/reports/FlameGraphs/ReportThumbnail.png?raw=true) | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
 
 # Power BI Report Descriptions
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
