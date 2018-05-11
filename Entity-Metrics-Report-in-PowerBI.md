@@ -4,7 +4,7 @@ Entity Metrics report shows summary for all Metrics for each transactional metri
 This PowerBI report provides visual exploration tools for navigating the same data as [Entity Metrics](Entity-Metrics-Report) report.
 
 # Report Contents
-Data | Pivot
+Data | Notes
 -- | -- 
 [Applications ART vs CPM](#applications-art-vs-cpm) |
 [Tiers ART vs CPM](#tiers-art-vs-cpm) |
