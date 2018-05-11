@@ -1,7 +1,7 @@
 # Overview
 Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
 
-See [Detected Entities](Detected-Entities-Report) for description of the data source.
+This PowerBI report provides visual exploration tools for navigating the same data as [Detected Entities](Detected-Entities-Report).
 
 # App, Tier, Node, BT and Backend Types
 ![Report Folder Contents](../blob/master/docs/powerbi/DetectedEntities/AppTierNodeBTBackendTypes.png?raw=true)
