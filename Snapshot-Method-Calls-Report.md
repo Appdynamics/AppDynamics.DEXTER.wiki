@@ -1,5 +1,5 @@
 # Overview
-Snapshot Method Calls Report provides information about Call Graph data for all Snapshots.
+Snapshot Method Calls report provides information about Call Graph data for all Snapshots.
 
 # Report File Locations
 Snapshot report is produced when Input\Snapshots=True and Output.Snapshots=True. 
