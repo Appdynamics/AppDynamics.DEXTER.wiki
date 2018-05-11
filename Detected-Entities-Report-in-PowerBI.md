@@ -4,7 +4,7 @@ Detected Entities report shows information about each and every detected Entity 
 This PowerBI report provides visual exploration tools for navigating the same data as [Detected Entities](Detected-Entities-Report) report.
 
 # Report Contents
-Data | Pivot
+Data | Notes
 -- | -- 
 [App, Tier, Node, BT and Backend Types](#app-tier-node-bt-and-backend-types) |
 [App, SEP, Error, Information Point Types](#app-sep-error-information-point-types) |
