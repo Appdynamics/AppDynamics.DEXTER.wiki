@@ -1,5 +1,5 @@
 # Overview
-Snapshots Report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots.
+Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots.
 
 # Report File Locations
 Snapshot report is produced when Input\Snapshots=True and Output.Snapshots=True. 
