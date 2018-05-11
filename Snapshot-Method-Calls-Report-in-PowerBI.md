@@ -6,22 +6,13 @@ This PowerBI report provides visual exploration tools for navigating the same da
 # Report Contents
 Data | Pivot
 -- | -- 
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
+[Method Calls Timeline](#method-calls-timeline) |
+[Method Calls Durations](#method-calls-durations) |
 
-# TODO
-TODO
+# Method Calls Timeline
+![Report Image](../blob/master/docs/powerbi/SnapshotMethodCalls/MethodCallsTimeline.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/SnapshotMethodCalls/MethodCallsTimeline.png?raw=true)
 
-# TODO
-TODO
-
-# TODO
-TODO
+# Method Calls Durations
+![Report Image](../blob/master/docs/powerbi/SnapshotMethodCalls/MethodCallsDurations.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/SnapshotMethodCalls/MethodCallsDurations.png?raw=true)
