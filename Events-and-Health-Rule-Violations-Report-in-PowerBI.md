@@ -6,11 +6,11 @@ This PowerBI report provides visual exploration tools for navigating the same da
 # Report Contents
 Data | Pivot
 -- | -- 
-[Events (Except Health Rule Violations)](#TODO) |
-[Events (Only Health Rule Violations)](#TODO) |
-[Events Type](#TODO) |
-[Health Rule Violations](#TODO) |
-[Health Rule Violations Type](#TODO) |
+[Events (Except Health Rule Violations)](#events-except-health-rule-violations) |
+[Events (Only Health Rule Violations)](#events-only-health-rule-violations) |
+[Events Type](#events-type) |
+[Health Rule Violations](#health-rule-violations) |
+[Health Rule Violations Type](#health-rule-violations-type) |
 
 # Events (Except Health Rule Violations)
 ![Report Image](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/EventsExceptHealthRuleViolations.png?raw=true)
