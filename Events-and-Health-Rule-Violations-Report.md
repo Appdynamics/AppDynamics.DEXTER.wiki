@@ -1,5 +1,5 @@
 # Overview
-It provides information about Events and Health Rule Violations in the requested time range in all Applications.
+Events and Health Rule Violations report provides information about Events and Health Rule Violations in the requested time range in all Applications.
 
 # Report File Locations
 Events and Health Rule Violations report is produced when Input\Events=True and Output.Events=True
