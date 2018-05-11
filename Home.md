@@ -55,27 +55,11 @@ Final CSV files and Excel reports that are produced during [Report](Phases-and-J
 ![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
-# Viewing Reports in Excel
-Use Office 2016/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables
+# Excel Report Descriptions
+Use Office 2016/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables.
 
 Regretfully, Google Sheets doesn’t handle these spreadsheets very well, but the CSV files can be loaded into them quite easily.
 
-# Creating and Viewing PowerBI
-AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
-
-PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
-
-![Available PowerBI Templates](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
-
-To create a PowerBI report with the data, open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. 
-
-![Specify Path to Report Data](../blob/master/docs/powerbi/SpecifyPathToReportFolderInTemplate.png?raw=true)
-[Full Size](../blob/master/docs/reports/SpecifyPathToReportFolderInTemplate.png?raw=true)
-
-You can then save resulting the resulting report as *.pbix file
-
-# Excel Report Descriptions
 Report | Image | Purpose
 -- | -- | -- 
 [Detected Entities](Detected-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
@@ -89,6 +73,20 @@ Report | Image | Purpose
 [Flame Graph and Chart](Flame-Graph-Report) | ![](../blob/master/docs/reports/FlameGraphs/ReportThumbnail.png?raw=true) | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
 
 # Power BI Report Descriptions
+AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
+
+PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
+
+![Available PowerBI Templates](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
+
+To create a PowerBI report with the data, open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. 
+
+![Specify Path to Report Data](../blob/master/docs/powerbi/SpecifyPathToReportFolderInTemplate.png?raw=true)
+[Full Size](../blob/master/docs/reports/SpecifyPathToReportFolderInTemplate.png?raw=true)
+
+You can then save resulting the resulting report as *.pbix file.
+
 Report | Image | Purpose
 -- | -- | -- 
 [Detected Entities](Detected-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
