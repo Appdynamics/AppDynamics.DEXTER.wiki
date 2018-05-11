@@ -4,15 +4,17 @@ Detected Entities report shows information about each and every detected Entity 
 This PowerBI report provides visual exploration tools for navigating the same data as [Detected Entities](Detected-Entities-Report).
 
 # Report Contents
-[App, Tier, Node, BT and Backend Types](#app-tier-node-bt-and-backend-types)
-[App, SEP, Error, Information Point Types](#app-sep-error-information-point-types)
-[Tier Type](#tier-type)
-[APM Agent List/Version Matrix](#apm-agent-listversion-matrix)
-[Machine Agent List/Version Matrix](#machine-agent-listversion-matrix)
-[Backend Type](#backend-type)
-[Business Transaction Type](#business-transaction-type)
-[Service Endpoint Type](#service-endpoint-type)
-[Error Type](#error-type)
+Data | Pivot
+-- | -- 
+[App, Tier, Node, BT and Backend Types](#app-tier-node-bt-and-backend-types) |
+[App, SEP, Error, Information Point Types](#app-sep-error-information-point-types) |
+[Tier Type](#tier-type) |
+[APM Agent List/Version Matrix](#apm-agent-listversion-matrix) |
+[Machine Agent List/Version Matrix](#machine-agent-listversion-matrix) |
+[Backend Type](#backend-type) |
+[Business Transaction Type](#business-transaction-type) |
+[Service Endpoint Type](#service-endpoint-type) |
+[Error Type](#error-type) |
 
 # App, Tier, Node, BT and Backend Types
 ![Report Folder Contents](../blob/master/docs/powerbi/DetectedEntities/AppTierNodeBTBackendTypes.png?raw=true)
