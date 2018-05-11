@@ -6,22 +6,58 @@ This PowerBI report provides visual exploration tools for navigating the same da
 # Report Contents
 Data | Pivot
 -- | -- 
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
-[TODO](#TODO) |
+[Snapshots](#TODO) |
+[Snapshots Counts Timeline Matrix](#TODO) |
+[Segments](#TODO) |
+[Exits 1 - BT/UX Counts and Distribution](#TODO) |
+[Exits 2 - Type Counts and Duration](#TODO) |
+[Exits 3 - Type Counts and Distribution](#TODO) |
+[Exits Type Counts Timeline Matrix](#TODO) |
+[Exits 4 - Flowmap](#TODO) |
+[Service Endpoints](#TODO) |
+[Errors](#TODO) |
+[Business Data](#TODO) |
 
-# TODO
-TODO
+# Snapshots
+![Report Image](../blob/master/docs/powerbi/Snapshots/Snapshots.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Snapshots.png?raw=true)
 
-# TODO
-TODO
+# Snapshots Counts Timeline Matrix
+![Report Image](../blob/master/docs/powerbi/Snapshots/SnapshotsCountsTimelineMatrix.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/SnapshotsCountsTimelineMatrix.png?raw=true)
 
-# TODO
-TODO
+# Exits 1 - BT/UX Counts and Distribution
+![Report Image](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Segments.png?raw=true)
+
+# Exits 2 - Type Counts and Duration
+![Report Image](../blob/master/docs/powerbi/Snapshots/Exits1BTUXCountsAndDistribution.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Exits1BTUXCountsAndDistribution.png?raw=true)
+
+# Exits 3 - Type Counts and Distribution
+![Report Image](../blob/master/docs/powerbi/Snapshots/Exits2TypeCountsAndDuration.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Exits2TypeCountsAndDuration.png?raw=true)
+
+# Exits Type Counts Timeline Matrix
+![Report Image](../blob/master/docs/powerbi/Snapshots/Exits3TypeCountsAndDistribution.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Exits3TypeCountsAndDistribution.png?raw=true)
+
+# Exits Type Counts Timeline Matrix
+![Report Image](../blob/master/docs/powerbi/Snapshots/ExitsTypeCountsTimelineMatrix.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/ExitsTypeCountsTimelineMatrix.png?raw=true)
+
+# Exits 4 - Flowmap
+![Report Image](../blob/master/docs/powerbi/Snapshots/Exits4Flowmap.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Exits4Flowmap.png?raw=true)
+
+# Service Endpoints
+![Report Image](../blob/master/docs/powerbi/Snapshots/ServiceEndpoints.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/ServiceEndpoints.png?raw=true)
+
+# Errors
+[Report Image](../blob/master/docs/powerbi/Snapshots/Errors.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/Errors.png?raw=true)
+
+# Business Data
+![Report Image](../blob/master/docs/powerbi/Snapshots/BusinessData.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/Snapshots/BusinessData.png?raw=true)
