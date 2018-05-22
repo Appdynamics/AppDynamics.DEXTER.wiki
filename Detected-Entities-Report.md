@@ -156,6 +156,15 @@ MachineAgentVersionRaw | String | Version of Machine Agent as reported to Contro
 MachineAgentPresent | Boolean | Whether Machine Agent is present
 MachineOSType | String | Type of the OS where Machine Agent is running
 MachineType | String | Type of the Machine where Machine Agent is running
+AgentRuntime | String | Java runtime name and version
+InstallDirectory | String | Install directory of the agent
+InstallTime | String | Datetime of the installation
+LastStartTime | String | Datetime of last agent start
+IsDisabled | Boolean | Whether the agent is disabled. Never seen it true. Not sure if used.
+IsMonitoringDisabled | Boolean | Whether the agent monitoring is disabled. Never seen it true. Not sure if used.
+NumStartupOptions | Integer | Number of JVM startup options for this node
+NumProperties | Integer | Number of JVM options for this node
+NumEnvVariables | Integer | Number of environment variables for this node
 ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application
 NodeID | Integer | ID of APM Agent in Application
@@ -170,7 +179,7 @@ TierLink | URL | Link to Tier in Controller
 NodeLink | URL | Link to Node in Controller
 
 ## 6.Nodes.Type.AppAgent
-This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 6.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
 
@@ -182,7 +191,7 @@ Columns | Rows | Values | Filters
  | | ApplicationName | | 
  | | TierName | | 
  | | NodeName | | 
- | | | TierName (Count) | 
+ | | | NodeName (Count) | 
  | | | | AgentPresent
 
 Example report showing Application with Java and .NET APM agents and their versions. This customer needs to upgrade those old agents:
@@ -191,7 +200,7 @@ Example report showing Application with Java and .NET APM agents and their versi
 [Full Size](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
 
 ## 6.Nodes.Type.MachineAgent
-This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 6.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Machine Agents by AgentVersion in all Controllers, Applications and Tiers.
 
@@ -203,13 +212,101 @@ Columns | Rows | Values | Filters
  | | ApplicationName | | 
  | | TierName | | 
  | | MachineName | | 
- | | | TierName (Count) | 
+ | | | NodeName (Count) | 
  | | | | MachineAgentPresent
 
 Example report showing Application with Machine Agents of various ages:
 
 ![](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
+
+## 6.Node Startup Options
+This sheet provides information about all startup options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+NodeName | String | Name of Node
+AgentType | String | Type of APM Agent
+PropName | String | Name of option
+PropValue | String | Value of option
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+NodeID | Integer | ID of APM Agent in Application
+
+## 6.Node Startup Options.Type
+This sheet uses data in 6.Node Startup Options sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of startup options and their values for each APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ AgentType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | NodeName | | 
+ | | PropName | | 
+ | | PropValue | | 
+ | | | NodeName (Count) | 
+
+Example report showing Applications with startup options starting with "java":
+
+![](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
+
+6.Node Startup Options.Location
+This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of startup options and their values used by APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ AgentType | | | 
+ | | PropName | | 
+ | | PropValue | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | NodeName | | 
+ | | | NodeName (Count) | 
+
+Example report showing all unique values for with startup options starting with "java" and which applications they belong to:
+
+![](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Location.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Location.png?raw=true)
+
+## 6.Node VM Properties
+This sheet provides information about all JVM options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
+
+Structure is identical to 6.Node Startup Options
+
+## 6.Node VM Properties.Type
+This sheet uses data in 6.Node VM Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Structure is identical to 6.Node Startup Options.Type
+
+## 6.Node VM Properties.Location
+This sheet uses data in 6.Node VM Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Structure is identical to 6.Node Startup Options.Location
+
+## 6.Node Env Variables
+This sheet provides information about all environment variables for Nodes in all Tiers in all Applications in all Controllers covered by this report.
+
+Structure is identical to 6.Node Startup Options
+
+## 6.Node Env Variables.Type
+This sheet uses data in 6.Node Env Variables sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Structure is identical to 6.Node Startup Options.Type
+
+## 6.Node Env Variables.Location
+This sheet uses data in 6.Node Env Variables sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Structure is identical to 6.Node Startup Options.Location
 
 ## 7.Backends
 This sheet provides information about all Backends in all Applications in all Controllers covered by this report.
