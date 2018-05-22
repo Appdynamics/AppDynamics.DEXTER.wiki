@@ -9,8 +9,8 @@ Data | Notes
 [App, Tier, Node, BT and Backend Types](#app-tier-node-bt-and-backend-types) |
 [App, SEP, Error, Information Point Types](#app-sep-error-information-point-types) |
 [Tier Type](#tier-type) |
-[APM Agent List/Version Matrix](#apm-agent-listversion-matrix) |
-[Machine Agent List/Version Matrix](#machine-agent-listversion-matrix) |
+[APM Agent List/Version Matrix](#apm-agent-listversion) |
+[Machine Agent List/Version Matrix](#machine-agent-listversion) |
 [Backend Type](#backend-type) |
 [Business Transaction Type](#business-transaction-type) |
 [Service Endpoint Type](#service-endpoint-type) |
@@ -29,11 +29,11 @@ Data | Notes
 ![Report Image](../blob/master/docs/powerbi/DetectedEntities/APMAgentListVersionMatrix.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/DetectedEntities/APMAgentListVersionMatrix.png?raw=true)
 
-# APM Agent List/Version Matrix
+# APM Agent List/Version
 ![Report Image](../blob/master/docs/powerbi/DetectedEntities/MachineAgentListVersionMatrix.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/DetectedEntities/MachineAgentListVersionMatrix.png?raw=true)
 
-# Machine Agent List/Version Matrix
+# Machine Agent List/Version
 ![Report Image](../blob/master/docs/powerbi/DetectedEntities/TierType.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/DetectedEntities/TierType.png?raw=true)
 
