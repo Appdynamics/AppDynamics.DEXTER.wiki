@@ -16,9 +16,9 @@ Data | Notes
 [Service Endpoint Type](#service-endpoint-type) |
 [Error Type](#error-type) |
 [Information Point Type](#information-point-type) |
-[Information Point Type](#information-point-type) |
-[Information Point Type](#information-point-type) |
-[Information Point Type](#information-point-type) |
+[Node Startup Options](#node-startup-options) |
+[Node Properties](#node-properties) |
+[Node Environment Variables](#node-environment-variables) |
 
 # App, Tier, Node, BT and Backend Types
 ![Report Image](../blob/master/docs/powerbi/DetectedEntities/AppTierNodeBTBackendTypes.png?raw=true)
