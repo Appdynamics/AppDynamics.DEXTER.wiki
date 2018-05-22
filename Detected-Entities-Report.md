@@ -20,6 +20,11 @@ The data for the report is in the following files:
 * "Report\ENT\serviceendpoints.csv
 * "Report\ENT\tiers.csv
 
+If Controller is 4.4 or later:
+* "Report\ENT\nodeenvironmentvariables.csv"
+* "Report\ENT\nodeproperties.csv"
+* "Report\ENT\nodestartupoptions.csv"
+
 # Report Contents
 Data | Pivot
 -- | -- 
