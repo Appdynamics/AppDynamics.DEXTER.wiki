@@ -34,6 +34,9 @@ Data | Pivot
 [4.Appplications](#4applications) | 
 [5.Tiers](#5tiers) | [5.Tiers.Type](#5tierstype)
 [6.Nodes](#6nodes) | [6.Nodes.Type.AppAgent](#6nodestypeappagent)<br/>[6.Nodes.Type.MachineAgent](#6nodestypemachineagent)
+[6.Node Startup Options](#6node-startup-options) | [6.Node Startup Options.Type](#6node-startup-optionstype)<br/>[6.Node Startup Options.Location](#6node-startup-optionslocation)
+[6.Node VM Properties](#6node-vm-properties) | [6.Node VM Properties.Type](#6node-vm-propertiestype)<br/>[6.Node VM Properties.Location](#6node-vm-propertieslocation)
+[6.Node Env Variables](#6node-env-variables) | [6.Node Env Variables.Type](#6node-env-variablestype)<br/>[6.Node Env Variables.Location](#6node-env-variableslocation)
 [7.Backends](#7backends) | [7.Backends.Type](#7backendstype)
 [8.BTs](#8bts) | [8.BTs.Type](#8btstype)<br/>[8.BTs.Location](#8btslocation)
 [9.SEPs](#9seps) | [9.SEPs.Type](#9sepstype)<br/>[9.SEPs.Location](#9sepslocation)
@@ -257,7 +260,7 @@ Example report showing Applications with startup options starting with "java":
 ![](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
 
-6.Node Startup Options.Location
+## 6.Node Startup Options.Location
 This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of startup options and their values used by APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
