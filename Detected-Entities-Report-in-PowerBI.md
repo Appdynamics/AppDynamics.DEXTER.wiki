@@ -9,8 +9,8 @@ Data | Notes
 [App, Tier, Node, BT and Backend Types](#app-tier-node-bt-and-backend-types) |
 [App, SEP, Error, Information Point Types](#app-sep-error-information-point-types) |
 [Tier Type](#tier-type) |
-[APM Agent List/Version Matrix](#apm-agent-listversion) |
-[Machine Agent List/Version Matrix](#machine-agent-listversion) |
+[APM Agent List/Version](#apm-agent-listversion) |
+[Machine Agent List/Version](#machine-agent-listversion) |
 [Backend Type](#backend-type) |
 [Business Transaction Type](#business-transaction-type) |
 [Service Endpoint Type](#service-endpoint-type) |
