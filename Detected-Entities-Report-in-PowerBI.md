@@ -16,6 +16,9 @@ Data | Notes
 [Service Endpoint Type](#service-endpoint-type) |
 [Error Type](#error-type) |
 [Information Point Type](#information-point-type) |
+[Information Point Type](#information-point-type) |
+[Information Point Type](#information-point-type) |
+[Information Point Type](#information-point-type) |
 
 # App, Tier, Node, BT and Backend Types
 ![Report Image](../blob/master/docs/powerbi/DetectedEntities/AppTierNodeBTBackendTypes.png?raw=true)
@@ -56,3 +59,15 @@ Data | Notes
 # Information Point Type
 ![Report Image](../blob/master/docs/powerbi/DetectedEntities/InformationPointType.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/DetectedEntities/InformationPointType.png?raw=true)
+
+# Node Startup Options
+![Report Image](../blob/master/docs/powerbi/DetectedEntities/NodeStartupOptions.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntities/NodeStartupOptions.png?raw=true)
+
+# Node Properties
+![Report Image](../blob/master/docs/powerbi/DetectedEntities/NodeProperties.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntities/NodeProperties.png?raw=true)
+
+# Node Environment Variables
+![Report Image](../blob/master/docs/powerbi/DetectedEntities/NodeEnvironmentVariables.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntities/NodeEnvironmentVariables.png?raw=true)
