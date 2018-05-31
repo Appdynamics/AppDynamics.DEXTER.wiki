@@ -106,9 +106,9 @@ UserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR
 RequestID | GUID | Unique ID of this Snapshot
 Occurred | DateTime | When Snapshot was taken, local time
 OccurredUtc | DateTime | When Snapshot was taken, UTC time
-Duration | Interger | Total duration of Snapshot, in milliseconds
+Duration | Integer | Total duration of Snapshot, in milliseconds
 DurationRange | String | String representing bucket into which Duration fits. See [Duration Ranges](#duration-ranges)
-EndToEndDuration | Interger | Calculated duration of snapshot from beginning of the earliest Segment to end of Last one
+EndToEndDuration | Integer | Calculated duration of snapshot from beginning of the earliest Segment to end of Last one
 DurationEndToEndRange | String | String representing bucket into which EndToEndDuration fits
 IsEndToEndDurationDifferent | Boolean | Whether EndToEndDuration is different than Duration
 URL | String | URL of original request, if it was a web transaction
