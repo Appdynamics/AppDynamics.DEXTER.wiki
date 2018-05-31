@@ -267,23 +267,22 @@ DEXTER to extract and report on the logical model, configuration rules, performa
 Specifies whether to render [Detected Entities](Detected-Entities-Report) report
 
 ### EntityMetrics (Boolean)
-Specifies whether to render [Entity Metrics](TODO/TODO) report
+Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report
 
 ### EntityMetricGraphs (Boolean)
-Specifies whether to render [Entity Metrics Graphs](TODO/TODO) report
+Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report
 
 ### EntityDetails (Boolean)
-Specifies whether to render [Entity Details](TODO/TODO) report for Entities that have some metric activity
+Specifies whether to render [Entity Details](Entity-Details-Report) report for Entities that have some metric activity
 
 ### EntityDetails (Boolean)
-Specifies whether to render [Events](TODO/TODO) report
+Specifies whether to render [Events](Events-and-Health-Rule-Violations-Report) report
 
-### Configuration  (Boolean)
-Specifies whether to render [Configuration](TODO/TODO) report
+### Configuration (Boolean)
+Specifies whether to render [Configuration](Configuration-Report) report
 
 ### Snapshots (Boolean)
-Specifies whether to render [Snapshots](TODO/TODO) and [Snapshots Method Calls](TODO/TODO) reports
+Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method Calls](Snapshot-Method-Calls-Report) reports
 
 ### FlameGraphs (Boolean)
-Specifies whether to render [Flame Graphs and Flame Charts](TODO/TODO) reports for Applications, Tiers, Nodes, Business Transactions and All individual Snapshots 
-
+Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for Applications, Tiers, Nodes, Business Transactions and All individual Snapshots 
