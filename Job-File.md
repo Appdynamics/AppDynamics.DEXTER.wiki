@@ -173,9 +173,8 @@ Values:
 * PYTHON_APP_AGENT
 * RUBY_APP_AGENT
 
-### SnapshotSelectionCriteria\Tiers (Array of Strings)
-Filters Snapshots to be extracted to only ones originating from these Tiers
-
+### SnapshotSelectionCriteria\BusinessTransactions (Array of Strings)
+Filters Snapshots to be extracted to only ones originating from these Business Transactions
 Regular expressions are supported
 
 [] Empty array means all Business Transactions will be matched
