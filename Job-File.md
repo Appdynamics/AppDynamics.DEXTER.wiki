@@ -264,7 +264,7 @@ DEXTER to extract and report on the logical model, configuration rules, performa
 ```
 
 ### DetectedEntities (Boolean)
-Specifies whether to render [Detected Entities](TODO/TODO) report
+Specifies whether to render [Detected Entities](Detected-Entities-Report) report
 
 ### EntityMetrics (Boolean)
 Specifies whether to render [Entity Metrics](TODO/TODO) report
