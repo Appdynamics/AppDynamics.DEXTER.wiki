@@ -114,4 +114,4 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * Controller Audit log (when that API is actually worth using in 4.5) and correlation with other events
 * Report on RBAC (User, Group and Role) configuration
 * Configuration comparison report of the selected dataset (like https://github.com/Appdynamics/ConfigurationComparer only better)
-* Compare releases report - comparing two dumps of data and showing differences in Configuration and Performance
+* Compare releases report - comparing two dumps of data and showing differences in Configuration and Performance - Working on that for 1.0.0.28
