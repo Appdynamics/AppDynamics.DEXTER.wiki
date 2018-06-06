@@ -107,7 +107,7 @@ Please provide your job file and include your [Log Files](Log-Files).
 
 # Future Roadmap
 Here are the things I am planning on adding to future versions of AppDynamics DEXTER:
-* ~~ Node JVM properties extract (4.4 only because before that it was all in Flash) ~~ in 1.0.0.27
+* ~~Node JVM properties extract (4.4 only because before that it was all in Flash)~~ in 1.0.0.27
 * Extraction and reports on Server Visibility metadata and maybe metrics
 * Extraction and reports on End User Monitoring metadata and maybe metrics
 * Extraction and reports on Dashboards metadata
