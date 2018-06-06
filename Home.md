@@ -107,11 +107,11 @@ Please provide your job file and include your [Log Files](Log-Files).
 
 # Future Roadmap
 Here are the things I am planning on adding to future versions of AppDynamics DEXTER:
-* ~~Node JVM properties extract (4.4 only because before that it was all in Flash)~~ in 1.0.0.27
+* ~~Node JVM properties extract (4.4 only because before that it was all in Flash)~~ Completed in 1.0.0.27
 * Extraction and reports on Server Visibility metadata and maybe metrics
 * Extraction and reports on End User Monitoring metadata and maybe metrics
 * Extraction and reports on Dashboards metadata
 * Controller Audit log (when that API is actually worth using in 4.5) and correlation with other events
 * Report on RBAC (User, Group and Role) configuration
 * Configuration comparison report of the selected dataset (like https://github.com/Appdynamics/ConfigurationComparer only better)
-* Compare releases report - comparing two dumps of data and showing differences in Configuration and Performance - Working on that for 1.0.0.28
+* Compare releases report - comparing two dumps of data and showing differences in Configuration and Performance - In progress for 1.0.0.28
