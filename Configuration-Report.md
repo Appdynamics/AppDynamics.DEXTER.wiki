@@ -1,6 +1,8 @@
 # Overview
 Configuration report provides information about Controller Settings and per-Application configuration.
 
+It also shows differences between various configuration entities as compared against either an empty Application or one of the Applications in the Controller.
+
 # Report File Locations
 Configuration report is produced when Input\Configuration=True and Output.Configuration=True. 
 
