@@ -12,6 +12,10 @@ ECommerce application from demo1 Controller:
         "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
         "Flowmaps": true,
         "Configuration": true,
+        "ConfigurationComparisonReferenceCriteria": {
+            "Controller": "https://reference.controller",
+            "Application": "ReferenceApp"
+        },
         "Events": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
@@ -74,6 +78,10 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
         "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
         "Flowmaps": true,
         "Configuration": true,
+        "ConfigurationComparisonReferenceCriteria": {
+            "Controller": "https://reference.controller",
+            "Application": "ReferenceApp"
+        },
         "Events": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
@@ -143,6 +151,10 @@ All Applications from demo1 Controller
         "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
         "Flowmaps": true,
         "Configuration": true,
+        "ConfigurationComparisonReferenceCriteria": {
+            "Controller": "https://reference.controller",
+            "Application": "ReferenceApp"
+        },
         "Events": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
@@ -205,6 +217,10 @@ All Applications from demo1 and demo2 Controllers
         "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
         "Flowmaps": true,
         "Configuration": true,
+        "ConfigurationComparisonReferenceCriteria": {
+            "Controller": "https://reference.controller",
+            "Application": "ReferenceApp"
+        },
         "Events": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
@@ -280,6 +296,10 @@ Use the following example to retrieve only Snapshots that match the following cr
         "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
         "Flowmaps": true,
         "Configuration": true,
+        "ConfigurationComparisonReferenceCriteria": {
+            "Controller": "https://reference.controller",
+            "Application": "ReferenceApp"
+        },
         "Events": true,
         "Snapshots": true,
 "SnapshotSelectionCriteria" : {
