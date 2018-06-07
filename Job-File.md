@@ -82,6 +82,10 @@ Input section is a JSON object specifying what to extract (logical model, Config
         "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
         "Flowmaps": true,
         "Configuration": true,
+        "ConfigurationComparisonReferenceCriteria": {
+            "Controller": "https://reference.controller",
+            "Application": "ReferenceApp"
+        },
         "Events": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
@@ -240,6 +244,11 @@ Values:
 
 ### Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors)
+
+### ConfigurationComparisonReferenceCriteria\Controller and ConfigurationComparisonReferenceCriteria\Application (String)
+Specifies which Application to use as reference during configuration comparison.
+
+If Controller is "https://reference.controller" and Application is "ReferenceApp", then configuration comparison is performed against a blank template application (TemplateApplicationConfiguration.xml)
 
 ### Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations
