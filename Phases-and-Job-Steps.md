@@ -135,28 +135,35 @@ Runs only if Input\Configuration=true
 
 Runs sequentially on 1 thread.
 
-## IndexApplicationAndEntityMetrics (13)
+## IndexApplicationConfigurationComparison (13)
+Compares all Application configuration against reference application 
+
+Runs only if Input\Configuration=true
+
+Runs sequentially on 1 thread.
+
+## IndexApplicationAndEntityMetrics (14)
 Converts Metric data for all Entities into data warehouse CSV format
 
 Runs only if Input\Metrics=true
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## IndexApplicationAndEntityFlowmaps (14)
+## IndexApplicationAndEntityFlowmaps (15)
 Converts flowmap data for all Entities into data warehouse CSV format
 
 Runs only if Input\Flowmaps=true
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
-## IndexEventsAndHealthRuleViolations (15)
+## IndexEventsAndHealthRuleViolations (16)
 Converts Event data for all Entities into data warehouse CSV format
 
 Runs only if Input\Events=true
 
 Runs sequential.
 
-## IndexSnapshots (16)
+## IndexSnapshots (17)
 Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into data warehouse CSV format, enriching data along the way
 
 Runs only if Input\Snapshot=true
