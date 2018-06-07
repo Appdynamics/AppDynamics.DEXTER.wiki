@@ -25,6 +25,7 @@ The data for the report is in the following files:
 * Report\CFG\healthrules.csv
 * Report\CFG\infopoints.csv
 * Report\CFG\tiers.configuration.csv
+* Report\CMPR\configuration.differences.csv
 
 # Report Contents
 Data | Pivot
