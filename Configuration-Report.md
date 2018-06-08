@@ -52,7 +52,7 @@ Data | Pivot
 [18.MIDCs](#18midcs) |
 [19.HTTP DCs](#19http-dcs) |
 [20.Call Graph Settings](#20call-graph-settings) |
-[30.Config Differences](#config-differences) | [30.Config Differences.Type](#config-differencesType)
+[30.Config Differences](#30config-differences) | [30.Config Differences.Type](#30config-differencesType)
 
 
 ## 1.Parameters
