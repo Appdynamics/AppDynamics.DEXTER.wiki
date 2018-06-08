@@ -28,7 +28,7 @@ Data | Pivot
 [4.Appplications](#4applications) | 
 [5.Snapshots](#5snapshots) | [5.Snapshots.Type](#5snapshotstype), [5.Snapshots.Timeline](#5snapshotstimeline)
 [6.Segments](#6segments) | [6.Segments.Type](#6segmentstype), [6.Segments.Timeline](#6segmentstimeline)
-[7.Exit Calls](#7exit-calls) | [7.Exit Calls.Type](#7exit-callstype), [7.Exit Calls.Timeline](#7exit-callstimeline)
+[7.Exit Calls](#7exit-calls) | [7.Exit Calls.Type](#7exit-callstype), [7.Exit Calls.Errors](#7exit-callserrors), [7.Exit Calls.Timeline](#7exit-callstimeline)
 [8.SEP Calls](#8sep-calls) | [8.SEP Calls.Type](#8sep-callstype), [8.SEP Calls.Timeline](#8sep-callstimeline)
 [9.Errors](#9errors) | [9.Errors.Type](#9errorstype), [9.Errors.Timeline](#9errorstimeline)
 [10.Business Data](#10business-data) | [10.Business Data.Type](#10business-datatype), [10.Business Data.Timeline](#10business-datatimeline)
@@ -384,7 +384,6 @@ Columns | Rows | Values | Filters
  | | Detail | | 
  | | Controller | | 
  | | ApplicationName | | 
- | | AgentType | | 
  | | TierName | | 
  | | BTName | | 
  | | | RequestID (Count) | 
@@ -394,6 +393,33 @@ Here is an example showing JDBC calls of type Query with Average duration, Total
 
 ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
+
+## 7.Exit Calls.Error
+This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Exit Calls by Errors, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | ToEntityType
+ | | | | ToEntityName
+ | | | | RequestID
+ | | | | DurationRange
+ | | | | HasErrors
+ | | ExitType | | 
+ | | ErrorDetail | | 
+ | | Detail | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | BTName | | 
+ | | | RequestID (Count) | 
+ | | | Duration (Average) | 
+
+ Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
+
+ ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Errors.png?raw=true)
+[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Errors.png?raw=true)
 
 ## 7.Exit Calls.Timeline
 This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
