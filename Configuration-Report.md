@@ -105,8 +105,8 @@ ApplicationLink | URL | | Link to Application in Controller for this time range
 ## 5.Application Configuration
 This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 ApplicationDescription | String | | Description of Application
@@ -148,15 +148,15 @@ TasksConfig | String | Y | Tasks configuration. Not sure where it is defined
 BTGroupsConfig | String | Y | Business Transaction groups configuration
 MetricBaselinesConfig | String | Y | Metric baseline definitions
 ErrorAgentConfig | String | Y | Error configuration rules
-ApplicationID | Integer | ID of Application in Controller
+ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 ## 6.BT Discovery Rules
 This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier, if overridden
@@ -174,8 +174,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 7.BT Entry Rules
 This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier, if overridden
@@ -192,7 +192,7 @@ MatchMethod | String | Y | Method to match and rules to match it with
 MatchURI | String | Y | URI to match and rules to match it with
 Parameters | String | Y | Parameters to match and rules to match them with
 SplitConfig | String | Y | Transaction splitting configuration
-RuleRawValue | String | Raw value of rule in XML
+RuleRawValue | String | | Raw value of rule in XML
 NumDetectedBTs | Integer | | Number of Business Transactions detected by this rule
 DetectedBTs | String | | List of Business Transactions detected by this rule
 ApplicationID | Integer | | ID of Application in Controller
@@ -252,8 +252,8 @@ Here is an example of detail showing the rule registered in multiple Application
 ## 8.BT Scopes
 This sheet provides Business Transaction Scopes information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 ScopeName | String | | Name of Scope
@@ -271,8 +271,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 9.BT Discovery Rules 2.0
 This sheet provides Business Transaction Discovery 2.0 rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 AgentType | String | | Type of APM agent
@@ -294,8 +294,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 10.BT Entry Rules 2.0
 This sheet provides Business Transaction Entry 2.0 rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 AgentType | String | | Type of APM agent
@@ -371,8 +371,8 @@ Here is an example of detail showing the rule that is unassigned to a Scope:
 ## 11.Backend Discovery Rules
 This sheet provides Backend Discovery rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier, if overridden
@@ -421,8 +421,8 @@ Here is an example showing variety of non-default rules set by the agent types f
 ## 12.Custom Exit Rules
 This sheet provides Custom Exit rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier, if overridden
@@ -463,8 +463,8 @@ Here is an example showing couple of custom POCO rules set in an Application:
 ## 13.Health Rules
 This sheet provides Health Rule information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 RuleName | String | | Name of the rule
@@ -537,8 +537,8 @@ Here is an example showing all non-default, enabled Health Rules in 3 Controller
 ## 14.Tier Settings
 This sheet provides Tier Settings information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier
@@ -557,8 +557,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 15.BT Settings
 This sheet provides Business Transaction Settings information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier
@@ -585,8 +585,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 16.Agent Properties
 This sheet provides Agent Property information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier, if overridden
@@ -634,8 +634,8 @@ Here is an example showing non-default Agent Properties in multiple Applications
 ## 17.Information Points
 This sheet provides Information Point rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 AgentType | String | | Type of Agent
@@ -654,8 +654,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 18.MIDCs
 This sheet provides Method Invocation Data Collector rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 CollectorName | String | | Name of the rule
@@ -682,8 +682,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 19.HTTP DCs
 This sheet provides HTTP Data Collector rules information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 CollectorName | String | | Name of the rule
@@ -706,8 +706,8 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 20.Call Graph Settings
 This sheet provides Call Graph Settings information in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 AgentType | String | | Type of APM Agent
