@@ -394,7 +394,7 @@ Here is an example showing JDBC calls of type Query with Average duration, Total
 ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
 
-## 7.Exit Calls.Error
+## 7.Exit Calls.Errors
 This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Exit Calls by Errors, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
