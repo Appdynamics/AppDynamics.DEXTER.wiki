@@ -52,6 +52,8 @@ Data | Pivot
 [18.MIDCs](#18midcs) |
 [19.HTTP DCs](#19http-dcs) |
 [20.Call Graph Settings](#20call-graph-settings) |
+[30.Config Differences](#config-differences) | [30.Config Differences.Type](#config-differencesType)
+
 
 ## 1.Parameters
 
@@ -88,17 +90,17 @@ ControllerLink | URL | Link to Controller
 ## 4.Controller Settings
 This sheet provides Controller settings information in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-Name | String | Name of Controller Setting
-Value | Various | Value of Controller Setting
-Description | String | Description of Controller Setting
-Scope | String | Not sure what this is
-Updateable | Boolean | Not sure what this is
-ApplicationID | Integer | ID of Application in Controller
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+Name | String | | Name of Controller Setting
+Value | Various | Y | Value of Controller Setting
+Description | String | Y | Description of Controller Setting
+Scope | String | Y | Not sure what this is
+Updateable | Boolean | Y | Not sure what this is
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller for this time range
+ApplicationLink | URL | | Link to Application in Controller for this time range
 
 ## 5.Application Configuration
 This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
@@ -720,3 +722,58 @@ IsHotSpotEnabled | Boolean | Is Hot Spot collection enabled
 ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
+
+## 30.Config Differences
+This sheet shows differences between all configuration rules, including missing and extra values.
+
+Record with Difference=DIFFERENT means that the rule was present in both Applications being compared, and it's value in Property is different.
+Both values are shown in ReferenceValue and DifferenceValue.
+
+Record with Difference=MISSING means that the rule was present in Application being compared to (ReferenceApp) but not in Application being compared (DifferenceApp).
+Short rule representation in Application being compared to (ReferenceApp) is shown in ReferenceValue.
+
+Record with Difference=EXTRA means that the rule was not present in Application being compared to (ReferenceApp) but was present in Application being compared (DifferenceApp).
+Short rule representation in Application being compared to (DifferenceApp) is shown in DifferenceValue.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+EntityName | String | Name of configuration rule being compared
+RuleType | String | Type of configuration rule
+RuleSubType | String | Subtype of configuration rule
+TierName | String | Name of Tier that this rule applies to, if present
+ReferenceConroller | URL | Name of Controller in which the reference Application is in
+ReferenceApp | String | Name of reference Application that is being compared to
+DifferenceController | Integer | Name of Controller in which the Application that is being compared is in
+DifferenceApp | String | Name of Application that is being compared
+Difference | String | Type of difference, either DIFFERENT, MISSING or EXTRA
+Property | String | Name of the property that is different, missing or extra
+ReferenceValue | String | Value of property in reference Application that is being compared to
+DifferenceValue | String | Value of property in Application that is being compared
+
+## 30.Config Differences.Type
+This sheet uses data in 30.Config Differences sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Rules by Type summarized by difference type in all Controllers and Applications
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | DifferenceController | | | 
+ | DifferenceApp | | | 
+ | Difference | | | 
+ | | RuleType | | 
+ | | RuleSubType | | 
+ | | TierName | | 
+ | | EntityName | | 
+ | | Property | | 
+ | | | EntityName (Count) | 
+
+Here is an example of all differences between two Applications shown in Pivot form:
+
+![](../blob/master/docs/reports/Configuration/30.ConfigDifferences.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/30.ConfigDifferences.Type.png?raw=true)
+
+
+Here is an example of all DIFFERENT differences between two Applications in tabular form:
+
+![](../blob/master/docs/reports/Configuration/30.ConfigDifferences.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/30.ConfigDifferences.png?raw=true)
