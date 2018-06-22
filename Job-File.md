@@ -42,7 +42,7 @@ URL of the controller
 https://yourcontroller.saas.appdynamics.com/
 
 ### UserName (String)
-Username of the user to use to connect to Controller in <username>@<tenant> format
+Username of the user to use to connect to Controller in `<username`>@`<tenant`> format
 
 appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller
 
