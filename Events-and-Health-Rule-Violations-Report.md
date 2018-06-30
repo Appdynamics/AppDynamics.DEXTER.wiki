@@ -15,6 +15,10 @@ The data for the report is in the following files:
 * Report\EVT\events.csv
 * Report\EVT\hrviolationevents.csv
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/EventsAndHealthRuleViolations.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/EventsAndHealthRuleViolations.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
