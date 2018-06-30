@@ -25,6 +25,10 @@ If Controller is 4.4 or later:
 * "Report\ENT\nodeproperties.csv"
 * "Report\ENT\nodestartupoptions.csv"
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/DetectedEntities.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DetectedEntities.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
