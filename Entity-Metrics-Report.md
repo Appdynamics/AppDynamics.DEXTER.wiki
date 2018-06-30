@@ -30,6 +30,16 @@ The data for the report is in the following files:
 * Report\METR\TIER.entities.full.csv
 * Report\METR\TIER.entities.hour.csv
 
+# Data Schema
+Metrics
+![](../blob/master/docs/reports/Schema/EntityMetrics.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/EntityMetrics.png?raw=true)
+
+Flowmaps
+![](../blob/master/docs/reports/Schema/EntityFlowmaps.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/EntityFlowmaps.png?raw=true)
+
+
 # Report Contents
 Data | Pivot
 -- | -- 
