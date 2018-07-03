@@ -6,6 +6,8 @@ DEXTER comes with [DefaultJob.json](../blob/master/DefaultJob.json) job file in 
 
 Here are some [Job File Examples](Job-File-Examples).
 
+You can also use visual creator tool called [DEXTER-UI](https://appdynamics.github.io/dexter-ui) to create job files.
+
 # Job File Sections
 AppDynamics DEXTER job input file contains 3 sections:
 
