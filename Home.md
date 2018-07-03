@@ -25,7 +25,7 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 [Full Size](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
 
 # Extract Data and Create a Report
-Specify data to operate on with [Job File](Job-File).
+Specify data to operate on with [Job File](Job-File), editing it in Text Editor OR creating it using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
 
 Review some of the [Job File Examples](Job-File-Examples).
 
