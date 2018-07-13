@@ -39,7 +39,6 @@ Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
 Review [Controller Impact](Controller-Impact).
 
-
 # Output Folder Structure
 AppDynamics DEXTER outputs data into Output folder specified in `--outputfolder` command-line parameter. If not specified:
 * `"C:\AppD.Dexter.Out"` is assumed on Windows
@@ -56,7 +55,7 @@ Final CSV files and Excel reports that are produced during [Report](Phases-and-J
 ![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
-There is a lot of little file I/O happening in the Output folder. You should remove the output folder from any Antivirus monitoring, otherwise the speed of Extraction and Indexing is going to be cut in half.
+There is a lot of little file I/O happening in the Output folder. You should remove the output folder from any Antivirus monitoring, otherwise the speed of Extraction and Indexing is going to suffer.
 
 # Excel Report Descriptions
 Use Office 2016/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables.
