@@ -390,7 +390,7 @@ Columns | Rows | Values | Filters
  | | ApplicationName | | 
  | | TierName | | 
  | | BTName | | 
- | | | RequestID (Count) | 
+ | | | NumCalls (Sum) | 
  | | | Duration (Average) | 
 
 Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
@@ -417,7 +417,7 @@ Columns | Rows | Values | Filters
  | | ApplicationName | | 
  | | TierName | | 
  | | BTName | | 
- | | | RequestID (Count) | 
+ | | | NumCalls (Sum) | 
  | | | Duration (Average) | 
 
  Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
