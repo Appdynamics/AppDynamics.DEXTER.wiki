@@ -6,7 +6,7 @@ The duration of the Extract phase depends on:
   * More Applications => More work to retrieve anything)
 * The complexity of Applications being queried
   * More Tiers, Business Transactions, Configuration rules and so on => More time to retrieve Metrics and Flowmaps
-* The busy-ness of Applications being queriedo	More Snapshots => More time to retrieve Snapshots
+* The busy-ness of Applications being queried	More Snapshots => More time to retrieve Snapshots
   * More Events => More time to retrieve Events
 * Whether sequential or parallel mode is chosen
   * Sequential => Longer
