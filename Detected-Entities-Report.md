@@ -1,5 +1,5 @@
 # Overview
-Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)
+Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM applications.
 
 # Report File Locations
 Detected Entities report is produced when Output.DetectedEntities=True. It uses detected metadata data that is always extracted. 
