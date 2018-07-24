@@ -58,7 +58,8 @@ ECommerce application from demo1 Controller:
             "UserName": "resty@customer1",
             "UserPassword": "",
             "Application": "ECommerce",
-            "NameRegex": false
+            "NameRegex": false,
+            "Type": "APM"
         }
     ]
 }
@@ -124,14 +125,16 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
             "UserName": "resty@customer1",
             "UserPassword": "",
             "Application": "ECommerce",
-            "NameRegex": false
+            "NameRegex": false,
+            "Type": "APM"
         },
         {
             "Controller": "http://demo1.appdynamics.com/",
             "UserName": "resty@customer1",
             "UserPassword": "",
             "Application": "ECommerce-Fulfillment",
-            "NameRegex": false
+            "NameRegex": false,
+            "Type": "APM"
         }
     ]
 }
@@ -197,7 +200,8 @@ All Applications from demo1 Controller
             "UserName": "resty@customer1",
             "UserPassword": "",
             "Application": ".*",
-            "NameRegex": true
+            "NameRegex": true,
+            "Type": "APM"
         }
     ]
 }
@@ -263,14 +267,16 @@ All Applications from demo1 and demo2 Controllers
             "UserName": "resty@customer1",
             "UserPassword": "",
             "Application": "*",
-            "NameRegex": true
+            "NameRegex": true,
+            "Type": "APM"
         },
         {
             "Controller": "http://demo1.appdynamics.com/",
             "UserName": "resty@customer1",
             "UserPassword": "",
             "Application": ".*",
-            "NameRegex": true
+            "NameRegex": true,
+            "Type": "APM"
         }
     ]
 }
@@ -364,7 +370,8 @@ Use the following example to retrieve only Snapshots that match the following cr
             "UserName": "username@account",
             "UserPassword": "",
             "Application": "ABCDEFG",
-            "NameRegex": false
+            "NameRegex": false,
+            "Type": "APM"
         }
     ]
 }
