@@ -39,7 +39,6 @@ Flowmaps
 ![](../blob/master/docs/reports/Schema/EntityFlowmaps.png?raw=true)
 [Full Size](../blob/master/docs/reports/Schema/EntityFlowmaps.png?raw=true)
 
-
 # Report Contents
 Data | Pivot
 -- | -- 
@@ -70,7 +69,6 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
-Status | String | Whether Application was successfully queried
 
 ## 2.Contents
 This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
