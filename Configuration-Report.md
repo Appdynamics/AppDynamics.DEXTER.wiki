@@ -54,7 +54,6 @@ Data | Pivot
 [20.Call Graph Settings](#20call-graph-settings) |
 [30.Config Differences](#30config-differences) | [30.Config Differences.Type](#30config-differencestype)
 
-
 ## 1.Parameters
 
 This sheet describes the parameters of the extraction and reporting job that produced this report.
@@ -65,7 +64,6 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
-Status | String | Whether Application was successfully queried
 
 ## 2.Contents
 This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
