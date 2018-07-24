@@ -27,14 +27,16 @@ Target parameter is a JSON array of custom JSON object pointing at Controller an
             "UserName": "username@customer1",
             "UserPassword": "",
             "Application": ".*",
-            "NameRegex": true
+            "NameRegex": true,
+            "Type": "APM"
         },
         {
             "Controller": "http://demo2.appdynamics.com/",
             "UserName": "username@customer1",
             "UserPassword": "",
             "Application": ".*",
-            "NameRegex": true
+            "NameRegex": true,
+            "Type": "APM"
         }
     ]
 ```
@@ -70,6 +72,9 @@ SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, 
 
 ### NameRegex (Boolean)
 Specifies whether Application is interpreted as Regular Expression or not
+
+### Type (String)
+Specifies type of Application. Can be "APM", "SIM" or "WEB". If empty, "APM" is assumed.
 
 ## Input Section
 Input section is a JSON object specifying what to extract (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
@@ -255,7 +260,6 @@ If Controller is "https://reference.controller" and Application is "ReferenceApp
 ### Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations
 
-
 ## Output Section
 Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
 
@@ -275,7 +279,7 @@ DEXTER to extract and report on the logical model, configuration rules, performa
 ```
 
 ### DetectedEntities (Boolean)
-Specifies whether to render [Detected Entities](Detected-Entities-Report) report
+Specifies whether to render [Detected Entities](Detected-Entities-Report) report for APM applications or [Detected SIM Entities](Detected-SIM-Entities-Report) report for SIM applications
 
 ### EntityMetrics (Boolean)
 Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report
