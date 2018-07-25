@@ -166,8 +166,8 @@ Default configuration provides breakdown of Machines by Type in all Controllers,
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | IsEnabled
- | | | AgentVersion
+ | | | | IsEnabled
+ | | | | AgentVersion
  BackendType | | | 
  AgentVersion | | | 
  | | Controller | | 
