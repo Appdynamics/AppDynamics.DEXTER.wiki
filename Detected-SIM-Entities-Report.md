@@ -1,5 +1,5 @@
 # Overview
-Detected SIM Entities report shows information about each and every detected Entity (Tier, Node, Machine, Network Adapter, CPU, Disk, Container and Process ) in SIM applications.
+Detected SIM Entities report shows information about each and every detected Entity (Tier, Node, Machine, Network Adapter, CPU, Disk, Container and Process) in SIM applications.
 
 It is only generated if user requested SIM application (ApplicationType=SIM) in Target in Job File.
 
