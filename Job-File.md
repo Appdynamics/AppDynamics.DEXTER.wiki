@@ -128,10 +128,11 @@ Specifies beginning and end of the time range to retrieve data from.
 
 The value must conform to any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
 
-Both local or GMT times are supported
+Both local or GMT times are supported:
 
 2017-09-19T07:00:00 == September 19, 7:00 AM local time
-2017-09-19T14:00:00Z == == September 19, 14:00 PM GMT (same as 7am Pacific)
+
+2017-09-19T14:00:00Z == September 19, 14:00 PM GMT (same as 7am Pacific)
 
 ### Flowmaps (Boolean)
 Specifies whether to extract and index flow maps for Entities (Application, Tier, Node, Business Transaction and Backend) 
