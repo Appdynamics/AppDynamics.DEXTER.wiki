@@ -217,14 +217,13 @@ Columns | Rows | Values | Filters
 
 Example report all Tags in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine%20Properties.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine%20Properties.Type.png?raw=true)
-
+![](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine Properties.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.png?raw=true)
 
 Same report filtered to show values of all Tags starting with AWS in the 2 SIM Applications in 2 Controllers:
 
 ![](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine Properties.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine Properties.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.Filtered.png?raw=true)
 
 ## 9.Machine Volumes
 This sheet provides information about Volumes of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
@@ -263,13 +262,13 @@ Columns | Rows | Values | Filters
 
 Example report all Partitions in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/9.Machine Volumes.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.Machine Volumes.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.png?raw=true)
 
 Same report filtered to show values of specific Partition and it's Mount Points in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/9.Machine Volumes.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.Machine Volumes.Type.Filtered.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.Filtered.png?raw=true)
 
 ## 10.Machine Networks
 This sheet provides information about Network Adapters of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
@@ -321,13 +320,13 @@ Columns | Rows | Values | Filters
 
 Example report showing 12K Network Adapters in various stages of reporting and with different speeds
 
-![](../blob/master/docs/reports/DetectedEntities/10.Machine Networks.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.Machine Networks.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.png?raw=true)
 
 Here are all the Network Adapters that are Up filtered to only show those at 10Gbps speed ordered by frequency of showing:
 
-![](../blob/master/docs/reports/DetectedEntities/10.Machine Networks.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.Machine Networks.Type.Filtered.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.Filtered.png?raw=true)
 
 ## 11.Machine CPUs
 This sheet provides information about CPUs of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
@@ -372,8 +371,8 @@ Columns | Rows | Values | Filters
 
 Here are 12K CPUs showing how this customer vastly prefers Intel CPUs over AMD, and how most of them are 6 or 4 physical cores:
 
-![](../blob/master/docs/reports/DetectedEntities/11.Machine CPUs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/11.Machine CPUs.Type.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntities/11.MachineCPUs.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/11.MachineCPUs.Type.Type.png?raw=true)
 
 ## 12.Machine Containers
 This sheet provides information about Docker Containers of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
@@ -447,14 +446,14 @@ Columns | Rows | Values | Filters
 Here are the most frequently running processes:
 
 ![](../blob/master/docs/reports/DetectedEntities/13.Machine Processes.Type.MostFrequent.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/13.Machine Processes.Type.MostFrequent.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/13.MachineProcesses.Type.MostFrequent.Type.png?raw=true)
 
 Here are only the processes running under "apache" user:
 
 ![](../blob/master/docs/reports/DetectedEntities/13.Machine Processes.Type.Apache.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/13.Machine Processes.Type.Apache.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/13.MachineProcesses.Type.Apache.Type.png?raw=true)
 
 Here are only the processes running under "root" user:
 
 ![](../blob/master/docs/reports/DetectedEntities/13.Machine Processes.Type.root.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/13.Machine Processes.Type.root.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/13.MachineProcesses.Type.root.Type.png?raw=true)
