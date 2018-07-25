@@ -6,7 +6,7 @@ Events and Health Rule Violations report is produced when Input\Events=True and 
 
 Events and Health Rule Violations report has the following file format `Report\Events.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
-For example, `demo2Ecommerce.2017091914-2017091916.Events.xlsx`
+For example, `Events.demo2Ecommerce.2017091914-2017091916.xlsx`
 
 # Data File Locations
 The data for the report is in the following files:
