@@ -38,6 +38,7 @@ Data | Pivot
 [9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
 [10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
 [11.Machine CPUs](#11machine-cpus) | [11.Machine CPUs.Type](#11machine-cpustype)
+[12.Machine Containers](#12machine-containers) | 
 
 ## 1.Parameters
 
@@ -356,3 +357,23 @@ Example report showing fairly complex application with a lot of various Machines
 
 ![](../blob/master/docs/reports/DetectedEntities/TODO.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntities/TODO.Type.png?raw=true)
+
+## 12.Machine Containers
+This sheet provides information about Docker Containers of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+NodeName | String | Name of Node
+MachineName | String | Name of Machine
+ContainerID | String | ID of the Container
+ContainerName | String | Name of the container
+ImageName | String | Name of the image used to make the container
+ContainerMachineID | Integer | ID of the Machine on which Container is running. Unreliable.
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application that TierName refers to
+NodeID | Integer | ID of APM Agent in Application that NodeName refers to
+MachineID | Integer | ID of Machine in Application
+
