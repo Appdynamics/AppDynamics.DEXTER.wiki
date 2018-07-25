@@ -394,7 +394,7 @@ NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
 ## 13.Machine Processes
-This sheet provides information about Processes running on Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
+This sheet provides information about Processes running on Machines in all Tiers in all SIM Applications in all Controllers in the time range covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
