@@ -372,7 +372,7 @@ Columns | Rows | Values | Filters
 Here are 12K CPUs showing how this customer vastly prefers Intel CPUs over AMD, and how most of them are 6 or 4 physical cores:
 
 ![](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineCPUs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineCPUs.Type.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineCPUs.Type.png?raw=true)
 
 ## 12.Machine Containers
 This sheet provides information about Docker Containers of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
@@ -446,14 +446,14 @@ Columns | Rows | Values | Filters
 Here are the most frequently running processes:
 
 ![](../blob/master/docs/reports/DetectedEntitiesSIM/13.Machine Processes.Type.MostFrequent.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.MostFrequent.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.MostFrequent.png?raw=true)
 
 Here are only the processes running under "apache" user:
 
 ![](../blob/master/docs/reports/DetectedEntitiesSIM/13.Machine Processes.Type.Apache.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.Apache.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.Apache.png?raw=true)
 
 Here are only the processes running under "root" user:
 
 ![](../blob/master/docs/reports/DetectedEntitiesSIM/13.Machine Processes.Type.root.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.root.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.root.png?raw=true)
