@@ -39,6 +39,7 @@ Data | Pivot
 [10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
 [11.Machine CPUs](#11machine-cpus) | [11.Machine CPUs.Type](#11machine-cpustype)
 [12.Machine Containers](#12machine-containers) | 
+[13.Machine Processes](#13machine-processes) | [13machine-processes.Type](#13machine-processestype)
 
 ## 1.Parameters
 
@@ -377,3 +378,57 @@ TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
+## 13.Machine Processes
+This sheet provides information about Processes running on Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+NodeName | String | Name of Node
+MachineName | String | Name of Machine
+Class | String | Class of the process
+ClassID | String | Class ID of the process. Appears to be identical to Class
+Name | String | Name of the process
+CommandLine | String | Full command line of the process
+RealUser | String | User running the process
+RealGroup | String | Group of user running the process
+EffectiveUser | String | Effective user running the process
+EffectiveGroup | String | Effective group of user running the process
+State | String | State of the process (RUNNING, SLEEPING, TERMINATING, ZOMBIE)
+NiceLevel | String | NICE level of the process
+StartTime | String | When process was started
+EndTime | String | When process was terminated, if it was 
+PID | Integer | Process ID
+ParentPID | Integer | Parent Process ID
+PGID | Integer | Don't know what this is
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application that TierName refers to
+NodeID | Integer | ID of APM Agent in Application that NodeName refers to
+MachineID | Integer | ID of Machine in Application
+
+## 13.Machine Processes.Type
+This sheet uses data in 13.Machine Processes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Processes/CommandLine by State by Model/Speed in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ State | | | 
+ | | Name | | 
+ | | CommandLine | | 
+ | | Controller | | 
+ | | TierName | | 
+ | | MachineName | | 
+ | | | MachineID (Count) | 
+ | | | | EffectiveGroup
+ | | | | EffectiveUser
+ | | | | RealGroup
+ | | | | RealUser
+ | | | | NiceLevel
+
+Example report showing fairly complex application with a lot of various Machines registered:
+
+![](../blob/master/docs/reports/DetectedEntities/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/TODO.Type.png?raw=true)
