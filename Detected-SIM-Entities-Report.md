@@ -31,12 +31,9 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Appplications](#4applications) | 
-[5.Tiers](#5tiers) | [5.Tiers.Type](#5tierstype)
-[6.Nodes](#6nodes) | [6.Nodes.Type.AppAgent](#6nodestypeappagent)<br/>[6.Nodes.Type.MachineAgent](#6nodestypemachineagent)
-[6.Node Startup Options](#6node-startup-options) | [6.Node Startup Options.Type](#6node-startup-optionstype)<br/>[6.Node Startup Options.Location](#6node-startup-optionslocation)
-[6.Node VM Properties](#6node-vm-properties) | [6.Node VM Properties.Type](#6node-vm-propertiestype)<br/>[6.Node VM Properties.Location](#6node-vm-propertieslocation)
-[6.Node Env Variables](#6node-env-variables) | [6.Node Env Variables.Type](#6node-env-variablestype)<br/>[6.Node Env Variables.Location](#6node-env-variableslocation)
-[7.Backends](#7backends) | [7.Backends.Type](#7backendstype)
+[5.Tiers](#5tiers) | 
+[6.Nodes](#6nodes) | 
+[7.Machines](#7machines) | [7.Machines.Type](#7machinestype)
 [8.BTs](#8bts) | [8.BTs.Type](#8btstype)<br/>[8.BTs.Location](#8btslocation)
 [9.SEPs](#9seps) | [9.SEPs.Type](#9sepstype)<br/>[9.SEPs.Location](#9sepslocation)
 [10.Errors](#10errors) | [10.Errors.Type](#10errorstype)<br/>[10.Errors.Location](#10errorslocation)
@@ -162,18 +159,21 @@ NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 ApplicationLink | URL | Link to Application in Controller
 
-## 7.Backends.Type
-This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+## 7.Machines.Type
+This sheet uses data in 7.Machines sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Backends by Type in all Controllers, Applications and Tiers.
+Default configuration provides breakdown of Machines by Type in all Controllers, Applications and Tiers.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | | | IsEnabled
+ | | | AgentVersion
  BackendType | | | 
+ AgentVersion | | | 
  | | Controller | | 
- | | ApplicationName | | 
- | | BackendName | | 
- | | | BackendName (Count) | 
+ | | TierName | | 
+ | | MachineName | | 
+ | | | MachineID (Count) | 
 
 Example report showing fairly complex application with a lot of various Backends registered:
 
