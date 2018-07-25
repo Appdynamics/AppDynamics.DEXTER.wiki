@@ -37,7 +37,7 @@ Data | Pivot
 [8.Machine Properties](#8machine-properties) | [8.Machine Properties.Type](#8machine-propertiestype)
 [9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
 [10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
-
+[11.Machine CPUs](#11machine-cpus) | [11.Machine CPUs.Type](#11machine-cpustype)
 
 ## 1.Parameters
 
@@ -166,14 +166,14 @@ Default configuration provides breakdown of Machines by Type in all Controllers,
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | IsEnabled
- | | | | AgentVersion
  BackendType | | | 
  AgentVersion | | | 
  | | Controller | | 
  | | TierName | | 
  | | MachineName | | 
  | | | MachineID (Count) | 
+ | | | | IsEnabled
+ | | | | AgentVersion
 
 Example report showing fairly complex application with a lot of various Machines registered:
 
@@ -205,13 +205,13 @@ Default configuration provides breakdown of Machines Properties by Name/Value in
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | PropType
  | | PropName | | 
  | | PropValue | | 
  | | Controller | | 
  | | TierName | | 
  | | MachineName | | 
  | | | MachineID (Count) | 
+ | | | | PropType
 
 Example report showing fairly complex application with a lot of various Machines registered:
 
@@ -293,10 +293,6 @@ Default configuration provides breakdown of Machine Networks Speeds by State/Net
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | Enabled
- | | | | PluggedIn
- | | | | Duplex
- | | | | MTU
  Speed | | | 
  | | State | | 
  | | NetworkName | | 
@@ -305,6 +301,56 @@ Columns | Rows | Values | Filters
  | | MachineName | | 
  | | IP4Address | | 
  | | | MachineID (Count) | 
+ | | | | Enabled
+ | | | | PluggedIn
+ | | | | Duplex
+ | | | | MTU
+
+Example report showing fairly complex application with a lot of various Machines registered:
+
+![](../blob/master/docs/reports/DetectedEntities/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/TODO.Type.png?raw=true)
+
+## 11.Machine CPUs
+This sheet provides information about CPUs of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+NodeName | String | Name of Node
+MachineName | String | Name of Machine
+CPUID | String | ID of the CPU
+NumCores | String | Number of physical cores in CPU
+NumLogical | String | Number of logical cores in CPU
+Vendor | String | CPU Vendor name
+Flags | Integer | CPU feature flags (strings separated by spaces)
+NumFlags | String | Number of CPU feature flags (how many of those strings are there)
+Model | Integer | CPU Model
+Speed | String | CPU Speed, Mhz
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application that TierName refers to
+NodeID | Integer | ID of APM Agent in Application that NodeName refers to
+MachineID | Integer | ID of Machine in Application
+
+## 11.Machine CPUs.Type
+This sheet uses data in 11.Machine CPUs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Machine CPUs Physical and Logical cores by Model/Speed in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ NumCores | | | 
+ NumLogical | | | 
+ | | Model | | 
+ | | Speed | | 
+ | | Controller | | 
+ | | TierName | | 
+ | | MachineName | | 
+ | | IP4Address | | 
+ | | | MachineID (Count) | 
+ | | | | Vendor
 
 Example report showing fairly complex application with a lot of various Machines registered:
 
