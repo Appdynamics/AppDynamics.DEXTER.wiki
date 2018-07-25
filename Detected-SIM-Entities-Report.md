@@ -34,9 +34,9 @@ Data | Pivot
 [5.Tiers](#5tiers) | 
 [6.Nodes](#6nodes) | 
 [7.Machines](#7machines) | [7.Machines.Type](#7machinestype)
-[8.Machine Properties](#8machineproperties) | [8.Machine Properties.Type](#8machinepropertiestype)
-[9.Machine Volumes](#9machinevolumes) | [9.Machine Volumes.Type](#9machinevolumestype)
-[10.Machine Networks](#10machinenetworks) | [10.Machine Networks.Type](#10machinenetworkstype)
+[8.Machine Properties](#8machine-properties) | [8.Machine Properties.Type](#8machine-propertiestype)
+[9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
+[10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
 
 
 ## 1.Parameters
