@@ -74,7 +74,7 @@ NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
 ## 4.Applications
-This sheet provides information about all Applications in all Controllers covered by this report.
+This sheet provides information about all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -90,14 +90,14 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 ## 5.Tiers
-This sheet provides information about all Tiers in all Applications in all Controllers covered by this report.
+This sheet provides information about all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
-NumSegments | Integer | Number of segments in the TierName (Separated by `\`)
+NumSegments | Integer | Number of segments in the TierName (Separated by `|`)
 NumNodes | Integer | Number of Nodes in this Tier
 ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application
@@ -105,26 +105,8 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 
-
-## 5.Tiers.Type
-This sheet uses data in 5.Tiers sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | | TierName (Count) | 
-
-Example report showing Application with Node.js, Java and .NET APM agents:
-
-![](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
-
 ## 6.Nodes
-This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+This sheet provides information about all Nodes in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -132,82 +114,14 @@ Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
 NodeName | String | Name of Node
-AgentType | String | Type of APM Agent
-AgentVersion | String | Version of APM Agent, parsed to #.#.#.#
-AgentVersionRaw | String | Version of APM Agent as reported to Controller
-AgentPresent | Boolean | Whether APM Agent is present
-MachineName | String | Machine Name as reported by Machine Agent
-MachineAgentVersion | String | Version of Machine Agent, parsed to #.#.#.#
-MachineAgentVersionRaw | String | Version of Machine Agent as reported to Controller
-MachineAgentPresent | Boolean | Whether Machine Agent is present
-MachineOSType | String | Type of the OS where Machine Agent is running
-MachineType | String | Type of the Machine where Machine Agent is running
-AgentRuntime | String | Java runtime name and version
-InstallDirectory | String | Install directory of the agent
-InstallTime | String | Datetime of the installation
-LastStartTime | String | Datetime of last agent start
-IsDisabled | Boolean | Whether the agent is disabled. Never seen it true. Not sure if used.
-IsMonitoringDisabled | Boolean | Whether the agent monitoring is disabled. Never seen it true. Not sure if used.
-NumStartupOptions | Integer | Number of JVM startup options for this node
-NumProperties | Integer | Number of JVM options for this node
-NumEnvVariables | Integer | Number of environment variables for this node
 ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application
 NodeID | Integer | ID of APM Agent in Application
 MachineID | Integer | ID of Machine Agent in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-FlameChartLink | Hyperlink | Link to the Flame Chart report
-ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-NodeLink | URL | Link to Node in Controller
 
-## 6.Nodes.Type.AppAgent
-This sheet uses data in 6.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- AgentVersion | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | NodeName | | 
- | | | NodeName (Count) | 
- | | | | AgentPresent
-
-Example report showing Application with Java and .NET APM agents and their versions. This customer needs to upgrade those old agents:
-
-![](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
-
-## 6.Nodes.Type.MachineAgent
-This sheet uses data in 6.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Machine Agents by AgentVersion in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- MachineAgentVersion | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | MachineName | | 
- | | | NodeName (Count) | 
- | | | | MachineAgentPresent
-
-Example report showing Application with Machine Agents of various ages:
-
-![](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
-
-## 6.Node Startup Options
-This sheet provides information about all startup options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
+## 7.Machines
+This sheet provides information about all Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -215,108 +129,38 @@ Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
 NodeName | String | Name of Node
-AgentType | String | Type of APM Agent
-PropName | String | Name of option
-PropValue | String | Value of option
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-NodeID | Integer | ID of APM Agent in Application
-
-## 6.Node Startup Options.Type
-This sheet uses data in 6.Node Startup Options sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of startup options and their values for each APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | NodeName | | 
- | | PropName | | 
- | | PropValue | | 
- | | | NodeName (Count) | 
-
-Example report showing Applications with startup options starting with "java":
-
-![](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
-
-## 6.Node Startup Options.Location
-This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of startup options and their values used by APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- | | PropName | | 
- | | PropValue | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | NodeName | | 
- | | | NodeName (Count) | 
-
-Example report showing all unique values for with startup options starting with "java" and which applications they belong to:
-
-![](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Location.png?raw=true)
-
-## 6.Node VM Properties
-This sheet provides information about all JVM options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
-
-Structure is identical to 6.Node Startup Options
-
-## 6.Node VM Properties.Type
-This sheet uses data in 6.Node VM Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Type
-
-## 6.Node VM Properties.Location
-This sheet uses data in 6.Node VM Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Location
-
-## 6.Node Env Variables
-This sheet provides information about all environment variables for Nodes in all Tiers in all Applications in all Controllers covered by this report.
-
-Structure is identical to 6.Node Startup Options
-
-## 6.Node Env Variables.Type
-This sheet uses data in 6.Node Env Variables sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Type
-
-## 6.Node Env Variables.Location
-This sheet uses data in 6.Node Env Variables sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Location
-
-## 7.Backends
-This sheet provides information about all Backends in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-BackendName | String | Name of Backend
-BackendType | String | Type of Backend
-NumProps | Integer | Number of properties in Backend
-Prop#Name (1-7) | String | Name of the N’th property
-Prop#Value (1-7) | String | Value of the N’th property
-TierName | String | Name of Tier that this Backend may be resolved to
-NodeName | String | Have no idea when this is set, but it is in the schema of the REST API call
+MachineName | String | Name of Machine
+MachineType | String | Type of Machine (PHYSICAL, CONTAINER_AWARE, CONTAINER)
+IsHistorical | Boolean | Not sure what this is
+IsEnabled | Boolean | Is SIM enabled
+DynamicMonitoringMode | String | Type of dynamic monitoring (KPI, UNKNOWN)
+HostMachineID | String | ID of the host machine (if MachineType=CONTAINER)
+DotnetCompatibilityMode | Boolean | Is .NET Compatibility mode set
+ForceMachineInstanceRegistration | Boolean | Not sure what this is
+AgentConfigFeatures | String | List of SIM features enabled
+ControllerConfigFeatures | String | List of SIM features enabled
+MemPhysical | Integer | Amount of Physical Memory
+MemSwap | Integer | Amount of Swap Memory
+MachineInfo | String | OS Information
+JVMInfo | String | JVM Information (I think of Machine Agent)
+InstallDirectory | String | Machine Agent Installation folder
+AgentVersion | String | Version of Machine Agent, parsed to #.#.#.#
+AgentVersionRaw | String | Version of Machine Agent as reported to Controller
+AutoRegisterAgent | Boolean | Not sure what this is
+AgentType | String | Type of Agent
+APMApplicationName | String | Name of APM Application this Machine Agent is registered to
+APMTierName | String | Name of APM Tier this Machine Agent is registered to
+APMNodeName | String | Name of APM Node this Machine Agent is registered to
+NumProps | Integer | Number of properties in Machine
+NumTags | Integer | Number of tags in Machine
+NumCPUs | Integer | Number of CPUs in Machine
+NumVolumes | Integer | Number of Volumes in Machine
+NumNetworks | Integer | Number of Network Adapters in Machine
 ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
-BackendID | Integer | ID of Backend in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
+MachineID | Integer | ID of Machine in Application
 ApplicationLink | URL | Link to Application in Controller
-BackendLink | URL | Link to Backend in Controller
 
 ## 7.Backends.Type
 This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
