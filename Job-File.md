@@ -18,7 +18,9 @@ Section | Purpose
 [Output](#output-section) | What reports to produce using input data
 
 ## Target Section
-Target parameter is a JSON array of custom JSON object pointing at Controller and specifying which Applications to process. Here is an example pointing at 2 Controllers:
+Target parameter is a JSON array of custom JSON object pointing at Controller and specifying which Applications to process. 
+
+Here is an example pointing at 2 Controllers to extract all APM Applications:
 
 ```JSON
     "Target": [
@@ -40,6 +42,22 @@ Target parameter is a JSON array of custom JSON object pointing at Controller an
         }
     ]
 ```
+
+Here is an example extracting only SIM Application information:
+
+```JSON
+    "Target": [
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": "DOES NOT MATTER",
+            "NameRegex": false,
+            "Type": "SIM"
+        }
+    ]
+```
+
 ### Controller (String) 
 URL of the controller
 
@@ -74,7 +92,11 @@ SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, 
 Specifies whether Application is interpreted as Regular Expression or not
 
 ### Type (String)
-Specifies type of Application. Can be "APM", "SIM" or "WEB". If empty, "APM" is assumed.
+Specifies type of Application. Can be "APM", "SIM" or "WEB". 
+
+If empty, "APM" is assumed.
+
+If type is "SIM", value in ApplicationName and NameRegex are ignored.
 
 ## Input Section
 Input section is a JSON object specifying what to extract (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
