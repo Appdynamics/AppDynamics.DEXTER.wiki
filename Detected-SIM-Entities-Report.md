@@ -217,12 +217,12 @@ Columns | Rows | Values | Filters
 
 Example report all Tags in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine Properties.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.png?raw=true)
 
 Same report filtered to show values of all Tags starting with AWS in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine Properties.Type.Filtered.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.Filtered.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.Filtered.png?raw=true)
 
 ## 9.Machine Volumes
