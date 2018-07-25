@@ -320,13 +320,13 @@ Columns | Rows | Values | Filters
 
 Example report showing 12K Network Adapters in various stages of reporting and with different speeds
 
-![](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.png?raw=true)
 
 Here are all the Network Adapters that are Up filtered to only show those at 10Gbps speed ordered by frequency of showing:
 
-![](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.MachineNetworks.Type.Filtered.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.Filtered.png?raw=true)
 
 ## 11.Machine CPUs
 This sheet provides information about CPUs of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
