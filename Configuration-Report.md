@@ -8,7 +8,7 @@ Configuration report is produced when Input\Configuration=True and Output.Config
 
 Configuration report has the following file format `Report\Configuration.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
-For example, `demo2Ecommerce.2017091914-2017091916.Configuration.xlsx`
+For example, `Configuration.demo2Ecommerce.2017091914-2017091916.xlsx`
 
 # Data File Locations
 The data for the report is in the following files:
