@@ -10,7 +10,7 @@ Entity Metrics report is produced when Input\Metrics=True and Output.EntityMetri
 
 Entity Metrics report has the following file format `Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
-For example, `demo2Ecommerce.2017091914-2017091916.EntityMetrics.xlsx`
+For example, `EntityMetrics.demo2Ecommerce.2017091914-2017091916.xlsx`
 
 # Data File Locations
 The data for the report is in the following files:
