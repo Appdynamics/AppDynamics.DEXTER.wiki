@@ -445,15 +445,15 @@ Columns | Rows | Values | Filters
 
 Here are the most frequently running processes:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/13.Machine Processes.Type.MostFrequent.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.MostFrequent.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.MostFrequent.png?raw=true)
 
 Here are only the processes running under "apache" user:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/13.Machine Processes.Type.Apache.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.Apache.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.Apache.png?raw=true)
 
 Here are only the processes running under "root" user:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/13.Machine Processes.Type.root.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.root.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.root.png?raw=true)
