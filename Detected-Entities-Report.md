@@ -6,7 +6,7 @@ Detected Entities report is produced when Output.DetectedEntities=True. It uses 
 
 Detected Entities report has the following file format `Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
-For example, `demo2Ecommerce.2017091914-2017091916.DetectedEntities.xlsx`
+For example, `DetectedEntities.demo2Ecommerce.2017091914-2017091916.xlsx`
 
 # Data File Locations
 The data for the report is in the following files:
