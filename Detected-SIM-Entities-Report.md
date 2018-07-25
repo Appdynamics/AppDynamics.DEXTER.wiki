@@ -34,10 +34,10 @@ Data | Pivot
 [5.Tiers](#5tiers) | 
 [6.Nodes](#6nodes) | 
 [7.Machines](#7machines) | [7.Machines.Type](#7machinestype)
-[8.BTs](#8bts) | [8.BTs.Type](#8btstype)<br/>[8.BTs.Location](#8btslocation)
-[9.SEPs](#9seps) | [9.SEPs.Type](#9sepstype)<br/>[9.SEPs.Location](#9sepslocation)
-[10.Errors](#10errors) | [10.Errors.Type](#10errorstype)<br/>[10.Errors.Location](#10errorslocation)
-[11.Information Points](#11-information-points) | [11.Information Points.Type](#11information-pointstype)
+[8.Machine Properties](#8machineproperties) | [8.Machine Properties.Type](#8machinepropertiestype)
+[9.Machine Volumes](#9machinevolumes) | [9.Machine Volumes.Type](#9machinevolumestype)
+[10.Machine Networks](#10machinenetworks) | [10.Machine Networks.Type](#10machinenetworkstype)
+
 
 ## 1.Parameters
 
@@ -175,248 +175,138 @@ Columns | Rows | Values | Filters
  | | MachineName | | 
  | | | MachineID (Count) | 
 
-Example report showing fairly complex application with a lot of various Backends registered:
+Example report showing fairly complex application with a lot of various Machines registered:
 
-![](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntities/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/TODO.Type.png?raw=true)
 
-Further drill-down shows Custom backends. Notice how one of the exits is defined by Custom Correlation setting, great place to start investigating:
-
-![](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.Drilldown.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.Drilldown.png?raw=true)
-
-## 7.Backends.Location
-This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Backends by location in all Controllers, Applications and Tiers. This is useful when finding Backends with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | BackendType | | | 
- | | BackendName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | | BackendName (Count) | 
-
-An example of Backend registered in multiple Applications:
-
-![](../blob/master/docs/reports/DetectedEntities/7.Backends.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/7.Backends.Location.png?raw=true)
-
-## 8.BTs
-This sheet provides information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+## 8.Machine Properties
+This sheet provides information about Properties and Tags of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
+NodeName | String | Name of Node
+MachineName | String | Name of Machine
+PropType | String | Type of property (Tag, Property)
+PropName | String | Name of property 
+PropValue | String | Value of property
 ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-BTID | Integer | ID of Business Transaction in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-FlameChartLink | Hyperlink | Link to the Flame Chart report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-BTLink | URL | Link to Business Transaction in Controller
+TierID | Integer | ID of Tier in Application that TierName refers to
+NodeID | Integer | ID of APM Agent in Application that NodeName refers to
+MachineID | Integer | ID of Machine in Application
 
-## 8.BTs.Type
-This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+## 8.Machine Properties.Type
+This sheet uses data in 8.Machine Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Business Transactions by Type in all Controllers, Applications and Tiers.
+Default configuration provides breakdown of Machines Properties by Name/Value in all Controllers, Applications and Tiers.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- BTType | | | 
+ | | | | PropType
+ | | PropName | | 
+ | | PropValue | | 
  | | Controller | | 
- | | ApplicationName | | 
  | | TierName | | 
- | | BTName | | 
- | | | BTName (Count) | 
+ | | MachineName | | 
+ | | | MachineID (Count) | 
 
-Example report of fairly complex Application with lots of Business Transactions of various types, including BT Overflow:
+Example report showing fairly complex application with a lot of various Machines registered:
 
-![](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntities/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/TODO.Type.png?raw=true)
 
-Drilling down deeper into POJO Business Transactions, we can see what they are:
-
-![](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.Drilldown.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.Drilldown.png?raw=true)
-
-## 8.BTs.Location
-This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Business Transactions with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | BTType | | 
- | | BTName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | | BTName (Count) | 
-
-Example report showing custom POJO registered in multiple Application in two Controllers:
-
-![](../blob/master/docs/reports/DetectedEntities/8.BTs.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/8.BTs.Location.png?raw=true)
-
-## 9.SEPs
-This sheet provides information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
+## 9.Machine Volumes
+This sheet provides information about Volumes of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
-SEPName | String | Name of Service Endpoint
-SEPType | String | Type of Service Endpoint
+NodeName | String | Name of Node
+MachineName | String | Name of Machine
+MountPoint | String | Mount point of the volume
+Partition | String | Partition on the volume
+PartitionMetricName | String | Metric name of the Partition
+VolumeMetricName | String | Metric name of the Volume
+SizeMB | Integer | Size of the Volume
 ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-SEPID | Integer | ID of Service Endpoint in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-SEPLink | URL | Link to Service Endpoint in Controller
+TierID | Integer | ID of Tier in Application that TierName refers to
+NodeID | Integer | ID of APM Agent in Application that NodeName refers to
+MachineID | Integer | ID of Machine in Application
 
-## 9.SEPs.Type
-This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+## 9.Machine Volumes.Type
+This sheet uses data in 9.Machine Volumes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Service Endpoints by Type in all Controllers, Applications and Tiers.
+Default configuration provides breakdown of Machine Volumes by Partition/Mount/Size of Volume in all Controllers, Applications and Tiers.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- SEPType | | | 
+ | | Partition | | 
+ | | MountPoint | | 
+ | | SizeMB | | 
  | | Controller | | 
- | | ApplicationName | | 
  | | TierName | | 
- | | SEPName | | 
- | | | SEPName (Count) | 
+ | | MachineName | | 
+ | | | MachineID (Count) | 
 
-Example report of Application with a LOT of Service Endpoints:
+Example report showing fairly complex application with a lot of various Machines registered:
 
-![](../blob/master/docs/reports/DetectedEntities/9.SEPs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/9.SEPs.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntities/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/TODO.Type.png?raw=true)
 
-## 9.SEPs.Location
-This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Service Endpoints with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | SEPType | | 
- | | SEPName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | | SEPName (Count) | 
-
-Here is an example of Servlet Service Endpoint that should probably be ignored, shown in multiple Applications in multiple Controllers:
-
-![](../blob/master/docs/reports/DetectedEntities/9.SEPs.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/9.SEPs.Location.png?raw=true)
-
-## 10.Errors
-This sheet provides information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
+## 10.Machine Networks
+This sheet provides information about Network Adapters of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
-ErrorName | String | Name of Error, raw
-ErrorType | String | Type of error (Error, Exception, HTTP)
-HttpCode | Integer | HTTP Error Code, if ErrorType=HTTP
-ErrorDepth | Integer | Depth of wrapped Exception, if ErrorType=Exception
-ErrorLevel# (1-5) | String | N’th portion of the Exception, if it was nested
+NodeName | String | Name of Node
+MachineName | String | Name of Machine
+NetworkName | String | Name of the network adapter
+MacAddress | String | MAC Address of the network adapter
+IP4Address | String | IPv4 address
+IP4Gateway | String | IPv4 default gateway address
+IP6Address | String | IPv6 address
+IP6Gateway | String | IPv6 default gateway address
+Speed | Integer | Network speed
+Enabled | String | Enabled (yes/no/blank)
+PluggedIn | String | Plugged into the wire (yes/no/blank)
+State | String | Link state (up/down/unknown)
+Duplex | String | Duplex state (full/unknown)
+MTU | Integer | MTU size
+NetworkMetricName | String | Metric name of the Network
 ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-ErrorID | Integer | ID of Error in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-ErrorLink | URL | Link to Error in Controller
+TierID | Integer | ID of Tier in Application that TierName refers to
+NodeID | Integer | ID of APM Agent in Application that NodeName refers to
+MachineID | Integer | ID of Machine in Application
 
-## 10.Errors.Type
-This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+## 10.Machine Networks.Type
+This sheet uses data in 10.Machine Networks sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
+Default configuration provides breakdown of Machine Networks Speeds by State/Network Name in all Controllers, Applications and Tiers.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- ErrorType | | | 
+ | | | | Enabled
+ | | | | PluggedIn
+ | | | | Duplex
+ | | | | MTU
+ Speed | | | 
+ | | State | | 
+ | | NetworkName | | 
  | | Controller | | 
- | | ApplicationName | | 
  | | TierName | | 
- | | ErrorName | | 
- | | | ErrorName (Count) | 
+ | | MachineName | | 
+ | | IP4Address | | 
+ | | | MachineID (Count) | 
 
-Example report showing Application with many types of Errors:
+Example report showing fairly complex application with a lot of various Machines registered:
 
-![](../blob/master/docs/reports/DetectedEntities/10.Errors.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.Errors.Type.png?raw=true)
-
-## 10.Errors.Location
-This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Errors with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | ErrorType | | 
- | | ErrorName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | | ErrorName (Count) | 
-
-Example report showing interestingly unique Exception showing up across multiple Applications in multiple Controllers:
-
-![](../blob/master/docs/reports/DetectedEntities/10.Errors.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.Errors.Location.png?raw=true)
-
-## 11. Information Points
-This sheet provides information about all Information Points all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-IPName | String | Name of Information Point
-IPType | String | Type of Information Point (Java, .NET)
-ApplicationID | Integer | ID of Application in Controller
-IPID | Integer | ID of Information Point in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-IPLink | URL | Link to Information Point in Controller
-
-## 11.Information Points.Type
-This sheet uses data in 10. Information Points sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- IPType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | IPName | | 
- | | | IPName (Count) | 
-
-Example report showing Application with some Information Points:
-![](../blob/master/docs/reports/DetectedEntities/11.IPs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/11.IPs.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntities/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntities/TODO.Type.png?raw=true)
