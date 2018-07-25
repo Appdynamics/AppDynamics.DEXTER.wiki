@@ -217,6 +217,10 @@ Columns | Rows | Values | Filters
 
 Example report all Tags in the 2 SIM Applications in 2 Controllers:
 
+![](../blob/master/docs/reports/DetectedEntitiesSIM/7.Machines.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/7.Machines.Type.png?raw=true)
+
+
 ![](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine Properties.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machine Properties.Type.png?raw=true)
 
