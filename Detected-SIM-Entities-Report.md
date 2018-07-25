@@ -182,10 +182,6 @@ Example report showing Controller-level summary of SIM Machines registered by ty
 ![](../blob/master/docs/reports/DetectedEntitiesSIM/7.Machines.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/7.Machines.Type.png?raw=true)
 
-![](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
-
-
 ## 8.Machine Properties
 This sheet provides information about Properties and Tags of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
