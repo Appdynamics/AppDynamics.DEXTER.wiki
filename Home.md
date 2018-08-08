@@ -113,6 +113,7 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Node JVM properties extract (4.4 only because before that it was all in Flash)~~ Completed in 1.0.0.27
 * ~~Configuration comparison report of the selected dataset (like https://github.com/Appdynamics/ConfigurationComparer only better)~~ Completed in 1.0.0.29
 * ~~Extraction and reports on Server Visibility metadata~~ and maybe metrics - Completed in 1.0.0.32
+* Better storage and faster speed of processing of Snapshots during Extraction and Indexing phase - Working on it now in 1.0.0.33
 * Extraction and reports on End User Monitoring metadata and maybe metrics
 * Extraction and reports on Dashboards metadata
 * Controller Audit log and correlation with other events - pending when that data source and API is released in 4.5
