@@ -25,10 +25,30 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 [Full Size](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
 
 # Extract Data and Create a Report
+## Install .NET Framework
+* Windows - .NET Full 4.7.1 https://www.microsoft.com/net/download/Windows/run
+* Linux - .NET Core 2.0 https://www.microsoft.com/net/download/linux/run
+* MacOS - .NET Core 2.0 https://www.microsoft.com/net/download/macos/run
+
+## Run Application
+When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.0.x. When running on Mac or Linux, you need to use .NET Core Framework 2.0.x version.
+
+For example, on Windows:
+```
+net471\AppDynamics.Dexter.exe --jobfile MyJob.json
+```
+
+For example, on MacOS or Linux:
+```
+dotnet exec netcoreapp2.0/AppDynamics.Dexter.dll -j MyJob.json
+```
+
+## Job File
 Specify data to operate on with [Job File](Job-File), editing it in Text Editor OR creating it using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
 
 Review some of the [Job File Examples](Job-File-Examples).
 
+## Understand What is Going On
 Understand which metrics are extracted by default and add your own [Metric Sets](Metric-Sets) to extract more.
 
 Review all available [Command Line Parameters](Command-Line-Parameters).
