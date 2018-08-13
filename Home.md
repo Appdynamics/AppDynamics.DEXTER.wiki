@@ -30,7 +30,7 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 * Linux - .NET Core 2.0 https://www.microsoft.com/net/download/linux/run
 * MacOS - .NET Core 2.0 https://www.microsoft.com/net/download/macos/run
 
-##Install Application
+## Install Application
 Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases) section, (AppDynamics.DEXTER.#.#.#.#.zip)
 
 Unzip to some location, for example, C:\AppDynamics\DEXTER
