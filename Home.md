@@ -30,6 +30,9 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 * Linux - .NET Core 2.0 https://www.microsoft.com/net/download/linux/run
 * MacOS - .NET Core 2.0 https://www.microsoft.com/net/download/macos/run
 
+## Download Application
+Get latest Release ZIP file from https://github.com/Appdynamics/AppDynamics.DEXTER/releases
+
 ## Run Application
 When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.0.x. When running on Mac or Linux, you need to use .NET Core Framework 2.0.x version.
 
