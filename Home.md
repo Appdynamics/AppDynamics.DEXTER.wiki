@@ -34,7 +34,12 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases) section, (AppDynamics.DEXTER.#.#.#.#.zip)
 
 Unzip to some location, for example, C:\AppDynamics\DEXTER
- 
+
+## Job File
+Specify data to operate on with [Job File](Job-File), editing it in Text Editor OR creating it using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
+
+Review some of the [Job File Examples](Job-File-Examples).
+
 ## Run Application
 When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.0.x. When running on Mac or Linux, you need to use .NET Core Framework 2.0.x version.
 
@@ -47,11 +52,6 @@ For example, on MacOS or Linux:
 ```
 dotnet exec netcoreapp2.0/AppDynamics.Dexter.dll -j MyJob.json
 ```
-
-## Job File
-Specify data to operate on with [Job File](Job-File), editing it in Text Editor OR creating it using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
-
-Review some of the [Job File Examples](Job-File-Examples).
 
 ## Understand What is Going On
 Understand which metrics are extracted by default and add your own [Metric Sets](Metric-Sets) to extract more.
