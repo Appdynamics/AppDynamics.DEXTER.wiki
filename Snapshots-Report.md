@@ -239,6 +239,8 @@ DiagSessionID | GUID | Diagnostic Session ID, if this snapshot was started by on
 TakenSummary | String | Summary narrative for why the Segment was taken
 TakenReason | String | Reason the Segment was taken
 TakenPolicy | String | Reason the Segment was taken
+IsDelayedDeepDive, | Boolean | Was this Segment part of delayed deep dive policy
+DelayedDeepDiveOffSet | String | Offset from the beginning of snapshot if there was a delayed deep dive
 WarningThreshold | String | Dynamic baseline threshold for Warning managed by agent that took this Segment
 CriticalThreshold | String | Dynamic baseline threshold for Critical managed by agent that took this Segment
 NumCalledBackends | Integer | Number of called Backends by this Segment
