@@ -29,6 +29,12 @@ The data for the report is in the following files:
 * Report\METR\SEP.entities.hour.csv
 * Report\METR\TIER.entities.full.csv
 * Report\METR\TIER.entities.hour.csv
+* Report\FLOW\BACK.activitygrids.full.csv
+* Report\FLOW\BT.activitygrids.full.csv
+* Report\FLOW\NODE.activitygrids.full.csv
+* Report\FLOW\TIER.activitygrids.full.csv
+* Report\FLOW\APP.activitygrids.full.csv
+* Report\FLOW\APP.activitygrids.perminute.full.csv
 
 # Data Schema
 Metrics
