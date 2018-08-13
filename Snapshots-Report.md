@@ -18,12 +18,6 @@ The data for the report is in the following files:
 * Report\SNAP\snapshots.exits.csv
 * Report\SNAP\snapshots.segments.csv
 * Report\SNAP\snapshots.serviceendpoints.csv
-* Report\FLOW\BACK.activitygrids.full.csv
-* Report\FLOW\BT.activitygrids.full.csv
-* Report\FLOW\NODE.activitygrids.full.csv
-* Report\FLOW\TIER.activitygrids.full.csv
-* Report\FLOW\APP.activitygrids.full.csv
-* Report\FLOW\APP.activitygrids.perminute.full.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/Snapshots.png?raw=true)
