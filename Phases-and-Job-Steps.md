@@ -51,7 +51,7 @@ controller/restui/backendUiService/backendListViewData/{0}/false
 controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
 controller/restui/informationPointUiService/getAllInfoPointsListViewData
 
-## ExtractControllerSIMApplicationsAndEntities (1)
+## ExtractControllerSIMApplicationsAndEntities (2)
 Extracts list of Applications in each Controller and Entities in each Application
 
 Runs always on the applications of Type="SIM"
@@ -71,13 +71,6 @@ controller/sim/v2/user/sam/targets/http
 controller/sim/v2/user/sam/targets/http/{0}
 controller/sim/v2/user/machines/{0}/processes
 controller/sim/v2/user/sam/target/{0}/events
-
-RESTUI API used:
-
-controller/auth?action=login
-controller/restui/backendUiService/backendListViewData/{0}/false
-controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
-controller/restui/informationPointUiService/getAllInfoPointsListViewData
 
 ## ExtractControllerAndApplicationConfiguration (3)
 Extracts Controller settings, and configuration of each Application in each Controller
