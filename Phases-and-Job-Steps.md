@@ -60,17 +60,17 @@ Runs sequentially on 1 thread.
 
 REST API used:
 
-controller/sim/v2/user/app
-controller/sim/v2/user/app/nodes
-controller/sim/v2/user/app/tiers
-controller/sim/v2/user/machines
-controller/sim/v2/user/groups
-controller/sim/v2/user/machines/{0}
-controller/sim/v2/user/machines/{0}/docker/containers
-controller/sim/v2/user/sam/targets/http
-controller/sim/v2/user/sam/targets/http/{0}
-controller/sim/v2/user/machines/{0}/processes
-controller/sim/v2/user/sam/target/{0}/events
+* controller/sim/v2/user/app
+* controller/sim/v2/user/app/nodes
+* controller/sim/v2/user/app/tiers
+* controller/sim/v2/user/machines
+* controller/sim/v2/user/groups
+* controller/sim/v2/user/machines/{0}
+* controller/sim/v2/user/machines/{0}/docker/containers
+* controller/sim/v2/user/sam/targets/http
+* controller/sim/v2/user/sam/targets/http/{0}
+* controller/sim/v2/user/machines/{0}/processes
+* controller/sim/v2/user/sam/target/{0}/events
 
 ## ExtractControllerAndApplicationConfiguration (3)
 Extracts Controller settings, and configuration of each Application in each Controller
@@ -81,8 +81,8 @@ Runs sequentially on 1 thread.
 
 REST API used:
 
-controller/rest/configuration
-controller/ConfigObjectImportExportServlet?applicationId={0}
+* controller/rest/configuration
+* controller/ConfigObjectImportExportServlet?applicationId={0}
 
 ## ExtractApplicationAndEntityMetrics (4)
 Extracts metrics for each Entity in each of the time ranges, with rollup true and false for each of the time ranges
@@ -93,7 +93,7 @@ Runs parallel with 1 thread per entity type, 8 threads total.
 
 REST API used:
 
-controller/rest/applications/{0}/metric-data
+* controller/rest/applications/{0}/metric-data
 
 ## ExtractApplicationAndEntityFlowmaps (5)
 Extracts Flowmaps for each Entity in each of the time ranges
@@ -104,11 +104,11 @@ Runs parallel with 1 thread per entity type, 5 threads total.
 
 RESTUI API used:
 
-controller/restui/applicationFlowMapUiService/application/{0}
-controller/restui/componentFlowMapUiService/component/{0}
-controller/restui/nodeFlowMapUiService/node/{0}
-controller/restui/btFlowMapUiService/businessTransaction/{0}
-controller/restui/backendFlowMapUiService/backend/{0}
+* controller/restui/applicationFlowMapUiService/application/{0}
+* controller/restui/componentFlowMapUiService/component/{0}
+* controller/restui/nodeFlowMapUiService/node/{0}
+* controller/restui/btFlowMapUiService/businessTransaction/{0}
+* controller/restui/backendFlowMapUiService/backend/{0}
 
 ## ExtractEventsAndHealthRuleViolations (6)
 Extracts all Events and Health Rule Violations in each Application in each of the time ranges
@@ -123,8 +123,8 @@ These subsets of events are supported: [EVENT_TYPES](../blob/master/ProcessingSt
 
 REST API used:
 
-controller/rest/applications/{0}/problems/healthrule-violations
-controller/rest/applications/{0}/events
+* controller/rest/applications/{0}/problems/healthrule-violations
+* controller/rest/applications/{0}/events
 
 ## ExtractSnapshots (7)
 Extracts all snapshots in each Application in each of the time ranges
@@ -135,11 +135,11 @@ Runs parallel with 8 threads extracting data. Can be overridden with --sequentia
 
 RESTUI API used:
 
-controller/restui/snapshot/snapshotListDataWithFilterHandle (list of snapshots)
-controller/restui/snapshot/getFilteredRSDListData (list of segments)
-controller/restui/snapshot/getRequestSegmentById (segment detail)
-controller/restui/snapshot/getErrorsForRsd (segment error detail
-controller/restui/snapshot/getCallGraphRoot (segment call graph)
+* controller/restui/snapshot/snapshotListDataWithFilterHandle (list of snapshots)
+* controller/restui/snapshot/getFilteredRSDListData (list of segments)
+* controller/restui/snapshot/getRequestSegmentById (segment detail)
+* controller/restui/snapshot/getErrorsForRsd (segment error detail
+* controller/restui/snapshot/getCallGraphRoot (segment call graph)
 
 # Index Phase
 ## IndexControllersApplicationsAndEntities (11)
