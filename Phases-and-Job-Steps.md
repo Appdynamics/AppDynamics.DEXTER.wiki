@@ -35,21 +35,21 @@ Runs sequentially on 1 thread.
 
 REST API used:
 
-controller/rest/serverstatus
-controller/rest/applications
-controller/rest/applications/{0}
-controller/rest/applications/{0}/tiers
-controller/rest/applications/{0}/nodes
-controller/rest/applications/{0}/business-transactions
-controller/rest/applications/{0}/backends
-controller/rest/applications/{0}/metric-data
+* controller/rest/serverstatus
+* controller/rest/applications
+* controller/rest/applications/{0}
+* controller/rest/applications/{0}/tiers
+* controller/rest/applications/{0}/nodes
+* controller/rest/applications/{0}/business-transactions
+* controller/rest/applications/{0}/backends
+* controller/rest/applications/{0}/metric-data
 
 RESTUI API used:
 
-controller/auth?action=login
-controller/restui/backendUiService/backendListViewData/{0}/false
-controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
-controller/restui/informationPointUiService/getAllInfoPointsListViewData
+* controller/auth?action=login
+* controller/restui/backendUiService/backendListViewData/{0}/false
+* controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
+* controller/restui/informationPointUiService/getAllInfoPointsListViewData
 
 ## ExtractControllerSIMApplicationsAndEntities (2)
 Extracts list of Applications in each Controller and Entities in each Application
