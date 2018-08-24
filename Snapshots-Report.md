@@ -330,8 +330,9 @@ ToEntityName | String | Name of Entity that this call was made to
 ToEntityType | String | Type of Entity that this call was made to
 Occurred | DateTime | When Segment was taken, local time
 OccurredUtc | DateTime | When Segment was taken, UTC time
-Duration | Integer | Duration of Exit Call, in milliseconds
+Duration | Integer | Duration of Exit Call, in milliseconds, for all calls in this line
 DurationRange | String | String representing bucket into which Duration fits
+AvgDuration | Integer | Duration of Exit Call, in milliseconds, for single call. Different from Duration if NumCalls > 0
 ExitType | String | Type of Exit Call
 Detail | String | Detail information of the Exit Call
 Framework | String | Type of framework as determined by indexing process using mapping from MethodNamespaceTypeMapping.csv
