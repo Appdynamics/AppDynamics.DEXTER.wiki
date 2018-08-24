@@ -6,6 +6,7 @@ This PowerBI report provides visual exploration tools for navigating the same da
 # Report Contents
 Data | Notes
 -- | -- 
+Scatter Plots | ----
 [Applications ART vs CPM](#applications-art-vs-cpm) |
 [Tiers ART vs CPM](#tiers-art-vs-cpm) |
 [Nodes ART vs CPM](#nodes-art-vs-cpm) |
@@ -14,6 +15,7 @@ Data | Notes
 [Service Endpoints ART vs CPM](#service-endpoints-art-vs-cpm) |
 [Errors EPM](#errors-epm) |
 [Information Points ART vs CPM](#information-points-art-vs-cpm) |
+Pivot Matrix | ----
 [Applications Matrix](#applications-matrix) |
 [Tiers Matrix](#tiers-matrix) |
 [Nodes Matrix](#nodes-matrix) |
@@ -22,6 +24,15 @@ Data | Notes
 [Service Endpoints Matrix](#business-transactions-matrix) |
 [Errors Matrix](#service-endpoints-matrix) |
 [Information Points Matrix](#information-points-matrix) |
+Time Series Graphs | ----
+[Applications Metrics](#applications-metrics) |
+[Tiers Metrics](#tiers-metrics) |
+[Nodes Metrics](#nodes-metrics) |
+[Backends Metrics](#backends-metrics) |
+[Business Transactions Metrics](#business-transactions-metrics) |
+[Service Endpoints Metrics](#business-transactions-metrics) |
+[Errors Metrics](#service-endpoints-metrics) |
+[Information Points Metrics](#information-points-metrics) |
 
 # Applications ART vs CPM
 ![Report Image](../blob/master/docs/powerbi/EntityMetrics/ApplicationsARTvsCPM.png?raw=true)
@@ -86,3 +97,35 @@ Data | Notes
 # Information Points Matrix
 ![Report Image](../blob/master/docs/powerbi/EntityMetrics/InformationPointsMatrix.png?raw=true)
 [Full Size](../blob/master/docs/powerbi/EntityMetrics/InformationPointsMatrix.png?raw=true)
+
+# Applications Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/ApplicationsMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/ApplicationsMetrics.png?raw=true)
+
+# Tiers Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/TiersMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/TiersMetrics.png?raw=true)
+
+# Nodes Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/NodesMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/NodesMetrics.png?raw=true)
+
+# Backends Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/BackendsMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/BackendsMetrics.png?raw=true)
+
+# Business Transactions Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/BusinessTransactionsMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/BusinessTransactionsMetrics.png?raw=true)
+
+# Service Endpoints Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/ServiceEndpointsMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/ServiceEndpointsMetrics.png?raw=true)
+
+# Errors Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/ErrorsMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/ErrorsMetrics.png?raw=true)
+
+# Information Points Metrics
+![Report Image](../blob/master/docs/powerbi/EntityMetrics/InformationPointsMetrics.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/EntityMetrics/InformationPointsMetrics.png?raw=true)
