@@ -1,5 +1,5 @@
 # Overview
-Entity Flowmaps report shows flow between components in each Application, Tier, Node, Business Transaction and Backend.
+Entity Flowmaps report (EntityFlowmaps.pbit) shows flow between components in each Application, Tier, Node, Business Transaction and Backend.
 
 This PowerBI report provides visual exploration tools for navigating the same data as [Entity Metrics](Entity-Metrics-Report) report.
 
