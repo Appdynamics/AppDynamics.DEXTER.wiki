@@ -1,7 +1,7 @@
 # Overview
 Entity Metrics report (EntityMetrics.pbit) shows summary for all Metrics for each transactional metrics for every detected Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point and individual time series for entire time range
 
-This PowerBI report provides visual exploration tools for navigating the same data as [Entity Metrics](Entity-Metrics-Report) report.
+This PowerBI report provides visual exploration tools for navigating the same data as [Entity Metrics](Entity-Metrics-Report) and [Entity Metric Graphs](Entity-Metric-Graphs-Report) reports.
 
 # Report Contents
 Data | Notes
