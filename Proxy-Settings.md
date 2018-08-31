@@ -37,7 +37,7 @@ If you want to run DEXTER through real proxy you can uncomment this and edit you
             <!--
             This proxy is for the authenticated proxy on your network
             -->
-            <proxy proxyaddress="http://youruser:yourpassword@your.proxy.url.com:8080" />
+            <proxy proxyaddress="http://youruser:yourpassword@your.proxy.url.com:12345" />
         </defaultProxy>
     </system.net>
 ```
