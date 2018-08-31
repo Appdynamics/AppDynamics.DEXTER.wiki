@@ -13,7 +13,7 @@
   * [Durations of Job Steps](Durations-of-Job-Steps)
   * [Controller Impact](Controller-Impact)
   * [Log Files](Log-Files)
-  * [Proxy Settings](Proxy Settings)
+  * [Proxy Settings](Proxy-Settings)
 * [Excel Reports](Home#excel-report-descriptions)
   * [Detected Entities](Detected-Entities-Report)
   * [Detected SIM Entities](Detected-SIM-Entities-Report)
