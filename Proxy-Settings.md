@@ -41,3 +41,6 @@ If you want to run DEXTER through real proxy you can uncomment this and edit you
         </defaultProxy>
     </system.net>
 ```
+
+# .NET Core Framework on Windows on Mac
+I am not sure how the proxy settings work here yet. I'll research and update this article
