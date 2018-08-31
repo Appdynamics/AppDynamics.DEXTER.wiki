@@ -15,3 +15,29 @@ Default setting is to use Windows system defaults (Internet Explorer\Settings\Co
         </defaultProxy>
     </system.net>  
 ```
+
+If you want to run DEXTER through Fiddler locally, you can uncomment this:
+
+```XML
+    <system.net>  
+        <defaultProxy enabled="true" useDefaultCredentials="true">
+            <!--
+            This proxy setting is for local Fiddler debugging
+            -->
+            <proxy proxyaddress="http://127.0.0.1:8888" />
+        </defaultProxy>
+    </system.net>
+```
+
+If you want to run DEXTER through real proxy you can uncomment this and edit your proxy settings:
+
+```XML
+    <system.net>  
+        <defaultProxy enabled="true" useDefaultCredentials="true">
+            <!--
+            This proxy is for the authenticated proxy on your network
+            -->
+            <proxy proxyaddress="http://youruser:yourpassword@your.proxy.url.com:8080" />
+        </defaultProxy>
+    </system.net>
+```
