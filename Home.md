@@ -53,6 +53,8 @@ For example, on MacOS or Linux:
 dotnet exec netcoreapp2.0/AppDynamics.Dexter.dll -j MyJob.json
 ```
 
+If you need to, configure [Proxy Settings](Proxy-Settings).
+
 ## Understand What is Going On
 Understand which metrics are extracted by default and add your own [Metric Sets](Metric-Sets) to extract more.
 
