@@ -5,7 +5,7 @@ Proxy settings are stored in `net471\AppDynamics.Dexter.exe.config'.
 
 Default setting is to use Windows system defaults (Internet Explorer\Settings\Connections):
 
-`
+```XML
     <system.net>  
         <defaultProxy enabled="true" useDefaultCredentials="true">
             <!--
@@ -14,4 +14,4 @@ Default setting is to use Windows system defaults (Internet Explorer\Settings\Co
             <proxy usesystemdefault="true" />
         </defaultProxy>
     </system.net>  
-`
+```
