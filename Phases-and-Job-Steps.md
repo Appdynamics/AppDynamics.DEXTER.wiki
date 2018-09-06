@@ -14,6 +14,8 @@ The phases are broken out into multiple steps, also ran in certain sequence.
 
 Some steps run multiple threads in parallel to speed things up. 
 
+Only Extract phase requires access to the Controller. Index and Report phase work on downloaded data.
+
 # Validation Phase
 Validates job file for validity
 Prompts for Controller credentials
