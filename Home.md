@@ -141,7 +141,7 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Configuration comparison report of the selected dataset (like https://github.com/Appdynamics/ConfigurationComparer only better)~~ Completed in 1.0.0.29
 * ~~Extraction and reports on Server Visibility metadata~~ and maybe metrics - Completed in 1.0.0.32
 * ~~Better storage and faster speed of processing of Snapshots during Extraction and Indexing phase~~ - Completed in 1.0.0.33
-* Extraction and Reports on Database Monitoring - working on it right now
+* ~~Extraction and Reports on Database Monitoring~~ - completed in 1.0.0.35
 * Tableau templates similar to those already available for PowerBI
 * Extraction and reports on End User Monitoring metadata and maybe metrics
 * Extraction and reports on Dashboards metadata
