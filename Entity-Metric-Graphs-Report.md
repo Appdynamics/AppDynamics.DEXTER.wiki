@@ -26,7 +26,6 @@ Data | Pivot
 [Entity Metrics](#entitymetrics) | 
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
