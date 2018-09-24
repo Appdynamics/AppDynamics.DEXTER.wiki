@@ -38,7 +38,6 @@ Data | Pivot
 [10.Business Data](#10business-data) | [10.Business Data.Type](#10business-datatype), [10.Business Data.Timeline](#10business-datatimeline)
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
