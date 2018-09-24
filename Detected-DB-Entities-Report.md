@@ -36,7 +36,7 @@ Data | Pivot
 [4.Appplications](#4applications) | 
 [5.Collector Definitions](#5collector-definitions) |
 [6.Collectors](#6collectors) | [6.Collectors.Type](#6collectorstype)
-[8.Machine Properties](#8machine-properties) | [8.Machine Properties.Type](#8machine-propertiestype)
+[7.Queries](#queries) | [7.Queries.Type](#queriestype)
 [9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
 [10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
 [11.Machine CPUs](#11machine-cpus) | [11.Machine CPUs.Type](#11machine-cpustype)
@@ -138,7 +138,7 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 ## 6.Collectors
-This sheet provides information about all Collector Definitions in all DB  Applications in all Controllers covered by this report.
+This sheet provides information about all Collectors in all DB  Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -168,7 +168,51 @@ CollectorLink | URL | Link to Collector in Controller
 ## 6.Collectors.Type
 
 ## 7.Queries
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	QueryHash	Query	SQLClauseType	SQLJoinType	SQLGroupBy	SQLHaving	SQLOrderBy	SQLUnion	SQLWhere	Name	Namespace	Client	Calls	ExecTime	ExecTimeSpan	AvgExecTime	AvgExecRange	Weight	IsSnapCorrData	IsSnapWindowData	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	QueryID	QueryLink
+This sheet provides information about all Queries in all Collectors in all DB  Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+QueryHash | String | Hash of query
+QueryHash | String | Hash of query
+Query | String | Query that was executed
+SQLClauseType | String | Type of SQL clause DML: SELECT, INSERT, UPDATE, DELETE, TRUNCATE; DDL: CREATE, ALTER, DROP; Security: GRANT, REVOKE; Stored Procedures: PROCCALL
+SQLJoinType | String | Join types: INNER, LEFT, RIGHT, FULL, SELF, CROSS
+SQLGroupBy | Boolean | Whether GROUP BY clause is present
+SQLHaving | Boolean | Whether HAVING clause is present
+SQLOrderBy | Boolean | Whether ORDER BY clause is present
+SQLUnion | Boolean | Whether UNION clause is present
+SQLWhere | Boolean | Whether WHERE clause is present
+Name | String | Name of the query. Mostly appears to be blank
+Namespace | String | Namespace of the query. Mostly appears to be blank
+Client | String | Not sure what that is
+Calls | Number | Number of calls to this entity
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+AvgExecTime | Number | Average duration of execution for single call to this entity
+AvgExecRange | String | String representing bucket into which Duration fits
+Weight | Number | Percentage of these executions against all others
+IsSnapCorrData | Boolean | Not sure what this is
+IsSnapWindowData | Boolean | Not sure what this is
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+QueryID | Integer | ID of Query
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+CollectorLink | URL | Link to Collector in Controller
+QueryLink | URL | Link to Query in Controller
 
 ## 7.Queries.Type
 
