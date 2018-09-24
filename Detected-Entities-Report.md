@@ -326,12 +326,12 @@ BackendType | String | Type of Backend
 NumProps | Integer | Number of properties in Backend
 Prop#Name (1-7) | String | Name of the N’th property
 Prop#Value (1-7) | String | Value of the N’th property
-TierName | String | Name of Tier that this Backend may be resolved to
-NodeName | String | Have no idea when this is set, but it is in the schema of the REST API call
+DBMonCollectorName | String | Name of the Database Monitoring Collector that is mapped to this Backend
+DBMonCollectorType | String | Type of the Database Monitoring Collector that is mapped to this Backend
 ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 BackendID | Integer | ID of Backend in Application
+DBMonCollectorConfigID | Integer | ID of Database Monitoring Collector that is mapped to this Backend
 DetailLink | Hyperlink | Link to the Entity Details report
 MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
 ControllerLink | URL | Link to Controller
