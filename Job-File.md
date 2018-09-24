@@ -92,7 +92,7 @@ SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, 
 Specifies whether Application is interpreted as Regular Expression or not
 
 ### Type (String)
-Specifies type of Application. Can be "APM", "SIM" or "WEB". 
+Specifies type of Application. Can be "APM", "SIM", "WEB" or "DB"
 
 If empty, "APM" is assumed.
 
@@ -108,7 +108,7 @@ Input section is a JSON object specifying what to extract (logical model, Config
             "To": "2018-01-31T21:00:00"
         },
         "Metrics": true,
-        "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
         "Flowmaps": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
