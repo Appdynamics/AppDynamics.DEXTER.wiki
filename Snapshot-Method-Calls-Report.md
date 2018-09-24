@@ -28,7 +28,6 @@ Data | Pivot
 [12.Call Occurrences](#12call-occurrences) | [12.Call Occurrences.Type](#12call-occurrencestype)
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
