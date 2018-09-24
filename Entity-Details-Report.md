@@ -28,7 +28,6 @@ Data | Pivot
 [8.Snapshots](#8snapshots) | 
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
