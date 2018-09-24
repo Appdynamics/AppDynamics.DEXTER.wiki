@@ -105,6 +105,7 @@ REST API used:
 
 * controller/rest/configuration
 * controller/ConfigObjectImportExportServlet?applicationId={0}
+* api/accounts/{0}/applications/{1}/sep
 
 ## ExtractApplicationAndEntityMetrics (5)
 Extracts metrics for each Entity in each of the time ranges, with rollup true and false for each of the time ranges
