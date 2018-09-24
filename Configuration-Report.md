@@ -52,6 +52,7 @@ Data | Pivot
 [18.MIDCs](#18midcs) |
 [19.HTTP DCs](#19http-dcs) |
 [20.Call Graph Settings](#20call-graph-settings) |
+[21.Service Endpoint Rules](#21service-endpoint-rules) |
 [30.Config Differences](#30config-differences) | [30.Config Differences.Type](#30config-differencestype)
 
 ## 1.Parameters
@@ -717,6 +718,27 @@ NumExcludePackages | Integer | Y | Number of packages excluded from call stack s
 MinSQLDuration | Integer | Y | Minimum duration of SQL statements in milliseconds
 IsRawSQLEnabled | Boolean | Y | Is Raw SQL capture enabled
 IsHotSpotEnabled | Boolean | Y | Is Hot Spot collection enabled
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+## 21.Service Endpoint Rules
+This sheet provides Service Endpoint information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM agent
+RuleName | String | Y | Name of the rule
+EntryPointType | String | | Type of entry point
+NamingConfigType | String | Y | Configuration naming strategy
+IsMonitoringEnabled | Bool | Y | Is transaction monitoring enabled
+DiscoveryType | String | Y | Type of discovery type
+IsDiscoveryEnabled | Bool | Y | Is automatic transaction naming enabled
+IsOverride | Bool | Y | Is override. Not sure what this is 
+RuleRawValue | String | Y | Raw value of the rule in XML
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
