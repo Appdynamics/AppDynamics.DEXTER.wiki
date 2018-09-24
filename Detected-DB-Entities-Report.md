@@ -305,7 +305,26 @@ CollectorID | Integer | ID of Collector
 UserID | Integer | ID of User
 
 ## 8.Users.Type
-TODO
+This sheet uses data in 8.Users sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Users querying databases by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | CollectorType | | 
+ | | DBUserName | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumUsers (Count) | 
+ | | | ExecTime (Average) | 
+ | | | Weight (Average) | 
+ | | | | AgentName
+
+Example report showing all users by type of database in all database collectors
+
+![](../blob/master/docs/reports/DetectedEntitiesDB/8.Users.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/8.Users.Type.png?raw=true)
 
 ## 9.Sessions
 This sheet provides information about all Sessions in all DB Applications in all Controllers covered by this report.
@@ -335,7 +354,27 @@ CollectorID | Integer | ID of Collector
 SessionID | Integer | ID of Session
 
 ## 9.Sessions.Type
-TODO
+This sheet uses data in 9.Sessions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Sessions with clients accessing databases by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | CollectorType | | 
+ | | ClientName | | 
+ | | SessionName | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumSessions (Count) | 
+ | | | ExecTime (Average) | 
+ | | | Weight (Average) | 
+ | | | | AgentName
+
+Example report showing all clients and sessions by type of database in all database collectors
+
+![](../blob/master/docs/reports/DetectedEntitiesDB/9.Sessions.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/9.Sessions.Type.png?raw=true)
 
 ## 10.Blocking Sessions
 This sheet provides information about all Blocking Sessions in all DB Applications in all Controllers covered by this report.
@@ -399,7 +438,26 @@ CollectorID | Integer | ID of Collector
 ClientID | Integer | ID of Client
 
 ## 11.Clients.Type
-TODO
+This sheet uses data in 11.Clients sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Clients accessing databases by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | CollectorType | | 
+ | | ClientName | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumClients (Count) | 
+ | | | ExecTime (Average) | 
+ | | | Weight (Average) | 
+ | | | | AgentName
+
+Example report showing all clients by type of database in all database collectors
+
+![](../blob/master/docs/reports/DetectedEntitiesDB/11.Clients.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/11.Clients.Type.png?raw=true)
 
 ## 12.Databases
 This sheet provides information about all Databases in all DB Applications in all Controllers covered by this report.
@@ -428,7 +486,26 @@ CollectorID | Integer | ID of Collector
 DatabaseID | Integer | ID of Database
 
 ## 12.Databases.Type
-TODO
+This sheet uses data in 12.Databases sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Databases by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | CollectorType | | 
+ | | DatabaseName | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumDBs (Count) | 
+ | | | ExecTime (Average) | 
+ | | | Weight (Average) | 
+ | | | | AgentName
+
+Example report showing all database by type of database in all database collectors
+
+![](../blob/master/docs/reports/DetectedEntitiesDB/12.Databases.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/12.Databases.Type.png?raw=true)
 
 ## 13.Modules
 This sheet provides information about all Modules in all DB Applications in all Controllers covered by this report.
@@ -457,7 +534,26 @@ CollectorID | Integer | ID of Collector
 ModuleID | Integer | ID of Module
 
 ## 13.Modules.Type
-TODO
+This sheet uses data in 13.Modules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Modules by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | CollectorType | | 
+ | | ModuleName | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumModules (Count) | 
+ | | | ExecTime (Average) | 
+ | | | Weight (Average) | 
+ | | | | AgentName
+
+Example report showing all modules by type of database in all database collectors
+
+![](../blob/master/docs/reports/DetectedEntitiesDB/13.Modules.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/13.Modules.Type.png?raw=true)
 
 ## 14.Programs
 This sheet provides information about all Programs in all DB Applications in all Controllers covered by this report.
@@ -486,7 +582,26 @@ CollectorID | Integer | ID of Collector
 ProgramID | Integer | ID of Program
 
 ## 14.Programs.Type
-TODO
+This sheet uses data in 14.Programs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Programs by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | CollectorType | | 
+ | | ProgramName | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumPrograms (Count) | 
+ | | | ExecTime (Average) | 
+ | | | Weight (Average) | 
+ | | | | AgentName
+
+Example report showing all programs by type of database in all database collectors
+
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/14.Programs.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesDB/14.Programs.Type.png?raw=true)
 
 ## 15.BTs
 This sheet provides information about all Wait States in all DB Applications in all Controllers covered by this report.
@@ -545,5 +660,22 @@ CollectorID | Integer | ID of Collector
 WaitStateID | Integer | ID of Wait State
 
 ## 16.Wait States.Type
-TODO
+This sheet uses data in 16.Wait States sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
+Default configuration provides breakdown of Wait States by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | CollectorType | | 
+ | | State | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumWaitStates (Count) | 
+ | | | ExecTime (Average) | 
+ | | | | AgentName
+
+Example report showing all wait states by type of database in all database collectors
+
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/16.Wait States.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesDB/16.Wait States.Type.png?raw=true)
