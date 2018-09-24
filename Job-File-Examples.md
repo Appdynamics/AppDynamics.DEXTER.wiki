@@ -9,7 +9,7 @@ ECommerce application from demo1 Controller:
             "To": "2017-12-29T20:00:00"
         },
         "Metrics": true,
-        "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
         "Flowmaps": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -76,7 +76,7 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
             "To": "2017-12-29T20:00:00"
         },
         "Metrics": true,
-        "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
         "Flowmaps": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -151,7 +151,7 @@ All Applications from demo1 Controller
             "To": "2017-12-29T20:00:00"
         },
         "Metrics": true,
-        "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
         "Flowmaps": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -218,7 +218,7 @@ All Applications from demo1 and demo2 Controllers
             "To": "2017-12-29T20:00:00"
         },
         "Metrics": true,
-        "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
         "Flowmaps": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -299,7 +299,7 @@ Use the following example to retrieve only Snapshots that match the following cr
             "To": "2017-12-29T20:00:00"
         },
         "Metrics": true,
-        "MetricsSelectionCriteria": ["Transaction", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles"],
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
         "Flowmaps": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
