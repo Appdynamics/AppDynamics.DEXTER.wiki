@@ -732,7 +732,7 @@ ApplicationName | String | | Name of Application
 TierName | String | | Name of Tier, if overridden
 AgentType | String | | Type of APM agent
 RuleName | String | Y | Name of the rule
-EntryPointType | String | | Type of entry point
+EntryPointType | String | Y | Type of entry point
 NamingConfigType | String | Y | Configuration naming strategy
 IsMonitoringEnabled | Bool | Y | Is transaction monitoring enabled
 DiscoveryType | String | Y | Type of discovery type
