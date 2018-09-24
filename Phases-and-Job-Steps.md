@@ -301,7 +301,7 @@ Runs only if (Input\Flowmaps=true, Input\Metrics=true, Input\Snapshots or Input\
 Runs parallel with 1 thread per entity type, 7 threads total.
 
 ## ReportFlameGraphs (31)
-Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions and all Snapsthos
+Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions
 
 Runs only if Input\Snapshots=true and Output\FlameGraphs=true
 
