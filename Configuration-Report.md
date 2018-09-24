@@ -56,7 +56,6 @@ Data | Pivot
 [30.Config Differences](#30config-differences) | [30.Config Differences.Type](#30config-differencestype)
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
