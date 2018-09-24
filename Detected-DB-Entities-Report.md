@@ -35,9 +35,7 @@ Data | Pivot
 [3.Controllers](#3controllers) | 
 [4.Appplications](#4applications) | 
 [5.Collector Definitions](#5collector-definitions) |
-
-[6.Nodes](#6nodes) | 
-[7.Machines](#7machines) | [7.Machines.Type](#7machinestype)
+[6.Collectors](#6collectors) | [6.Collectors.Type](#6collectorstype)
 [8.Machine Properties](#8machine-properties) | [8.Machine Properties.Type](#8machine-propertiestype)
 [9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
 [10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
@@ -139,9 +137,33 @@ ConfigID | Integer | ID of Collector Definition
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-
 ## 6.Collectors
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	Role	Calls	ExecTime	ExecTimeSpan	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	ControllerLink	ApplicationLink	CollectorLink
+This sheet provides information about all Collector Definitions in all DB  Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+Role | String | Database role as reported by Database Monitoring agent
+Calls | Number | Number of calls to this entity
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+CollectorLink | URL | Link to Collector in Controller
 
 ## 6.Collectors.Type
 
