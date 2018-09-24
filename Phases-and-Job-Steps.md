@@ -29,7 +29,7 @@ controller/rest/applications
 
 # Extract Phase
 ## ExtractControllerApplicationsAndEntities (1)
-Extracts list of Applications in each Controller and Entities in each Application
+Extracts list of Applications in each Controller and Entities in each Application for APM Applications
 
 Runs always on the applications of Type="APM"
 
@@ -54,7 +54,7 @@ RESTUI API used:
 * controller/restui/informationPointUiService/getAllInfoPointsListViewData
 
 ## ExtractControllerSIMApplicationsAndEntities (2)
-Extracts list of Applications in each Controller and Entities in each Application
+Extracts list of Applications in each Controller and Entities in each Application for Server Monitoring Applications
 
 Runs always on the applications of Type="SIM"
 
@@ -74,7 +74,27 @@ REST API used:
 * controller/sim/v2/user/machines/{0}/processes
 * controller/sim/v2/user/sam/target/{0}/events
 
-## ExtractControllerAndApplicationConfiguration (3)
+## ExtractControllerDBApplicationsAndEntities (3)
+Extracts list of Applications in each Controller and Entities in each Application for Database Monitoring Applications
+
+Runs always on the applications of Type="DB"
+
+Runs parallel on 4 threads.
+
+REST API used:
+
+* controller/rest/databases/collectors
+* controller/databasesui/databases/list
+* controller/restui/databases/list
+* controller/databasesui/waitStateFiltering/getAllWaitStatesForDBServer/{0}
+* controller/restui/databases/reports/waitReportData?dbId={0}
+* controller/restui/databases/queryListData
+* controller/restui/databases/clientListData
+* controller/restui/databases/getBlockingTreeData?dbId={0}
+* controller/restui/databases/getBlockingTreeChildrenData?dbId={0}
+* controller/databasesui/snapshot/getBTListViewData
+
+## ExtractControllerAndApplicationConfiguration (4)
 Extracts Controller settings, and configuration of each Application in each Controller
 
 Runs only if Input\Configuration=true
@@ -86,7 +106,7 @@ REST API used:
 * controller/rest/configuration
 * controller/ConfigObjectImportExportServlet?applicationId={0}
 
-## ExtractApplicationAndEntityMetrics (4)
+## ExtractApplicationAndEntityMetrics (5)
 Extracts metrics for each Entity in each of the time ranges, with rollup true and false for each of the time ranges
 
 Runs only if Input\Metrics=true
@@ -97,7 +117,7 @@ REST API used:
 
 * controller/rest/applications/{0}/metric-data
 
-## ExtractApplicationAndEntityFlowmaps (5)
+## ExtractApplicationAndEntityFlowmaps (6)
 Extracts Flowmaps for each Entity in each of the time ranges
 
 Runs only if Input\Flowmaps=true
@@ -112,7 +132,7 @@ RESTUI API used:
 * controller/restui/btFlowMapUiService/businessTransaction/{0}
 * controller/restui/backendFlowMapUiService/backend/{0}
 
-## ExtractEventsAndHealthRuleViolations (6)
+## ExtractEventsAndHealthRuleViolations (7)
 Extracts all Events and Health Rule Violations in each Application in each of the time ranges
 
 Runs only if Input\Events=true
@@ -128,7 +148,7 @@ REST API used:
 * controller/rest/applications/{0}/problems/healthrule-violations
 * controller/rest/applications/{0}/events
 
-## ExtractSnapshots (7)
+## ExtractSnapshots (8)
 Extracts all snapshots in each Application in each of the time ranges
 
 Runs only if Input\Snapshot=true
@@ -158,42 +178,49 @@ Runs always for applications of Type="SIM"
 
 Runs sequentially on 1 thread.
 
-## IndexControllerAndApplicationConfiguration (13)
+## IndexControllerDBApplicationsAndEntities (13)
+Converts lists of Entities into data warehouse CSV format
+
+Runs always for applications of Type="DB"
+
+Runs sequentially on 1 thread.
+
+## IndexControllerAndApplicationConfiguration (14)
 Converts Controller and Application configuration into data warehouse CSV format
 
 Runs only if Input\Configuration=true
 
 Runs sequentially on 1 thread.
 
-## IndexApplicationConfigurationComparison (14)
+## IndexApplicationConfigurationComparison (15)
 Compares all Application configuration against reference application 
 
 Runs only if Input\Configuration=true
 
 Runs sequentially on 1 thread.
 
-## IndexApplicationAndEntityMetrics (15)
+## IndexApplicationAndEntityMetrics (16)
 Converts Metric data for all Entities into data warehouse CSV format
 
 Runs only if Input\Metrics=true
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## IndexApplicationAndEntityFlowmaps (16)
+## IndexApplicationAndEntityFlowmaps (17)
 Converts flowmap data for all Entities into data warehouse CSV format
 
 Runs only if Input\Flowmaps=true
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
-## IndexEventsAndHealthRuleViolations (17)
+## IndexEventsAndHealthRuleViolations (18)
 Converts Event data for all Entities into data warehouse CSV format
 
 Runs only if Input\Events=true
 
 Runs sequential.
 
-## IndexSnapshots (18)
+## IndexSnapshots (19)
 Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into data warehouse CSV format, enriching data along the way
 
 Runs only if Input\Snapshot=true
@@ -210,63 +237,70 @@ Runs only if Output\DetectedEntities=true
 
 Runs sequential.
 
-## ReportControlerSIMApplicationsAndEntities (21)
+## ReportControlerSIMApplicationsAndEntities (22)
 Creates "Detected Entities" report for all Entities in each Application of Type="SIM"
 
 Runs only if Output\DetectedEntities=true
 
 Runs sequential.
 
-## ReportControllerAndApplicationConfiguration (23)
+## ReportControlerDBApplicationsAndEntities (23)
+Creates "Detected Entities" report for all Entities in each Application of Type="DB"
+
+Runs only if Output\DetectedEntities=true
+
+Runs sequential.
+
+## ReportControllerAndApplicationConfiguration (24)
 Creates "Detected Configuration" report for all Applications
 
 Runs only if Input\Configuration=true and Output\Configuration=true
 
 Runs sequential.
 
-## ReportApplicationAndEntityMetrics (24)
+## ReportApplicationAndEntityMetrics (25)
 Creates "Entity Metrics" report with Calls Per Minute/Average Response Time/Errors Per Minute information for all time range and hourly breakdowns for all Entities in each Application
 
 Runs only if Input\Metrics=true and Output\EntityMetrics=true
 
 Runs sequential.
 
-## ReportApplicationAndEntityMetricGraphs (25)
+## ReportApplicationAndEntityMetricGraphs (26)
 Created "Entity Metric Graphs" Report with Calls Per Minute/Average Response Time/Errors Per Minute information as well as all other metric information for all time ranges and hourly breakdowns for all Entities in each Application, including metric detail and visual graphs
 
 Runs only if Input\Metrics=true and Output\EntityMetricGraphs=true
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## ReportEventsAndHealthRuleViolations (26)
+## ReportEventsAndHealthRuleViolations (27)
 Creates "Detected Events" report for all Applications 
 
 Runs only if Input\Events=true and Output\Events=true
 
 Runs sequential.
 
-## ReportSnapshots (27)
+## ReportSnapshots (28)
 Creates "Snapshots" report for all Applications, including Snapshot, Segment, Exit Call, Service Endpoint, Business Data and Error data
 
 Runs only if Input\Snapshot=true and Output\Snapshot=true
 
 Runs sequential.
 
-## ReportSnapshotsMethodCallLines (28)
+## ReportSnapshotsMethodCallLines (29)
 Creates "Snapshot Method Calls" report for all Applications, including including Method Call and Method Call Frequency sheets
 
 Runs only if Input\Snapshot=true and Output\Snapshot=true
 
 Runs sequential.
 
-## ReportIndividualApplicationAndEntityDetails (29)
+## ReportIndividualApplicationAndEntityDetails (30)
 Creates "Entity Details" Report for each Entity in each Application
 
 Runs only if (Input\Flowmaps=true, Input\Metrics=true, Input\Snapshots or Input\Events=true) and Output\EntityDetails=true
 
 Runs parallel with 1 thread per entity type, 7 threads total.
 
-## ReportFlameGraphs (30)
+## ReportFlameGraphs (31)
 Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions and all Snapsthos
 
 Runs only if Input\Snapshots=true and Output\FlameGraphs =true
