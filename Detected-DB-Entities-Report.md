@@ -36,7 +36,7 @@ Data | Pivot
 [4.Appplications](#4applications) | 
 [5.Collector Definitions](#5collector-definitions) |
 [6.Collectors](#6collectors) | [6.Collectors.Type](#6collectorstype)
-[7.Queries](#queries) | [7.Queries.Type](#queriestype)
+[7.Queries](#7queries) | [7.Queries.Type](#7queriestype)
 [9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
 [10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
 [11.Machine CPUs](#11machine-cpus) | [11.Machine CPUs.Type](#11machine-cpustype)
