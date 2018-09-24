@@ -329,7 +329,6 @@ Prop#Value (1-7) | String | Value of the N’th property
 DBMonCollectorName | String | Name of the Database Monitoring Collector that is mapped to this Backend
 DBMonCollectorType | String | Type of the Database Monitoring Collector that is mapped to this Backend
 ApplicationID | Integer | ID of Application in Controller
-NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 BackendID | Integer | ID of Backend in Application
 DBMonCollectorConfigID | Integer | ID of Database Monitoring Collector that is mapped to this Backend
 DetailLink | Hyperlink | Link to the Entity Details report
