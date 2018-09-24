@@ -173,7 +173,7 @@ CollectorLink | URL | Link to Collector in Controller
 ## 6.Collectors.Type
 This sheet uses data in 6.Collectors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Machine Networks Speeds by State/Network Name in all Controllers, Applications and Tiers.
+Default configuration provides breakdown of Database Collectors by type in all Controllers, summarized by their reporting status.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
@@ -244,7 +244,39 @@ CollectorLink | URL | Link to Collector in Controller
 QueryLink | URL | Link to Query in Controller
 
 ## 7.Queries.Type
-TODO
+This sheet uses data in 7.Queries sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of various query types by Number of Calls, Execution time and Weight across all Controllers and Collectors.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | SQLClauseType | | 
+ | | Query | | 
+ | | CollectorType | | 
+ | | Controller | | 
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumQueries (Count) | 
+ | | | Calls (Sum) | 
+ | | | AvgExecTime (Average) | 
+ | | | Weight (Average) | 
+ | | | | AgentName
+ | | | | SQLJoinType
+ | | | | SQLGroupBy
+ | | | | SQLHaving
+ | | | | SQLOrderBy
+ | | | | SQLUnion
+ | | | | SQLWhere
+
+Example report showing all types of queries from couple of dozen of various databases, grouped by their SQL clause type
+
+![](../blob/master/docs/reports/DetectedEntitiesDB/7.Queries.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/7.Queries.Type.png?raw=true)
+
+Here is the report that is filtered to to only SELECT queries that contain WHERE statement and sorted by number of Calls
+
+![](../blob/master/docs/reports/DetectedEntitiesDB/7.Queries.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/7.Queries.Type.Filtered.png?raw=true)
 
 ## 8.Users
 This sheet provides information about all Users in all DB Applications in all Controllers covered by this report.
