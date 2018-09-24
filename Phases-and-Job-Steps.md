@@ -303,7 +303,7 @@ Runs parallel with 1 thread per entity type, 7 threads total.
 ## ReportFlameGraphs (31)
 Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions and all Snapsthos
 
-Runs only if Input\Snapshots=true and Output\FlameGraphs =true
+Runs only if Input\Snapshots=true and Output\FlameGraphs=true
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
