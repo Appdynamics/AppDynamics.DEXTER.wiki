@@ -4,7 +4,7 @@ Detected DB Entities report shows information about each and every detected Enti
 It is only generated if user requested DB application (ApplicationType=DB) in Target in Job File.
 
 # Report File Locations
-Detected DB Entities report is produced when Output.DetectedEntities=True and when the SIM application was queried.
+Detected DB Entities report is produced when Output.DetectedEntities=True and when the DB application was queried.
 
 Detected DB Entities report has the following file format `Report\DetectedEntities.DB.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
@@ -39,7 +39,7 @@ Data | Pivot
 [7.Queries](#7queries) | [7.Queries.Type](#7queriestype)
 [8.Users](#8users) | [8.Users.Type](#8userstype)
 [9.Sessions](#9sessions) | [9.Sessions.Type](#9sessionstype)
-[10.Blocking Sessions](#10blocking-sessions) | [10.Blocking Sessions.Type](#10blocking-sessionstype) 
+[10.Blocking Sessions](#10blocking-sessions) | 
 [11.Clients](#11clients) | [11.Clients.Type](#11clientstype)
 [12.Databases](#12databases) | [12.Databases.Type](#12databasestype)
 [13.Modules](#13modules) | [13.Modules.Type](#13modulestype)
@@ -171,26 +171,21 @@ ApplicationLink | URL | Link to Application in Controller
 CollectorLink | URL | Link to Collector in Controller
 
 ## 6.Collectors.Type
-TODO
-
-This sheet uses data in 10.Machine Networks sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 6.Collectors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Machine Networks Speeds by State/Network Name in all Controllers, Applications and Tiers.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- Speed | | | 
- | | State | | 
- | | NetworkName | | 
+ CollectorStatus | | | 
+ | | CollectorType | | 
  | | Controller | | 
- | | TierName | | 
- | | MachineName | | 
- | | IP4Address | | 
- | | | MachineID (Count) | 
- | | | | Enabled
- | | | | PluggedIn
- | | | | Duplex
- | | | | MTU
+ | | CollectorName | | 
+ | | Host | | 
+ | | | NumCollections (Count) | 
+ | | | Calls (Sum) | 
+ | | | ExecTime (Average) | 
+ | | | | AgentName
 
 Example report showing 12K Network Adapters in various stages of reporting and with different speeds
 
