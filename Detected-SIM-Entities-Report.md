@@ -42,7 +42,6 @@ Data | Pivot
 [13.Machine Processes](#13machine-processes) | [13.Machine Processes.Type](#13machine-processestype)
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
