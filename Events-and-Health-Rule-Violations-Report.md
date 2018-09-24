@@ -30,7 +30,6 @@ Data | Pivot
 [6.HR Violations](#6hr-violations) | [6.HR Violations.Type](#6hr-violationstype)
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -61,7 +60,6 @@ NumApps | Integer | Number of APM Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
 ## 4.Applications
-
 This sheet provides Event summary information about all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
