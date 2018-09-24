@@ -48,7 +48,6 @@ Data | Pivot
 [11.Information Points](#11-information-points) | [11.Information Points.Type](#11information-pointstype)
 
 ## 1.Parameters
-
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
