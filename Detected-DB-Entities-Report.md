@@ -37,11 +37,16 @@ Data | Pivot
 [5.Collector Definitions](#5collector-definitions) |
 [6.Collectors](#6collectors) | [6.Collectors.Type](#6collectorstype)
 [7.Queries](#7queries) | [7.Queries.Type](#7queriestype)
-[9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
-[10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
-[11.Machine CPUs](#11machine-cpus) | [11.Machine CPUs.Type](#11machine-cpustype)
-[12.Machine Containers](#12machine-containers) | 
-[13.Machine Processes](#13machine-processes) | [13.Machine Processes.Type](#13machine-processestype)
+[8.Users](#8users) | [8.Users.Type](#8userstype)
+[9.Sessions](#9sessions) | [9.Sessions.Type](#9sessionstype)
+[10.Blocking Sessions](#10blocking-sessions) | [10.Blocking Sessions.Type](#10blocking-sessionstype) 
+[11.Clients](#11clients) | [11.Clients.Type](#11clientstype)
+[12.Databases](#12databases) | [12.Databases.Type](#12databasestype)
+[13.Modules](#13modules) | [13.Modules.Type](#13modulestype)
+[14.Programs](#14programs) | [14.Programs.Type](#14programstype)
+[15.BTs](#15bts) |
+[16.Wait States](#16wait-states) | [16.Wait States.Type](#16wait-statestype)
+
 
 ## 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
@@ -94,7 +99,7 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 ## 5.Collector Definitions
-This sheet provides information about all Collector Definitions in all DB  Applications in all Controllers covered by this report.
+This sheet provides information about all Collector Definitions in all DB Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -138,7 +143,7 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 ## 6.Collectors
-This sheet provides information about all Collectors in all DB  Applications in all Controllers covered by this report.
+This sheet provides information about all Collectors in all DB Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -166,9 +171,10 @@ ApplicationLink | URL | Link to Application in Controller
 CollectorLink | URL | Link to Collector in Controller
 
 ## 6.Collectors.Type
+TODO
 
 ## 7.Queries
-This sheet provides information about all Queries in all Collectors in all DB  Applications in all Controllers covered by this report.
+This sheet provides information about all Queries in all Collectors in all DB Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -180,7 +186,6 @@ AgentName | String | Name of Database Agent that is assigned to serve this Colle
 Host | String | Hostname of the database server
 Port | Integer | Port of the database server
 UserName | String | User name of the user used to access the database server
-QueryHash | String | Hash of query
 QueryHash | String | Hash of query
 Query | String | Query that was executed
 SQLClauseType | String | Type of SQL clause DML: SELECT, INSERT, UPDATE, DELETE, TRUNCATE; DDL: CREATE, ALTER, DROP; Security: GRANT, REVOKE; Stored Procedures: PROCCALL
@@ -215,47 +220,282 @@ CollectorLink | URL | Link to Collector in Controller
 QueryLink | URL | Link to Query in Controller
 
 ## 7.Queries.Type
+TODO
 
 ## 8.Users
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	DBUserName	ExecTime	ExecTimeSpan	Weight	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	UserID
+This sheet provides information about all Users in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+DBUserName | String | Database user name that is executing queries
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+UserID | Integer | ID of User
 
 ## 8.Users.Type
+TODO
 
 ## 9.Sessions
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	SessionName	ClientName	ExecTime	ExecTimeSpan	Weight	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	SessionID
+This sheet provides information about all Sessions in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+SessionName | String | Session name of the session executing queries
+ClientName | String | Client within the the session executing queries
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+SessionID | Integer | ID of Session
 
 ## 9.Sessions.Type
+TODO
 
 ## 10.Blocking Sessions
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	BlockingSessionName	BlockingClientName	BlockingDBUserName	OtherSessionName	OtherClientName	OtherDBUserName	QueryHash	Query	BlockTime	BlockTimeSpan	FirstOccurrence	FirstOccurrenceUtc	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	BlockingSessionID
+This sheet provides information about all Blocking Sessions in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+BlockingSessionName | String | Session name of the session that is blocking
+BlockingClientName | String | Client within the the session executing queries that is blocking
+BlockingDBUserName | String | Database user name of the Session that is blocking
+OtherSessionName | String | Session name of the session that is blocked
+OtherClientName | String | Client within the the session executing queries that is blocked
+OtherDBUserName | String | Database user name of the Session that is blocked
+QueryHash | String | Hash of query
+Query | String | Query that was executed
+BlockTime | Number | Duration of blocked time
+ExecTimeSpan | TimeSpan | Duration of blocked time
+Weight | Number | Percentage of these executions against all others
+FirstOccurrence | DateTime | Beginning of first occurrence, local time
+FirstOccurrenceUtc | DateTime | Beginning of first occurrence, UTC time
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+BlockingSessionID | Integer | ID of Blocking Session
 
 ## 11.Clients
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	ClientName	ExecTime	ExecTimeSpan	Weight	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	ClientID
+This sheet provides information about all Clients in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+ClientName | String | Client executing queries
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+ClientID | Integer | ID of Client
 
 ## 11.Clients.Type
+TODO
 
 ## 12.Databases
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	DatabaseName	ExecTime	ExecTimeSpan	Weight	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	DatabaseID
+This sheet provides information about all Databases in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+DatabaseName | String | Database being queried
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+DatabaseID | Integer | ID of Database
 
 ## 12.Databases.Type
+TODO
 
 ## 13.Modules
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	ModuleName	ExecTime	ExecTimeSpan	Weight	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	ModuleID
+This sheet provides information about all Modules in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+ModuleName | String | Module being invoked
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+ModuleID | Integer | ID of Module
 
 ## 13.Modules.Type
+TODO
 
 ## 14.Programs
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	ProgramName	ExecTime	ExecTimeSpan	Weight	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	ProgramID
+This sheet provides information about all Programs in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+ProgramName | String | Program being invoked
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+ProgramID | Integer | ID of Program
 
 ## 14.Programs.Type
+TODO
 
 ## 15.BTs
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	ApplicationName	BTName	Calls	ExecTime	ExecTimeSpan	AvgExecTime	AvgExecRange	Weight	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	ApplicationID	BTID
+This sheet provides information about all Wait States in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+ApplicationName | String | APM Application that contains Business Transactions that call this Database
+BTName | String | APM Business Transaction that call this Database
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+AvgExecTime | Number | Average duration of execution for single call to this entity
+AvgExecRange | String | String representing bucket into which Duration fits
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+ApplicationID | Integer | ID of Application in Controller
+BTID | Integer | ID of Business Transaction in Application
 
 ## 16.Wait States
-Controller	CollectorName	CollectorType	CollectorStatus	AgentName	Host	Port	UserName	State	ExecTime	ExecTimeSpan	From	To	FromUtc	ToUtc	Duration	ConfigID	CollectorID	WaitStateID
+This sheet provides information about all Wait States in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+CollectorName | String | Name of Collector
+CollectorType | String | Type of Collector
+CollectorStatus | String | Status of Collector
+AgentName | String | Name of Database Agent that is assigned to serve this Collector
+Host | String | Hostname of the database server
+Port | Integer | Port of the database server
+UserName | String | User name of the user used to access the database server
+State | String | Wait State name
+ExecTime | Number | Duration of execution of all calls to this entity
+ExecTimeSpan | TimeSpan | Duration of execution of all calls to this entity
+Weight | Number | Percentage of these executions against all others
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ConfigID | Integer | ID of Collector Definition
+CollectorID | Integer | ID of Collector
+WaitStateID | Integer | ID of Wait State
 
 ## 16.Wait States.Type
+TODO
+
+
+>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+
 
 
 ## 6.Nodes
