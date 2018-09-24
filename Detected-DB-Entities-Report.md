@@ -187,16 +187,15 @@ Columns | Rows | Values | Filters
  | | | ExecTime (Average) | 
  | | | | AgentName
 
-Example report showing 12K Network Adapters in various stages of reporting and with different speeds
+Example report showing various types of database collectors across 2 controllers
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesDB/6.Collectors.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/6.Collectors.Type.png?raw=true)
 
-Here are all the Network Adapters that are Up filtered to only show those at 10Gbps speed ordered by frequency of showing:
+Here is the report that is filtered to specific Database Agent instance, and only showing collectors that are actually collecting data from Mongo and Oracle databases
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.Filtered.png?raw=true)
-
+![](../blob/master/docs/reports/DetectedEntitiesDB/6.Collectors.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/6.Collectors.Type.Filtered.png?raw=true)
 
 ## 7.Queries
 This sheet provides information about all Queries in all Collectors in all DB Applications in all Controllers covered by this report.
