@@ -17,6 +17,7 @@
 * [Excel Reports](Home#excel-report-descriptions)
   * [Detected Entities](Detected-Entities-Report)
   * [Detected SIM Entities](Detected-SIM-Entities-Report)
+  * [Detected DB Entities](Detected-DB-Entities-Report)
   * [Entity Metrics](Entity-Metrics-Report)
   * [Entity Metric Graphs](Entity-Metric-Graphs-Report)
   * [Configuration](Configuration-Report) 
