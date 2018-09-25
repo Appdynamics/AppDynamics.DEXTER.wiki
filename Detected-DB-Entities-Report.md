@@ -27,6 +27,10 @@ The data for the report is in the following files:
 * "Report\DBENT\users.csv"
 * "Report\DBENT\waitstates.csv"
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/DBEntities.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DBEntities.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
