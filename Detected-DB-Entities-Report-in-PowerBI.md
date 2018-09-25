@@ -11,8 +11,8 @@ Data | Notes
 
 # Collectors
 ![Report Image](../blob/master/docs/powerbi/DBEntities/Collectors.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/Collectors.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DBEntities/Collectors.png?raw=true)
 
 # Queries
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/Queries.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/Queries.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DBEntities/Queries.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DBEntities/Queries.png?raw=true)
