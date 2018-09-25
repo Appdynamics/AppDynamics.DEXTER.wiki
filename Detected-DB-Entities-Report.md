@@ -600,8 +600,8 @@ Columns | Rows | Values | Filters
 
 Example report showing all programs by type of database in all database collectors
 
-[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/14.Programs.Type.png?raw=true)
 ![](../blob/master/docs/reports/DetectedEntitiesDB/14.Programs.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/14.Programs.Type.png?raw=true)
 
 ## 15.BTs
 This sheet provides information about all Wait States in all DB Applications in all Controllers covered by this report.
@@ -677,5 +677,5 @@ Columns | Rows | Values | Filters
 
 Example report showing all wait states by type of database in all database collectors
 
-[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/16.Wait States.Type.png?raw=true)
 ![](../blob/master/docs/reports/DetectedEntitiesDB/16.Wait States.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/16.Wait States.Type.png?raw=true)
