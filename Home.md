@@ -125,6 +125,8 @@ Report | Image | Purpose
 [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/ReportThumbnail.png?raw=true) | Events report offers interactive visual exploration of Event and Health Rule Violation data
 [Snapshots](Snapshots-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
+Snapshots report offers interactive visual exploration of all Snapshot data
+[Detected DB Entities](Detected-DB-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DBEntities/ReportThumbnail.png?raw=true) | Detected DB Entities report offers interactive visual exploration of all Collectors and Queries
 
 # Other Report Descriptions
 Report | Image | Purpose
