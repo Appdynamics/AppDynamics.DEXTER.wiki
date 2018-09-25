@@ -677,5 +677,5 @@ Columns | Rows | Values | Filters
 
 Example report showing all wait states by type of database in all database collectors
 
-![](../blob/master/docs/reports/DetectedEntitiesDB/16.Wait States.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/16.Wait States.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesDB/16.WaitStates.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesDB/16.WaitStates.Type.png?raw=true)
