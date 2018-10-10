@@ -50,7 +50,7 @@ net471\AppDynamics.Dexter.exe --jobfile MyJob.json
 
 For example, on MacOS or Linux:
 ```
-dotnet exec netcoreapp2.0/AppDynamics.Dexter.dll -j MyJob.json
+dotnet netcoreapp2.0/AppDynamics.Dexter.dll -j MyJob.json
 ```
 
 If you need to, configure [Proxy Settings](Proxy-Settings).
