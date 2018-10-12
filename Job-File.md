@@ -58,6 +58,21 @@ Here is an example extracting only SIM Application information:
     ]
 ```
 
+Here is an example extracting only DB Collector for "MyDatabaseCollector" collector:
+
+```JSON
+    "Target": [
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": "MyDatabaseCollector",
+            "NameRegex": false,
+            "Type": "DB"
+        }
+    ]
+```
+
 ### Controller (String) 
 URL of the controller
 
