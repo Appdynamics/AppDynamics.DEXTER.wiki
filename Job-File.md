@@ -284,7 +284,7 @@ If Controller is "https://reference.controller" and Application is "ReferenceApp
 Specifies whether to extract and index Events and Health Rule Violations
 
 ## Output Section
-Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
+Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. 
 
 DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots
 
