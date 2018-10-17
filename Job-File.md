@@ -156,7 +156,8 @@ Input section is a JSON object specifying what to extract (logical model, Config
                 "Partial": true, 
                 "None": true
             }
-        }
+        },
+        "UsersGroupsRolesPermissions": true
     },
 ```
 
@@ -313,7 +314,8 @@ Output section is a JSON object specifying what reports to render (logical model
         "Events": true,
         "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "UsersGroupsRolesPermissions": true
     }
 ```
 
