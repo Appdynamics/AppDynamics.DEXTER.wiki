@@ -320,7 +320,7 @@ Output section is a JSON object specifying what reports to render (logical model
 ```
 
 ### DetectedEntities (Boolean)
-Specifies whether to render [Detected Entities](Detected-Entities-Report) report for APM applications or [Detected SIM Entities](Detected-SIM-Entities-Report) report for SIM applications
+Specifies whether to render [Detected Entities](Detected-Entities-Report) report for APM applications, [Detected SIM Entities](Detected-SIM-Entities-Report) report for SIM applications and [Detected DB Entities](Detected-DB-Entities-Report) report for DB Collectors
 
 ### EntityMetrics (Boolean)
 Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report
