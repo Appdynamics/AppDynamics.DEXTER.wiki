@@ -39,7 +39,8 @@ ECommerce application from demo1 Controller:
                 "Partial": true,
                 "None": true
             }
-        }
+        },
+        "UsersGroupsRolesPermissions": true
     },
     "Output": {
         "DetectedEntities": true,
@@ -49,7 +50,8 @@ ECommerce application from demo1 Controller:
         "Events": true,
         "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "UsersGroupsRolesPermissions": true
     },
     "Target":
     [
@@ -106,7 +108,8 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
                 "Partial": true,
                 "None": true
             }
-        }
+        },
+        "UsersGroupsRolesPermissions": true
     },
     "Output": {
         "DetectedEntities": true,
@@ -116,7 +119,8 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
         "Events": true,
         "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "UsersGroupsRolesPermissions": true
     },
     "Target":
     [
@@ -181,7 +185,8 @@ All Applications from demo1 Controller
                 "Partial": true,
                 "None": true
             }
-        }
+        },
+        "UsersGroupsRolesPermissions": true
     },
     "Output": {
         "DetectedEntities": true,
@@ -191,7 +196,8 @@ All Applications from demo1 Controller
         "Events": true,
         "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "UsersGroupsRolesPermissions": true
     },
     "Target":
     [
@@ -248,7 +254,8 @@ All Applications from demo1 and demo2 Controllers
                 "Partial": true,
                 "None": true
             }
-        }
+        },
+        "UsersGroupsRolesPermissions": true
     },
     "Output": {
         "DetectedEntities": true,
@@ -258,7 +265,8 @@ All Applications from demo1 and demo2 Controllers
         "Events": true,
         "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "UsersGroupsRolesPermissions": true
     },
     "Target":
     [
@@ -351,7 +359,8 @@ Use the following example to retrieve only Snapshots that match the following cr
                 "Partial" : false,
                 "None" : false
             }
-        }
+        },
+        "UsersGroupsRolesPermissions": true
     },
     "Output": {
         "DetectedEntities": true,
@@ -361,7 +370,8 @@ Use the following example to retrieve only Snapshots that match the following cr
         "Events": true,
         "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "UsersGroupsRolesPermissions": true
     },
     "Target":
     [
@@ -418,7 +428,8 @@ SIM and DBMon, all DB  Collectors:
                 "Partial": true,
                 "None": true
             }
-        }
+        },
+        "UsersGroupsRolesPermissions": true
     },
     "Output": {
         "DetectedEntities": true,
@@ -428,7 +439,8 @@ SIM and DBMon, all DB  Collectors:
         "Events": true,
         "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "UsersGroupsRolesPermissions": true
     },
     "Target":
     [
