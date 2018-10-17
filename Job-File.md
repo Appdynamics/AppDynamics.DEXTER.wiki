@@ -298,10 +298,12 @@ If Controller is "https://reference.controller" and Application is "ReferenceApp
 ### Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations
 
-## Output Section
-Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. 
+### UsersGroupsRolesPermissions (Boolean)
+Specifies whether to extract and index Users, Groups, Roles and Permissions
 
-DEXTER to extract and report on the logical model, configuration rules, performance metrics, dependency data, events, and snapshots
+
+## Output Section
+Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs).
 
 ```JSON
     "Output": {
@@ -328,7 +330,7 @@ Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report)
 ### EntityDetails (Boolean)
 Specifies whether to render [Entity Details](Entity-Details-Report) report for Entities that have some metric activity
 
-### EntityDetails (Boolean)
+### Events (Boolean)
 Specifies whether to render [Events](Events-and-Health-Rule-Violations-Report) report
 
 ### Configuration (Boolean)
