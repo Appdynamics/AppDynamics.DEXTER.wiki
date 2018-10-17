@@ -748,7 +748,7 @@ ApplicationLink | URL | | Link to Application in Controller
 This sheet provides list of Nodes places in Developer Mode in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
--- | -- | -- | -- 
+-- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
 TierName | String | Name of Tier
