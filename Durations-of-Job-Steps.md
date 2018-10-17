@@ -21,6 +21,7 @@ ExtractControllerApplicationsAndEntities | 1-4 seconds per Application
 ExtractControllerSIMApplicationsAndEntities | 5-10 seconds per Controller
 ExtractControllerDBApplicationsAndEntities | 6/10 seconds per Collector
 ExtractControllerAndApplicationConfiguration | 10-40 seconds per Application
+ExtractUsersGroupsRolesAndPermissions | 10-20 seconds per Controller
 ExtractApplicationAndEntityMetrics | 5-20 seconds per Entity Type (Tier, Node, Backend, etc.), depending on number of metric sets requested and number of time ranges
 ExtractApplicationAndEntityFlowmaps | 1-2 minutes for each 200 Entities per Application or ~100 ms per entity (Tier, Node, Backend, etc.)
 ExtractEventsAndHealthRuleViolations | 10-30 seconds for each Application
@@ -38,6 +39,7 @@ IndexControllerSIMApplicationsAndEntities | 0.5-1 seconds per Application
 IndexControllerDBApplicationsAndEntities | 1-2 seconds per Collector
 IndexControllerAndApplicationConfiguration | 2-3 seconds per Application
 IndexApplicationConfigurationComparison | 2-3 seconds per Application
+IndexUsersGroupsRolesAndPermissions | 2-3 seconds per Controller
 IndexApplicationAndEntityMetrics | 5-20 seconds per Application
 IndexApplicationAndEntityFlowmaps | 5-10 seconds for each 200 Entities per Application Or ~100 ms per entity (Tier, Node, Backend, etc.
 IndexEventsAndHealthRuleViolations | 3-5 seconds for each Application
@@ -50,6 +52,7 @@ ReportControlerApplicationsAndEntities | 1-2 seconds per Application
 ReportControlerSIMApplicationsAndEntities | 1-2 seconds per Application
 ReportControlerDBApplicationsAndEntities) | 2-4 seconds per Collector
 ReportControllerAndApplicationConfiguration | 1-2 seconds per Application
+ReportUsersGroupsRolesAndPermissions | 2-3 seconds per Controller
 ReportApplicationAndEntityMetrics | 50 ms per Entity 
 ReportApplicationAndEntityMetricGraphs | 30-60 seconds per Entity Type, depen
 ReportEventsAndHealthRuleViolations | 1-2 second per Application
