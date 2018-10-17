@@ -13,19 +13,19 @@ For example, `DetectedEntities.DB.demo1demo2.withSIM.201807202100-201807202110.x
 # Data File Locations
 The data for the report is in the following files:
 
-* "Report\DBENT\applications.csv"
-* "Report\DBENT\blockingsessions.csv"
-* "Report\DBENT\businesstransactions.csv"
-* "Report\DBENT\clients.csv"
-* "Report\DBENT\collectordefinitions.csv"
-* "Report\DBENT\collectors.csv"
-* "Report\DBENT\databases.csv"
-* "Report\DBENT\modules.csv"
-* "Report\DBENT\programs.csv"
-* "Report\DBENT\queries.csv"
-* "Report\DBENT\sessions.csv"
-* "Report\DBENT\users.csv"
-* "Report\DBENT\waitstates.csv"
+* Report\DBENT\applications.csv
+* Report\DBENT\blockingsessions.csv
+* Report\DBENT\businesstransactions.csv
+* Report\DBENT\clients.csv
+* Report\DBENT\collectordefinitions.csv
+* Report\DBENT\collectors.csv
+* Report\DBENT\databases.csv
+* Report\DBENT\modules.csv
+* Report\DBENT\programs.csv
+* Report\DBENT\queries.csv
+* Report\DBENT\sessions.csv
+* Report\DBENT\users.csv
+* Report\DBENT\waitstates.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/DBEntities.png?raw=true)
