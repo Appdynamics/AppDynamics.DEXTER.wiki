@@ -17,14 +17,14 @@ The duration of the Extract phase depends on:
 
 Phase | Duration
 -- | --
-ExtractControllerApplicationsAndEntities (1) | 1-4 seconds per Application
-ExtractControllerSIMApplicationsAndEntities (2) | 5-10 seconds per Controller
-ExtractControllerDBApplicationsAndEntities (3) | 6/10 seconds per Collector
-ExtractControllerAndApplicationConfiguration (4) | 10-40 seconds per Application
-ExtractApplicationAndEntityMetrics (5) | 5-20 seconds per Entity Type (Tier, Node, Backend, etc.), depending on number of metric sets requested and number of time ranges
-ExtractApplicationAndEntityFlowmaps (6)  | 1-2 minutes for each 200 Entities per Application or ~100 ms per entity (Tier, Node, Backend, etc.)
-ExtractEventsAndHealthRuleViolations (7) | 10-30 seconds for each Application
-ExtractSnapshots (8) | 0.5-5 seconds per Snapshot, depending on Snapshot size 
+ExtractControllerApplicationsAndEntities | 1-4 seconds per Application
+ExtractControllerSIMApplicationsAndEntities | 5-10 seconds per Controller
+ExtractControllerDBApplicationsAndEntities | 6/10 seconds per Collector
+ExtractControllerAndApplicationConfiguration | 10-40 seconds per Application
+ExtractApplicationAndEntityMetrics | 5-20 seconds per Entity Type (Tier, Node, Backend, etc.), depending on number of metric sets requested and number of time ranges
+ExtractApplicationAndEntityFlowmaps | 1-2 minutes for each 200 Entities per Application or ~100 ms per entity (Tier, Node, Backend, etc.)
+ExtractEventsAndHealthRuleViolations | 10-30 seconds for each Application
+ExtractSnapshots | 0.5-5 seconds per Snapshot, depending on Snapshot size 
 
 # Duration of Index Phase
 During Index phase, large number of small JSON files are read, converted in memory and results are output to CSV files. 
@@ -33,27 +33,27 @@ The duration of Index phase is driven by number of CPUs and CPU speed and speed 
 
 Setting | Duration
 -- | --
-IndexControllersApplicationsAndEntities (11) | 0.5-1 seconds per Application
-IndexControllerSIMApplicationsAndEntities (12) | 0.5-1 seconds per Application
-IndexControllerDBApplicationsAndEntities (13) | 1-2 seconds per Collector
-IndexControllerAndApplicationConfiguration (14) | 2-3 seconds per Application
-IndexApplicationConfigurationComparison (15) | 2-3 seconds per Application
-IndexApplicationAndEntityMetrics (16) | 5-20 seconds per Application
-IndexApplicationAndEntityFlowmaps (17) | 5-10 seconds for each 200 Entities per Application Or ~100 ms per entity (Tier, Node, Backend, etc.
-IndexEventsAndHealthRuleViolations (18) | 3-5 seconds for each Application
-IndexSnapshots (19) | ~20 ms per Snapshot
+IndexControllersApplicationsAndEntities | 0.5-1 seconds per Application
+IndexControllerSIMApplicationsAndEntities | 0.5-1 seconds per Application
+IndexControllerDBApplicationsAndEntities | 1-2 seconds per Collector
+IndexControllerAndApplicationConfiguration | 2-3 seconds per Application
+IndexApplicationConfigurationComparison | 2-3 seconds per Application
+IndexApplicationAndEntityMetrics | 5-20 seconds per Application
+IndexApplicationAndEntityFlowmaps | 5-10 seconds for each 200 Entities per Application Or ~100 ms per entity (Tier, Node, Backend, etc.
+IndexEventsAndHealthRuleViolations | 3-5 seconds for each Application
+IndexSnapshots | ~20 ms per Snapshot
 
 # Duration of Report Phase
 Setting | Duration
 -- | --
-ReportControlerApplicationsAndEntities (21) | 1-2 seconds per Application
-ReportControlerSIMApplicationsAndEntities (22) | 1-2 seconds per Application
-ReportControlerDBApplicationsAndEntities (23) | 2-4 seconds per Collector
-ReportControllerAndApplicationConfiguration (24) | 1-2 seconds per Application
-ReportApplicationAndEntityMetrics (25) | 50 ms per Entity 
-ReportApplicationAndEntityMetricGraphs (26) | 30-60 seconds per Entity Type, depen
-ReportEventsAndHealthRuleViolations (27) | 1-2 second per Application
-ReportSnapshots (28) | 10-20 ms per Snapshot
-ReportSnapshotsMethodCallLines (29) | ~50 ms per Snapshot
-ReportIndividualApplicationAndEntityDetails (30) | 2-3 seconds per Entity
-ReportFlameGraphs (31) | 5-10 per Application
+ReportControlerApplicationsAndEntities | 1-2 seconds per Application
+ReportControlerSIMApplicationsAndEntities | 1-2 seconds per Application
+ReportControlerDBApplicationsAndEntities) | 2-4 seconds per Collector
+ReportControllerAndApplicationConfiguration | 1-2 seconds per Application
+ReportApplicationAndEntityMetrics | 50 ms per Entity 
+ReportApplicationAndEntityMetricGraphs | 30-60 seconds per Entity Type, depen
+ReportEventsAndHealthRuleViolations | 1-2 second per Application
+ReportSnapshots | 10-20 ms per Snapshot
+ReportSnapshotsMethodCallLines | ~50 ms per Snapshot
+ReportIndividualApplicationAndEntityDetails | 2-3 seconds per Entity
+ReportFlameGraphs | 5-10 per Application
