@@ -296,11 +296,10 @@ Specifies which Application to use as reference during configuration comparison.
 If Controller is "https://reference.controller" and Application is "ReferenceApp", then configuration comparison is performed against a blank template application (TemplateApplicationConfiguration.xml)
 
 ### Events (Boolean)
-Specifies whether to extract and index Events and Health Rule Violations
+Specifies whether to extract and index Events and Health Rule Violations for APM Applications, Controller Notifications and Controller Audit Events
 
 ### UsersGroupsRolesPermissions (Boolean)
 Specifies whether to extract and index Users, Groups, Roles and Permissions
-
 
 ## Output Section
 Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs).
