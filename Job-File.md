@@ -340,3 +340,9 @@ Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method 
 
 ### FlameGraphs (Boolean)
 Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for Applications, Tiers, Nodes, Business Transactions and All individual Snapshots 
+
+### UsersGroupsRolesPermissions (Boolean)
+Specifies whether to render [Users and Permissions](Users-and-Permissions-Report) reports for Users, Groups, Roles and Permissions
+
+
+Users-and-Permissions-Report
