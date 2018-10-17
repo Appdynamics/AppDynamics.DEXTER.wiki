@@ -1,5 +1,5 @@
 # Overview
-Events and Health Rule Violations report provides information about Events and Health Rule Violations in the requested time range in all Applications.
+Events and Health Rule Violations report provides information about Events and Health Rule Violations in the requested time range in all Applications, as well as Controller Audit log events.
 
 # Report File Locations
 Events and Health Rule Violations report is produced when Input\Events=True and Output.Events=True
@@ -14,6 +14,7 @@ The data for the report is in the following files:
 * Report\EVT\application.events.csv
 * Report\EVT\events.csv
 * Report\EVT\hrviolationevents.csv
+* Report\EVT\auditevents.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/EventsAndHealthRuleViolations.png?raw=true)
@@ -218,3 +219,59 @@ Here is the drill down to one of the Health Rule Violations where we see it trig
 ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
 [Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
 
+
+## 7.Audit Events
+This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+ApplicationID | Integer | ID of Application in Controller
+UserName | String | User name of the user being audited
+LoginType | String | Type of login (INTERNAL, SAML, LDAP)
+AccountName | String | Name of the account used by user
+EntityName | String | Name of Entity associated with audit event
+EntityType | String | Type of Entity associated with audit event
+EntityID | Integer | ID of Entity associated with audit event
+Occurred | DateTime | Beginning of Health Rule Violation, local time
+OccurredUtc | DateTime | Beginning of Health Rule Violation, UTC time
+
+## 7.Audit Events.Type
+This sheet uses data in 7.Audit Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Health Rule Violations by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | LoginType | | | 
+ | UserName | | | 
+ | | Controller | | 
+ | | Action | | 
+ | | EntityType | | 
+ | | EntityName | | 
+ | | | EntityID (Count) | 
+
+Example report showing list of all Audit events broken down by type of Entity and types of logins:
+
+![](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
+
+## 7.Audit Events.Timeline
+This sheet uses data in 7.Audit Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides per-minute summary of events by Severity, Type and SubType. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | UserName
+ | Action | | | 
+ | EntityType | | | 
+ | EntityName | | | 
+ | | Occurred | | 
+ | | | EntityID (Count) | 
+
+In this example, we are showing comparisons between various times of the report, broken down by types of Audit Events:
+ 
+![](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
