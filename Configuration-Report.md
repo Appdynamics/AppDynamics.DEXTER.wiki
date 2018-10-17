@@ -27,6 +27,7 @@ The data for the report is in the following files:
 * Report\CFG\healthrules.csv
 * Report\CFG\infopoints.csv
 * Report\CFG\tiers.configuration.csv
+* Report\CFG\devmodenodes.csv
 * Report\CMPR\configuration.differences.csv
 
 # Report Contents
@@ -53,6 +54,7 @@ Data | Pivot
 [19.HTTP DCs](#19http-dcs) |
 [20.Call Graph Settings](#20call-graph-settings) |
 [21.Service Endpoint Rules](#21service-endpoint-rules) |
+[22.Developer Mode Nodes](22developer-mode-nodes) |
 [30.Config Differences](#30config-differences) | [30.Config Differences.Type](#30config-differencestype)
 
 ## 1.Parameters
@@ -742,6 +744,20 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
+## 22.Developer Mode Nodes
+This sheet provides list of Nodes places in Developer Mode in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier
+TierID | String | | ID of Tier
+NodeName | String | | Name of Node
+NodeID | String | | ID of Node
+BTName | String | | Name of Business Transaction
+BTID | String | | ID of Business Transaction
+
 ## 30.Config Differences
 This sheet shows differences between all configuration rules, including missing and extra values.
 
@@ -790,7 +806,6 @@ Here is an example of all differences between two Applications shown in Pivot fo
 
 ![](../blob/master/docs/reports/Configuration/30.ConfigDifferences.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Configuration/30.ConfigDifferences.Type.png?raw=true)
-
 
 Here is an example of all DIFFERENT differences between two Applications in tabular form:
 
