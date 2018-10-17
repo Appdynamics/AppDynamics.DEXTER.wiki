@@ -11,19 +11,19 @@ For example, `DetectedEntities.demo2Ecommerce.2017091914-2017091916.xlsx`
 # Data File Locations
 The data for the report is in the following files:
 
-* "Report\ENT\applications.csv
-* "Report\ENT\backends.csv
-* "Report\ENT\businesstransactions.csv
-* "Report\ENT\controllers.csv
-* "Report\ENT\errors.csv
-* "Report\ENT\nodes.csv
-* "Report\ENT\serviceendpoints.csv
-* "Report\ENT\tiers.csv
+* Report\ENT\applications.csv
+* Report\ENT\backends.csv
+* Report\ENT\businesstransactions.csv
+* Report\ENT\controllers.csv
+* Report\ENT\errors.csv
+* Report\ENT\nodes.csv
+* Report\ENT\serviceendpoints.csv
+* Report\ENT\tiers.csv
 
 If Controller is 4.4 or later:
-* "Report\ENT\nodeenvironmentvariables.csv"
-* "Report\ENT\nodeproperties.csv"
-* "Report\ENT\nodestartupoptions.csv"
+* Report\ENT\nodeenvironmentvariables.csv
+* Report\ENT\nodeproperties.csv
+* Report\ENT\nodestartupoptions.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/DetectedEntities.png?raw=true)
