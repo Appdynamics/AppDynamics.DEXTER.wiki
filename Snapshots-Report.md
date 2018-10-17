@@ -30,12 +30,12 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Appplications](#4applications) | 
-[5.Snapshots](#5snapshots) | [5.Snapshots.Type](#5snapshotstype), [5.Snapshots.Timeline](#5snapshotstimeline)
-[6.Segments](#6segments) | [6.Segments.Type](#6segmentstype), [6.Segments.Timeline](#6segmentstimeline)
-[7.Exit Calls](#7exit-calls) | [7.Exit Calls.Type](#7exit-callstype), [7.Exit Calls.Errors](#7exit-callserrors), [7.Exit Calls.Timeline](#7exit-callstimeline)
-[8.SEP Calls](#8sep-calls) | [8.SEP Calls.Type](#8sep-callstype), [8.SEP Calls.Timeline](#8sep-callstimeline)
-[9.Errors](#9errors) | [9.Errors.Type](#9errorstype), [9.Errors.Timeline](#9errorstimeline)
-[10.Business Data](#10business-data) | [10.Business Data.Type](#10business-datatype), [10.Business Data.Timeline](#10business-datatimeline)
+[5.Snapshots](#5snapshots) | [5.Snapshots.Type](#5snapshotstype) <br/> [5.Snapshots.Timeline](#5snapshotstimeline)
+[6.Segments](#6segments) | [6.Segments.Type](#6segmentstype) <br/> [6.Segments.Timeline](#6segmentstimeline)
+[7.Exit Calls](#7exit-calls) | [7.Exit Calls.Type](#7exit-callstype) <br/> [7.Exit Calls.Errors](#7exit-callserrors) <br/> [7.Exit Calls.Timeline](#7exit-callstimeline)
+[8.SEP Calls](#8sep-calls) | [8.SEP Calls.Type](#8sep-callstype) <br/> [8.SEP Calls.Timeline](#8sep-callstimeline)
+[9.Errors](#9errors) | [9.Errors.Type](#9errorstype) <br/> [9.Errors.Timeline](#9errorstimeline)
+[10.Business Data](#10business-data) | [10.Business Data.Type](#10business-datatype) <br/> [10.Business Data.Timeline](#10business-datatimeline)
 
 ## 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
