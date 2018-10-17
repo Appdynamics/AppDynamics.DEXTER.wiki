@@ -33,7 +33,6 @@ Data | Pivot
 [9.Group Memberships](#9group-memberships) | 
 [10.Role Memberships](#10role-memberships) | 
 
-
 ## 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
@@ -71,54 +70,48 @@ This sheet provides information about all Users in all Controllers covered by th
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | Name of the user
-DisplayName | String | Display name of the user
-NumTiers | Integer | Number of Tiers in Application. Can be 0 if Application wasn’t in the list of Applications to query
-NumNodes | Integer | Number of Nodes in Application. Can be 0 if Application wasn’t in the list of Applications to query
-NumBackend | Integer | Number of Backends in Application. Can be 0 if Application wasn’t in the list of Applications to query
-NumBTs | Integer | Number of Business Transactions in Application. Can be 0 if Application wasn’t in the list of Applications to query
-NumSEPs | Integer | Number of Service Endpoints in Application. Can be 0 if Application wasn’t in the list of Applications to query
-NumErrors | Integer | Number of Errors in Application. Can be 0 if Application wasn’t in the list of Applications to query
-NumIPs | Integer | Number of Information Points in Application. Can be 0 if Application wasn’t in the list of Applications to query
-ApplicationID | Integer | ID of Application in Controller
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-FlameChartLink | Hyperlink | Link to the Flame Chart report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
+UserName | String | Name of the User
+DisplayName | String | Display name of the User
+Email | String | Email of the User
+SecurityProvider | String | Type of security provider (INTERNAL, LDAP, SAML) for this User 
+CreatedBy | String | Username of the user who created this User
+CreatedOn | DateTime | When was User created, local time
+CreatedOnUtc | DateTime | When was User created, UTC time
+UpdatedBy | String | Username of the User who updated this User
+UpdatedOn | DateTime | When was User updated, local time
+UpdatedOnUtc | DateTime | When was User updated, UTC time
+UserID | Integer | ID of User 
 
-Controller		
-	Email	SecurityProvider	CreatedBy	CreatedOn	CreatedOnUtc	UpdatedBy	UpdatedOn	UpdatedOnUtc	UserID
+## 4.Users.Type
+This sheet uses data in 4.Users sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
+TODO 
+TODO 
+TODO
 
-## 5.Tiers
-This sheet provides information about all Tiers in all Applications in all Controllers covered by this report.
+## 5.Groups
+This sheet provides information about all Groups in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-TierType | String | Type of Tier
-Description | String | Description of Tier, if set
-AgentType | String | Type of Agent reporting to this Tier
-NumNodes | Integer | Number of Nodes in Tier
-NumBTs | Integer | Number of Business Transactions in Application
-NumSEPs | Integer | Number of Service Endpoints in Application
-NumErrors | Integer | Number of Errors in Application
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-FlameChartLink | Hyperlink | Link to the Flame Chart report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
+GroupName | String | Name of the Group
+Description | String | Description of the Group
+SecurityProvider | String | Type of security provider (INTERNAL, LDAP, SAML) for this Group
+CreatedBy | String | Groupname of the Group who created this Group
+CreatedOn | DateTime | When was Group created, local time
+CreatedOnUtc | DateTime | When was Group created, UTC time
+UpdatedBy | String | Groupname of the Group who updated this Group
+UpdatedOn | DateTime | When was Group updated, local time
+UpdatedOnUtc | DateTime | When was Group updated, UTC time
+GroupID | Integer | ID of Group 
 
-## 5.Tiers.Type
+## 5.Groups.Type
 This sheet uses data in 5.Tiers sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+TODO 
+TODO 
+TODO
 
 Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
 
@@ -134,49 +127,29 @@ Example report showing Application with Node.js, Java and .NET APM agents:
 ![](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
 
-## 6.Nodes
-This sheet provides information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+## 6.Roles
+This sheet provides information about all Roles in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-NodeName | String | Name of Node
-AgentType | String | Type of APM Agent
-AgentVersion | String | Version of APM Agent, parsed to #.#.#.#
-AgentVersionRaw | String | Version of APM Agent as reported to Controller
-AgentPresent | Boolean | Whether APM Agent is present
-MachineName | String | Machine Name as reported by Machine Agent
-MachineAgentVersion | String | Version of Machine Agent, parsed to #.#.#.#
-MachineAgentVersionRaw | String | Version of Machine Agent as reported to Controller
-MachineAgentPresent | Boolean | Whether Machine Agent is present
-MachineOSType | String | Type of the OS where Machine Agent is running
-MachineType | String | Type of the Machine where Machine Agent is running
-AgentRuntime | String | Java runtime name and version
-InstallDirectory | String | Install directory of the agent
-InstallTime | String | Datetime of the installation
-LastStartTime | String | Datetime of last agent start
-IsDisabled | Boolean | Whether the agent is disabled. Never seen it true. Not sure if used.
-IsMonitoringDisabled | Boolean | Whether the agent monitoring is disabled. Never seen it true. Not sure if used.
-NumStartupOptions | Integer | Number of JVM startup options for this node
-NumProperties | Integer | Number of JVM options for this node
-NumEnvVariables | Integer | Number of environment variables for this node
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-NodeID | Integer | ID of APM Agent in Application
-MachineID | Integer | ID of Machine Agent in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-FlameChartLink | Hyperlink | Link to the Flame Chart report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-NodeLink | URL | Link to Node in Controller
+RoleName | String | Name of the Role
+Description | String | Description of the Role
+NumPermissions | Integer | Number of Permissions in this Role
+CreatedBy | String | Rolename of the Role who created this Role
+CreatedOn | DateTime | When was Role created, local time
+CreatedOnUtc | DateTime | When was Role created, UTC time
+UpdatedBy | String | Rolename of the Role who updated this Role
+UpdatedOn | DateTime | When was Role updated, local time
+UpdatedOnUtc | DateTime | When was Role updated, UTC time
+RoleID | Integer | ID of Role 
 
-## 6.Nodes.Type.AppAgent
-This sheet uses data in 6.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+## 6.Roles.Type
+This sheet uses data in 6.Roles sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+TODO 
+TODO 
+TODO
 
 Default configuration provides breakdown of APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
 
@@ -196,393 +169,75 @@ Example report showing Application with Java and .NET APM agents and their versi
 ![](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
 
-## 6.Nodes.Type.MachineAgent
-This sheet uses data in 6.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Machine Agents by AgentVersion in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- MachineAgentVersion | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | MachineName | | 
- | | | NodeName (Count) | 
- | | | | MachineAgentPresent
-
-Example report showing Application with Machine Agents of various ages:
-
-![](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.MachineAgent.png?raw=true)
-
-## 6.Node Startup Options
-This sheet provides information about all startup options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
+## 7.Permissions
+This sheet provides information about all Permissions in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-NodeName | String | Name of Node
-AgentType | String | Type of APM Agent
-PropName | String | Name of option
-PropValue | String | Value of option
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-NodeID | Integer | ID of APM Agent in Application
+RoleName | String | Name of the Role
+PermissionName | String | Name of the Permission in this Role
+Allowed | Boolean | Is the permission allowed
+EntityName | String | Name of the entity to which permission applies, if not entire Controller
+EntityType | String | Type of the entity to which permission applies
+EntityID | Integer | ID of the entity
+RoleID | Integer | ID of Role
+PermissionID | Integer | ID of Permission 
 
-## 6.Node Startup Options.Type
-This sheet uses data in 6.Node Startup Options sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+## 7.Permissions.Type
+This sheet uses data in 7.Permissions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of startup options and their values for each APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
+TODO
+TODO
+TODO
 
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | NodeName | | 
- | | PropName | | 
- | | PropValue | | 
- | | | NodeName (Count) | 
-
-Example report showing Applications with startup options starting with "java":
-
-![](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Type.png?raw=true)
-
-## 6.Node Startup Options.Location
-This sheet uses data in 5.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of startup options and their values used by APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- AgentType | | | 
- | | PropName | | 
- | | PropValue | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | NodeName | | 
- | | | NodeName (Count) | 
-
-Example report showing all unique values for with startup options starting with "java" and which applications they belong to:
-
-![](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.NodeStartupOptions.Location.png?raw=true)
-
-## 6.Node VM Properties
-This sheet provides information about all JVM options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
-
-Structure is identical to 6.Node Startup Options
-
-## 6.Node VM Properties.Type
-This sheet uses data in 6.Node VM Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Type
-
-## 6.Node VM Properties.Location
-This sheet uses data in 6.Node VM Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Location
-
-## 6.Node Env Variables
-This sheet provides information about all environment variables for Nodes in all Tiers in all Applications in all Controllers covered by this report.
-
-Structure is identical to 6.Node Startup Options
-
-## 6.Node Env Variables.Type
-This sheet uses data in 6.Node Env Variables sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Type
-
-## 6.Node Env Variables.Location
-This sheet uses data in 6.Node Env Variables sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Structure is identical to 6.Node Startup Options.Location
-
-## 7.Backends
-This sheet provides information about all Backends in all Applications in all Controllers covered by this report.
+## 8.User Permissions
+This sheet provides information about all Users and their assigned Permissions in all via direct Role and indirect Group assignments for all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-BackendName | String | Name of Backend
-BackendType | String | Type of Backend
-NumProps | Integer | Number of properties in Backend
-Prop#Name (1-7) | String | Name of the N’th property
-Prop#Value (1-7) | String | Value of the N’th property
-DBMonCollectorName | String | Name of the Database Monitoring Collector that is mapped to this Backend
-DBMonCollectorType | String | Type of the Database Monitoring Collector that is mapped to this Backend
-ApplicationID | Integer | ID of Application in Controller
-BackendID | Integer | ID of Backend in Application
-DBMonCollectorConfigID | Integer | ID of Database Monitoring Collector that is mapped to this Backend
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-BackendLink | URL | Link to Backend in Controller
+UserName | String | Name of the User
+UserSecurityProvider | String | Type of security provider (INTERNAL, LDAP, SAML) for this User 
+GroupName | String | Name of the Group
+GroupSecurityProvider | String | Type of security provider (INTERNAL, LDAP, SAML) for this Group
+RoleName | String | Name of the Role
+PermissionName | String | Name of the Permission in this Role
+Allowed | Boolean | Is the permission allowed
+EntityName | String | Name of the entity to which permission applies, if not entire Controller
+EntityType | String | Type of the entity to which permission applies
+EntityID | Integer | ID of the entity
+UserID | Integer | ID of User 
+RoleID | Integer | ID of Role
+GroupID | Integer | ID of Group 
+PermissionID | Integer | ID of Permission
 
-## 7.Backends.Type
-This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+## 8.User Permissions.Type
+This sheet uses data in 8.User Permissions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Backends by Type in all Controllers, Applications and Tiers.
+TODO
+TODO
+TODO
 
-Columns | Rows | Values | Filters
--- | -- | -- | --
- BackendType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | BackendName | | 
- | | | BackendName (Count) | 
-
-Example report showing fairly complex application with a lot of various Backends registered:
-
-![](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.png?raw=true)
-
-Further drill-down shows Custom backends. Notice how one of the exits is defined by Custom Correlation setting, great place to start investigating:
-
-![](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.Drilldown.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/7.Backends.Type.Drilldown.png?raw=true)
-
-## 7.Backends.Location
-This sheet uses data in 7.Backends sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Backends by location in all Controllers, Applications and Tiers. This is useful when finding Backends with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | BackendType | | | 
- | | BackendName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | | BackendName (Count) | 
-
-An example of Backend registered in multiple Applications:
-
-![](../blob/master/docs/reports/DetectedEntities/7.Backends.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/7.Backends.Location.png?raw=true)
-
-## 8.BTs
-This sheet provides information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+## 9.Group Memberships
+This sheet provides information about all Group memberships in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-BTID | Integer | ID of Business Transaction in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-FlameChartLink | Hyperlink | Link to the Flame Chart report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-BTLink | URL | Link to Business Transaction in Controller
+GroupName | String | Name of the Group
+UserName | String | Name of the User
+GroupID | Integer | ID of Group 
+UserID | Integer | ID of User 
 
-## 8.BTs.Type
-This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Business Transactions by Type in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- BTType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | BTName | | 
- | | | BTName (Count) | 
-
-Example report of fairly complex Application with lots of Business Transactions of various types, including BT Overflow:
-
-![](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.png?raw=true)
-
-Drilling down deeper into POJO Business Transactions, we can see what they are:
-
-![](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.Drilldown.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/8.BTs.Type.Drilldown.png?raw=true)
-
-## 8.BTs.Location
-This sheet uses data in 8.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Business Transactions with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | BTType | | 
- | | BTName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | | BTName (Count) | 
-
-Example report showing custom POJO registered in multiple Application in two Controllers:
-
-![](../blob/master/docs/reports/DetectedEntities/8.BTs.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/8.BTs.Location.png?raw=true)
-
-## 9.SEPs
-This sheet provides information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
+## 9.Role Memberships
+This sheet provides information about all Role memberships in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-SEPName | String | Name of Service Endpoint
-SEPType | String | Type of Service Endpoint
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-SEPID | Integer | ID of Service Endpoint in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-SEPLink | URL | Link to Service Endpoint in Controller
-
-## 9.SEPs.Type
-This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Service Endpoints by Type in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- SEPType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | SEPName | | 
- | | | SEPName (Count) | 
-
-Example report of Application with a LOT of Service Endpoints:
-
-![](../blob/master/docs/reports/DetectedEntities/9.SEPs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/9.SEPs.Type.png?raw=true)
-
-## 9.SEPs.Location
-This sheet uses data in 9.SEPs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Service Endpoints with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | SEPType | | 
- | | SEPName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | | SEPName (Count) | 
-
-Here is an example of Servlet Service Endpoint that should probably be ignored, shown in multiple Applications in multiple Controllers:
-
-![](../blob/master/docs/reports/DetectedEntities/9.SEPs.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/9.SEPs.Location.png?raw=true)
-
-## 10.Errors
-This sheet provides information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-ErrorName | String | Name of Error, raw
-ErrorType | String | Type of error (Error, Exception, HTTP)
-HttpCode | Integer | HTTP Error Code, if ErrorType=HTTP
-ErrorDepth | Integer | Depth of wrapped Exception, if ErrorType=Exception
-ErrorLevel# (1-5) | String | N’th portion of the Exception, if it was nested
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application
-ErrorID | Integer | ID of Error in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-TierLink | URL | Link to Tier in Controller
-ErrorLink | URL | Link to Error in Controller
-
-## 10.Errors.Type
-This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- ErrorType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | ErrorName | | 
- | | | ErrorName (Count) | 
-
-Example report showing Application with many types of Errors:
-
-![](../blob/master/docs/reports/DetectedEntities/10.Errors.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.Errors.Type.png?raw=true)
-
-## 10.Errors.Location
-This sheet uses data in 10.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Errors with same name registered in multiple places.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | ErrorType | | 
- | | ErrorName | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | | ErrorName (Count) | 
-
-Example report showing interestingly unique Exception showing up across multiple Applications in multiple Controllers:
-
-![](../blob/master/docs/reports/DetectedEntities/10.Errors.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/10.Errors.Location.png?raw=true)
-
-## 11. Information Points
-This sheet provides information about all Information Points all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-IPName | String | Name of Information Point
-IPType | String | Type of Information Point (Java, .NET)
-ApplicationID | Integer | ID of Application in Controller
-IPID | Integer | ID of Information Point in Application
-DetailLink | Hyperlink | Link to the Entity Details report
-MetricGraphLink | HyperLink | Link to the Entity Metric Graphs report
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-IPLink | URL | Link to Information Point in Controller
-
-## 11.Information Points.Type
-This sheet uses data in 10. Information Points sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Errors by Type in all Controllers, Applications and Tiers.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- IPType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | IPName | | 
- | | | IPName (Count) | 
-
-Example report showing Application with some Information Points:
-![](../blob/master/docs/reports/DetectedEntities/11.IPs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/11.IPs.Type.png?raw=true)
+RoleName | String | Name of the Role
+EntityName | String | Name of the entity to which permission applies, if not entire Controller
+EntityType | String | Type of the entity to which permission applies
+EntityID | Integer | ID of the entity
+RoleID | Integer | ID of Role
