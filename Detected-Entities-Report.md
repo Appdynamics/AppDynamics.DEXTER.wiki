@@ -163,8 +163,8 @@ MachineOSType | String | Type of the OS where Machine Agent is running
 MachineType | String | Type of the Machine where Machine Agent is running
 AgentRuntime | String | Java runtime name and version
 InstallDirectory | String | Install directory of the agent
-InstallTime | String | Datetime of the installation
-LastStartTime | String | Datetime of last agent start
+InstallTime | Datetime | Datetime of the installation
+LastStartTime | Datetime | Datetime of last agent start
 IsDisabled | Boolean | Whether the agent is disabled. Never seen it true. Not sure if used.
 IsMonitoringDisabled | Boolean | Whether the agent monitoring is disabled. Never seen it true. Not sure if used.
 NumStartupOptions | Integer | Number of JVM startup options for this node
