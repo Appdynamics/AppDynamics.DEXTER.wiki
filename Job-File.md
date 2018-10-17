@@ -158,7 +158,7 @@ Input section is a JSON object specifying what to extract (logical model, Config
             }
         },
         "UsersGroupsRolesPermissions": true
-    },
+    }
 ```
 
 ### TimeRange\From and TimeRange\To (DateTime) 
