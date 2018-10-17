@@ -39,10 +39,10 @@ Data | Pivot
 [4.Controller Settings](#4controller-settings) |
 [5.Application Configuration](#5application-configuration) |
 [6.BT Discovery Rules](#6bt-discovery-rules) |
-[7.BT Entry Rules](#7bt-entry-rules) | [7.BT Entry Rules.Type](#7bt-entry-rulestype), [7.BT Entry Rules.Location](#7bt-entry-ruleslocation)
+[7.BT Entry Rules](#7bt-entry-rules) | [7.BT Entry Rules.Type](#7bt-entry-rulestype) <br/> [7.BT Entry Rules.Location](#7bt-entry-ruleslocation)
 [8.BT Scopes](#8bt-scopes) |
 [9.BT Discovery Rules 2.0](#9bt-discovery-rules-20) |
-[10.BT Entry Rules 2.0](#10bt-entry-rules-20) | [10.BT Entry Rules 2.0.Type](#10bt-entry-rules-20type), [10.BT Entry Rules 2.0.Location](#10bt-entry-rules-20location)
+[10.BT Entry Rules 2.0](#10bt-entry-rules-20) | [10.BT Entry Rules 2.0.Type](#10bt-entry-rules-20type) <br/> [10.BT Entry Rules 2.0.Location](#10bt-entry-rules-20location)
 [11.Backend Discovery Rules](#11backend-discovery-rules) | [11.Backend Discovery Rules.Type](#11backend-discovery-rulestype)
 [12.Custom Exit Rules](#12custom-exit-rules) | [12.Custom Exit Rules.Type](#12custom-exit-rulestype)
 [13.Health Rules](#13health-rules) | [13.Health Rules.Type](#13health-rulestype)
