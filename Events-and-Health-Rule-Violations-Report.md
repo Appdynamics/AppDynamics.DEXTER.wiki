@@ -14,7 +14,6 @@ The data for the report is in the following files:
 * Report\EVT\application.events.csv
 * Report\EVT\events.csv
 * Report\EVT\hrviolationevents.csv
-* Report\EVT\auditevents.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/EventsAndHealthRuleViolations.png?raw=true)
@@ -29,6 +28,7 @@ Data | Pivot
 [4.Appplications](#4applications) | 
 [5.Events](#5events) | [5.Events.Type](#5eventstype), [5.Events.Timeline](#5eventstimeline)
 [6.HR Violations](#6hr-violations) | [6.HR Violations.Type](#6hr-violationstype)
+[7.Audit Events](#7audit-events) | [7.Audit Events.Type](#7audit-eventstype), [7.Audit Events.Timeline](#7audit-eventstimeline)
 
 ## 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
@@ -218,7 +218,6 @@ Here is the drill down to one of the Health Rule Violations where we see it trig
 
 ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
 [Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
-
 
 ## 7.Audit Events
 This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
