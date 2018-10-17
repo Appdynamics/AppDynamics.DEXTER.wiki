@@ -148,10 +148,11 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Extraction and reports on Server Visibility metadata~~ and maybe metrics - Completed in 1.0.0.32
 * ~~Better storage and faster speed of processing of Snapshots during Extraction and Indexing phase~~ - Completed in 1.0.0.33
 * ~~Extraction and Reports on Database Monitoring~~ - completed in 1.0.0.35
-* Controller Audit log and correlation with other events - ~~pending when that data source and API is released in 4.5~~ - working on that now 
-* List of agents enabled for Dev Mode - working on that now
-* Report on RBAC (User, Group and Role) configuration - working on that now
+* ~~Controller Audit log and correlation with other events~~ - completed in 1.0.0.36
+* ~~List of agents enabled for Dev Mode~~ - completed in 1.0.0.36
+* ~~Report on RBAC (User, Group and Role) configuration~~ - completed in 1.0.0.36
 * Tableau templates, similar to those already available for PowerBI
 * Extraction and reports on End User Monitoring metadata and maybe metrics
 * Extraction and reports on Dashboards metadata
 * Compare releases report - comparing two dumps of data and showing differences in Configuration and Performance
+* License consumption report
