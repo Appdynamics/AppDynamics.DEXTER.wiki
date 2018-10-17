@@ -26,9 +26,9 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Appplications](#4applications) | 
-[5.Events](#5events) | [5.Events.Type](#5eventstype), [5.Events.Timeline](#5eventstimeline)
+[5.Events](#5events) | [5.Events.Type](#5eventstype) <br/> [5.Events.Timeline](#5eventstimeline)
 [6.HR Violations](#6hr-violations) | [6.HR Violations.Type](#6hr-violationstype)
-[7.Audit Events](#7audit-events) | [7.Audit Events.Type](#7audit-eventstype), [7.Audit Events.Timeline](#7audit-eventstimeline)
+[7.Audit Events](#7audit-events) | [7.Audit Events.Type](#7audit-eventstype) <br/> [7.Audit Events.Timeline](#7audit-eventstimeline)
 
 ## 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
