@@ -27,6 +27,7 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 # Extract Data and Create a Report
 ## Install .NET Framework
 OS | Type | Location
+-- | -- | -- 
 Windows | .NET Full 4.7.2 | https://www.microsoft.com/net/download/Windows/run 
 Windows | .NET Core 2.1 | https://www.microsoft.com/net/download/Windows/run (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21)
 Linux | .NET Core 2.1 | https://www.microsoft.com/net/download/linux/run (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) 
