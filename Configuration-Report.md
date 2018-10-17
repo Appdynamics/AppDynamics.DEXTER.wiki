@@ -747,16 +747,16 @@ ApplicationLink | URL | | Link to Application in Controller
 ## 22.Developer Mode Nodes
 This sheet provides list of Nodes places in Developer Mode in all Applications in all Controllers covered by this report.
 
-Column | Data Type | Compared | Purpose
+Column | Data Type | Purpose
 -- | -- | -- | -- 
-Controller | URL | | Controller that was queried
-ApplicationName | String | | Name of Application
-TierName | String | | Name of Tier
-TierID | String | | ID of Tier
-NodeName | String | | Name of Node
-NodeID | String | | ID of Node
-BTName | String | | Name of Business Transaction
-BTID | String | | ID of Business Transaction
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+TierID | String | ID of Tier
+NodeName | String | Name of Node
+NodeID | String | ID of Node
+BTName | String | Name of Business Transaction
+BTID | String | ID of Business Transaction
 
 ## 30.Config Differences
 This sheet shows differences between all configuration rules, including missing and extra values.
