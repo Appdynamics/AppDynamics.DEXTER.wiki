@@ -13,16 +13,16 @@ For example, `DetectedEntities.SIM.demo1demo2.withSIM.201807202100-201807202110.
 # Data File Locations
 The data for the report is in the following files:
 
-* "Report\SIMENT\applications.csv"
-* "Report\SIMENT\machinecontainers.csv"
-* "Report\SIMENT\machinecpus.csv"
-* "Report\SIMENT\machinenetworks.csv"
-* "Report\SIMENT\machineprocesses.csv"
-* "Report\SIMENT\machineproperties.csv"
-* "Report\SIMENT\machines.csv"
-* "Report\SIMENT\machinevolumes.csv"
-* "Report\SIMENT\nodes.csv"
-* "Report\SIMENT\tiers.csv"
+* Report\SIMENT\applications.csv
+* Report\SIMENT\machinecontainers.csv
+* Report\SIMENT\machinecpus.csv
+* Report\SIMENT\machinenetworks.csv
+* Report\SIMENT\machineprocesses.csv
+* Report\SIMENT\machineproperties.csv
+* Report\SIMENT\machines.csv
+* Report\SIMENT\machinevolumes.csv
+* Report\SIMENT\nodes.csv
+* Report\SIMENT\tiers.csv
 
 # Report Contents
 Data | Pivot
