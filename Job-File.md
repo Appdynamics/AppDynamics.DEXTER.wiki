@@ -343,6 +343,3 @@ Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) 
 
 ### UsersGroupsRolesPermissions (Boolean)
 Specifies whether to render [Users and Permissions](Users-and-Permissions-Report) reports for Users, Groups, Roles and Permissions
-
-
-Users-and-Permissions-Report
