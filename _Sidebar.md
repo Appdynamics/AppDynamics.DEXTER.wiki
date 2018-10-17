@@ -25,6 +25,7 @@
   * [Entity Details](Entity-Details-Report) 
   * [Snapshots](Snapshots-Report)
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report)
+  * [Users and Permissions Report](Users-and-Permissions-Report)
 * [PowerBI Reports](Home#power-bi-report-descriptions)
   * [Detected Entities](Detected-Entities-Report-in-PowerBI)
   * [Entity Metrics](Entity-Metrics-Report-in-PowerBI)
