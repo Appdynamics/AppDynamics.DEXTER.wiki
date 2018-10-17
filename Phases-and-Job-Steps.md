@@ -8,13 +8,14 @@ Phase | Purpose
 [Index](#index-phase) | Data is converted into data warehouse format (mostly CSV files)
 [Report](#report-phase) | Excel, Flame Graph and other reports are generated
 
-The phases run sequentially Validate->Extract>Index->Report. 
+The phases run in this sequence Validate->Extract>Index->Report. 
 
 The phases are broken out into multiple steps, also ran in certain sequence. 
 
-Some steps run multiple threads in parallel to speed things up. 
+Some steps run using multiple threads in parallel to speed things up. 
 
 Only Extract phase requires access to the Controller. Index and Report phase work on downloaded data.
+
 
 # Validation Phase
 Validates job file for validity
@@ -26,6 +27,7 @@ Saves results in an expanded copy of job file in output folder called jobparamet
 REST API used:
 
 controller/rest/applications
+
 
 # Extract Phase
 ## ExtractControllerApplicationsAndEntities (1)
@@ -52,6 +54,8 @@ RESTUI API used:
 * controller/restui/backendUiService/backendListViewData/{0}/false
 * controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
 * controller/restui/informationPointUiService/getAllInfoPointsListViewData
+TODO!!!!!!!!!!!!!!!
+
 
 ## ExtractControllerSIMApplicationsAndEntities (2)
 Extracts list of Applications in each Controller and Entities in each Application for Server Monitoring Applications
@@ -81,7 +85,7 @@ Runs always on the applications of Type="DB"
 
 Runs parallel on 4 threads.
 
-REST API used:
+RESTUI API used:
 
 * controller/rest/databases/collectors
 * controller/databasesui/databases/list
@@ -107,7 +111,26 @@ REST API used:
 * controller/ConfigObjectImportExportServlet?applicationId={0}
 * api/accounts/{0}/applications/{1}/sep
 
-## ExtractApplicationAndEntityMetrics (5)
+## ExtractUsersGroupsRolesAndPermissions (5) 
+Extracts users, groups, roles and permissions for each Controller
+
+Runs only if Input\UsersGroupsRolesPermissions=true
+
+Runs sequentially on 1 thread.
+
+RESTUI API used:
+
+* controller/restui/accountAdmin/getSecurityProviderType
+* controller/restui/accountAdmin/getRequireStrongPasswords
+* controller/restui/userAdministrationUiService/users
+* controller/restui/groupAdministrationUiService/groupSummaries
+* controller/restui/accountRoleAdministrationUiService/accountRoleSummaries
+* controller/restui/userAdministrationUiService/users/{0}
+* controller/restui/groupAdministrationUiService/group/{0}
+* controller/restui/groupAdministrationUiService/groups/userids/{0}
+* controller/restui/accountRoleAdministrationUiService/accountRoles/{0}
+
+## ExtractApplicationAndEntityMetrics (6)
 Extracts metrics for each Entity in each of the time ranges, with rollup true and false for each of the time ranges
 
 Runs only if Input\Metrics=true
@@ -118,7 +141,7 @@ REST API used:
 
 * controller/rest/applications/{0}/metric-data
 
-## ExtractApplicationAndEntityFlowmaps (6)
+## ExtractApplicationAndEntityFlowmaps (7)
 Extracts Flowmaps for each Entity in each of the time ranges
 
 Runs only if Input\Flowmaps=true
@@ -133,7 +156,7 @@ RESTUI API used:
 * controller/restui/btFlowMapUiService/businessTransaction/{0}
 * controller/restui/backendFlowMapUiService/backend/{0}
 
-## ExtractEventsAndHealthRuleViolations (7)
+## ExtractEventsAndHealthRuleViolations (8)
 Extracts all Events and Health Rule Violations in each Application in each of the time ranges
 
 Runs only if Input\Events=true
@@ -149,7 +172,7 @@ REST API used:
 * controller/rest/applications/{0}/problems/healthrule-violations
 * controller/rest/applications/{0}/events
 
-## ExtractSnapshots (8)
+## ExtractSnapshots (9)
 Extracts all snapshots in each Application in each of the time ranges
 
 Runs only if Input\Snapshot=true
@@ -163,6 +186,7 @@ RESTUI API used:
 * controller/restui/snapshot/getRequestSegmentById (segment detail)
 * controller/restui/snapshot/getErrorsForRsd (segment error detail
 * controller/restui/snapshot/getCallGraphRoot (segment call graph)
+
 
 # Index Phase
 ## IndexControllersApplicationsAndEntities (11)
@@ -200,28 +224,35 @@ Runs only if Input\Configuration=true
 
 Runs sequentially on 1 thread.
 
-## IndexApplicationAndEntityMetrics (16)
+## IndexUsersGroupsRolesAndPermissions (16) 
+Converts lists of users and groups and permissions into data warehouse CSV format
+
+Runs only if Input\UsersGroupsRolesPermissions=true
+
+Runs sequentially on 1 thread.
+
+## IndexApplicationAndEntityMetrics (17)
 Converts Metric data for all Entities into data warehouse CSV format
 
 Runs only if Input\Metrics=true
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## IndexApplicationAndEntityFlowmaps (17)
+## IndexApplicationAndEntityFlowmaps (18)
 Converts flowmap data for all Entities into data warehouse CSV format
 
 Runs only if Input\Flowmaps=true
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
-## IndexEventsAndHealthRuleViolations (18)
+## IndexEventsAndHealthRuleViolations (19)
 Converts Event data for all Entities into data warehouse CSV format
 
 Runs only if Input\Events=true
 
 Runs sequential.
 
-## IndexSnapshots (19)
+## IndexSnapshots (20)
 Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into data warehouse CSV format, enriching data along the way
 
 Runs only if Input\Snapshot=true
@@ -229,6 +260,7 @@ Runs only if Input\Snapshot=true
 Runs sequentially for each Business Transaction in Application.
 Then either runs sequentially if number of Snapshots<100, or breaks list of Snapshots into chunks of 100 for parallel processing. 
 Can be overridden with --sequential command line switch
+
 
 # Report Phase
 ## ReportControlerApplicationsAndEntities (21)
@@ -259,60 +291,66 @@ Runs only if Input\Configuration=true and Output\Configuration=true
 
 Runs sequential.
 
-## ReportApplicationAndEntityMetrics (25)
+## ReportUsersGroupsRolesAndPermissions (25)
+Creates "Users, Groups, Roles and Permissions" report for all Controllers
+
+Runs only if Input\UsersGroupsRolesPermissions=true and Output\UsersGroupsRolesPermissions=true
+
+Runs sequential.
+
+## ReportApplicationAndEntityMetrics (26)
 Creates "Entity Metrics" report with Calls Per Minute/Average Response Time/Errors Per Minute information for all time range and hourly breakdowns for all Entities in each Application
 
 Runs only if Input\Metrics=true and Output\EntityMetrics=true
 
 Runs sequential.
 
-## ReportApplicationAndEntityMetricGraphs (26)
+## ReportApplicationAndEntityMetricGraphs (27)
 Created "Entity Metric Graphs" Report with Calls Per Minute/Average Response Time/Errors Per Minute information as well as all other metric information for all time ranges and hourly breakdowns for all Entities in each Application, including metric detail and visual graphs
 
 Runs only if Input\Metrics=true and Output\EntityMetricGraphs=true
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## ReportEventsAndHealthRuleViolations (27)
+## ReportEventsAndHealthRuleViolations (28)
 Creates "Detected Events" report for all Applications 
 
 Runs only if Input\Events=true and Output\Events=true
 
 Runs sequential.
 
-## ReportSnapshots (28)
+## ReportSnapshots (29)
 Creates "Snapshots" report for all Applications, including Snapshot, Segment, Exit Call, Service Endpoint, Business Data and Error data
 
 Runs only if Input\Snapshot=true and Output\Snapshot=true
 
 Runs sequential.
 
-## ReportSnapshotsMethodCallLines (29)
+## ReportSnapshotsMethodCallLines (30)
 Creates "Snapshot Method Calls" report for all Applications, including including Method Call and Method Call Frequency sheets
 
 Runs only if Input\Snapshot=true and Output\Snapshot=true
 
 Runs sequential.
 
-## ReportIndividualApplicationAndEntityDetails (30)
+## ReportIndividualApplicationAndEntityDetails (31)
 Creates "Entity Details" Report for each Entity in each Application
 
 Runs only if (Input\Flowmaps=true, Input\Metrics=true, Input\Snapshots or Input\Events=true) and Output\EntityDetails=true
 
 Runs parallel with 1 thread per entity type, 7 threads total.
 
-## ReportFlameGraphs (31)
+## ReportFlameGraphs (32)
 Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions
 
 Runs only if Input\Snapshots=true and Output\FlameGraphs=true
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
+
 # End
-##Done (50)
+## Done (50)
 This is the final status if no errors occur
 
 ## Error (100)
 This is the final status if errors occur
-
-
