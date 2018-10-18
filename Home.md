@@ -58,7 +58,7 @@ Framework | Folder | Command
 .NET Core <br/>[Install](https://www.microsoft.com/net/download/macos/run), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
 .NET Core self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
 
-## Linux
+### Linux
 
 Framework | Folder | Command
 -- | -- | --
