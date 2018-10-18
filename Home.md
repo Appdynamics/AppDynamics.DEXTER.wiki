@@ -24,14 +24,6 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 ![](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
 
-# Install .NET Framework
-OS | Type | Location
--- | -- | -- 
-Windows | .NET Full 4.7.2 | 
-Windows | .NET Core 2.1 |  (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21)
-Linux | .NET Core 2.1 |   
-MacOS | .NET Core 2.1 | https://www.microsoft.com/net/download/macos/run (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x)  
-
 # Install Application
 Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases) section, (AppDynamics.DEXTER.#.#.#.#.zip)
 
@@ -59,7 +51,7 @@ Framework | Folder | Command
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.1.x portable [Install](https://www.microsoft.com/net/download/macos/run) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core 2.1.x portable [Install](https://www.microsoft.com/net/download/macos/run) [(Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
 .NET Core 2.1.x self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
 
 ## Linux
