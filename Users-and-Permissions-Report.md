@@ -245,8 +245,8 @@ Columns | Rows | Values | Filters
 
 Example report showing all permissions for user with "odievich" in their name and their Allowed setting:
 
-![](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.User Permissions.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.User Permissions.Type.png?raw=true)
+![](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.UserPermissions.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.UserPermissions.Type.png?raw=true)
 
 ## 9.Group Memberships
 This sheet provides information about all Group memberships in all Controllers covered by this report.
