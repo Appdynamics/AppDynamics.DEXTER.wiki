@@ -27,39 +27,43 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 # Install Application
 Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases) section, (AppDynamics.DEXTER.#.#.#.#.zip)
 
-Unzip to some location, for example, C:\AppDynamics\DEXTER
+Unzip to some location, for example, `C:\AppDynamics\DEXTER` or `/home/yourusername/DEXTER`.
 
 # Job File
-Specify data to operate on with [Job File](Job-File), editing it in Text Editor OR creating it using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
+Specify data to operate on with [Job File](Job-File). Review some of the [Job File Examples](Job-File-Examples).
 
-Review some of the [Job File Examples](Job-File-Examples).
+You can find a job file template in `full-win\DefaultJob.json`. Make a copy of it and modify according to your needs using your favorite text editor.
 
+Alternatively, create the Job File using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
+ 
 # Run Application
-When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.1.x. 
+DEXTER ships with .NET Full Framework 4.7.2 and .NET Core Framework 2.1 versions for full flexibility.
 
-When running on Mac or Linux, only the version using .NET Core Framework 2.1.x. You have self-contained (.NET Core runtime included) or a portable (where you have to install .NET Core runtime
+When running on Windows, you can choose to run version built using .NET Full or .NET Core. If you choose .NET Core, you can run portable (where you have to install .NET Core runtime on your OS) or self-contained (where .NET Core runtime is included with application) version of the application.
+
+When running on Mac or Linux, run portable (where you have to install .NET Core runtime on your OS) or self-contained (where .NET Core runtime is included with application) version of the application.
 
 ## Windows
 
 Framework | Folder | Command
 -- | -- | --
-.NET Full 4.7.1 [Install](https://www.microsoft.com/net/download/Windows/run) | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
-.NET Core 2.1.x [Install](https://www.microsoft.com/net/download/Windows/run) [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21) | core | `dotnet core\AppDynamics.Dexter.dll -j MyJob.json`
-.NET Core 2.1.x self-contained | core-win | `core-win\AppDynamics.Dexter --jobfile MyJob.json`
+.NET Full [Install](https://www.microsoft.com/net/download/Windows/run) | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
+.NET Core [Install](https://www.microsoft.com/net/download/Windows/run) [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21) | core | `dotnet core\AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core self-contained | core-win | `core-win\AppDynamics.Dexter --jobfile MyJob.json`
 
 ## MAC OS
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.1.x portable [Install](https://www.microsoft.com/net/download/macos/run) [(Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
-.NET Core 2.1.x self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
+.NET Core [Install](https://www.microsoft.com/net/download/macos/run) [(Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
 
 ## Linux
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.1.x portable [Install](https://www.microsoft.com/net/download/linux/run) [Prerequisites] (https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
-.NET Core 2.1.x self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
+.NET Core [Install](https://www.microsoft.com/net/download/linux/run) [Prerequisites] (https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
 
 ## Proxy
 If you need to, configure [Proxy Settings](Proxy-Settings).
