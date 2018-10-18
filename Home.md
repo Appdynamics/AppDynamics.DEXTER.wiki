@@ -24,8 +24,7 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 ![](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true)
 
-# Extract Data and Create a Report
-## Install .NET Framework
+# Install .NET Framework
 OS | Type | Location
 -- | -- | -- 
 Windows | .NET Full 4.7.2 | https://www.microsoft.com/net/download/Windows/run 
@@ -33,21 +32,21 @@ Windows | .NET Core 2.1 | https://www.microsoft.com/net/download/Windows/run (Pr
 Linux | .NET Core 2.1 | https://www.microsoft.com/net/download/linux/run (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) 
 MacOS | .NET Core 2.1 | https://www.microsoft.com/net/download/macos/run (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x)  
 
-## Install Application
+# Install Application
 Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases) section, (AppDynamics.DEXTER.#.#.#.#.zip)
 
 Unzip to some location, for example, C:\AppDynamics\DEXTER
 
-## Job File
+# Job File
 Specify data to operate on with [Job File](Job-File), editing it in Text Editor OR creating it using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
 
 Review some of the [Job File Examples](Job-File-Examples).
 
-## Run Application
-###Windows
+# Run Application
+##Windows
 
 Framework | Folder | Command
--- | --
+-- | -- | --
 .NET Full 4.7.1 | full-win | full-win\AppDynamics.Dexter.exe --jobfile MyJob.json
 .NET Core 2.1.x | core | dotnet core/AppDynamics.Dexter.dll -j MyJob.json
 
