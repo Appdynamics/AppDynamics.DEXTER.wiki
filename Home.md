@@ -44,7 +44,18 @@ Specify data to operate on with [Job File](Job-File), editing it in Text Editor 
 Review some of the [Job File Examples](Job-File-Examples).
 
 ## Run Application
-When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.0.x. When running on Mac or Linux, you need to use .NET Core Framework 2.0.x version.
+Multiple executables are available:
+
+Folder | Runtime | Windows | Mac | Linux
+-- | -- |-- | -- | --
+full-win | .NET Full 4.7.1 | X | | 
+core | .NET Core 2.1.x portable | X | X | X
+core-osx | .NET Core 2.1.x self-contained | | X |
+core-Linux | .NET Core 2.1.x self-contained | | | X
+core-win | .NET Core 2.1.x self-contained | X | |
+
+When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.1.x. 
+When running on Mac or Linux, only the version using .NET Core Framework 2.1.x. 
 
 For example, on Windows:
 ```
