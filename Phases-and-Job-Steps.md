@@ -171,6 +171,11 @@ REST API used:
 
 * controller/rest/applications/{0}/problems/healthrule-violations
 * controller/rest/applications/{0}/events
+* controller/ControllerAuditHistory
+
+RESTUI API used:
+
+* controller/restui/notificationUiService/notifications
 
 ## ExtractSnapshots (9)
 Extracts all snapshots in each Application in each of the time ranges
