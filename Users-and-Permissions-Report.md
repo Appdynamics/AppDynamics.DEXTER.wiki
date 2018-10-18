@@ -89,8 +89,8 @@ Default configuration provides breakdown of Users by their Security Provider Typ
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | CreatedBy
- | | | UpdatedBy
+ | | | | CreatedBy
+ | | | | UpdatedBy
  SecurityProvider | | | 
  | | Controller | | 
  | | UserName | | 
@@ -125,8 +125,8 @@ Default configuration provides breakdown of Groups by their Security Provider Ty
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | CreatedBy
- | | | UpdatedBy
+ | | | | CreatedBy
+ | | | | UpdatedBy
  SecurityProvider | | | 
  | | Controller | | 
  | | GroupName | | 
@@ -161,8 +161,8 @@ Default configuration provides list of Roles.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | CreatedBy
- | | | UpdatedBy
+ | | | | CreatedBy
+ | | | | UpdatedBy
  | | Controller | | 
  | | RoleName | | 
  | | | RoleID (Count) | 
