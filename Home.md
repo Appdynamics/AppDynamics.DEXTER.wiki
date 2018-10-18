@@ -43,23 +43,31 @@ Specify data to operate on with [Job File](Job-File), editing it in Text Editor 
 Review some of the [Job File Examples](Job-File-Examples).
 
 # Run Application
+When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.1.x. 
+
+When running on Mac or Linux, only the version using .NET Core Framework 2.1.x. You have self-contained (.NET Core runtime included) or a portable (where you have to install .NET Core runtime
+
 ##Windows
 
 Framework | Folder | Command
 -- | -- | --
 .NET Full 4.7.1 | full-win | full-win\AppDynamics.Dexter.exe --jobfile MyJob.json
-.NET Core 2.1.x | core | dotnet core/AppDynamics.Dexter.dll -j MyJob.json
+.NET Core 2.1.x | core | dotnet core\AppDynamics.Dexter.dll -j MyJob.json
 
-Folder | Runtime | Windows | Mac | Linux
--- | -- |-- | -- | --
-full-win | .NET Full 4.7.1 |  | | 
-core | .NET Core 2.1.x portable | dotnet core/AppDynamics.Dexter.dll -j MyJob.json | dotnet core/AppDynamics.Dexter.dll -j MyJob.json | dotnet core/AppDynamics.Dexter.dll -j MyJob.json
-core-osx | .NET Core 2.1.x self-contained | | core-osx\AppDynamics.Dexter --jobfile MyJob.json |
-core-linux | .NET Core 2.1.x self-contained | | | core-linux\AppDynamics.Dexter --jobfile MyJob.json
-core-win | .NET Core 2.1.x self-contained | core-win\AppDynamics.Dexter.exe --jobfile MyJob.json | |
+##OSX
 
-When running on Windows, you can choose to run version built using .NET Framework 4.7.1 or .NET Core Framework 2.1.x. 
-When running on Mac or Linux, only the version using .NET Core Framework 2.1.x. 
+Framework | Folder | Command
+-- | -- | --
+.NET Core 2.1.x portable | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core 2.1.x self-contained | core-osx | core-osx/AppDynamics.Dexter --jobfile MyJob.json
+
+##Linux
+
+Framework | Folder | Command
+-- | -- | --
+.NET Core 2.1.x portable | core | dotnet core/AppDynamics.Dexter.dll -j MyJob.json
+.NET Core 2.1.x self-contained | core-linux | core-linux/AppDynamics.Dexter --jobfile MyJob.json
+
 
 For example, on Windows:
 ```
