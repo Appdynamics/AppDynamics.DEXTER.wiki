@@ -29,7 +29,7 @@ OS | Type | Location
 -- | -- | -- 
 Windows | .NET Full 4.7.2 | 
 Windows | .NET Core 2.1 |  (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21)
-Linux | .NET Core 2.1 |  (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) 
+Linux | .NET Core 2.1 |   
 MacOS | .NET Core 2.1 | https://www.microsoft.com/net/download/macos/run (Prerequisites https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x)  
 
 # Install Application
@@ -52,7 +52,7 @@ When running on Mac or Linux, only the version using .NET Core Framework 2.1.x. 
 Framework | Folder | Command
 -- | -- | --
 .NET Full 4.7.1 [Install](https://www.microsoft.com/net/download/Windows/run) | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
-.NET Core 2.1.x [Install](https://www.microsoft.com/net/download/Windows/run) [Prerequisites](Prerequisites https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21) | core | `dotnet core\AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core 2.1.x [Install](https://www.microsoft.com/net/download/Windows/run) [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21) | core | `dotnet core\AppDynamics.Dexter.dll -j MyJob.json`
 .NET Core 2.1.x self-contained | core-win | `core-win\AppDynamics.Dexter --jobfile MyJob.json`
 
 ## MAC OS
@@ -66,7 +66,7 @@ Framework | Folder | Command
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.1.x portable [Install](https://www.microsoft.com/net/download/linux/run) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core 2.1.x portable [Install](https://www.microsoft.com/net/download/linux/run) [Prerequisites] (https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
 .NET Core 2.1.x self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
 
 ## Proxy
