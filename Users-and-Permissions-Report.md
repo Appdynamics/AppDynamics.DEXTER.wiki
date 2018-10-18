@@ -85,10 +85,22 @@ UserID | Integer | ID of User
 ## 4.Users.Type
 This sheet uses data in 4.Users sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-TODO 
-TODO 
-TODO
+Default configuration provides breakdown of Users by their Security Provider Type.
 
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | CreatedBy
+ | | | UpdatedBy
+ SecurityProvider | | | 
+ | | Controller | | 
+ | | UserName | | 
+ | | | UserID (Count) | 
+
+Example report showing all Users with "odievich" in their user name across 2 Controllers:
+
+![](../blob/master/docs/reports/UsersGroupsRolesPermissions/4.Users.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/4.Users.Type.png?raw=true)
+ 
 ## 5.Groups
 This sheet provides information about all Groups in all Controllers covered by this report.
 
@@ -107,25 +119,23 @@ UpdatedOnUtc | DateTime | When was Group updated, UTC time
 GroupID | Integer | ID of Group 
 
 ## 5.Groups.Type
-This sheet uses data in 5.Tiers sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 5.Groups sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-TODO 
-TODO 
-TODO
-
-Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
+Default configuration provides breakdown of Groups by their Security Provider Type.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- AgentType | | | 
+ | | | CreatedBy
+ | | | UpdatedBy
+ SecurityProvider | | | 
  | | Controller | | 
- | | ApplicationName | | 
- | | | TierName (Count) | 
+ | | GroupName | | 
+ | | | GroupID (Count) | 
 
-Example report showing Application with Node.js, Java and .NET APM agents:
+Example report showing all Groups with "Admin" in their name:
 
-![](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/5.Tiers.Type.png?raw=true)
+![](../blob/master/docs/reports/UsersGroupsRolesPermissions/5.Groups.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/5.Groups.Type.png?raw=true)
 
 ## 6.Roles
 This sheet provides information about all Roles in all Controllers covered by this report.
@@ -147,27 +157,20 @@ RoleID | Integer | ID of Role
 ## 6.Roles.Type
 This sheet uses data in 6.Roles sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-TODO 
-TODO 
-TODO
-
-Default configuration provides breakdown of APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
+Default configuration provides list of Roles.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- AgentType | | | 
- AgentVersion | | | 
+ | | | CreatedBy
+ | | | UpdatedBy
  | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | NodeName | | 
- | | | NodeName (Count) | 
- | | | | AgentPresent
+ | | RoleName | | 
+ | | | RoleID (Count) | 
 
-Example report showing Application with Java and .NET APM agents and their versions. This customer needs to upgrade those old agents:
+Example report showing all Roles with "ReadOnly" in their name:
 
-![](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntities/6.Nodes.Type.AppAgent.png?raw=true)
+![](../blob/master/docs/reports/UsersGroupsRolesPermissions/6.Roles.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/6.Roles.Type.png?raw=true)
 
 ## 7.Permissions
 This sheet provides information about all Permissions in all Controllers covered by this report.
@@ -187,9 +190,21 @@ PermissionID | Integer | ID of Permission
 ## 7.Permissions.Type
 This sheet uses data in 7.Permissions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-TODO
-TODO
-TODO
+Default configuration provides breakdown of Permissions assigned to Roles by their Allowed setting.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ Allowed | | | 
+ | | Controller | | 
+ | | RoleName | | 
+ | | EntityName | | 
+ | | PermissionName | | 
+ | | | PermissionID (Count) | 
+
+Example report showing all Roles with "Admin" in their name and their Allowed setting:
+
+![](../blob/master/docs/reports/UsersGroupsRolesPermissions/7.Permissions.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/7.Permissions.Type.png?raw=true)
 
 ## 8.User Permissions
 This sheet provides information about all Users and their assigned Permissions in all via direct Role and indirect Group assignments for all Controllers covered by this report.
@@ -215,9 +230,23 @@ PermissionID | Integer | ID of Permission
 ## 8.User Permissions.Type
 This sheet uses data in 8.User Permissions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-TODO
-TODO
-TODO
+Default configuration provides breakdown of Permissions assigned to Users via Roles or Groups by their Allowed setting.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ Allowed | | | 
+ | | Controller | | 
+ | | UserName | | 
+ | | GroupName | | 
+ | | RoleName | | 
+ | | EntityName | | 
+ | | PermissionName | | 
+ | | | PermissionID (Count) | 
+
+Example report showing all permissions for user with "odievich" in their name and their Allowed setting:
+
+![](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.User Permissions.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.User Permissions.Type.png?raw=true)
 
 ## 9.Group Memberships
 This sheet provides information about all Group memberships in all Controllers covered by this report.
