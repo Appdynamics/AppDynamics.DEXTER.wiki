@@ -44,11 +44,16 @@ Specify data to operate on with [Job File](Job-File), editing it in Text Editor 
 Review some of the [Job File Examples](Job-File-Examples).
 
 ## Run Application
-Multiple executables are available:
+###Windows
+
+Framework | Folder | Command
+-- | --
+.NET Full 4.7.1 | full-win | full-win\AppDynamics.Dexter.exe --jobfile MyJob.json
+.NET Core 2.1.x | core | dotnet core/AppDynamics.Dexter.dll -j MyJob.json
 
 Folder | Runtime | Windows | Mac | Linux
 -- | -- |-- | -- | --
-full-win | .NET Full 4.7.1 | full-win\AppDynamics.Dexter.exe --jobfile MyJob.json | | 
+full-win | .NET Full 4.7.1 |  | | 
 core | .NET Core 2.1.x portable | dotnet core/AppDynamics.Dexter.dll -j MyJob.json | dotnet core/AppDynamics.Dexter.dll -j MyJob.json | dotnet core/AppDynamics.Dexter.dll -j MyJob.json
 core-osx | .NET Core 2.1.x self-contained | | core-osx\AppDynamics.Dexter --jobfile MyJob.json |
 core-linux | .NET Core 2.1.x self-contained | | | core-linux\AppDynamics.Dexter --jobfile MyJob.json
