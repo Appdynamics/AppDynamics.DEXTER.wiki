@@ -51,34 +51,25 @@ When running on Mac or Linux, only the version using .NET Core Framework 2.1.x. 
 
 Framework | Folder | Command
 -- | -- | --
-.NET Full 4.7.1 | full-win | full-win\AppDynamics.Dexter.exe --jobfile MyJob.json
-.NET Core 2.1.x | core | dotnet core\AppDynamics.Dexter.dll -j MyJob.json
+.NET Full 4.7.1 | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
+.NET Core 2.1.x | core | `dotnet core\AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core 2.1.x self-contained | core-win | `core-win\AppDynamics.Dexter --jobfile MyJob.json`
 
 ##OSX
 
 Framework | Folder | Command
 -- | -- | --
 .NET Core 2.1.x portable | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
-.NET Core 2.1.x self-contained | core-osx | core-osx/AppDynamics.Dexter --jobfile MyJob.json
+.NET Core 2.1.x self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
 
 ##Linux
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.1.x portable | core | dotnet core/AppDynamics.Dexter.dll -j MyJob.json
-.NET Core 2.1.x self-contained | core-linux | core-linux/AppDynamics.Dexter --jobfile MyJob.json
+.NET Core 2.1.x portable | core | `dotnet core/AppDynamics.Dexter.dll -j MyJob.json`
+.NET Core 2.1.x self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
 
-
-For example, on Windows:
-```
-net471\AppDynamics.Dexter.exe --jobfile MyJob.json
-```
-
-For example, on MacOS or Linux:
-```
-dotnet netcoreapp2.0/AppDynamics.Dexter.dll -j MyJob.json
-```
-
+## Proxy
 If you need to, configure [Proxy Settings](Proxy-Settings).
 
 ## Understand What is Going On
