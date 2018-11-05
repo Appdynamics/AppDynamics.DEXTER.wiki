@@ -8,7 +8,7 @@ Phase | Purpose
 [Index](#index-phase) | Data is converted into data warehouse format (mostly CSV files)
 [Report](#report-phase) | Excel, Flame Graph and other reports are generated
 
-The phases run in this sequence Validate->Extract>Index->Report. 
+The phases run in this sequence Validate->Extract->Index->Report. 
 
 The phases are broken out into multiple steps, also ran in certain sequence. 
 
@@ -54,8 +54,6 @@ RESTUI API used:
 * controller/restui/backendUiService/backendListViewData/{0}/false
 * controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
 * controller/restui/informationPointUiService/getAllInfoPointsListViewData
-TODO!!!!!!!!!!!!!!!
-
 
 ## ExtractControllerSIMApplicationsAndEntities (2)
 Extracts list of Applications in each Controller and Entities in each Application for Server Monitoring Applications
