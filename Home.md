@@ -50,7 +50,7 @@ Framework | Folder | Command
 -- | -- | --
 .NET Full <br/>[Install](https://www.microsoft.com/net/download/Windows/run) | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
 .NET Core <br/>[Install](https://www.microsoft.com/net/download/Windows/run), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore21) | core | `dotnet core\AppDynamics.Dexter.dll -j MyJob.json`
-.NET Core self-contained | core-win | `core-win\AppDynamics.Dexter --jobfile MyJob.json`
+.NET Core self-contained | core-win | `core-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
 
 ### MAC OS
 
