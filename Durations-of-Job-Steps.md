@@ -1,4 +1,4 @@
-The timing report is output to Reports folder as StepTimings.csv.
+The timing report is output to Reports folder as StepDurations.csv.
 
 # Duration of Extract Phase
 The duration of the Extract phase depends on:
