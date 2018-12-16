@@ -132,6 +132,8 @@ To create a PowerBI report with the data, open PowerBI report template (*.pbit f
 
 You can then save resulting the resulting report as *.pbix file.
 
+PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. This can cause errors during load of data as the date parsing gets confused. Accept the errors, go to File\Options and Settings\Options\Current File\Regional Settings and set the drop-down to you locale. Then rerun all the queries (Refresh all data sources) and the errors should go away.
+
 Report | Image | Purpose
 -- | -- | -- 
 [Detected Entities](Detected-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
