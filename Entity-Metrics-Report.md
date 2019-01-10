@@ -8,6 +8,8 @@ The scatter plot chart above each table provides description of Calls vs Respons
 # Report File Locations
 Entity Metrics report is produced when Input\Metrics=True and Output.EntityMetrics=True.
 
+Flowmaps portions of the are produced when Input\Flowmaps=True and Output.EntityMetrics=True.
+
 Entity Metrics report has the following file format `Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
 For example, `EntityMetrics.demo2Ecommerce.2017091914-2017091916.xlsx`
