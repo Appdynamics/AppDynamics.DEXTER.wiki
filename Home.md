@@ -30,6 +30,15 @@ Download latest release from [Releases](https://github.com/Appdynamics/AppDynami
 
 Unzip to some location, for example, `C:\AppDynamics\DEXTER` or `/home/yourusername/DEXTER`.
 
+## Credentials
+You will need AppDynamics Internal account (not SAML or LDAP) to use with DEXTER.
+
+The account must have at least READ-level access to the APM Applications and other components that you need. 
+
+For Configuration, Controller Settings and User RBAC inventory, you will need higher-level permissions to retrieve that data and render the reports. 
+
+If the user you choose does not have required rights, AppDynamics DEXTER will simply not render those reports but should continue to run.
+
 ## Job File
 Specify data to operate on with [Job File](Job-File). Review some of the [Job File Examples](Job-File-Examples).
 
