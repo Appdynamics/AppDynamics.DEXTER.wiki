@@ -72,7 +72,7 @@ Framework | Folder | Command
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core <br/>[Install](netcore2x), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
+.NET Core <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
 .NET Core self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
 
 ### Proxy
