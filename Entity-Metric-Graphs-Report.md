@@ -6,7 +6,7 @@ The report graphs are only produced for Entities that had some metric activity (
 The sets of metrics are driven by EntityMetricsExtractMapping.csv. See [Metric Sets](Metric-Sets) for more information.
 
 # Report File Locations
-Entity Metric Graphs report is produced when Input\Metrics=True and Output.EntityMetrics=True.
+Entity Metric Graphs report is produced when Input\Metrics=True and Output.EntityMetricGraphs=True.
 
 Entity Metric Graphs report has the following file format `Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>\MetricGraphs.<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
 
