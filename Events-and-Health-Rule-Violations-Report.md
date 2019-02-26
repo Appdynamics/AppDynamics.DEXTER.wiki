@@ -14,6 +14,7 @@ The data for the report is in the following files:
 * Report\EVT\application.events.csv
 * Report\EVT\events.csv
 * Report\EVT\hrviolationevents.csv
+* Report\EVT\auditevents.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/EventsAndHealthRuleViolations.png?raw=true)
