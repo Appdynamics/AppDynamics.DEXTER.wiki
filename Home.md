@@ -173,12 +173,14 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Controller Audit log and correlation with other events~~ - completed in 1.0.0.36
 * ~~List of agents enabled for Dev Mode~~ - completed in 1.0.0.36
 * ~~Report on RBAC (User, Group and Role) configuration~~ - completed in 1.0.0.36
+
 * Extraction and reports on Web and Mobile End User Monitoring metadata and metrics - Working on it now
 * Extraction and reports on Analytics metadata and metrics - Working on it now
 * Reports on Dashboards - Working on it now
+* Reports on Deployed Licenses and License Keys - Working on it now
 * All application type report on Policies, Alerts and Health Rules - Working on it now
 * HTTP and Email templates configuration Report - Working on it now
 
-* Tableau templates, similar to those already available for PowerBI
-* Compare releases report - comparing two dumps of data and showing differences in Configuration and Performance
+* Compare states report - comparing two exports of data and showing differences in Configuration and Performance
 * License consumption report
+* Tableau visual analytics report, similar to those already available for PowerBI
