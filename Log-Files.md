@@ -9,4 +9,4 @@ AppDynamics.Dexter.Controller.YYYY-MM-DD.log | Logs duration and detail of all H
 AppDynamics.Dexter.Main.YYYY-MM-DD.log | Logs main application activity
 
 Log configuration is in NLog format managed by NLog.config.
-Logs will roll over every day and after reaching size of 50MB.
+Logs will roll over every day and after reaching size of 100 MB.
