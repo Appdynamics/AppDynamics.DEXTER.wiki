@@ -52,11 +52,9 @@ DEXTER is built on top of .NET Framework. It can run with either .NET Full Frame
 ### Windows
 When running on Windows, you can choose to run version built using either .NET Full or .NET Core. 
 
-For .NET Full framework version (`full-win`), make sure it is installed on your OS.
+For .NET Full framework version (`full-win`) or .NET Core portable version (`core`), make sure those frameworks are installed on your OS.
 
-For .NET Core portable version (`core`), make sure it is intalled on your OS.
-
-For .NET Core self-contained verion (`core-win`), .NET Core runtime is included with application and no additional installations are necessary.
+For .NET Core self-contained verion (`core-win`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
@@ -69,7 +67,7 @@ When running on Mac, you can choose between version using already installed .NET
 
 For .NET Core portable version (`core`), make sure it is intalled on your OS.
 
-For .NET Core self-contained verion (`core-osx`), .NET Core runtime is included with application and no additional installations are necessary.
+For .NET Core self-contained verion (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
 
 You will also need to expand ulimit to 10000. You can do that at OS level, or just for the duration of execution by running this command in the shell before starting DEXTER:
 
@@ -79,15 +77,15 @@ ulimit -Sn 10000
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
-.NET Core self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
+.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
+.NET Core 2.2 self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
 
 ### Linux
 When running on Linux, you can choose between version using already installed .NET Core framework or the self-contained option.
 
 For .NET Core portable version (`core`), make sure it is intalled on your OS.
 
-For .NET Core self-contained verion (`core-osx`), .NET Core runtime is included with application and no additional installations are necessary.
+For .NET Core self-contained verion (`core-linux`), no additional installations are necessary because .NET Core runtime is included with application.
 
 You will also need to expand ulimit to 10000. You can do that at OS level, or just for the duration of execution by running this command in the shell before starting DEXTER:
 
@@ -97,8 +95,8 @@ ulimit -Sn 10000
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
-.NET Core self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
+.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
+.NET Core 2.2 self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
 
 ### Proxy
 If you need to, configure [Proxy Settings](Proxy-Settings).
