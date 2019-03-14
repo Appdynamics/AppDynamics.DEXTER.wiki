@@ -1,3 +1,3 @@
 Dashboards Report
 
-TODO TODO 
+Dashboards report provides information about Dashboards in Controller
