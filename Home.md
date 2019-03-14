@@ -47,21 +47,35 @@ The template job file is called `DefaultJob.json`. Make a copy of it and modify 
 Alternatively, create the Job File using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
  
 ## Run Application
-DEXTER ships with .NET Full Framework 4.7.2 and .NET Core Framework 2.1 versions for full flexibility.
-
-When running on Windows, you can choose to run version built using .NET Full or .NET Core. If you choose .NET Core, you can run portable (where you have to install .NET Core runtime on your OS) or self-contained (where .NET Core runtime is included with application) version of the application.
-
-When running on Mac or Linux, run portable (where you have to install .NET Core runtime on your OS) or self-contained (where .NET Core runtime is included with application) version of the application.
+DEXTER is built on top of .NET Framework. It can run with either .NET Full Framework 4.7.2 or .NET Core Framework 2.2.
 
 ### Windows
+When running on Windows, you can choose to run version built using either .NET Full or .NET Core. 
+
+For .NET Full framework version (`full-win`), make sure it is installed on your OS.
+
+For .NET Core portable version (`core`), make sure it is intalled on your OS.
+
+For .NET Core self-contained verion (`core-win`), .NET Core runtime is included with application and no additional installations are necessary.
 
 Framework | Folder | Command
 -- | -- | --
-.NET Full <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows) | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
-.NET Core <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x) | core | `dotnet core\AppDynamics.Dexter.dll --jobfile MyJob.json`
-.NET Core self-contained | core-win | `core-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
+.NET Full 4.7.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows) | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
+.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x) | core | `dotnet core\AppDynamics.Dexter.dll --jobfile MyJob.json`
+.NET Core 2.2 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
 
 ### MAC OS
+When running on Mac, you can choose between version using already installed .NET Core framework or the self-contained option.
+
+For .NET Core portable version (`core`), make sure it is intalled on your OS.
+
+For .NET Core self-contained verion (`core-osx`), .NET Core runtime is included with application and no additional installations are necessary.
+
+You will also need to expand ulimit to 10000. You can do that at OS level, or just for the duration of execution by running this command in the shell before starting DEXTER:
+
+```
+ulimit -Sn 10000
+```
 
 Framework | Folder | Command
 -- | -- | --
@@ -69,6 +83,17 @@ Framework | Folder | Command
 .NET Core self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
 
 ### Linux
+When running on Linux, you can choose between version using already installed .NET Core framework or the self-contained option.
+
+For .NET Core portable version (`core`), make sure it is intalled on your OS.
+
+For .NET Core self-contained verion (`core-osx`), .NET Core runtime is included with application and no additional installations are necessary.
+
+You will also need to expand ulimit to 10000. You can do that at OS level, or just for the duration of execution by running this command in the shell before starting DEXTER:
+
+```
+ulimit -Sn 10000
+```
 
 Framework | Folder | Command
 -- | -- | --
@@ -83,7 +108,7 @@ Understand which metrics are extracted by default and add your own [Metric Sets]
 
 Review all available [Command Line Parameters](Command-Line-Parameters).
 
-Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). You can stop the job and [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
+Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). You can stop the job at any time and [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
 
 Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
@@ -94,7 +119,7 @@ AppDynamics DEXTER outputs data into Output folder specified in `--outputfolder`
 * `"C:\AppD.Dexter.Out"` is assumed on Windows
 * `"%HOME%\AppD.Dexter.Out"` is assumed on Mac and Linux
 
-For example, if you specified `mycontroller.json`, the Output folder is `C:\AppD.Dexter.Out\mycontroller`.
+For example, if you specified `myextract.json`, the Output folder is `C:\AppD.Dexter.Out\myextract`.
 
 Data from Controller that is extracted during [Extract](Phases-and-Job-Steps#extract-phase) phase is saved to `[Output]\Data` folder.
 
@@ -105,26 +130,30 @@ Final CSV files and Excel reports that are produced during [Report](Phases-and-J
 ![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
-There is a lot of little file I/O happening in the Output folder. You should remove the output folder from any Antivirus monitoring, otherwise the speed of Extraction and Indexing is going to suffer.
+There is a lot of file I/O happening in the Output folder. Remove the Output folder from any Antivirus monitoring, otherwise the Extraction and Indexing is going to be slower.
 
 # Excel Report Descriptions
-Use Office 2016/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables.
+Use Office 201x/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables.
 
 Regretfully, Google Sheets doesn’t handle these spreadsheets very well, but the CSV files can be loaded into them quite easily.
 
 Report | Image | Purpose
 -- | -- | -- 
-[Detected Entities](Detected-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM Applications
+[Detected APM Entities](Detected-APM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM Applications
 [Detected SIM Entities](Detected-SIM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesSIM/ReportThumbnail.png?raw=true) | Detected SIM Entities report shows information about each and every detected Entity (Tier, Node, Machine, Network Adapter, CPU, Disk, Container and Process) in SIM Applications
 [Detected DB Entities](Detected-DB-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesDB/ReportThumbnail.png?raw=true) | Detected DB Entities report shows information about each and every detected Entity (Collector Definitions, Collectors, Queries, Users, Sessions, Blocking Sessions, Clients, Databases, Modules, Programs, Wait States and Related Business Transactions) in DB Collectors
+[Detected WEB Entities](Detected-WEB-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesWEB/ReportThumbnail.png?raw=true) | Detected WEB Entities report shows information about each and every detected Entity (TODO) in WEB Applications
+[Detected MOBILE Entities](Detected-MOBILE-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesMOBILE/ReportThumbnail.png?raw=true) | Detected WEB Entities report shows information about each and every detected Entity (TODO) in MOBILE Applications
+[Detected BIQ Entities](Detected-BIQ-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesBIQ/ReportThumbnail.png?raw=true) | Detected WEB Entities report shows information about each and every detected Entity (TODO) in BIQ Applications
 [Entity Metrics](Entity-Metrics-Report) | ![](../blob/master/docs/reports/EntityMetrics/ReportThumbnail.png?raw=true) | Entity Metrics report shows summary and graphs for all Metrics for each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point)in APM Applications
 [Entity Metric Graphs](Entity-Metric-Graphs-Report) | ![](../blob/master/docs/reports/EntityMetricGraphs/ReportThumbnail.png?raw=true) | Entity Metric Graphs report combines information about detected Entities with their Metric data to show all entities with activity in the requested time ranges, and provides visual graphs of all of the metrics that were requested
-[Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
-[Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) | ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/ReportThumbnail.png?raw=true) | Events report provides information about Events and Health Rule Violations in the requested time range in all Applications, as well as Controller Audit log events
+[Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) | ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/ReportThumbnail.png?raw=true) | Events report provides information about Events and Health Rule Violations in the requested time range in all Applications, as well as Controller Notifications and Audit Log events
 [Entity Details](Entity-Details-Report) | ![](../blob/master/docs/reports/EntityDetails/ReportThumbnail.png?raw=true) | Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
 [Snapshots](Snapshots-Report) | ![](../blob/master/docs/reports/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots
 [Snapshot Method Calls](Snapshot-Method-Calls-Report) | ![](../blob/master/docs/reports/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report provides information about Snapshot Call Graphs for all Snapshots
+[Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
 [Users and Permissions](Users-and-Permissions-Report) | ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/ReportThumbnail.png?raw=true) | Users, Groups, Roles and Permissions report shows information about each and every security entity (User, Group, Role and Permission) and their relationship in Controller
+[Dashboards](Dashboard-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
 
 # Power BI Report Descriptions
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
@@ -174,13 +203,15 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~List of agents enabled for Dev Mode~~ - completed in 1.0.0.36
 * ~~Report on RBAC (User, Group and Role) configuration~~ - completed in 1.0.0.36
 
-* Extraction and reports on Web and Mobile End User Monitoring metadata and metrics - Working on it now
-* Extraction and reports on Analytics metadata and metrics - Working on it now
-* Reports on Dashboards - Working on it now
-* Reports on Deployed Licenses and License Keys - Working on it now
-* All application type report on Policies, Alerts and Health Rules - Working on it now
-* HTTP and Email templates configuration Report - Working on it now
+* ~~Extraction and reports on Web and Mobile End User Monitoring metadata and metrics~~ - completed in 1.2.37.0
+* ~~Extraction and reports on Analytics metadata and metrics~~ - completed in 1.2.37.0
+* ~~Reports on Dashboards~~ - completed in 1.2.37.0
+* ~~All application type report on Policies, Alerts and Health Rules~~ - completed in 1.2.37.0
+* ~~HTTP and Email templates configuration Report~~ - completed in 1.2.37.0
 
-* Compare states report - comparing two exports of data and showing differences in Configuration and Performance
-* License consumption report
+* Reports on Deployed Licenses and License Keys - Next milestone
+* License consumption report - Next milestone
+
+* Compare states report - comparing two exports of data and showing differences in Configuration and Performance 
+
 * Tableau visual analytics report, similar to those already available for PowerBI
