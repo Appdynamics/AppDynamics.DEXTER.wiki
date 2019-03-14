@@ -153,7 +153,7 @@ Report | Image | Purpose
 [Snapshot Method Calls](Snapshot-Method-Calls-Report) | ![](../blob/master/docs/reports/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report provides information about Snapshot Call Graphs for all Snapshots
 [Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
 [Users and Permissions](Users-and-Permissions-Report) | ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/ReportThumbnail.png?raw=true) | Users, Groups, Roles and Permissions report shows information about each and every security entity (User, Group, Role and Permission) and their relationship in Controller
-[Dashboards](Dashboard-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
+[Dashboards](Dashboards-Report) | ![](../blob/master/docs/reports/Dashboards/ReportThumbnail.png?raw=true) | Dashboards report provides information about Dashboards in Controller
 
 # Power BI Report Descriptions
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
