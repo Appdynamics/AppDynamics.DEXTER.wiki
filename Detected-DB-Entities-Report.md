@@ -28,8 +28,8 @@ The data for the report is in the following files:
 * Report\DBENT\waitstates.csv
 
 # Data Schema
-![](../blob/master/docs/reports/Schema/DBEntities.png?raw=true)
-[Full Size](../blob/master/docs/reports/Schema/DBEntities.png?raw=true)
+![](../blob/master/docs/reports/Schema/DetectedEntitiesDB.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DetectedEntitiesDB.png?raw=true)
 
 # Report Contents
 Data | Pivot
