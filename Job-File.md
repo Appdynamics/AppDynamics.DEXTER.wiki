@@ -158,9 +158,9 @@ Input section is a JSON object specifying what to extract (logical model, Config
             "From": "2018-01-31T19:00:00",
             "To": "2018-01-31T21:00:00"
         },
-        "UsersGroupsRolesPermissions": true
-        "Dashboards": true
-        "Licenses": true
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
