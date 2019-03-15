@@ -104,11 +104,9 @@ Here is an example extracting only DB Collector for "MyDatabaseCollector" collec
 ```
 
 ### Controller (String) 
-URL of the controller
+URL of the controller, like https://yourcontroller.saas.appdynamics.com/.
 
-https://yourcontroller.saas.appdynamics.com/
-
-Do not put /controller after the host portion https://yourcontroller.saas.appdynamics.com/ ~~controller~~
+Do not put /controller after the host portion https://yourcontroller.saas.appdynamics.com ~~/controller~~
 
 ### UserName (String)
 Username of the user to use to connect to Controller in `<username>@<tenant>` format. Only AppDynamics authentication is supported, no LDAP or SAML.
