@@ -1,5 +1,15 @@
+# List Of Examples
+Reference | Explanation
+-- | -- 
+[Example 1 - Single Application](#example-1---single-application) | Simplest example with one APM Application
+[Example 2 - Multiple Applications, Single Controller](#example-2---multiple-applications-single-controller) | Two APM Applications
+[Example 3 - Multiple Applications, Regex, Single Controller](#example-3---multiple-applications-regex-single-controller) | All APM Applications with regex
+[Example 4 - Multiple Application, Multiple Controllers](#example-4---multiple-application-multiple-controllers) | All APM Applications with regex, multiple Controllers
+[Example 5 - Filtering Which Snapshots to Get](#example-5---filtering-which-snapshots-to-get) | Shows how to use SnapshotSelectionCriteria
+[Example 6 - All Application Types](#exa) | All Application types
+
 # Example 1 - Single Application
-ECommerce application from demo1 Controller:
+ECommerce APM Application from demo1 Controller, taking every type of data out and building every kind of report:
 
 ```JSON
 {
@@ -8,15 +18,19 @@ ECommerce application from demo1 Controller:
             "From": "2017-12-29T18:00:00",
             "To": "2017-12-29T20:00:00"
         },
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
-        "Flowmaps": true,
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
             "Controller": "https://reference.controller",
             "Application": "ReferenceApp"
         },
-        "Events": true,
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
             "Tiers": [],
@@ -39,19 +53,20 @@ ECommerce application from demo1 Controller:
                 "Partial": true,
                 "None": true
             }
-        },
-        "UsersGroupsRolesPermissions": true
+        }
     },
     "Output": {
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
         "EntityDetails": true,
-        "Events": true,
-        "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true,
-        "UsersGroupsRolesPermissions": true
+        "FlameGraphs": true
     },
     "Target":
     [
@@ -67,8 +82,8 @@ ECommerce application from demo1 Controller:
 }
 ```
 
-# Example 2 - Multiple Applications, single Controller
-ECommerce and ECommerce-Fulfillment from demo1 Controller:
+# Example 2 - Multiple Applications, Single Controller
+ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taking every type of data out and building every kind of report:
 
 ```JSON
 {
@@ -77,15 +92,19 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
             "From": "2017-12-29T18:00:00",
             "To": "2017-12-29T20:00:00"
         },
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
-        "Flowmaps": true,
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
             "Controller": "https://reference.controller",
             "Application": "ReferenceApp"
         },
-        "Events": true,
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
             "Tiers": [],
@@ -108,19 +127,20 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
                 "Partial": true,
                 "None": true
             }
-        },
-        "UsersGroupsRolesPermissions": true
+        }
     },
     "Output": {
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
         "EntityDetails": true,
-        "Events": true,
-        "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true,
-        "UsersGroupsRolesPermissions": true
+        "FlameGraphs": true
     },
     "Target":
     [
@@ -144,8 +164,8 @@ ECommerce and ECommerce-Fulfillment from demo1 Controller:
 }
 ```
 
-# Example 3 - Multiple Applications, Regex, single Controller
-All Applications from demo1 Controller
+# Example 3 - Multiple Applications, Regex, Single Controller
+All APM Applications from demo1 Controller, taking every type of data out and building every kind of report:
 
 ```JSON
 {
@@ -154,15 +174,19 @@ All Applications from demo1 Controller
             "From": "2017-12-29T18:00:00",
             "To": "2017-12-29T20:00:00"
         },
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
-        "Flowmaps": true,
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
             "Controller": "https://reference.controller",
             "Application": "ReferenceApp"
         },
-        "Events": true,
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
             "Tiers": [],
@@ -185,19 +209,20 @@ All Applications from demo1 Controller
                 "Partial": true,
                 "None": true
             }
-        },
-        "UsersGroupsRolesPermissions": true
+        }
     },
     "Output": {
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
         "EntityDetails": true,
-        "Events": true,
-        "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true,
-        "UsersGroupsRolesPermissions": true
+        "FlameGraphs": true
     },
     "Target":
     [
@@ -214,7 +239,7 @@ All Applications from demo1 Controller
 ```
 
 # Example 4 - Multiple Application, Multiple Controllers
-All Applications from demo1 and demo2 Controllers
+All Applications from demo1 and demo2 Controllers, taking every type of data out and building every kind of report:
 
 ```JSON
 {
@@ -223,15 +248,19 @@ All Applications from demo1 and demo2 Controllers
             "From": "2017-12-29T18:00:00",
             "To": "2017-12-29T20:00:00"
         },
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
-        "Flowmaps": true,
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
             "Controller": "https://reference.controller",
             "Application": "ReferenceApp"
         },
-        "Events": true,
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
             "Tiers": [],
@@ -254,19 +283,20 @@ All Applications from demo1 and demo2 Controllers
                 "Partial": true,
                 "None": true
             }
-        },
-        "UsersGroupsRolesPermissions": true
+        }
     },
     "Output": {
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
         "EntityDetails": true,
-        "Events": true,
-        "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true,
-        "UsersGroupsRolesPermissions": true
+        "FlameGraphs": true
     },
     "Target":
     [
@@ -292,10 +322,11 @@ All Applications from demo1 and demo2 Controllers
 
 # Example 5 - Filtering Which Snapshots to Get
 Use the following example to retrieve only Snapshots that match the following criteria:
+
 * Come from "Web" tier
 * Comes from .NET Agent tier type
 * Comes from "/api/data", "Login-AuthenticationEngine", "Web-List-.*", "Async-Svc.SendEmailActivityService" Business Transactions, including regular expression matches
-* Comes from ASP.NET Business Transaction type
+* Comes from ASP.NET and WCF Business Transaction types
 * Are any user experience except Normal
 * Are only Full call graphs
 
@@ -306,17 +337,21 @@ Use the following example to retrieve only Snapshots that match the following cr
             "From": "2017-12-29T18:00:00",
             "To": "2017-12-29T20:00:00"
         },
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
-        "Flowmaps": true,
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
             "Controller": "https://reference.controller",
             "Application": "ReferenceApp"
         },
-        "Events": true,
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
         "Snapshots": true,
-"SnapshotSelectionCriteria" : {
+        "SnapshotSelectionCriteria" : {
             "Tiers" : [ "Web" ],
             "TierType" : {
                 "All" : false,
@@ -359,19 +394,20 @@ Use the following example to retrieve only Snapshots that match the following cr
                 "Partial" : false,
                 "None" : false
             }
-        },
-        "UsersGroupsRolesPermissions": true
+        }
     },
     "Output": {
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
         "EntityDetails": true,
-        "Events": true,
-        "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true,
-        "UsersGroupsRolesPermissions": true
+        "FlameGraphs": true
     },
     "Target":
     [
@@ -387,8 +423,8 @@ Use the following example to retrieve only Snapshots that match the following cr
 }
 ```
 
-# Example 6 - Server Infrastructure and Database Monitoring
-SIM and DBMon, all DB  Collectors:
+# Example 6 - All Application Types
+Extracting all Application Types, not just APM:
 
 ```JSON
 {
@@ -397,15 +433,19 @@ SIM and DBMon, all DB  Collectors:
             "From": "2017-12-29T18:00:00",
             "To": "2017-12-29T20:00:00"
         },
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
-        "Flowmaps": true,
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
             "Controller": "https://reference.controller",
             "Application": "ReferenceApp"
         },
-        "Events": true,
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
             "Tiers": [],
@@ -428,19 +468,20 @@ SIM and DBMon, all DB  Collectors:
                 "Partial": true,
                 "None": true
             }
-        },
-        "UsersGroupsRolesPermissions": true
+        }
     },
     "Output": {
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
         "EntityDetails": true,
-        "Events": true,
-        "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true,
-        "UsersGroupsRolesPermissions": true
+        "FlameGraphs": true
     },
     "Target":
     [
@@ -448,17 +489,49 @@ SIM and DBMon, all DB  Collectors:
             "Controller": "http://demo1.appdynamics.com/",
             "UserName": "username@customer1",
             "UserPassword": "",
-            "Application": ".*",
+            "Application": "*",
             "NameRegex": true,
-            "Type": "DB"
+            "Type": "APM"
         },
         {
             "Controller": "http://demo1.appdynamics.com/",
             "UserName": "username@customer1",
             "UserPassword": "",
-            "Application": "DOES NOT MATTER AS THERE IS ONLY ONE",
+            "Application": ".*",
+            "NameRegex": true,
+            "Type": "WEB"
+        },
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": ".*",
+            "NameRegex": true,
+            "Type": "MOBILE"
+        },
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": "The name of BIQ Application does not matter - there is only one in every Controller",
+            "NameRegex": false,
+            "Type": "BIQ"
+        },
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": "The name of SIM Application does not matter - there is only one in every Controller",
             "NameRegex": false,
             "Type": "SIM"
+        },
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": ".*",
+            "NameRegex": true,
+            "Type": "DB"
         }
     ]
 }
