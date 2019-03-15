@@ -219,7 +219,7 @@ Specifies whether to extract and index Users, Groups, Roles and Permissions for 
 Specifies whether to extract and index Dashboards, Widgets and Time Series used by Widgets for the Controller.
 
 ### Licenses (Boolean)
-Specifies whether to extract and index license rules and license consumption for the Controller.
+Specifies whether to extract and index License Rules and License consumption for the Controller.
 
 ### Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations for All Applications, Controller Notifications and Controller Audit Events.
@@ -351,7 +351,7 @@ Output section is a JSON object specifying what reports to render (logical model
 
 ```JSON
     "Output": {
-        "UsersGroupsRolesPermissions": true
+        "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Licenses": false,
         "Events": true,
@@ -372,7 +372,7 @@ Specifies whether to render [Users and Permissions](Users-and-Permissions-Report
 Specifies whether to render [Dashboards Report](Dashboards-Report) report for Controller Dashboards, Widgets and Time Series used by Widgets.
 
 ### Licenses (Boolean)
-Specifies whether to render [Licenses Report](Licenses-Report) report for Controller Dashboards, Widgets and Time Series used by Widgets.
+Specifies whether to render [Licenses Report](Licenses-Report) report for License Rules and License consumption.
 
 ### Events (Boolean)
 Specifies whether to render [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report.
