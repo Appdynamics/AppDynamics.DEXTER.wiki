@@ -128,8 +128,8 @@ If NameRegex is "false", interpreted as text.
 If NameRegex is "true", interpreted as Regular Expression.
 
 * `MyAwesomeProduction` == Matches just that Application
-* `ECommerce&#124;Movie.*` == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
-* `SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW` == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications
+* `ECommerce|Movie.*` == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
+* `SOMETHING-NAM-S(G|B)69*|SOMETHING-NAM-SW` == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications
 * `.*` or `*` == Matches all applications in Controller
 
 ### NameRegex (Boolean)
