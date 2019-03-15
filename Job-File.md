@@ -18,7 +18,7 @@ Section | Element | Purpose
  | | [UserName](#username-string) | 
  | | [UserPassword](#userpassword-string) | 
  | | [Application](#application-string) | 
- | | [NameRegex](#nameregex-string) | 
+ | | [NameRegex](#nameregex-boolean) | 
  | | [Type](#type-string) | 
 [Input](#input-section) | | What to get, including time range and what to select, and what to convert to data warehouse CSVs
  | | [TimeRange From and To](#timerangefrom-and-timerangeto-datetime) | 
@@ -125,21 +125,21 @@ Leave blank to be prompted for password when extraction begins
 ### Application (String)
 Application or Applications to query in the Controller
 
-If NameRegex is "true", interpreted as Regular Expression
-
 If NameRegex is "false", interpreted as text.
 
-MyAwesomeProduction == Matches just that Application
+If NameRegex is "true", interpreted as Regular Expression.
 
-ECommerce&#124;Movie.* == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
-
-SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications<br/><br/>.* or * == Matches all applications in Controller
+* `MyAwesomeProduction` == Matches just that Application
+* `ECommerce&#124;Movie.*` == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
+* `SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW` == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications
+* `.*` or `*` == Matches all applications in Controller
 
 ### NameRegex (Boolean)
-Specifies whether Application is interpreted as Regular Expression or not
+Specifies whether Application is interpreted as Regular Expression or not.
 
 ### Type (String)
 Specifies type of Application. Can be:
+
 * APM
 * SIM
 * WEB
