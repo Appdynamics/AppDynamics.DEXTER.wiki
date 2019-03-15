@@ -11,14 +11,44 @@ You can also use visual creator tool called [DEXTER-UI](https://appdynamics.gith
 # Job File Sections
 AppDynamics DEXTER job input file contains 3 sections:
 
-Section | Purpose
--- | --
-[Target](#target-section) | What Controller(s) and Applications(s) to query
-[Input](#input-section) | What to get, including time range and what to select, and what to convert to data warehouse CSVs
-[Output](#output-section) | What reports to produce using input data
+Section | Element | Purpose
+-- | -- | --
+[Target](#target-section) | | What Controller(s) and Applications(s) to query
+ | | [Controller](#controller-string) | 
+ | | [UserName](#username-string) | 
+ | | [UserPassword](#userpassword-string) | 
+ | | [Application](#application-string) | 
+ | | [NameRegex](#nameregex-string) | 
+ | | [Type](#type-string) | 
+[Input](#input-section) | | What to get, including time range and what to select, and what to convert to data warehouse CSVs
+ | | [TimeRange From and To](#timerangefrom-and-timerangeto-datetime) | 
+ | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean) | 
+ | | [Dashboards](#dashboards-boolean) | 
+ | | [Licenses](#licenses-boolean) | 
+ | | [Events](#events-boolean) | 
+ | | [Configuration](#configuration-boolean) | 
+ | | [ConfigurationComparisonReferenceCriteria](#configurationcomparisonreferencecriteriacontroller-and-configurationcomparisonreferencecriteriaapplication-string) | 
+ | | [DetectedEntities](#detectedentities-boolean) | 
+ | | [Metrics](#metrics-boolean) | 
+ | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) | 
+ | | [Flowmaps](#flowmaps-boolean) | 
+ | | [Snapshots](#snapshots-boolean) | 
+ | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers-array-of-strings) | 
+[Output](#output-section) | | What reports to produce using input data
+ | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean-1) | 
+ | | [Dashboards](#dashboards-boolean-1) | 
+ | | [Licenses](#licenses-boolean-1) | 
+ | | [Events](#events-boolean-1) | 
+ | | [Configuration](#configuration-boolean-1) | 
+ | | [DetectedEntities](#detectedentities-boolean-1) | 
+ | | [EntityMetrics](#entitymetrics-boolean-1) | 
+ | | [EntityMetricsGraphs](#entitymetricsgraphs-boolean-1) | 
+ | | [EntityDetails](#entitydetails-boolean) | 
+ | | [Snapshots](#snapshots-boolean-1) | 
+ | | [FlameGraphs](#flamegraphs-boolean) | 
 
 ## Target Section
-Target parameter is a JSON array of custom JSON object pointing at Controller and specifying which Applications to process. 
+Target parameter is a JSON array of custom JSON object pointing at Controller and specifying types and names of Applications to process.
 
 Here is an example pointing at 2 Controllers to extract all APM Applications:
 
@@ -78,6 +108,8 @@ URL of the controller
 
 https://yourcontroller.saas.appdynamics.com/
 
+Do not put /controller after the host portion https://yourcontroller.saas.appdynamics.com/ ~~controller~~
+
 ### UserName (String)
 Username of the user to use to connect to Controller in `<username>@<tenant>` format. Only AppDynamics authentication is supported, no LDAP or SAML.
 
@@ -107,11 +139,17 @@ SOMETHING-NAM-S(G&#124;B)69*&#124;SOMETHING-NAM-SW == Matches SOMETHING-NAM-SW, 
 Specifies whether Application is interpreted as Regular Expression or not
 
 ### Type (String)
-Specifies type of Application. Can be "APM", "SIM", "WEB" or "DB"
+Specifies type of Application. Can be:
+* APM
+* SIM
+* WEB
+* MOBILE
+* DB
+* BIQ
 
 If empty, "APM" is assumed.
 
-If type is "SIM", value in ApplicationName and NameRegex are ignored.
+If type is "SIM" or "BIQ", value in ApplicationName and NameRegex are ignored.
 
 ## Input Section
 Input section is a JSON object specifying what to extract (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
@@ -122,15 +160,19 @@ Input section is a JSON object specifying what to extract (logical model, Config
             "From": "2018-01-31T19:00:00",
             "To": "2018-01-31T21:00:00"
         },
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
-        "Flowmaps": true,
+        "UsersGroupsRolesPermissions": true
+        "Dashboards": true
+        "Licenses": true
+        "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
             "Controller": "https://reference.controller",
             "Application": "ReferenceApp"
         },
-        "Events": true,
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
         "Snapshots": true,
         "SnapshotSelectionCriteria": {
             "Tiers": [],
@@ -150,14 +192,14 @@ Input section is a JSON object specifying what to extract (logical model, Config
                 "Slow": true, 
                 "VerySlow": true, 
                 "Stall": true, 
-                "Error": true},
+                "Error": true 
+            },
             "SnapshotType": { 
                 "Full": true, 
                 "Partial": true, 
                 "None": true
             }
-        },
-        "UsersGroupsRolesPermissions": true
+        }
     }
 ```
 
@@ -172,43 +214,64 @@ Both local or GMT times are supported:
 
 2017-09-19T14:00:00Z == September 19, 14:00 PM GMT (same as 7am Pacific)
 
-### Flowmaps (Boolean)
-Specifies whether to extract and index flow maps for Entities (Application, Tier, Node, Business Transaction and Backend) 
+### UsersGroupsRolesPermissions (Boolean)
+Specifies whether to extract and index Users, Groups, Roles and Permissions for the Controller.
+
+### Dashboards (Boolean)
+Specifies whether to extract and index Dashboards, Widgets and Time Series used by Widgets for the Controller.
+
+### Licenses (Boolean)
+Specifies whether to extract and index license rules and license consumption for the Controller.
+
+### Events (Boolean)
+Specifies whether to extract and index Events and Health Rule Violations for All Applications, Controller Notifications and Controller Audit Events.
+
+### Configuration (Boolean)
+Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
+
+### ConfigurationComparisonReferenceCriteria\Controller and ConfigurationComparisonReferenceCriteria\Application (String)
+Specifies which Application to use as reference during configuration comparison.
+
+If Controller is `https://reference.controller` and Application is `ReferenceApp`, then configuration comparison is performed against a blank template application (TemplateApplicationConfiguration.xml)
+
+### DetectedEntities (Boolean)
+Specifies whether to extract and index list of detected entities (Business Transactions, Tiers, Nodes for APM, Web pages for EUM and so on).
 
 ### Metrics (Boolean)
-Specified whether to extract and index summary and detail metrics for all Entities, which are used in Entity Metrics, Entity Metric Graphs and Entity Details report
+Specified whether to extract and index summary and detail metrics for all APM Entities, which are used in Entity Metrics, Entity Metric Graphs and Entity Details report
 
-Used in conjunction with MetricsSelectionCriteria
+Used in conjunction with MetricsSelectionCriteria.
 
 ### MetricsSelectionCriteria (Array of Strings)
-Selects which sets of metrics export. 
+Selects which sets of metrics export for APM Entities.
 
-Empty [] array means no metrics will be extracted
+Empty array `[]` means no metrics will be extracted.
 
-Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Sets](Metric-Sets) for details on how to add your own metrics and customize graphs
+Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Sets](Metric-Sets) for details on how to add your own metrics and customize graphs.
 
-### Snaphots (Boolean)
-Specifies whether to retrieve Snapshots all Business Transactions
+### Flowmaps (Boolean)
+Specifies whether to extract and index flow maps for APM Entities (Application, Tier, Node, Business Transaction and Backend) 
 
-Used in conjunction with SnapshotSelectionCriteria
+### Snapshots (Boolean)
+Specifies whether to retrieve Snapshots for APM aplications.
+
+Used in conjunction with all settings in SnapshotSelectionCriteria.
 
 ### SnapshotSelectionCriteria\Tiers (Array of Strings)
-Filters Snapshots to be extracted to only ones originating from these Tiers
+Filters Snapshots to be extracted to only ones originating from these Tiers.
 
-Regular expressions are supported
+Regular expressions are supported>
 
-[] Empty array means all Tiers will be matched
-
-["ECommerce"] - specifies that ECommerce Tier will match
-
-["ECommerce.*"] - specifies that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
-
-["Web", "App", "Middle.*"] – array of settings mixing exact match and Regex match, such as Web, App and Middleware
+* `[]` - Empty array means all Tiers will be matched
+* `["ECommerce"]` - specifies that ECommerce Tier will match
+* `["ECommerce.*"]` - specifies that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
+* `["Web", "App", "Middle.*"]` – array of settings mixing exact match and Regex match, such as Web, App and Middleware
 
 ### SnapshotSelectionCriteria\TierType\[Setting] (Boolean)
 Contains settings for filtering by Tier Type. Each of the settings specifies the type of Tier which will be included. 
 
-If "All" is set to "true",  all the other settings are ignored. If "All" is set to "false", other settings for specific Tier Types are checked.
+If `All` is set to `true`,  all the other settings are ignored. 
+If `All` is set to `false`, other settings for specific Tier Types are checked.
 
 Values:
 * All
@@ -224,21 +287,20 @@ Values:
 * RUBY_APP_AGENT
 
 ### SnapshotSelectionCriteria\BusinessTransactions (Array of Strings)
-Filters Snapshots to be extracted to only ones originating from these Business Transactions
-Regular expressions are supported
+Filters Snapshots to be extracted to only ones originating from these Business Transactions.
 
-[] Empty array means all Business Transactions will be matched
+Regular expressions are supported.
 
-["Web-Main"] -  specifies that only "Web-Main" Business Transaction will match
-
-["Web-.*"] – specified that any Business Transactions that match specified Regex will match
-
-["Web.*", "SomeService", "XYX.*"] – array of settings mixing exact match and Regex match
+* `[]` - Empty array means all Business Transactions will be matched
+* `["Web-Main"]` - specifies that only "Web-Main" Business Transaction will match
+* `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
+* `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
 
 ### SnapshotSelectionCriteria\BusinessTransactionType\[Setting] (Boolean)
 Contains settings for filtering by Business Transaction Type. Each of the settings specifies the type of Business Transaction which will be included. 
 
-If "All" is set to "true",  all the other settings are ignored. If "All" is set to "false", other settings for specific Tier Types are checked.
+If `All` is set to "true",  all the other settings are ignored. 
+If `All` is set to "false", other settings for specific Tier Types are checked.
 
 Values:
 * All
@@ -271,9 +333,8 @@ Values:
 * BINARY_REMOTING
 
 ### SnapshotSelectionCriteria\UserExperience\[Setting] (Boolean)
-Contains settings for filtering by User Experience
+Contains settings for filtering by Snapshot User Experience:
 
-Values:
 * Normal
 * Slow
 * VerySlow
@@ -281,67 +342,67 @@ Values:
 * Error
 
 ### SnapshotSelectionCriteria\SnapshotType\[Setting] (Boolean)
-Contains settings for filtering by Snapshot Type
+Contains settings for filtering by Snapshot Type:
 
-Values:
 * Full
 * Partial
 * None
-
-### Configuration (Boolean)
-Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors)
-
-### ConfigurationComparisonReferenceCriteria\Controller and ConfigurationComparisonReferenceCriteria\Application (String)
-Specifies which Application to use as reference during configuration comparison.
-
-If Controller is "https://reference.controller" and Application is "ReferenceApp", then configuration comparison is performed against a blank template application (TemplateApplicationConfiguration.xml)
-
-### Events (Boolean)
-Specifies whether to extract and index Events and Health Rule Violations for APM Applications, Controller Notifications and Controller Audit Events
-
-### UsersGroupsRolesPermissions (Boolean)
-Specifies whether to extract and index Users, Groups, Roles and Permissions
 
 ## Output Section
 Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs).
 
 ```JSON
     "Output": {
+        "UsersGroupsRolesPermissions": true
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
         "EntityDetails": true,
-        "Events": true,
-        "Configuration": true,
         "Snapshots": true,
-        "FlameGraphs": true,
-        "UsersGroupsRolesPermissions": true
+        "FlameGraphs": true
     }
 ```
 
-### DetectedEntities (Boolean)
-Specifies whether to render [Detected Entities](Detected-Entities-Report) report for APM applications, [Detected SIM Entities](Detected-SIM-Entities-Report) report for SIM applications and [Detected DB Entities](Detected-DB-Entities-Report) report for DB Collectors
+### UsersGroupsRolesPermissions (Boolean)
+Specifies whether to render [Users and Permissions](Users-and-Permissions-Report) report for Users, Groups, Roles and Permissions in Controller
 
-### EntityMetrics (Boolean)
-Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report
+### Dashboards (Boolean)
+Specifies whether to render [Dashboards Report](Dashboards-Report) report for Controller Dashboards, Widgets and Time Series used by Widgets.
 
-### EntityMetricGraphs (Boolean)
-Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report
-
-### EntityDetails (Boolean)
-Specifies whether to render [Entity Details](Entity-Details-Report) report for Entities that have some metric activity
+### Licenses (Boolean)
+Specifies whether to render [Licenses Report](Licenses-Report) report for Controller Dashboards, Widgets and Time Series used by Widgets.
 
 ### Events (Boolean)
-Specifies whether to render [Events](Events-and-Health-Rule-Violations-Report) report
+Specifies whether to render [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report.
 
 ### Configuration (Boolean)
-Specifies whether to render [Configuration](Configuration-Report) report
+Specifies whether to render [Configuration](Configuration-Report) report.
+
+### DetectedEntities (Boolean)
+Specifies whether to render:
+
+* [Detected APM Entities](Detected-APM-Entities-Report) report for APM applications
+* [Detected SIM Entities](Detected-SIM-Entities-Report) report for SIM applications 
+* [Detected DB Entities](Detected-DB-Entities-Report) report for DB Collectors
+* [Detected WEB Entities](Detected-WEB-Entities-Report) report for WEB applications
+* [Detected MOBILE Entities](Detected-MOBILE-Entities-Report) report for MOBILE applications
+* [Detected BIQ Entities](Detected-BIQ-Entities-Report) report for BIQ applications
+
+### EntityMetrics (Boolean)
+Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
+
+### EntityMetricGraphs (Boolean)
+Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
+
+### EntityDetails (Boolean)
+Specifies whether to render [Entity Details](Entity-Details-Report) report for Entities that have some metric or snapshot activity.
 
 ### Snapshots (Boolean)
-Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method Calls](Snapshot-Method-Calls-Report) reports
+Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method Calls](Snapshot-Method-Calls-Report) reports.
 
 ### FlameGraphs (Boolean)
-Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for Applications, Tiers, Nodes, Business Transactions and All individual Snapshots 
-
-### UsersGroupsRolesPermissions (Boolean)
-Specifies whether to render [Users and Permissions](Users-and-Permissions-Report) reports for Users, Groups, Roles and Permissions
+Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for APM Applications, Tiers, Nodes and Business Transactions.
