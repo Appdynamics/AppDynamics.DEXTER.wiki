@@ -26,8 +26,8 @@ If Controller is 4.4 or later:
 * Report\ENT\nodestartupoptions.csv
 
 # Data Schema
-![](../blob/master/docs/reports/Schema/DetectedEntities.png?raw=true)
-[Full Size](../blob/master/docs/reports/Schema/DetectedEntities.png?raw=true)
+![](../blob/master/docs/reports/Schema/DetectedEntitiesAPM.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DetectedEntitiesAPM.png?raw=true)
 
 # Report Contents
 Data | Pivot
