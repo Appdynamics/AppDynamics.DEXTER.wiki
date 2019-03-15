@@ -7,6 +7,7 @@ Reference | Explanation
 [Example 4 - Multiple Application, Multiple Controllers](#example-4---multiple-application-multiple-controllers) | All APM Applications with regex, multiple Controllers
 [Example 5 - Filtering Which Snapshots to Get](#example-5---filtering-which-snapshots-to-get) | Shows how to use SnapshotSelectionCriteria
 [Example 6 - All Application Types](#example-6---all-application-types) | All Application types
+[Example 7 - Comparing 2 APM Applications](#example-6---all-application-types) | Comparing 2 APM Application Configurations
 
 # Example 1 - Single Application
 ECommerce APM Application from demo1 Controller, taking every type of data out and building every kind of report:
@@ -532,6 +533,88 @@ Extracting all Application Types, not just APM:
             "Application": ".*",
             "NameRegex": true,
             "Type": "DB"
+        }
+    ]
+}
+```
+
+# Example 7 - Comparing 2 APM Applications
+ECommerce APM Applications from demo1 and demo2 Controllers, producing Configuration Comparison report comparing demo1 to demo2:
+
+```JSON
+{
+    "Input": {
+        "TimeRange": {
+            "From": "2017-12-29T18:00:00",
+            "To": "2017-12-29T20:00:00"
+        },
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
+        "ConfigurationComparisonReferenceCriteria": {
+            "Controller": "http://demo1.appdynamics.com",
+            "Application": "ECommerce"
+        },
+        "DetectedEntities": true,
+        "Metrics": true,
+        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "Flowmaps": true,
+        "Snapshots": true,
+        "SnapshotSelectionCriteria": {
+            "Tiers": [],
+            "TierType": {
+                "All": true
+            },
+            "BusinessTransactions": [],
+            "BusinessTransactionType": {
+                "All": true
+            },
+            "UserExperience": {
+                "Normal": true,
+                "Slow": true,
+                "VerySlow": true,
+                "Stall": true,
+                "Error": true
+            },
+            "SnapshotType": {
+                "Full": true,
+                "Partial": true,
+                "None": true
+            }
+        }
+    },
+    "Output": {
+        "UsersGroupsRolesPermissions": true,
+        "Dashboards": true,
+        "Licenses": false,
+        "Events": true,
+        "Configuration": true,
+        "DetectedEntities": true,
+        "EntityMetrics": true,
+        "EntityMetricGraphs": true,
+        "EntityDetails": true,
+        "Snapshots": true,
+        "FlameGraphs": true
+    },
+    "Target":
+    [
+        {
+            "Controller": "http://demo1.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": "ECommerce",
+            "NameRegex": false,
+            "Type": "APM"
+        },
+        {
+            "Controller": "http://demo2.appdynamics.com/",
+            "UserName": "username@customer1",
+            "UserPassword": "",
+            "Application": "ECommerce-Fulfillment",
+            "NameRegex": false,
+            "Type": "APM"
         }
     ]
 }
