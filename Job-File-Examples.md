@@ -6,7 +6,7 @@ Reference | Explanation
 [Example 3 - Multiple Applications, Regex, Single Controller](#example-3---multiple-applications-regex-single-controller) | All APM Applications with regex
 [Example 4 - Multiple Application, Multiple Controllers](#example-4---multiple-application-multiple-controllers) | All APM Applications with regex, multiple Controllers
 [Example 5 - Filtering Which Snapshots to Get](#example-5---filtering-which-snapshots-to-get) | Shows how to use SnapshotSelectionCriteria
-[Example 6 - All Application Types](#exa) | All Application types
+[Example 6 - All Application Types](#example-6---all-application-types) | All Application types
 
 # Example 1 - Single Application
 ECommerce APM Application from demo1 Controller, taking every type of data out and building every kind of report:
