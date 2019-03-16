@@ -769,7 +769,7 @@ Runs parallel with 1 thread per entity type, 7 threads total.
 
 # End Phase
 ## Done (500)
-This is the final status if no errors occur
+This is the final status if no errors occur.
 
 ## Error (-1)
-This is the final status if errors occur
+This is the final status if errors occur.
