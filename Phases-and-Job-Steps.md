@@ -1,7 +1,7 @@
 # Execution Sequence
 AppDynamics DEXTER runs the requested job in sequence Validate->Extract->Index->Report->Done.
 
-The phases are broken out into multiple steps, also ran in certain sequence. 
+The phases are broken out into multiple steps, also ran in certain sequence. These are listed in [Steps Router](../blob/master/ProcessingSteps/JobStepRouter.cs).
 
 Some steps run using multiple threads in parallel to speed things up. 
 
@@ -35,47 +35,47 @@ Phase | Step | Purpose
  | | [ExtractAPMFlowmaps (31)](#extractapmflowmaps-31) | 
  | | [ExtractAPMSnapshots (32)](#extractapmsnapshots-32) | 
 [Index](#index-phase) | | Data is converted into data warehouse format (CSV files)
- | | [IndexControllerVersionAndApplications (50)](#todo) | 
- | | [IndexControllerConfiguration (51)](#todo) | 
- | | [IndexControllerUsersGroupsRolesAndPermissions (52)](#todo) | 
- | | [IndexDashboards (53)](#todo) | 
- | | [IndexLicenses (54)](#todo) | 
- | | [IndexControllerAuditEventsAndNotifications (55)](#todo) | 
- | | [IndexApplicationEventsAndHealthRuleViolations (56)](#todo) | 
- | | [IndexAPMEntities (60)](#todo) | 
- | | [IndexSIMEntities (61)](#todo) | 
- | | [IndexDBEntities (62)](#todo) | 
- | | [IndexWEBEntities (63)](#todo) | 
- | | [IndexMOBILEEntities (64)](#todo) | 
- | | [IndexBIQEntities (65)](#todo) | 
- | | [IndexApplicationHealthRulesAlertsPolicies (70)](#todo) | 
- | | [IndexAPMConfiguration (71)](#todo) | 
- | | [IndexDBConfiguration (72)](#todo) | 
- | | [IndexWEBConfiguration (73)](#todo) | 
- | | [IndexMOBILEConfiguration (74)](#todo) | 
- | | [IndexBIQConfiguration (75)](#todo) | 
- | | [IndexApplicationConfigurationDifferences (76)](#todo) | 
- | | [IndexAPMMetrics (80)](#todo) | 
- | | [IndexAPMFlowmaps (81)](#todo) | 
- | | [IndexAPMSnapshots (82)](#todo) | 
+ | | [IndexControllerVersionAndApplications (50)](#indexcontrollerversionandapplications-50) | 
+ | | [IndexControllerConfiguration (51)](#indexcontrollerconfiguration-51) | 
+ | | [IndexControllerUsersGroupsRolesAndPermissions (52)](#indexcontrollerusersgroupsrolesandpermissions-52) | 
+ | | [IndexDashboards (53)](#indexdashboards-53) | 
+ | | [IndexLicenses (54)](#indexlicenses-54) | 
+ | | [IndexControllerAuditEventsAndNotifications (55)](#indexcontrollerauditeventsandnotifications-55) | 
+ | | [IndexApplicationEventsAndHealthRuleViolations (56)](#indexapplicationeventsandhealthruleviolations-56) | 
+ | | [IndexAPMEntities (60)](#indexapmentities-60) | 
+ | | [IndexSIMEntities (61)](#indexsimentities-61) | 
+ | | [IndexDBEntities (62)](#indexdbentities-62) | 
+ | | [IndexWEBEntities (63)](#indexwebentities-63) | 
+ | | [IndexMOBILEEntities (64)](#indexmobileentities-64) | 
+ | | [IndexBIQEntities (65)](#indexbiqentities-65) | 
+ | | [IndexApplicationHealthRulesAlertsPolicies (70)](#indexapplicationhealthrulesalertspolicies-70) | 
+ | | [IndexAPMConfiguration (71)](#indexapmconfiguration-71) | 
+ | | [IndexDBConfiguration (72)](#indexdbconfiguration-72) | 
+ | | [IndexWEBConfiguration (73)](#indexwebconfiguration-73) | 
+ | | [IndexMOBILEConfiguration (74)](#indexmobileconfiguration-74) | 
+ | | [IndexBIQConfiguration (75)](#indexbiqconfiguration-75) | 
+ | | [IndexApplicationConfigurationDifferences (76)](#IndexApplicationConfigurationDifferences-76) | 
+ | | [IndexAPMMetrics (80)](#indexapmmetrics-80) | 
+ | | [IndexAPMFlowmaps (81)](#indexapmflowmaps-81) | 
+ | | [IndexAPMSnapshots (82)](#indexapmsnapshots-82) | 
 [Report](#report-phase) | | Excel and Flame Graph are generated using CSV files
- | | [ReportControllerAndApplicationConfiguration (100)](#todo) | 
- | | [ReportControllerUsersGroupsRolesAndPermissions (101)](#todo) | 
- | | [ReportDashboards (102)](#todo) | 
- | | [ReportLicenses (103)](#todo) | 
- | | [ReportApplicationEventsAndHealthRuleViolations (104)](#todo) | 
- | | [ReportAPMEntities (110)](#todo) | 
- | | [ReportSIMEntities (111)](#todo) | 
- | | [ReportDBEntities (112)](#todo) | 
- | | [ReportWEBEntities (113)](#todo) | 
- | | [ReportMOBILEEntities (114)](#todo) | 
- | | [ReportBIQEntities (115)](#todo) | 
- | | [ReportAPMMetrics (120)](#todo) | 
- | | [ReportAPMMetricGraphs (121)](#todo) | 
- | | [ReportAPMSnapshots (130)](#todo) | 
- | | [ReportAPMSnapshotsMethodCallLines (131)](#todo) | 
- | | [ReportAPMFlameGraphs (132)](#todo) | 
- | | [ReportAPMEntityDetails (133)](#todo) | 
+ | | [ReportControllerAndApplicationConfiguration (100)](#reportcontrollerandapplicationconfiguration-100) | 
+ | | [ReportControllerUsersGroupsRolesAndPermissions (101)](#reportcontrollerusersgroupsrolesandpermissions-101) | 
+ | | [ReportDashboards (102)](#reportdashboards-102) | 
+ | | [ReportLicenses (103)](#reportlicenses-103) | 
+ | | [ReportApplicationEventsAndHealthRuleViolations (104)](#reportapplicationeventsandhealthruleviolations-104) | 
+ | | [ReportAPMEntities (110)](#reportapmentities-110) | 
+ | | [ReportSIMEntities (111)](#reportsimentities-111) | 
+ | | [ReportDBEntities (112)](#reportdbentities-112) | 
+ | | [ReportWEBEntities (113)](#reportwebentities-113) | 
+ | | [ReportMOBILEEntities (114)](#reportmobileentities-114) | 
+ | | [ReportBIQEntities (115)](#reportbiqentities-115) | 
+ | | [ReportAPMMetrics (120)](#reportapmmetrics-120) | 
+ | | [ReportAPMMetricGraphs (121)](#reportapmmetricgraphs-121) | 
+ | | [ReportAPMSnapshots (130)](#reportapmsnapshots-130) | 
+ | | [ReportAPMSnapshotsMethodCallLines (131)](#reportapmsnapshotsmethodcalllines-131) | 
+ | | [ReportAPMFlameGraphs (132)](#reportapmflamegraphs-132) | 
+ | | [ReportAPMEntityDetails (133)](#reportapmentitydetails-133) | 
 [End](#end-phase) | | End phase
  | | [Done](#done-500) | Successful completion
  | | [Error](#error--1) | Error completion
