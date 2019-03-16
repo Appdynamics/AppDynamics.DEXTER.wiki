@@ -10,11 +10,11 @@ Only Extract phase requires access to the Controller. Index and Report phase wor
 # Phases
 Phase | Step | Purpose
 -- | -- | --
-[Validation](#input-validation-phase) | | Validate input, request and folder list of Applications
+[Validation](#validation-phase) | | Validate input, request and folder list of Applications
 [Extract](#extract-phase) | | Data is retrieved from Controller(s) and Application(s)
- | | [ExtractControllerVersionAndApplications (1)](#todo) | 
- | | [ExtractControllerConfiguration (2)](#todo) | 
- | | [ExtractControllerUsersGroupsRolesAndPermissions (3)](#todo) | 
+ | | [ExtractControllerVersionAndApplications (1)](#extractcontrollerversionandapplications-1) | 
+ | | [ExtractControllerConfiguration (2)](#extractcontrollerconfiguration-2) | 
+ | | [ExtractControllerUsersGroupsRolesAndPermissions (3)](#extractcontrollerusersgroupsrolesandpermissions-3) | 
  | | [ExtractDashboards (4)](#todo) | 
  | | [ExtractLicenses (5)](#todo) | 
  | | [ExtractControllerAuditEventsAndNotifications (6)](#todo) | 
