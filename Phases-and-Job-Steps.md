@@ -15,25 +15,25 @@ Phase | Step | Purpose
  | | [ExtractControllerVersionAndApplications (1)](#extractcontrollerversionandapplications-1) | 
  | | [ExtractControllerConfiguration (2)](#extractcontrollerconfiguration-2) | 
  | | [ExtractControllerUsersGroupsRolesAndPermissions (3)](#extractcontrollerusersgroupsrolesandpermissions-3) | 
- | | [ExtractDashboards (4)](#todo) | 
- | | [ExtractLicenses (5)](#todo) | 
- | | [ExtractControllerAuditEventsAndNotifications (6)](#todo) | 
- | | [ExtractApplicationEventsAndHealthRuleViolations (7)](#todo) | 
- | | [ExtractApplicationHealthRulesAlertsPolicies (10)](#todo) | 
- | | [ExtractAPMConfiguration (11)](#todo) | 
- | | [ExtractDBConfiguration (12)](#todo) | 
- | | [ExtractWEBConfiguration (13)](#todo) | 
- | | [ExtractMOBILEConfiguration (14)](#todo) | 
- | | [ExtractBIQConfiguration (15)](#todo) | 
- | | [ExtractAPMEntities (20)](#todo) | 
- | | [ExtractSIMEntities (21)](#todo) | 
- | | [ExtractDBEntities (22)](#todo) | 
- | | [ExtractWEBEntities (23)](#todo) | 
- | | [ExtractMOBILEEntities (24)](#todo) | 
- | | [ExtractBIQEntities (25)](#todo) | 
- | | [ExtractAPMMetrics (30)](#todo) | 
- | | [ExtractAPMFlowmaps (31)](#todo) | 
- | | [ExtractAPMSnapshots (32)](#todo) | 
+ | | [ExtractDashboards (4)](#ExtractDashboards-4) | 
+ | | [ExtractLicenses (5)](#ExtractLicenses-5) | 
+ | | [ExtractControllerAuditEventsAndNotifications (6)](#ExtractControllerAuditEventsAndNotifications-6) | 
+ | | [ExtractApplicationEventsAndHealthRuleViolations (7)](#ExtractApplicationEventsAndHealthRuleViolations-7) | 
+ | | [ExtractApplicationHealthRulesAlertsPolicies (10)](#ExtractApplicationHealthRulesAlertsPolicies-10) | 
+ | | [ExtractAPMConfiguration (11)](#extractapmconfiguration-11) | 
+ | | [ExtractDBConfiguration (12)](#extractdbconfiguration-12) | 
+ | | [ExtractWEBConfiguration (13)](#extractwebconfiguration-13) | 
+ | | [ExtractMOBILEConfiguration (14)](#extractmobileconfiguration-14) | 
+ | | [ExtractBIQConfiguration (15)](#extractbiqconfiguration-15) | 
+ | | [ExtractAPMEntities (20)](#extractapmentities-20) | 
+ | | [ExtractSIMEntities (21)](#extractsimentities-21) | 
+ | | [ExtractDBEntities (22)](#extractdbentities-22) | 
+ | | [ExtractWEBEntities (23)](#extractwebentities-23) | 
+ | | [ExtractMOBILEEntities (24)](#extractmobileentities-24) | 
+ | | [ExtractBIQEntities (25)](#extractbiqentities-25) | 
+ | | [ExtractAPMMetrics (30)](#extractapmmetrics-30) | 
+ | | [ExtractAPMFlowmaps (31)](#extractapmflowmaps-31) | 
+ | | [ExtractAPMSnapshots (32)](#extractapmsnapshots-32) | 
 [Index](#index-phase) | | Data is converted into data warehouse format (CSV files)
  | | [IndexControllerVersionAndApplications (50)](#todo) | 
  | | [IndexControllerConfiguration (51)](#todo) | 
