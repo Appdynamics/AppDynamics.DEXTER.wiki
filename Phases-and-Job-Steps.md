@@ -1,359 +1,775 @@
-# Phases
-AppDynamics DEXTER has 4 phases:
-
-Phase | Purpose
--- | -- 
-[Validation](#input-validation-phase) | Validate input, request and folder list of Applications
-[Extract](#extract-phase) | Data is retrieved from Controller(s) and Application(s)
-[Index](#index-phase) | Data is converted into data warehouse format (mostly CSV files)
-[Report](#report-phase) | Excel, Flame Graph and other reports are generated
-
-The phases run in this sequence Validate->Extract->Index->Report. 
+# Execution Sequence
+AppDynamics DEXTER runs the requested job in sequence Validate->Extract->Index->Report->Done.
 
 The phases are broken out into multiple steps, also ran in certain sequence. 
 
 Some steps run using multiple threads in parallel to speed things up. 
 
-Only Extract phase requires access to the Controller. Index and Report phase work on downloaded data.
+Only Extract phase requires access to the Controller. Index and Report phase work on data downloaded during Extract phase.
 
+# Phases
+Phase | Step | Purpose
+-- | -- | --
+[Validation](#input-validation-phase) | | Validate input, request and folder list of Applications
+[Extract](#extract-phase) | | Data is retrieved from Controller(s) and Application(s)
+ | | [ExtractControllerVersionAndApplications (1)](#todo) | 
+ | | [ExtractControllerConfiguration (2)](#todo) | 
+ | | [ExtractControllerUsersGroupsRolesAndPermissions (3)](#todo) | 
+ | | [ExtractDashboards (4)](#todo) | 
+ | | [ExtractLicenses (5)](#todo) | 
+ | | [ExtractControllerAuditEventsAndNotifications (6)](#todo) | 
+ | | [ExtractApplicationEventsAndHealthRuleViolations (7)](#todo) | 
+ | | [ExtractApplicationHealthRulesAlertsPolicies (10)](#todo) | 
+ | | [ExtractAPMConfiguration (11)](#todo) | 
+ | | [ExtractDBConfiguration (12)](#todo) | 
+ | | [ExtractWEBConfiguration (13)](#todo) | 
+ | | [ExtractMOBILEConfiguration (14)](#todo) | 
+ | | [ExtractBIQConfiguration (15)](#todo) | 
+ | | [ExtractAPMEntities (20)](#todo) | 
+ | | [ExtractSIMEntities (21)](#todo) | 
+ | | [ExtractDBEntities (22)](#todo) | 
+ | | [ExtractWEBEntities (23)](#todo) | 
+ | | [ExtractMOBILEEntities (24)](#todo) | 
+ | | [ExtractBIQEntities (25)](#todo) | 
+ | | [ExtractAPMMetrics (30)](#todo) | 
+ | | [ExtractAPMFlowmaps (31)](#todo) | 
+ | | [ExtractAPMSnapshots (32)](#todo) | 
+[Index](#index-phase) | | Data is converted into data warehouse format (CSV files)
+ | | [IndexControllerVersionAndApplications (50)](#todo) | 
+ | | [IndexControllerConfiguration (51)](#todo) | 
+ | | [IndexControllerUsersGroupsRolesAndPermissions (52)](#todo) | 
+ | | [IndexDashboards (53)](#todo) | 
+ | | [IndexLicenses (54)](#todo) | 
+ | | [IndexControllerAuditEventsAndNotifications (55)](#todo) | 
+ | | [IndexApplicationEventsAndHealthRuleViolations (56)](#todo) | 
+ | | [IndexAPMEntities (60)](#todo) | 
+ | | [IndexSIMEntities (61)](#todo) | 
+ | | [IndexDBEntities (62)](#todo) | 
+ | | [IndexWEBEntities (63)](#todo) | 
+ | | [IndexMOBILEEntities (64)](#todo) | 
+ | | [IndexBIQEntities (65)](#todo) | 
+ | | [IndexApplicationHealthRulesAlertsPolicies (70)](#todo) | 
+ | | [IndexAPMConfiguration (71)](#todo) | 
+ | | [IndexDBConfiguration (72)](#todo) | 
+ | | [IndexWEBConfiguration (73)](#todo) | 
+ | | [IndexMOBILEConfiguration (74)](#todo) | 
+ | | [IndexBIQConfiguration (75)](#todo) | 
+ | | [IndexApplicationConfigurationDifferences (76)](#todo) | 
+ | | [IndexAPMMetrics (80)](#todo) | 
+ | | [IndexAPMFlowmaps (81)](#todo) | 
+ | | [IndexAPMSnapshots (82)](#todo) | 
+[Report](#report-phase) | | Excel and Flame Graph are generated using CSV files
+ | | [ReportControllerAndApplicationConfiguration (100)](#todo) | 
+ | | [ReportControllerUsersGroupsRolesAndPermissions (101)](#todo) | 
+ | | [ReportDashboards (102)](#todo) | 
+ | | [ReportLicenses (103)](#todo) | 
+ | | [ReportApplicationEventsAndHealthRuleViolations (104)](#todo) | 
+ | | [ReportAPMEntities (110)](#todo) | 
+ | | [ReportSIMEntities (111)](#todo) | 
+ | | [ReportDBEntities (112)](#todo) | 
+ | | [ReportWEBEntities (113)](#todo) | 
+ | | [ReportMOBILEEntities (114)](#todo) | 
+ | | [ReportBIQEntities (115)](#todo) | 
+ | | [ReportAPMMetrics (120)](#todo) | 
+ | | [ReportAPMMetricGraphs (121)](#todo) | 
+ | | [ReportAPMSnapshots (130)](#todo) | 
+ | | [ReportAPMSnapshotsMethodCallLines (131)](#todo) | 
+ | | [ReportAPMFlameGraphs (132)](#todo) | 
+ | | [ReportAPMEntityDetails (133)](#todo) | 
+[End](#end-phase) | | End phase
+ | | [Done](#done-500) | Successful completion
+ | | [Error](#error--1) | Error completion
 
 # Validation Phase
-Validates job file for validity
-Prompts for Controller credentials
-Connects to Controller(s) and retrieves list of Applications
-Chooses Applications from the list based on what is asked for in Job File
-Saves results in an expanded copy of job file in output folder called jobparameters.json
+Validates job file for validity and prepares list of Applications to work on:
+
+* Prompts for Controller credentials
+* Connects to Controller(s) and retrieves list of all Applications of all types
+* Chooses Applications from the list based on what is asked for in Job File
+* Saves results in an expanded copy of job file in output folder called jobparameters.json
 
 REST API used:
 
-controller/rest/applications
+    controller/rest/applications
+    controller/sim/v2/user/app
 
+RESTUI API used:
+
+    controller/restui/applicationManagerUiBean/getApplicationsAllTypes
+    controller/restui/eumApplications/getAllMobileApplicationsData
+    controller/databasesui/databases/list
 
 # Extract Phase
-## ExtractControllerApplicationsAndEntities (1)
-Extracts list of Applications in each Controller and Entities in each Application for APM Applications
+## ExtractControllerVersionAndApplications (1)
+Gets Controller version and list of all Applications of all types.
 
-Runs always on the applications of Type="APM"
-
-Runs sequentially on 1 thread.
-
-REST API used:
-
-* controller/rest/serverstatus
-* controller/rest/applications
-* controller/rest/applications/{0}
-* controller/rest/applications/{0}/tiers
-* controller/rest/applications/{0}/nodes
-* controller/rest/applications/{0}/business-transactions
-* controller/rest/applications/{0}/backends
-* controller/rest/applications/{0}/metric-data
-
-RESTUI API used:
-
-* controller/auth?action=login
-* controller/restui/backendUiService/backendListViewData/{0}/false
-* controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
-* controller/restui/informationPointUiService/getAllInfoPointsListViewData
-
-## ExtractControllerSIMApplicationsAndEntities (2)
-Extracts list of Applications in each Controller and Entities in each Application for Server Monitoring Applications
-
-Runs always on the applications of Type="SIM"
+Runs always.
 
 Runs sequentially on 1 thread.
 
 REST API used:
 
-* controller/sim/v2/user/app
-* controller/sim/v2/user/app/nodes
-* controller/sim/v2/user/app/tiers
-* controller/sim/v2/user/machines
-* controller/sim/v2/user/groups
-* controller/sim/v2/user/machines/{0}
-* controller/sim/v2/user/machines/{0}/docker/containers
-* controller/sim/v2/user/sam/targets/http
-* controller/sim/v2/user/sam/targets/http/{0}
-* controller/sim/v2/user/machines/{0}/processes
-* controller/sim/v2/user/sam/target/{0}/events
-
-## ExtractControllerDBApplicationsAndEntities (3)
-Extracts list of Applications in each Controller and Entities in each Application for Database Monitoring Applications
-
-Runs always on the applications of Type="DB"
-
-Runs parallel on 4 threads.
+    controller/rest/serverstatus
+    controller/rest/applications
 
 RESTUI API used:
 
-* controller/rest/databases/collectors
-* controller/databasesui/databases/list
-* controller/restui/databases/list
-* controller/databasesui/waitStateFiltering/getAllWaitStatesForDBServer/{0}
-* controller/restui/databases/reports/waitReportData?dbId={0}
-* controller/restui/databases/queryListData
-* controller/restui/databases/clientListData
-* controller/restui/databases/getBlockingTreeData?dbId={0}
-* controller/restui/databases/getBlockingTreeChildrenData?dbId={0}
-* controller/databasesui/snapshot/getBTListViewData
+    controller/restui/applicationManagerUiBean/getApplicationsAllTypes
+    controller/restui/eumApplications/getAllMobileApplicationsData
 
-## ExtractControllerAndApplicationConfiguration (4)
-Extracts Controller settings, and configuration of each Application in each Controller
+## ExtractControllerConfiguration (2)
+Gets Controller-wide configuration, including Controller Settings and HTTP and Email Alert Templates.
 
-Runs only if Input\Configuration=true
+Runs only if Input\Configuration=true.
 
 Runs sequentially on 1 thread.
 
 REST API used:
 
-* controller/rest/configuration
-* controller/ConfigObjectImportExportServlet?applicationId={0}
-* api/accounts/{0}/applications/{1}/sep
+    controller/rest/configuration
+    controller/actiontemplate/httprequest
+    controller/actiontemplate/email
 
-## ExtractUsersGroupsRolesAndPermissions (5) 
-Extracts users, groups, roles and permissions for each Controller
+RESTUI API used:
 
-Runs only if Input\UsersGroupsRolesPermissions=true
+    controller/restui/httpaction/getHttpRequestActionPlanList
+    controller/restui/emailaction/getCustomEmailActionPlanList
+
+## ExtractControllerUsersGroupsRolesAndPermissions (3)
+Extracts users, groups, roles and permissions.
+
+Runs only if Input\UsersGroupsRolesPermissions=true.
 
 Runs sequentially on 1 thread.
 
 RESTUI API used:
 
-* controller/restui/accountAdmin/getSecurityProviderType
-* controller/restui/accountAdmin/getRequireStrongPasswords
-* controller/restui/userAdministrationUiService/users
-* controller/restui/groupAdministrationUiService/groupSummaries
-* controller/restui/accountRoleAdministrationUiService/accountRoleSummaries
-* controller/restui/userAdministrationUiService/users/{0}
-* controller/restui/groupAdministrationUiService/group/{0}
-* controller/restui/groupAdministrationUiService/groups/userids/{0}
-* controller/restui/accountRoleAdministrationUiService/accountRoles/{0}
+    controller/restui/accountAdmin/getSecurityProviderType
+    controller/restui/accountAdmin/getRequireStrongPasswords
+    controller/restui/userAdministrationUiService/users
+    controller/restui/groupAdministrationUiService/groupSummaries
+    controller/restui/accountRoleAdministrationUiService/accountRoleSummaries
+    controller/restui/userAdministrationUiService/users/{0}
+    controller/restui/groupAdministrationUiService/group/{0}
+    controller/restui/groupAdministrationUiService/groups/userids/{0}
+    controller/restui/accountRoleAdministrationUiService/accountRoles/{0}
 
-## ExtractApplicationAndEntityMetrics (6)
-Extracts metrics for each Entity in each of the time ranges, with rollup true and false for each of the time ranges
+## ExtractDashboards (4)
+Extracts Dashboards, including widgets and time series data.
 
-Runs only if Input\Metrics=true
+Runs only if Input\Dashboards=true.
 
-Runs parallel with 1 thread per entity type, 8 threads total.
-
-REST API used:
-
-* controller/rest/applications/{0}/metric-data
-
-## ExtractApplicationAndEntityFlowmaps (7)
-Extracts Flowmaps for each Entity in each of the time ranges
-
-Runs only if Input\Flowmaps=true
-
-Runs parallel with 1 thread per entity type, 5 threads total.
+Runs parallel on 8 threads.
 
 RESTUI API used:
 
-* controller/restui/applicationFlowMapUiService/application/{0}
-* controller/restui/componentFlowMapUiService/component/{0}
-* controller/restui/nodeFlowMapUiService/node/{0}
-* controller/restui/btFlowMapUiService/businessTransaction/{0}
-* controller/restui/backendFlowMapUiService/backend/{0}
+    controller/restui/dashboards/getAllDashboardsByType/false
+    controller/CustomDashboardImportExportServlet?dashboardId={0}
 
-## ExtractEventsAndHealthRuleViolations (8)
-Extracts all Events and Health Rule Violations in each Application in each of the time ranges
+## ExtractLicenses (5)
+Not implemented yet.
 
-Runs only if Input\Events=true
+## ExtractControllerAuditEventsAndNotifications (6)
+Extracts Controller Audit Events and Notifications for the Controller.
 
-Runs sequentially on 1 thread for Health Rules
+Runs only if Input\Events=true.
+
+Runs sequentially on 1 thread.
+
+REST API used:
+
+    controller/ControllerAuditHistory
+
+RESTUI API used:
+    controller/restui/notificationUiService/notifications
+
+## ExtractApplicationEventsAndHealthRuleViolations (7)
+Extracts all Events and Health Rule Violations in each Application.
+
+Runs only if Input\Events=true.
+
+Runs sequentially on 1 thread for Health Rules.
 
 Runs parallel for Events with 1 thread per event type, max 5 at a time.
 
-These subsets of events are supported: [EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs)
+These list of events types that are supported is in [EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs).
 
 REST API used:
 
-* controller/rest/applications/{0}/problems/healthrule-violations
-* controller/rest/applications/{0}/events
-* controller/ControllerAuditHistory
+    controller/rest/applications/{0}/problems/healthrule-violations
+    controller/rest/applications/{0}/events
+
+## ExtractApplicationHealthRulesAlertsPolicies (10)
+Extracts all Health Rules, Policies and Actions for each Application.
+
+Runs only if Input\Configuration=true.
+
+Runs sequentially on 1 thread.
+
+REST API used:
+
+    controller/healthrules/{0}
 
 RESTUI API used:
 
-* controller/restui/notificationUiService/notifications
+    controller/restui/policy2/policies/{0}
+    controller/restui/policy/getPolicyListViewData/{0}
+    controller/restui/policy/getActionsListViewData/{0}
 
-## ExtractSnapshots (9)
-Extracts all snapshots in each Application in each of the time ranges
+## ExtractAPMConfiguration (11)
+Extracts configuration for Application Performance Monitoring Applications.
 
-Runs only if Input\Snapshot=true
+Runs only if Input\Configuration=true.
 
-Runs parallel with 8 threads extracting data. Can be overridden with --sequential command line switch
+Runs sequentially on 1 thread.
+
+Runs only for applications of Type="APM".
+
+REST API used:
+
+    controller/rest/configuration
+    controller/ConfigObjectImportExportServlet?applicationId={0}
+    api/accounts/myaccount
+    api/accounts/{0}/applications/{1}/sep
+
+RESTUI API used:
+ controller/restui/applicationManagerUiBean/getDevModeConfig/{0}
+
+## ExtractDBConfiguration (12)
+Extracts configuration for Database Monitoring Applications.
+
+Runs only if Input\Configuration=true.
+
+Runs parallel on 4 threads.
+
+Runs only for applications of Type="DB".
 
 RESTUI API used:
 
-* controller/restui/snapshot/snapshotListDataWithFilterHandle (list of snapshots)
-* controller/restui/snapshot/getFilteredRSDListData (list of segments)
-* controller/restui/snapshot/getRequestSegmentById (segment detail)
-* controller/restui/snapshot/getErrorsForRsd (segment error detail
-* controller/restui/snapshot/getCallGraphRoot (segment call graph)
+    controller/databasesui/collectors
+    controller/databasesui/dbCustomQueryMetrics/getAll
 
+## ExtractWEBConfiguration (13)
+Extracts configuration for Web End User Monitoring Applications.
 
-# Index Phase
-## IndexControllersApplicationsAndEntities (11)
-Converts lists of Entities into data warehouse CSV format
+Runs only if Input\Configuration=true.
 
-Runs always for applications of Type="APM"
+Runs parallel on 4 threads.
 
-Runs sequentially on 1 thread.
+Runs only for applications of Type="WEB".
 
-## IndexControllerSIMApplicationsAndEntities (12)
-Converts lists of Entities into data warehouse CSV format
+RESTUI API used:
 
-Runs always for applications of Type="SIM"
+    controller/restui/eumConfigurationUiService/getAppKey/{0}
+    controller/restui/browserRUMConfig/getInstrumentationConfig/{0}
+    controller/restui/eumConfigurationUiService/isEUMWebEnabled/{0}
+    controller/restui/browserRUMConfig/getPagesAndFramesConfig/{0}
+    controller/restui/browserRUMConfig/getAJAXConfig/{0}
+    controller/restui/browserRUMConfig/getVirtualPagesConfig/{0}
+    controller/restui/browserRUMConfig/getErrorDetectionConfig/{0}
+    controller/restui/browserRUMConfig/getSettingsConfig/{0}
+    controller/restui/synthetic/schedule/getJobList
 
-Runs sequentially on 1 thread.
+## ExtractMOBILEConfiguration (14)
+Extracts configuration for Mobile End User Monitoring Applications.
 
-## IndexControllerDBApplicationsAndEntities (13)
-Converts lists of Entities into data warehouse CSV format
+Runs only if Input\Configuration=true.
 
-Runs always for applications of Type="DB"
+Runs parallel on 4 threads.
 
-Runs sequentially on 1 thread.
+Runs only for applications of Type="MOBILE".
 
-## IndexControllerAndApplicationConfiguration (14)
-Converts Controller and Application configuration into data warehouse CSV format
+RESTUI API used:
 
-Runs only if Input\Configuration=true
+    controller/restui/eumConfigurationUiService/getAppKey/{0}
+    controller/restui/eumConfigurationUiService/isEUMMobileEnabled/{0}
+    controller/restui/mobileRUMConfig/settingsConfig/{0}
+    controller/restui/mobileRUMConfig/networkRequestsConfig/{0}
 
-Runs sequentially on 1 thread.
+## ExtractBIQConfiguration (15)
+Not implemented yet.
 
-## IndexApplicationConfigurationComparison (15)
-Compares all Application configuration against reference application 
+## ExtractAPMEntities (20)
+Extracts detected Entities and their properties for APM Applications.
 
-Runs only if Input\Configuration=true
+Runs only if Input\DetectedEntities=true.
 
-Runs sequentially on 1 thread.
+Runs only for applications of Type="APM".
 
-## IndexUsersGroupsRolesAndPermissions (16) 
-Converts lists of users and groups and permissions into data warehouse CSV format
+Runs sequentially on 1 thread for most tasks. 
 
-Runs only if Input\UsersGroupsRolesPermissions=true
+Runs parallel on 5 threads for DB Monitoring to Backend mappings.
 
-Runs sequentially on 1 thread.
+Runs parallel on 5 threads for Node Properties.
 
-## IndexApplicationAndEntityMetrics (17)
-Converts Metric data for all Entities into data warehouse CSV format
+REST API used:
 
-Runs only if Input\Metrics=true
+    controller/rest/applications/{0}
+    controller/rest/applications/{0}/tiers
+    controller/rest/applications/{0}/nodes
+    controller/rest/applications/{0}/business-transactions
+    controller/rest/applications/{0}/backends
+    controller/rest/applications/{0}/metric-data
+
+RESTUI API used:
+
+    controller/restui/backendUiService/backendListViewData/{0}/false
+    controller/databasesui/databases/backendMapping/getMappedDBServer?backendId={0}
+    controller/restui/serviceEndpoint/list2/{0}/{0}/APPLICATION
+    controller/restui/informationPointUiService/getAllInfoPointsListViewData
+    controller/restui/nodeUiService/appAgentByNodeId/{0}
+    controller/restui/components/getNodeViewData/{0}/{1}
+    controller/restui/backendUiService/resolvedBackendsForTier/{0}
+
+## ExtractSIMEntities (21)
+Extracts detected Entities and their properties for Server Infrastructure Monitoring Applications.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="SIM".
+
+Runs sequentially on 1 thread for most items.
+
+Runs parallel on 10 threads for Container Details, Disk, Network and and Processes details for each Machine.
+
+REST API used:
+
+    controller/sim/v2/user/app/nodes
+    controller/sim/v2/user/app/tiers
+    controller/sim/v2/user/machines
+    controller/sim/v2/user/groups
+    controller/sim/v2/user/machines/{0}
+    controller/sim/v2/user/machines/{0}/docker/containers
+    controller/sim/v2/user/machines/{0}/processes
+    controller/sim/v2/user/sam/targets/http
+    controller/sim/v2/user/sam/targets/http/{0}
+    controller/sim/v2/user/sam/target/{0}/events
+
+## ExtractDBEntities (22)
+Extracts detected Entities and their properties for DB Collectors.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="DB".
+
+Runs in parallel on 5 threads.
+
+RESTUI API used:
+
+    controller/databasesui/collectors
+    controller/databasesui/databases/list
+    controller/databasesui/waitStateFiltering/getAllWaitStatesForDBServer/{0}
+    controller/restui/databases/reports/waitReportData?dbId={0}
+    controller/restui/databases/queryListData
+    controller/restui/databases/clientListData
+    controller/restui/databases/getBlockingTreeData?dbId={0}
+    controller/restui/databases/getBlockingTreeChildrenData?dbId={0}
+    controller/databasesui/snapshot/getBTListViewData
+
+## ExtractWEBEntities (23)
+Extracts detected Entities and their properties for WEB Applications.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="WEB".
+
+Runs sequentially for list of Pages and Geo Regions.
+
+Runs in parallel on 10 threads for Page performance.
+
+REST API used:
+
+    controller/restui/web/pagelist
+    controller/restui/pages/details
+    controller/restui/geoDashboardUiService/getEUMWebGeoDashboardSubLocationsData
+
+## ExtractMOBILEEntities (24)
+Extracts detected Entities and their properties for MOBILE Applications.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="MOBILE".
+
+Runs sequentially for list of Network Requests.
+
+Runs in parallel on 10 threads for Network Request performance.
+
+REST API used:
+
+    controller/restui/mobile/networkrequestlist
+    controller/restui/mobileRequests/requestData
+
+## ExtractBIQEntities (25)
+Extracts detected Entities and their properties for BIQ Applications.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="BIQ".
+
+Runs sequentially on 1 thread. 
+
+RESTUI API used:
+
+    controller/restui/analyticsSavedSearches/getAllAnalyticsSavedSearches
+    controller/restui/analyticsMetric/getAnalyticsScheduledQueryReports
+    controller/restui/analytics/biz_outcome/definitions/summary
+    controller/restui/analytics/slm/performance-configs
+    controller/restui/analytics/schema
+    controller/restui/analytics/v1/store/metadata/getFieldDefinitions
+
+## ExtractAPMMetrics (30)
+Extracts metrics for each APM Entity, with rollup true and false for each of the time ranges.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="APM".
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## IndexApplicationAndEntityFlowmaps (18)
-Converts flowmap data for all Entities into data warehouse CSV format
+REST API used:
 
-Runs only if Input\Flowmaps=true
+    controller/rest/applications/{0}/metric-data
+
+## ExtractAPMFlowmaps (31)
+Extracts Flowmaps for each APM Entity.
+
+Runs only if Input\Flowmaps=true.
+
+Runs only for applications of Type="APM".
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
-## IndexEventsAndHealthRuleViolations (19)
-Converts Event data for all Entities into data warehouse CSV format
+RESTUI API used:
 
-Runs only if Input\Events=true
+    controller/restui/applicationFlowMapUiService/application/{0}
+    controller/restui/componentFlowMapUiService/component/{0}
+    controller/restui/nodeFlowMapUiService/node/{0}
+    controller/restui/btFlowMapUiService/businessTransaction/{0}
+    controller/restui/backendFlowMapUiService/backend/{0}
 
-Runs sequential.
+## ExtractAPMSnapshots (32)
+Extracts all Snapshots in each APM Application.
 
-## IndexSnapshots (20)
-Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into data warehouse CSV format, enriching data along the way
+Runs only if Input\Snapshots=true.
 
-Runs only if Input\Snapshot=true
+Runs only for applications of Type="APM".
+
+Runs sequential to extract list of snapshots.
+
+Runs parallel with 8 threads extracting individual snapshots. 
+This process can be overriden and turned into sequential with --sequential command line switch.
+
+RESTUI API used:
+
+    controller/restui/snapshot/snapshotListDataWithFilterHandle (list of snapshots)
+    controller/restui/snapshot/getFilteredRSDListData (list of segments)
+    controller/restui/snapshot/getRequestSegmentById (segment detail)
+    controller/restui/snapshot/getErrorsForRsd (segment error detail
+    controller/restui/snapshot/getCallGraphRoot (segment call graph)
+
+# Index Phase
+## IndexControllerVersionAndApplications (50)
+Converts version of Controller and list of all Application of all types into CSV format.
+
+Runs always.
+
+Runs sequentially on 1 thread.
+
+## IndexControllerConfiguration (51)
+Converts Controller-wide configuration, including Controller Settings and HTTP and Email Alert Templates into CSV format.
+
+Runs only if Input\Configuration=true.
+
+Runs sequentially on 1 thread.
+
+## IndexControllerUsersGroupsRolesAndPermissions (52)
+Converts users, groups, roles and permissions into CSV format.
+
+Runs only if Input\UsersGroupsRolesPermissions=true.
+
+Runs sequentially on 1 thread.
+
+## IndexDashboards (53)
+Converts Dashboards, including widgets and time series data into CSV format.
+
+Runs only if Input\Dashboards=true.
+
+Runs sequentially on 1 thread.
+
+## IndexLicenses (54)
+Not implemented yet.
+
+## IndexControllerAuditEventsAndNotifications (55)
+Converts Controller Audit Events and Notifications for the Controller into CSV format.
+
+Runs only if Input\Events=true.
+
+Runs sequentially on 1 thread.
+
+## IndexApplicationEventsAndHealthRuleViolations (56)
+Converts all Events and Health Rule Violations in each Application into CSV format.
+
+Runs only if Input\Events=true.
+
+Runs sequentially on 1 thread.
+
+## IndexAPMEntities (60)
+Converts lists of Entities for APM applications into CSV format.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="APM".
+
+Runs sequentially on 1 thread.
+
+## IndexSIMEntities (61)
+Converts lists of Entities for SIM applications into CSV format.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="SIM".
+
+Runs sequentially on 1 thread.
+
+## IndexDBEntities (62)
+Converts lists of Entities for DB collectors into CSV format.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="DB".
+
+Runs sequentially on 1 thread.
+
+## IndexWEBEntities (63)
+Converts lists of Entities for WEB applications into CSV format.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="WEB".
+
+Runs sequentially on 1 thread.
+
+## IndexMOBILEEntities (64)
+Converts lists of Entities for MOBILE applications into CSV format.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="MOBILE".
+
+Runs sequentially on 1 thread.
+
+## IndexBIQEntities (65)
+Converts lists of Entities for BIQ applications into CSV format.
+
+Runs only if Input\DetectedEntities=true.
+
+Runs only for applications of Type="BIQ".
+
+Runs sequentially on 1 thread.
+
+## IndexApplicationHealthRulesAlertsPolicies (70)
+Converts all Health Rules, Policies and Actions for each Application into CSV format.
+
+Runs only if Input\Configuration=true.
+
+Runs sequentially on 1 thread.
+
+## IndexAPMConfiguration (71)
+Converts Application configuration into CSV format.
+
+Runs only if Input\Configuration=true.
+
+Runs only for applications of Type="APM".
+
+Runs sequentially on 1 thread.
+
+## IndexDBConfiguration (72)
+Converts Application configuration into CSV format.
+
+Runs only if Input\Configuration=true.
+
+Runs only for applications of Type="DB".
+
+Runs sequentially on 1 thread.
+
+## IndexWEBConfiguration (73)
+Converts Application configuration into CSV format.
+
+Runs only if Input\Configuration=true.
+
+Runs only for applications of Type="WEB".
+
+Runs sequentially on 1 thread.
+
+## IndexMOBILEConfiguration (74)
+Converts Application configuration into CSV format.
+
+Runs only if Input\Configuration=true.
+
+Runs only for applications of Type="MOBILE".
+
+Runs sequentially on 1 thread.
+
+## IndexBIQConfiguration (75)
+Not implemented yet.
+
+## IndexApplicationConfigurationDifferences (76)
+Compares all APM Application configuration against reference application.
+
+Runs only if Input\Configuration=true.
+
+Runs only for applications of Type="APM".
+
+Runs sequentially on 1 thread.
+
+## IndexAPMMetrics (80)
+Converts Metric data for all APM Entities into CSV format.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="APM".
+
+Runs parallel with 1 thread per entity type, 8 threads total.
+
+## IndexAPMFlowmaps (81)
+Converts Flowmap data for all APM Entities into CSV format.
+
+Runs only if Input\Flowmaps=true.
+
+Runs only for applications of Type="APM".
+
+Runs parallel with 1 thread per entity type, 5 threads total.
+
+## IndexAPMSnapshots (82)
+Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into CSV format, enriching data along the way.
+
+Runs only if Input\Snapshot=true.
 
 Runs sequentially for each Business Transaction in Application.
-Then either runs sequentially if number of Snapshots<100, or breaks list of Snapshots into chunks of 100 for parallel processing. 
-Can be overridden with --sequential command line switch
 
+Then either runs sequentially if number of Snapshots<100, or breaks list of Snapshots into chunks of 100 for parallel processing. 
+This can be overridden with --sequential command line switch.
 
 # Report Phase
-## ReportControlerApplicationsAndEntities (21)
-Creates "Detected Entities" report for all Entities in each Application of Type="APM"
 
-Runs only if Output\DetectedEntities=true
+## ReportControllerAndApplicationConfiguration (100)
+Creates [Configuration](Configuration-Report) report for all Applications and all settings.
 
-Runs sequential.
+Runs only if Input\Configuration=true and Output\Configuration=true.
 
-## ReportControlerSIMApplicationsAndEntities (22)
-Creates "Detected Entities" report for all Entities in each Application of Type="SIM"
+Runs sequentially on 1 thread.
 
-Runs only if Output\DetectedEntities=true
+## ReportControllerUsersGroupsRolesAndPermissions (101)
+Creates [Users and Permissions](Users-and-Permissions-Report) report for all Controllers.
 
-Runs sequential.
+Runs only if Input\UsersGroupsRolesPermissions=true and Output\UsersGroupsRolesPermissions=true.
 
-## ReportControlerDBApplicationsAndEntities (23)
-Creates "Detected Entities" report for all Entities in each Application of Type="DB"
+Runs sequentially on 1 thread.
 
-Runs only if Output\DetectedEntities=true
+## ReportDashboards (102)
+Creates [Dashboards](Dashboards-Report) report for all Controllers.
 
-Runs sequential.
+Runs only if Input\Dashboards=true and Output\Dashboards=true.
 
-## ReportControllerAndApplicationConfiguration (24)
-Creates "Detected Configuration" report for all Applications
+Runs sequentially on 1 thread.
 
-Runs only if Input\Configuration=true and Output\Configuration=true
+## ReportLicenses (103)
+Not implemented yet.
 
-Runs sequential.
+## ReportApplicationEventsAndHealthRuleViolations (104)
+Creates [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report for all Controllers.
 
-## ReportUsersGroupsRolesAndPermissions (25)
-Creates "Users, Groups, Roles and Permissions" report for all Controllers
+Runs only if Input\Events=true and Output\Events=true.
 
-Runs only if Input\UsersGroupsRolesPermissions=true and Output\UsersGroupsRolesPermissions=true
+Runs sequentially on 1 thread.
 
-Runs sequential.
+## ReportAPMEntities (110)
+Creates [Detected APM Entities](Detected-APM-Entities-Report) report for all Entities in each Application of Type="APM".
 
-## ReportApplicationAndEntityMetrics (26)
-Creates "Entity Metrics" report with Calls Per Minute/Average Response Time/Errors Per Minute information for all time range and hourly breakdowns for all Entities in each Application
+Runs only if Input\DetectedEntities=true and Output\DetectedEntities=true.
 
-Runs only if Input\Metrics=true and Output\EntityMetrics=true
+Runs sequentially on 1 thread.
 
-Runs sequential.
+## ReportSIMEntities (111)
+Creates [Detected SIM Entities](Detected-SIM-Entities-Report) report for all Entities in each Application of Type="SIM".
 
-## ReportApplicationAndEntityMetricGraphs (27)
-Created "Entity Metric Graphs" Report with Calls Per Minute/Average Response Time/Errors Per Minute information as well as all other metric information for all time ranges and hourly breakdowns for all Entities in each Application, including metric detail and visual graphs
+Runs only if Input\DetectedEntities=true and Output\DetectedEntities=true.
+
+Runs sequentially on 1 thread.
+
+## ReportDBEntities (112)
+Creates [Detected DB Entities](Detected-DB-Entities-Report) report for all Entities in each Application of Type="DB".
+
+Runs only if Input\DetectedEntities=true and Output\DetectedEntities=true.
+
+Runs sequentially on 1 thread.
+
+## ReportWEBEntities (113)
+Creates [Detected WEB Entities](Detected-WEB-Entities-Report) report for all Entities in each Application of Type="WEB".
+
+Runs only if Input\DetectedEntities=true and Output\DetectedEntities=true.
+
+Runs sequentially on 1 thread.
+
+## ReportMOBILEEntities (114)
+Creates [Detected MOBILE Entities](Detected-MOBILE-Entities-Report) report for all Entities in each Application of Type="MOBILE".
+
+Runs only if Input\DetectedEntities=true and Output\DetectedEntities=true.
+
+Runs sequentially on 1 thread.
+
+## ReportBIQEntities (115)
+Creates [Detected BIQ Entities](Detected-BIQ-Entities-Report) report for all Entities in each Application of Type="BIQ".
+
+Runs only if Input\DetectedEntities=true and Output\DetectedEntities=true.
+
+Runs sequentially on 1 thread.
+
+## ReportAPMMetrics (120)
+Creates [Entity Metrics](Entity-Metrics-Report) report with Calls Per Minute/Average Response Time/Errors Per Minute information for all time range and hourly breakdowns for all Entities in each APM Application.
+
+Runs only if (Input\Metrics=true or Input\Flowmaps=true) and Output\EntityMetrics=true.
+
+Runs sequentially on 1 thread.
+
+## ReportAPMMetricGraphs (121)
+Created [Entity Metric Graphs](Entity-Metric-Graphs-Report) Report with Calls Per Minute/Average Response Time/Errors Per Minute information as well as all other metric information for all time ranges and hourly breakdowns for all Entities in each APM Application, including metric detail and visual graphs.
 
 Runs only if Input\Metrics=true and Output\EntityMetricGraphs=true
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## ReportEventsAndHealthRuleViolations (28)
-Creates "Detected Events" report for all Applications 
+## ReportAPMSnapshots (130)
+Creates [Snapshots](Snapshots-Report) report for all APM Applications, including Snapshot, Segment, Exit Call, Service Endpoint, Business Data and Error data.
 
-Runs only if Input\Events=true and Output\Events=true
+Runs only if Input\Snapshot=true and Output\Snapshot=true.
 
-Runs sequential.
+Runs sequentially on 1 thread.
 
-## ReportSnapshots (29)
-Creates "Snapshots" report for all Applications, including Snapshot, Segment, Exit Call, Service Endpoint, Business Data and Error data
+## ReportAPMSnapshotsMethodCallLines (131)
+Creates [Snapshot Method Calls](Snapshot-Method-Calls-Report) report for all Applications, including including Method Call and Method Call Frequency sheets
 
-Runs only if Input\Snapshot=true and Output\Snapshot=true
+Runs only if Input\Snapshot=true and Output\Snapshot=true.
 
-Runs sequential.
+Runs sequentially on 1 thread.
 
-## ReportSnapshotsMethodCallLines (30)
-Creates "Snapshot Method Calls" report for all Applications, including including Method Call and Method Call Frequency sheets
-
-Runs only if Input\Snapshot=true and Output\Snapshot=true
-
-Runs sequential.
-
-## ReportIndividualApplicationAndEntityDetails (31)
-Creates "Entity Details" Report for each Entity in each Application
-
-Runs only if (Input\Flowmaps=true, Input\Metrics=true, Input\Snapshots or Input\Events=true) and Output\EntityDetails=true
-
-Runs parallel with 1 thread per entity type, 7 threads total.
-
-## ReportFlameGraphs (32)
-Creates "Flame Graphs" Report for Application, Tiers, Nodes, Business Transactions
+## ReportAPMFlameGraphs (132)
+Creates [Flame Graph and Chart](Flame-Graph-Report) Report for all APM Application, Tiers, Nodes, Business Transactions.
 
 Runs only if Input\Snapshots=true and Output\FlameGraphs=true
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
+## ReportAPMEntityDetails (133)
+Creates [Entity Details](Entity-Details-Report) Report for each Entity in each APM Application.
 
-# End
-## Done (50)
+Runs only if (Input\Flowmaps=true or Input\Metrics=true or Input\Snapshots or Input\Events=true) and Output\EntityDetails=true.
+
+Runs parallel with 1 thread per entity type, 7 threads total.
+
+# End Phase
+## Done (500)
 This is the final status if no errors occur
 
-## Error (100)
+## Error (-1)
 This is the final status if errors occur
