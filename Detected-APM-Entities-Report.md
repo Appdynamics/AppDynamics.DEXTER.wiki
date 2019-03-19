@@ -1,5 +1,5 @@
 # Overview
-Detected APM Entities report shows information about each and every detected Entity in APM applications including Applications, Tiers, Nodes, Business Transactions, Backends, Mapped Backends, Service Endpoints, Errors and Information Points.
+Detected APM Entities report shows information about each and every detected Entity in APM applications (Applications, Tiers, Nodes, Business Transactions, Backends, Mapped Backends, Service Endpoints, Errors and Information Points).
 
 Detected APM Entities report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)='APM'
