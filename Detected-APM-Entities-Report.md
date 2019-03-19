@@ -49,7 +49,7 @@ Data | Pivot
 [10.BTs](#10bts) | [10.BTs.Type](#10bts), [10.BTs.Location](#10bts)
 [11.SEPs](#11seps) | [11.SEPs.Type](#11sepstype), [11.SEPs.Location](#11sepslocation)
 [12.Errors](#12errors) | [12.Errors.Type](#12errorstype), [12.Errors.Location](#12errorslocation)
-[13.Information Points](#13-information-points) | [13.Information Points.Type](#13information-pointstype)
+[13.Information Points](#13information-points) | [13.Information Points.Type](#13information-pointstype)
 [14.Mapped Backends](#14mapped-backends) | [14.Mapped Backends.Type](#14mapped-backendstype)
 
 # 1.Parameters
