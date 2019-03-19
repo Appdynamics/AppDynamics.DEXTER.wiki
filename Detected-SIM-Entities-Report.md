@@ -39,10 +39,9 @@ Data | Pivot
 [3.Controllers](#3controllers) | 
 [4.Applications.All](#4applicationsall) | 
 [5.Applications.SIM](#5applicationssim) | 
-[4.Appplications](#4applications) | 
 [6.Tiers](#6tiers) | 
 [7.Nodes](#7nodes) | 
-[8.Machines](#8machines) | [8.Machine.Type](#8machinesstype)
+[8.Machines](#8machines) | [8.Machines.Type](#8machinestype)
 [9.Machine Properties](#9machine-properties) | [9.Machine Properties.Type](#9machine-propertiestype)
 [10.Machine Volumes](#10machine-volumes) | [10.Machine Volumes.Type](#10machine-volumestype)
 [11.Machine Networks](#11machine-networks) | [11.Machine Networks.Type](#11machine-networkstype)
