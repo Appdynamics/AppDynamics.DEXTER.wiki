@@ -11,7 +11,7 @@ Detected APM Entities report has the following file name
 
     Report\Entities.APM.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-For example
+For example:
     
     Entities.APM.demo2Ecommerce.2017091914-2017091916.xlsx
 
@@ -68,6 +68,7 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
 # 2.Contents
 This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
