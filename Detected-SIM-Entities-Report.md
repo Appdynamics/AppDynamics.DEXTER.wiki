@@ -28,8 +28,8 @@ The data for the report is in the following files:
 * Report\ENTSIM\machineproperties.csv
 * Report\ENTSIM\machines.csv
 * Report\ENTSIM\machinevolumes.csv
-* Report\ENTSIM\nodes.csv
-* Report\ENTSIM\tiers.csv
+* Report\ENTSIM\simnodes.csv
+* Report\ENTSIM\simtiers.csv
 
 # Report Contents
 Data | Pivot
