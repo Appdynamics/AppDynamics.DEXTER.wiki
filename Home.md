@@ -47,7 +47,9 @@ The template job file is called `DefaultJob.json`. Make a copy of it and modify 
 Alternatively, create the Job File using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
  
 ## Run Application
-DEXTER can run on Windows, Linux or Mac. It uses .NET Framework and can run with either .NET Full Framework 4.7.2 or .NET Core Framework 2.2.
+DEXTER can run on [Windows](#run-on-windows), [Mac](#run-on-mac-os) or [Linux](#run-on-linux). 
+
+It uses .NET Framework and can run with either .NET Full Framework 4.7.2 or .NET Core Framework 2.2.
 
 ### Run on Windows
 When running on Windows, you can choose to run version built using either .NET Full or .NET Core. 
