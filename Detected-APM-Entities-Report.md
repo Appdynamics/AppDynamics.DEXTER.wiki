@@ -7,7 +7,6 @@ Detected APM Entities report is produced when:
 * Report is requested via [Output.DetectedEntities](Job-File#detectedentities-boolean-1)=`true`
 
 # Report File Locations
-
 Detected APM Entities report has the following file name `Report\Entities.APM.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
 For example, `Entities.APM.demo2Ecommerce.2017091914-2017091916.xlsx`
