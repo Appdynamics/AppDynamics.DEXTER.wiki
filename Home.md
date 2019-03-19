@@ -47,9 +47,9 @@ The template job file is called `DefaultJob.json`. Make a copy of it and modify 
 Alternatively, create the Job File using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
  
 ## Run Application
-DEXTER is built on top of .NET Framework. It can run with either .NET Full Framework 4.7.2 or .NET Core Framework 2.2.
+DEXTER can run on Windows, Linux or Mac. It uses .NET Framework and can run with either .NET Full Framework 4.7.2 or .NET Core Framework 2.2.
 
-### Windows
+### Run on Windows
 When running on Windows, you can choose to run version built using either .NET Full or .NET Core. 
 
 For .NET Full framework version (`full-win`) or .NET Core portable version (`core`), make sure those frameworks are installed on your OS.
@@ -62,36 +62,24 @@ Framework | Folder | Command
 .NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x) | core | `dotnet core\AppDynamics.Dexter.dll --jobfile MyJob.json`
 .NET Core 2.2 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
 
-### MAC OS
+### Run on Mac OS
 When running on Mac, you can choose between version using already installed .NET Core framework or the self-contained option.
 
 For .NET Core portable version (`core`), make sure it is intalled on your OS.
 
 For .NET Core self-contained verion (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
 
-You will also need to expand ulimit to 10000. You can do that at OS level, or just for the duration of execution by running this command in the shell before starting DEXTER:
-
-```
-ulimit -Sn 10000
-```
-
 Framework | Folder | Command
 -- | -- | --
 .NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
 .NET Core 2.2 self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
 
-### Linux
+### Run on Linux
 When running on Linux, you can choose between version using already installed .NET Core framework or the self-contained option.
 
 For .NET Core portable version (`core`), make sure it is intalled on your OS.
 
 For .NET Core self-contained verion (`core-linux`), no additional installations are necessary because .NET Core runtime is included with application.
-
-You will also need to expand ulimit to 10000. You can do that at OS level, or just for the duration of execution by running this command in the shell before starting DEXTER:
-
-```
-ulimit -Sn 10000
-```
 
 Framework | Folder | Command
 -- | -- | --
@@ -101,19 +89,21 @@ Framework | Folder | Command
 ### Proxy
 If you need to, configure [Proxy Settings](Proxy-Settings).
 
-### Understand What is Going On
+### Advanced Configuration
 Understand which metrics are extracted by default and add your own [Metric Sets](Metric-Sets) to extract more.
 
 Review all available [Command Line Parameters](Command-Line-Parameters).
 
-Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). You can stop the job at any time and [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
+Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). 
+
+Stop and restart the job at any time and any step using [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
 
 Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
 Review [Controller Impact](Controller-Impact).
 
 # Output Folder Structure
-AppDynamics DEXTER outputs data into Output folder specified in `--outputfolder` command-line parameter. If not specified:
+AppDynamics DEXTER outputs data into Output folder specified in `-o`/`--outputfolder` command-line parameter. By default, output folder is:
 * `"C:\AppD.Dexter.Out"` is assumed on Windows
 * `"%HOME%\AppD.Dexter.Out"` is assumed on Mac and Linux
 
@@ -131,13 +121,13 @@ Final CSV files and Excel reports that are produced during [Report](Phases-and-J
 There is a lot of file I/O happening in the Output folder. Remove the Output folder from any Antivirus monitoring, otherwise the Extraction and Indexing is going to be slower.
 
 # Excel Report Descriptions
-Use Office 201x/Office 365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables.
+Use Office 2013/2016/2019/365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables.
 
-Regretfully, Google Sheets doesn’t handle these spreadsheets very well, but the CSV files can be loaded into them quite easily.
+Google Sheets can handle these spreadsheets but not particularly well. You can easily load CSV files instead.
 
 Report | Image | Purpose
 -- | -- | -- 
-[Detected APM Entities](Detected-APM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM Applications
+[Detected APM Entities](Detected-APM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesAPM/ReportThumbnail.png?raw=true) | Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM Applications
 [Detected SIM Entities](Detected-SIM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesSIM/ReportThumbnail.png?raw=true) | Detected SIM Entities report shows information about each and every detected Entity (Tier, Node, Machine, Network Adapter, CPU, Disk, Container and Process) in SIM Applications
 [Detected DB Entities](Detected-DB-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesDB/ReportThumbnail.png?raw=true) | Detected DB Entities report shows information about each and every detected Entity (Collector Definitions, Collectors, Queries, Users, Sessions, Blocking Sessions, Clients, Databases, Modules, Programs, Wait States and Related Business Transactions) in DB Collectors
 [Detected WEB Entities](Detected-WEB-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesWEB/ReportThumbnail.png?raw=true) | Detected WEB Entities report shows information about each and every detected Entity (TODO) in WEB Applications
@@ -154,7 +144,7 @@ Report | Image | Purpose
 [Dashboards](Dashboards-Report) | ![](../blob/master/docs/reports/Dashboards/ReportThumbnail.png?raw=true) | Dashboards report provides information about Dashboards in Controller
 
 # Power BI Report Descriptions
-AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visualization can install for free for local desktop use on Windows workstations.
+AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visual analytics tool that is free for local desktop use on Windows workstations.
 
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
 
@@ -168,17 +158,20 @@ To create a PowerBI report with the data, open PowerBI report template (*.pbit f
 
 You can then save resulting the resulting report as *.pbix file.
 
-PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. This can cause errors during load of data as the date parsing gets confused. Accept the errors, go to File\Options and Settings\Options\Current File\Regional Settings and set the drop-down to you locale. Then rerun all the queries (Refresh all data sources) and the errors should go away.
+PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
+This can cause errors during load of data as the date parsing gets confused. 
+If you encounter this, accept the errors, go to File\Options and Settings\Options\Current File\Regional Settings and set the drop-down to you locale. 
+Then rerun all the queries (Refresh all data sources) and the errors should go away.
 
 Report | Image | Purpose
 -- | -- | -- 
-[Detected Entities](Detected-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntities/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
+[Detected APM Entities](Detected-APM-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntitiesAPM/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
+[Detected DB Entities](Detected-DB-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntitiesDB/ReportThumbnail.png?raw=true) | Detected DB Entities report offers interactive visual exploration of all Collectors and Queries
 [Entity Metrics](Entity-Metrics-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EntityMetrics/ReportThumbnail.png?raw=true) | Entity Metrics report offers interactive visual exploration of CPM, ART and EPM metrics
 [Entity Flowmaps](Entity-Flowmaps-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EntityFlowmaps/ReportThumbnail.png?raw=true) | Entity Flowmaps report shows interactive visuals for Flow Maps of Applications, Tiers, Nodes, Business Transactions and Backends using flow diagrams
 [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/EventsAndHealthRuleViolations/ReportThumbnail.png?raw=true) | Events report offers interactive visual exploration of Event and Health Rule Violation data
 [Snapshots](Snapshots-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
-[Detected DB Entities](Detected-DB-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DBEntities/ReportThumbnail.png?raw=true) | Detected DB Entities report offers interactive visual exploration of all Collectors and Queries
 
 # Other Report Descriptions
 Report | Image | Purpose
@@ -189,6 +182,8 @@ Report | Image | Purpose
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
 
 Please provide your job file and include your [Log Files](Log-Files).
+
+You can also create a bug report in [Issues](https://github.com/Appdynamics/AppDynamics.DEXTER/issues) area.
 
 # Future Roadmap
 Here are the things I am planning on adding to future versions of AppDynamics DEXTER:
@@ -212,4 +207,4 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 
 * Compare states report - comparing two exports of data and showing differences in Configuration and Performance 
 
-* Tableau visual analytics report, similar to those already available for PowerBI
+* Tableau visual analytics reports, similar to those already available for PowerBI
