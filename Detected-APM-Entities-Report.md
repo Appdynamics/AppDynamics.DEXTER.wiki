@@ -8,9 +8,9 @@ Detected APM Entities report is produced when:
 
 # Report File Locations
 
-Detected APM Entities report has the following file name `Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+Detected APM Entities report has the following file name `Report\Entities.APM.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
-For example, `DetectedEntities.demo2Ecommerce.2017091914-2017091916.xlsx`
+For example, `Entities.APM.demo2Ecommerce.2017091914-2017091916.xlsx`
 
 # Data File Locations
 The data for the report is in the following files:
