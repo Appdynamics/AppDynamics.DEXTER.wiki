@@ -1,22 +1,31 @@
 # Overview
-Entity Metrics report shows summary for all Metrics for each transactional metrics for every detected Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point. 
+Entity Metrics report shows summary for all Metrics for each transactional metrics for every detected Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Points for APM Applications.
 
 This makes it very valuable in times when you want to rapidly assess hundreds of Applications, Tiers and Business Transactions and see which ones need your attention.
 
 The scatter plot chart above each table provides description of Calls vs Response for each row. As the table is filtered, the data in the chart will change.
 
+Detected APM Entities report is produced when:
+* Job file included at least one APM application [Target.Type](Job-File#type-string)='APM'
+* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+* Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true` 
+OR  
+* Flowmaps are extracted via [Input.Flowmaps](Job-File#flowmaps-boolean)=`true`
+* Report is requested via [Output.DetectedMetrics](Job-File#detectedmetrics-boolean)=`true`
+
 # Report File Locations
-Entity Metrics report is produced when Input\Metrics=True and Output.EntityMetrics=True.
+Entity Metrics report has the following file format
 
-Flowmaps portions of the are produced when Input\Flowmaps=True and Output.EntityMetrics=True.
+    Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-Entity Metrics report has the following file format `Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+For example: 
 
-For example, `EntityMetrics.demo2Ecommerce.2017091914-2017091916.xlsx`
+    EntityMetrics.demo2Ecommerce.2017091914-2017091916.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
 
+* Report\ENT\controllers.csv
 * Report\METR\APP.entities.full.csv
 * Report\METR\APP.entities.hour.csv
 * Report\METR\BACK.entities.full.csv
@@ -67,7 +76,7 @@ Data | Pivot
 [10.Errors](#10errors) <br/> [10.Errors.Hourly](#10errorshourly) | [10.Errors.Pivot](#10errorspivot)
 [11.Information Points](#11information-points) <br/> [11.Information Points.Hourly](#11information-pointshourly) | [11.Information Points.Pivot](#11information-pointspivot)
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -76,8 +85,9 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
+# 2.Contents
 This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
 
 Column | Data Type | Purpose
@@ -86,19 +96,26 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of all APM Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 4.Applications
-This sheet provides Metric information about all Applications in all Controllers covered by this report.
+# 4.Applications
+This sheet provides Metric information about all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -134,12 +151,12 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Application for thi
 ![](../blob/master/docs/reports/EntityMetrics/4.Applications.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/4.Applications.png?raw=true)
 
-## 4.Applications.Hourly
+# 4.Applications.Hourly
 The same structure as 4.Application, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 
 If only 1 hour range was specified, this sheet is identical to 4.Application.
 
-## 4.Applications.Pivot
+# 4.Applications.Pivot
 This sheet uses data in 4.Applications.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -160,8 +177,8 @@ Columns | Rows | Values | Filters
  | | | HTTPEPM (Average) | 
  | | | Errors % (Average) | 
 
-## 4.Applications.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Applications in all Controllers covered by this report.
+# 4.Applications.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -193,8 +210,8 @@ FromLink | URL | Link to the Entity making the call for this time range
 ToLink | URL | Link to the Entity being called for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
 
-## 5.Tiers
-This sheet provides Metric information about all Tiers in all Applications in all Controllers covered by this report.
+# 5.Tiers
+This sheet provides Metric information about all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -235,11 +252,11 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Tier for this time 
 ![](../blob/master/docs/reports/EntityMetrics/5.Tiers.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/5.Tiers.png?raw=true)
 
-## 5.Tiers.Hourly
+# 5.Tiers.Hourly
 The same structure as 5.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 5.Tiers.
 
-## 5.Tiers.Pivot
+# 5.Tiers.Pivot
 This sheet uses data in 5.Tiers.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -262,8 +279,8 @@ Columns | Rows | Values | Filters
  | | | HTTPEPM (Average) | 
  | | | Errors % (Average) | 
 
-## 5.Tiers.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Tiers in all Applications in all Controllers covered by this report.
+# 5.Tiers.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -297,8 +314,8 @@ FromLink | URL | Link to the Entity making the call for this time range
 ToLink | URL | Link to the Entity being called for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
 
-## 6.Nodes
-This sheet provides Metric information about all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+# 6.Nodes
+This sheet provides Metric information about all Nodes in all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -341,11 +358,11 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Node for this time 
 ![](../blob/master/docs/reports/EntityMetrics/6.Nodes.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/6.Nodes.png?raw=true)
 
-## 6.Nodes.Hourly
+# 6.Nodes.Hourly
 The same structure as 6.Tiers, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 6.Tiers.
 
-## 6.Nodes.Pivot
+# 6.Nodes.Pivot
 This sheet uses data in 6.Nodes.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -369,8 +386,8 @@ Columns | Rows | Values | Filters
  | | | HTTPEPM (Average) | 
  | | | Errors % (Average) | 
 
-## 6.Nodes.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all Applications in all Controllers covered by this report.
+# 6.Nodes.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -406,8 +423,8 @@ FromLink | URL | Link to the Entity making the call for this time range
 ToLink | URL | Link to the Entity being called for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
 
-## 7.Backends
-This sheet provides Metric information about all Backends in all Applications in all Controllers covered by this report.
+# 7.Backends
+This sheet provides Metric information about all Backends in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -445,11 +462,11 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Backend for this ti
 ![](../blob/master/docs/reports/EntityMetrics/7.Backends.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/7.Backends.png?raw=true)
 
-## 7.Backends.Hourly
+# 7.Backends.Hourly
 The same structure as 7.Backends, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 7.Backends.
 
-## 7.Backends.Pivot
+# 7.Backends.Pivot
 This sheet uses data in 7.Backends.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -468,8 +485,8 @@ Columns | Rows | Values | Filters
  | | | EPM (Average) | 
  | | | Errors % (Average) | 
 
-## 7.Backends.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Backends in all Applications in all Controllers covered by this report.
+# 7.Backends.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Backends in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -503,8 +520,8 @@ FromLink | URL | Link to the Entity making the call for this time range
 ToLink | URL | Link to the Entity being called for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
 
-## 8.BTs
-This sheet provides Metric information about all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+# 8.BTs
+This sheet provides Metric information about all Business Transactions in all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -543,11 +560,11 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Business Transactio
 ![](../blob/master/docs/reports/EntityMetrics/8.BTs.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/8.BTs.png?raw=true)
 
-## 8.BTs.Hourly
+# 8.BTs.Hourly
 The same structure as 8.BTs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 8.BTs.
 
-## 8.BTs.Pivot
+# 8.BTs.Pivot
 This sheet uses data in 8.BTs.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -567,8 +584,8 @@ Columns | Rows | Values | Filters
  | | | EPM (Average) | 
  | | | Errors % (Average) | 
 
-## 8.BTs.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Business Transactions in all Tiers in all Applications in all Controllers covered by this report.
+# 8.BTs.Activity Flow
+This sheet represents the Grid View of the Flow Map in the Controller for all Business Transactions in all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -604,8 +621,8 @@ FromLink | URL | Link to the Entity making the call for this time range
 ToLink | URL | Link to the Entity being called for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
 
-## 9.SEPs
-This sheet provides Metric information about all Service Endpoints in all Tiers in all Applications in all Controllers covered by this report.
+# 9.SEPs
+This sheet provides Metric information about all Service Endpoints in all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -642,11 +659,11 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint fo
 ![](../blob/master/docs/reports/EntityMetrics/9.SEPs.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/9.SEPs.png?raw=true)
 
-## 9.SEPs.Hourly
+# 9.SEPs.Hourly
 The same structure as 9.SEPs, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 9.SEPs.
 
-## 9.SEPs.Pivot
+# 9.SEPs.Pivot
 This sheet uses data in 9.SEPs.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -666,8 +683,8 @@ Columns | Rows | Values | Filters
  | | | EPM (Average) | 
  | | | Errors % (Average) | 
 
-## 10.Errors
-This sheet provides Metric information about all Errors in all Tiers in all Applications in all Controllers covered by this report.
+# 10.Errors
+This sheet provides Metric information about all Errors in all Tiers in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -695,11 +712,11 @@ TierLink | URL | Link to Tier in Controller for this time range
 ErrorLink | URL | Link to Error in Controller for this time range
 MetricLink | URL | Link to Metric Browser for all Metrics in Error for this time range
 
-## 10.Errors.Hourly
+# 10.Errors.Hourly
 The same structure as 10.Errors, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 10.Errors.
 
-## 10.Errors.Pivot
+# 10.Errors.Pivot
 This sheet uses data in 10.Errors.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
@@ -714,8 +731,8 @@ Columns | Rows | Values | Filters
  | | | Errors (Sum) | 
  | | | EPM (Average) | 
 
-## 11.Information Points
-This sheet provides Metric information about all Information Points in all Applications in all Controllers covered by this report.
+# 11.Information Points
+This sheet provides Metric information about all Information Points in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -749,11 +766,11 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Service Endpoint fo
 ![](../blob/master/docs/reports/EntityMetrics/11.IPs.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/11.IPs.png?raw=true)
 
-## 11.Information Points.Hourly
+# 11.Information Points.Hourly
 The same structure as 11.Information Points, except the From and To encompass 1-hour intervals between overall From and To specified in Input Job file.
 If only 1 hour range was specified, this sheet is identical to 11.Information Points.
 
-## 11.Information Points.Pivot
+# 11.Information Points.Pivot
 This sheet uses data in 11.Information Points.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Columns | Rows | Values | Filters
