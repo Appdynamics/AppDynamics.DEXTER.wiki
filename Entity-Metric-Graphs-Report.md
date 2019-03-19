@@ -1,5 +1,5 @@
 # Overview
-Entity Metrics report shows graphs for all Metrics for Application, Tiers, Nodes, Business Transactions, Backends, Service Endpoints, Errors and Information Points. 
+Entity Metrics report shows graphs for all Metrics for Application, Tiers, Nodes, Business Transactions, Backends, Service Endpoints, Errors and Information Points for APM Applications.
 
 The report graphs are only produced for Entities that had some metric activity (HasActivity=True in EntityMetrics report).
 
