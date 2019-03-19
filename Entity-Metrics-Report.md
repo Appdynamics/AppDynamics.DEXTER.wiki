@@ -1,5 +1,5 @@
 # Overview
-Entity Metrics report shows summary for all Metrics for each transactional metrics for every detected Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Points for APM Applications.
+Entity Metrics report shows summary for all transactional Metrics for Applications, Tiers, Nodes, Business Transactions, Backends, Service Endpoints, Errors and Information Points for APM Applications.
 
 This makes it very valuable in times when you want to rapidly assess hundreds of Applications, Tiers and Business Transactions and see which ones need your attention.
 
