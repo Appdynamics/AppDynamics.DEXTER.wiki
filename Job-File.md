@@ -41,8 +41,8 @@ Section | Element | Purpose
  | | [Events](#events-boolean-1) | 
  | | [Configuration](#configuration-boolean-1) | 
  | | [DetectedEntities](#detectedentities-boolean-1) | 
- | | [EntityMetrics](#entitymetrics-boolean-1) | 
- | | [EntityMetricsGraphs](#entitymetricsgraphs-boolean-1) | 
+ | | [EntityMetrics](#entitymetrics-boolean) | 
+ | | [EntityMetricsGraphs](#entitymetricsgraphs-boolean) | 
  | | [EntityDetails](#entitydetails-boolean) | 
  | | [Snapshots](#snapshots-boolean-1) | 
  | | [FlameGraphs](#flamegraphs-boolean) | 
