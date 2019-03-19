@@ -1,5 +1,5 @@
 # Overview
-Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Error and Information Point) in APM applications.
+Detected Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Mapped Backend, Service Endpoint, Error and Information Point) in APM applications.
 
 # Report File Locations
 Detected Entities report is produced when Output.DetectedEntities=True. It uses detected metadata data that is always extracted. 
@@ -12,18 +12,21 @@ For example, `DetectedEntities.demo2Ecommerce.2017091914-2017091916.xlsx`
 The data for the report is in the following files:
 
 * Report\ENT\applications.csv
-* Report\ENT\backends.csv
-* Report\ENT\businesstransactions.csv
 * Report\ENT\controllers.csv
-* Report\ENT\errors.csv
-* Report\ENT\nodes.csv
-* Report\ENT\serviceendpoints.csv
-* Report\ENT\tiers.csv
+* Report\ENTAPM\applications.apm.csv
+* Report\ENTAPM\backends.csv
+* Report\ENTAPM\businesstransactions.csv
+* Report\ENTAPM\errors.csv
+* Report\ENTAPM\informationpoints.csv
+* Report\ENTAPM\mappedbackends.csv
+* Report\ENTAPM\nodes.csv
+* Report\ENTAPM\serviceendpoints.csv
+* Report\ENTAPM\tiers.csv
 
 If Controller is 4.4 or later:
-* Report\ENT\nodeenvironmentvariables.csv
-* Report\ENT\nodeproperties.csv
-* Report\ENT\nodestartupoptions.csv
+* Report\ENTAPM\nodeenvironmentvariables.csv
+* Report\ENTAPM\nodeproperties.csv
+* Report\ENTAPM\nodestartupoptions.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/DetectedEntitiesAPM.png?raw=true)
