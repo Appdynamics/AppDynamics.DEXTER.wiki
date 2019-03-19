@@ -23,14 +23,14 @@ For example:
 # Data File Locations
 The data for the report is in the following files:
 
-* Report\METR\APP.<Metric Folder Name>.metricvalues.csv
-* Report\METR\TIER.<Metric Folder Name>.metricvalues.csv
-* Report\METR\NODE.<Metric Folder Name>.metricvalues.csv
-* Report\METR\BT.<Metric Folder Name>.metricvalues.csv
-* Report\METR\BACK.<Metric Folder Name>.metricvalues.csv
-* Report\METR\ERR.<Metric Folder Name>.metricvalues.csv
-* Report\METR\SEP.<Metric Folder Name>.metricvalues.csv
-* Report\METR\IP.<Metric Folder Name>.metricvalues.csv
+* Report\METR\APP.\<Metric Folder Name\>.metricvalues.csv
+* Report\METR\TIER.\<Metric Folder Name\>.metricvalues.csv
+* Report\METR\NODE.\<Metric Folder Name\>.metricvalues.csv
+* Report\METR\BT.\<Metric Folder Name\>.metricvalues.csv
+* Report\METR\BACK.\<Metric Folder Name\>.metricvalues.csv
+* Report\METR\ERR.\<Metric Folder Name\>.metricvalues.csv
+* Report\METR\SEP.\<Metric Folder Name\>.metricvalues.csv
+* Report\METR\IP.\<Metric Folder Name\>.metricvalues.csv
 
 # Report Contents
 Data | Pivot
