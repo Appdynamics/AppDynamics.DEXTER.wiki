@@ -42,7 +42,7 @@ Section | Element | Purpose
  | | [Configuration](#configuration-boolean-1) | 
  | | [DetectedEntities](#detectedentities-boolean-1) | 
  | | [EntityMetrics](#entitymetrics-boolean) | 
- | | [EntityMetricsGraphs](#entitymetricsgraphs-boolean) | 
+ | | [EntityMetricGraphs](#entitymetricgraphs-boolean) | 
  | | [EntityDetails](#entitydetails-boolean) | 
  | | [Snapshots](#snapshots-boolean-1) | 
  | | [FlameGraphs](#flamegraphs-boolean) | 
