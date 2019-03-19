@@ -1,28 +1,35 @@
 # Overview
-Detected SIM Entities report shows information about each and every detected Entity (Tier, Node, Machine, Network Adapter, CPU, Disk, Container and Process) in SIM applications.
+Detected SIM Entities report shows information about eac# and every detected Entity in SIM Application (Tiers, Nodes, Machines, Network Adapters, CPUs, Disks, Containers and Processes).
 
-It is only generated if user requested SIM application (ApplicationType=SIM) in Target in Job File.
+Detected APM Entities report is produced when:
+* Job file included SIM application [Target.Type](Job-File#type-string)='SIM'
+* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+* Report is requested via [Output.DetectedEntities](Job-File#detectedentities-boolean-1)=`true`
 
 # Report File Locations
-Detected SIM Entities report is produced when Output.DetectedEntities=True and when the SIM application was queried.
+Detected SIM Entities report has the following file format
 
-Detected SIM Entities report has the following file format `Report\DetectedEntities.SIM.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+    Report\Entities.SIM.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-For example, `DetectedEntities.SIM.demo1demo2.withSIM.201807202100-201807202110.xlsx`
+For example:
+
+    Entities.SIM.demo1demo2.withSIM.201807202100-201807202111.xlsx`
 
 # Data File Locations
 The data for the report is in the following files:
 
-* Report\SIMENT\applications.csv
-* Report\SIMENT\machinecontainers.csv
-* Report\SIMENT\machinecpus.csv
-* Report\SIMENT\machinenetworks.csv
-* Report\SIMENT\machineprocesses.csv
-* Report\SIMENT\machineproperties.csv
-* Report\SIMENT\machines.csv
-* Report\SIMENT\machinevolumes.csv
-* Report\SIMENT\nodes.csv
-* Report\SIMENT\tiers.csv
+* Report\ENT\applications.csv
+* Report\ENT\controllers.csv
+* Report\ENTSIM\applications.sim.csv
+* Report\ENTSIM\machinecontainers.csv
+* Report\ENTSIM\machinecpus.csv
+* Report\ENTSIM\machinenetworks.csv
+* Report\ENTSIM\machineprocesses.csv
+* Report\ENTSIM\machineproperties.csv
+* Report\ENTSIM\machines.csv
+* Report\ENTSIM\machinevolumes.csv
+* Report\ENTSIM\nodes.csv
+* Report\ENTSIM\tiers.csv
 
 # Report Contents
 Data | Pivot
@@ -30,18 +37,20 @@ Data | Pivot
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
+[4.Applications.All](#4applicationsall) | 
+[5.Applications.SIM](#5applicationssim) | 
 [4.Appplications](#4applications) | 
-[5.Tiers](#5tiers) | 
-[6.Nodes](#6nodes) | 
-[7.Machines](#7machines) | [7.Machines.Type](#7machinestype)
-[8.Machine Properties](#8machine-properties) | [8.Machine Properties.Type](#8machine-propertiestype)
-[9.Machine Volumes](#9machine-volumes) | [9.Machine Volumes.Type](#9machine-volumestype)
-[10.Machine Networks](#10machine-networks) | [10.Machine Networks.Type](#10machine-networkstype)
-[11.Machine CPUs](#11machine-cpus) | [11.Machine CPUs.Type](#11machine-cpustype)
-[12.Machine Containers](#12machine-containers) | 
-[13.Machine Processes](#13machine-processes) | [13.Machine Processes.Type](#13machine-processestype)
+[6.Tiers](#6tiers) | 
+[7.Nodes](#7nodes) | 
+[8.Machines](#8machines) | [8.Machine.Type](#8machinesstype)
+[9.Machine Properties](#9machine-properties) | [9.Machine Properties.Type](#9machine-propertiestype)
+[10.Machine Volumes](#10machine-volumes) | [10.Machine Volumes.Type](#10machine-volumestype)
+[11.Machine Networks](#11machine-networks) | [11.Machine Networks.Type](#11machine-networkstype)
+[12.Machine CPUs](#12machine-cpus) | [12.Machine CPUs.Type](#12machine-cpustype)
+[13.Machine Containers](#13machine-containers) | 
+[14.Machine Processes](#14machine-processes) | [14.Machine Processes.Type](#14machine-processestype)
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -50,9 +59,10 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+# 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in eac# of the sheet’s tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -60,18 +70,44 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of All Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 4.Applications
+# 4.Applications.All
+This sheet lists all Applications of any Type in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+Description | String | Description of Application, if set
+Type | String | Type of the Application
+Types | Array | Types of Application in this application. Most commonly seen are APM and WEB grouped together
+CreatedBy | String | Who created this Application
+CreatedOn | DateTime | When the Application was created, local time
+CreatedOnUtc | DateTime | When the Application was created, UTC time
+UpdatedBy | String | Who updated this Application last
+UpdatedOn | DateTime | When the Application was updated, local time
+UpdatedOnUtc | DateTime | When the Application was updated, UTC time
+ApplicationID | Integer | ID of Application in Controller
+ParentApplicationID | Integer | ID of Parent Application. Used by MOBILE Applications
+
+# 5.Applications.SIM
 This sheet provides information about all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -87,7 +123,7 @@ NumSAEvents | Integer | Number of Service Availability events. Not currently imp
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-## 5.Tiers
+# 6.Tiers
 This sheet provides information about all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -103,7 +139,7 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 TierLink | URL | Link to Tier in Controller
 
-## 6.Nodes
+# 7.Nodes
 This sheet provides information about all Nodes in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -118,7 +154,7 @@ NodeID | Integer | ID of APM Agent in Application
 MachineID | Integer | ID of Machine Agent in Application
 ApplicationLink | URL | Link to Application in Controller
 
-## 7.Machines
+# 8.Machines
 This sheet provides information about all Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -160,8 +196,8 @@ NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 ApplicationLink | URL | Link to Application in Controller
 
-## 7.Machines.Type
-This sheet uses data in 7.Machines sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 8.Machines.Type
+This sheet uses data in 9.Machines sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Machines by Type in all Controllers, Applications and Tiers.
 
@@ -174,14 +210,14 @@ Columns | Rows | Values | Filters
  | | MachineName | | 
  | | | MachineID (Count) | 
  | | | | IsEnabled
- | | | | AgentVersion
+ | | | | APMApplicationName
 
 Example report showing Controller-level summary of SIM Machines registered by type and version:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/7.Machines.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/7.Machines.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machines.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.Machines.Type.png?raw=true)
 
-## 8.Machine Properties
+# 9.Machine Properties
 This sheet provides information about Properties and Tags of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -199,8 +235,8 @@ TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
-## 8.Machine Properties.Type
-This sheet uses data in 8.Machine Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 9.Machine Properties.Type
+This sheet uses data in 9.Machine Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Machines Properties by Name/Value in all Controllers, Applications and Tiers.
 
@@ -216,15 +252,15 @@ Columns | Rows | Values | Filters
 
 Example report all Tags in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineProperties.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineProperties.Type.png?raw=true)
 
-Same report filtered to show values of all Tags starting with AWS in the 2 SIM Applications in 2 Controllers:
+Same report filtered to show values of all Tags starting wit# AWS in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/8.MachineProperties.Type.Filtered.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineProperties.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineProperties.Type.Filtered.png?raw=true)
 
-## 9.Machine Volumes
+# 10.Machine Volumes
 This sheet provides information about Volumes of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -244,8 +280,8 @@ TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
-## 9.Machine Volumes.Type
-This sheet uses data in 9.Machine Volumes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 10.Machine Volumes.Type
+This sheet uses data in 10.Machine Volumes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Machine Volumes by Partition/Mount/Size of Volume in all Controllers, Applications and Tiers.
 
@@ -261,15 +297,15 @@ Columns | Rows | Values | Filters
 
 Example report all Partitions in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineVolumes.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineVolumes.Type.png?raw=true)
 
 Same report filtered to show values of specific Partition and it's Mount Points in the 2 SIM Applications in 2 Controllers:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/9.MachineVolumes.Type.Filtered.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineVolumes.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineVolumes.Type.Filtered.png?raw=true)
 
-## 10.Machine Networks
+# 11.Machine Networks
 This sheet provides information about Network Adapters of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -297,8 +333,8 @@ TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
-## 10.Machine Networks.Type
-This sheet uses data in 10.Machine Networks sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 11.Machine Networks.Type
+This sheet uses data in 11.Machine Networks sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Machine Networks Speeds by State/Network Name in all Controllers, Applications and Tiers.
 
@@ -317,17 +353,17 @@ Columns | Rows | Values | Filters
  | | | | Duplex
  | | | | MTU
 
-Example report showing 12K Network Adapters in various stages of reporting and with different speeds
+Example report showing 12K Network Adapters in various stages of reporting and wit# different speeds
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineNetworks.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineNetworks.Type.png?raw=true)
 
 Here are all the Network Adapters that are Up filtered to only show those at 10Gbps speed ordered by frequency of showing:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/10.MachineNetworks.Type.Filtered.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineNetworks.Type.Filtered.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineNetworks.Type.Filtered.png?raw=true)
 
-## 11.Machine CPUs
+# 12.Machine CPUs
 This sheet provides information about CPUs of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -350,8 +386,8 @@ TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
-## 11.Machine CPUs.Type
-This sheet uses data in 11.Machine CPUs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 12.Machine CPUs.Type
+This sheet uses data in 12.Machine CPUs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Machine CPUs Physical and Logical cores by Model/Speed in all Controllers, Applications and Tiers.
 
@@ -370,10 +406,10 @@ Columns | Rows | Values | Filters
 
 Here are 12K CPUs showing how this customer vastly prefers Intel CPUs over AMD, and how most of them are 6 or 4 physical cores:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineCPUs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/11.MachineCPUs.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/12.MachineCPUs.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/12.MachineCPUs.Type.png?raw=true)
 
-## 12.Machine Containers
+# 13.Machine Containers
 This sheet provides information about Docker Containers of Machines in all Tiers in all SIM Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -386,13 +422,13 @@ MachineName | String | Name of Machine
 ContainerID | String | ID of the Container
 ContainerName | String | Name of the container
 ImageName | String | Name of the image used to make the container
-ContainerMachineID | Integer | ID of the Machine on which Container is running. Unreliable.
+ContainerMachineID | Integer | ID of the Machine on whic# Container is running. Unreliable.
 ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
-## 13.Machine Processes
+# 14.Machine Processes
 This sheet provides information about Processes running on Machines in all Tiers in all SIM Applications in all Controllers in the time range covered by this report.
 
 Column | Data Type | Purpose
@@ -422,8 +458,8 @@ TierID | Integer | ID of Tier in Application that TierName refers to
 NodeID | Integer | ID of APM Agent in Application that NodeName refers to
 MachineID | Integer | ID of Machine in Application
 
-## 13.Machine Processes.Type
-This sheet uses data in 13.Machine Processes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 14.Machine Processes.Type
+This sheet uses data in 14.Machine Processes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Processes/CommandLine by State by Model/Speed in all Controllers, Applications and Tiers.
 
@@ -444,15 +480,15 @@ Columns | Rows | Values | Filters
 
 Here are the most frequently running processes:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.MostFrequent.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.MostFrequent.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/14.MachineProcesses.Type.MostFrequent.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/14.MachineProcesses.Type.MostFrequent.png?raw=true)
 
 Here are only the processes running under "apache" user:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.Apache.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.Apache.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/14.MachineProcesses.Type.Apache.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/14.MachineProcesses.Type.Apache.png?raw=true)
 
 Here are only the processes running under "root" user:
 
-![](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.root.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/13.MachineProcesses.Type.root.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesSIM/14.MachineProcesses.Type.root.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesSIM/14.MachineProcesses.Type.root.png?raw=true)
