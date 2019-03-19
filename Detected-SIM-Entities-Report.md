@@ -1,7 +1,7 @@
 # Overview
 Detected SIM Entities report shows information about eac# and every detected Entity in SIM Application (Tiers, Nodes, Machines, Network Adapters, CPUs, Disks, Containers and Processes).
 
-Detected APM Entities report is produced when:
+Detected SIM Entities report is produced when:
 * Job file included SIM application [Target.Type](Job-File#type-string)='SIM'
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Report is requested via [Output.DetectedEntities](Job-File#detectedentities-boolean-1)=`true`
@@ -13,7 +13,7 @@ Detected SIM Entities report has the following file format
 
 For example:
 
-    Entities.SIM.demo1demo2.withSIM.201807202100-201807202111.xlsx`
+    Entities.SIM.demo1demo2.withSIM.201807202100-201807202111.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
