@@ -9,7 +9,7 @@ Detected APM Entities report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)='APM'
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true` OR Flowmaps are extracted via [Input.Flowmaps](Job-File#flowmaps-boolean)=`true`
-* Report is requested via [Output.DetectedMetrics](Job-File#detectedmetrics-boolean)=`true`
+* Report is requested via [Output.EntityMetrics](Job-File#entitymetrics-boolean)=`true`
 
 # Report File Locations
 Entity Metrics report has the following file format
