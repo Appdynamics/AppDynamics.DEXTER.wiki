@@ -2,7 +2,7 @@
 Detected APM Entities report shows information about each and every detected Entity in APM applications including Applications, Tiers, Nodes, Business Transactions, Backends, Mapped Backends, Service Endpoints, Errors and Information Points.
 
 # Report File Locations
-Detected APM Entities report is produced when Output.DetectedEntities=True. It uses detected metadata data that is always extracted. 
+Detected APM Entities report is produced when metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`True` and report is requested via [Output.DetectedEntities](Job-File#detectedentities-boolean-1)=`True`. 
 
 Detected APM Entities report has the following file name `Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
 
