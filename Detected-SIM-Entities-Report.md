@@ -1,8 +1,8 @@
 # Overview
-Detected SIM Entities report shows information about eac# and every detected Entity in SIM Application (Tiers, Nodes, Machines, Network Adapters, CPUs, Disks, Containers and Processes).
+Detected SIM Entities report shows information about each and every detected Entity in SIM Application (Tiers, Nodes, Machines, Network Adapters, CPUs, Disks, Containers and Processes).
 
 Detected SIM Entities report is produced when:
-* Job file included SIM application [Target.Type](Job-File#type-string)='SIM'
+* Job file included SIM application [Target.Type](Job-File#type-string)=`SIM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Report is requested via [Output.DetectedEntities](Job-File#detectedentities-boolean-1)=`true`
 
