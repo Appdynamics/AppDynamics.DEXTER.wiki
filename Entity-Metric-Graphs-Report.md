@@ -5,7 +5,7 @@ The report graphs are only produced for Entities that had some metric activity (
 
 The sets of metrics are driven by EntityMetricsExtractMapping.csv. See [Metric Sets](Metric-Sets) for more information.
 
-Entity Metrics report is produced when:
+Entity Metric Graphs report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)='APM'
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true`
@@ -53,7 +53,7 @@ Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
 
 ## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheetâ€™s tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
