@@ -18,11 +18,12 @@ For example:
 The data for the report is in the following files:
 
 * Report\RBAC\controller.rbac.csv
-* Report\RBAC\groupmemberships.csv
+* Report\RBAC\group.memberships.csv
+* Report\RBAC\groups.csv
 * Report\RBAC\permissions.csv
-* Report\RBAC\rolememberships.csv
+* Report\RBAC\role.memberships.csv
 * Report\RBAC\roles.csv
-* Report\RBAC\userpermissions.csv
+* Report\RBAC\user.permissions.csv
 * Report\RBAC\users.csv
 
 # Report Contents
