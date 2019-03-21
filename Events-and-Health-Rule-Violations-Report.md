@@ -6,8 +6,6 @@ Events and Health Rule Violations report is produced when:
 * Report is requested via [Output.Events](Job-File#events-boolean-1)=`true`
 
 # Report File Locations
-Events and Health Rule Violations report is produced when Input\Events=True and Output.Events=True
-
 Events and Health Rule Violations report has the following file name:
 
     Report\Events.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
