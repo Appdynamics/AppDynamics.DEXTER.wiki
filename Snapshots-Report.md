@@ -2,7 +2,7 @@
 Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots in APM Applications.
 
 Snapshots report is produced when:
-* Job file included at least one APM application [Target.Type](Job-File#type-string)='APM'
+* Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
 * Report is requested via [Output.Snapshots](Job-File#snapshots-boolean-1)=`true`
