@@ -1,12 +1,18 @@
 # Overview
 Users, Groups, Roles and Permissions report shows information about each and every security entity (User, Group, Role and Permission) and their relationship in Controller.
 
+Users, Groups, Roles and Permissions report is produced when:
+* Events are extracted via [Input.UsersGroupsRolesPermissions](Job-File#usersgroupsrolespermissions-boolean)=`true`
+* Report is requested via [Output.UsersGroupsRolesPermissions](Job-File#usersgroupsrolespermissions-boolean-1)=`true`
+
 # Report File Locations
-Detected Entities report is produced when Input\UsersGroupsRolesPermissions=True and Output.UsersGroupsRolesPermissions=True. 
+Detected Entities report has the following file name:
 
-Detected Entities report has the following file format `Report\UsersGroupsRoles.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+    Report\UsersGroupsRoles.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-For example, `UsersGroupsRoles.demo2Ecommerce.2017091914-2017091916.xlsx`
+For example:
+
+    UsersGroupsRoles.demo2Ecommerce.2017091914-2017091916.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
@@ -33,7 +39,7 @@ Data | Pivot
 [9.Group Memberships](#9group-memberships) | 
 [10.Role Memberships](#10role-memberships) | 
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -42,8 +48,9 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
+# 2.Contents
 This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
 
 Column | Data Type | Purpose
@@ -52,7 +59,7 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about security configuration of Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -64,7 +71,7 @@ NumUsers | Integer | Number of Users configured in Controller
 NumGroups | Integer | Number of Groups configured in Controller
 NumRoles | Integer | Number of Roles configured in Controller
 
-## 4.Users
+# 4.Users
 This sheet provides information about all Users in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -82,26 +89,26 @@ UpdatedOn | DateTime | When was User updated, local time
 UpdatedOnUtc | DateTime | When was User updated, UTC time
 UserID | Integer | ID of User 
 
-## 4.Users.Type
+# 4.Users.Type
 This sheet uses data in 4.Users sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Users by their Security Provider Type.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | CreatedBy
- | | | | UpdatedBy
  SecurityProvider | | | 
  | | Controller | | 
  | | UserName | | 
  | | | UserID (Count) | 
+ | | | | CreatedBy
+ | | | | UpdatedBy
 
 Example report showing all Users with "odievich" in their user name across 2 Controllers:
 
 ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/4.Users.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/4.Users.Type.png?raw=true)
  
-## 5.Groups
+# 5.Groups
 This sheet provides information about all Groups in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -118,26 +125,26 @@ UpdatedOn | DateTime | When was Group updated, local time
 UpdatedOnUtc | DateTime | When was Group updated, UTC time
 GroupID | Integer | ID of Group 
 
-## 5.Groups.Type
+# 5.Groups.Type
 This sheet uses data in 5.Groups sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Groups by their Security Provider Type.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | CreatedBy
- | | | | UpdatedBy
  SecurityProvider | | | 
  | | Controller | | 
  | | GroupName | | 
  | | | GroupID (Count) | 
+ | | | | CreatedBy
+ | | | | UpdatedBy
 
 Example report showing all Groups with "Admin" in their name:
 
 ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/5.Groups.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/5.Groups.Type.png?raw=true)
 
-## 6.Roles
+# 6.Roles
 This sheet provides information about all Roles in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -154,25 +161,25 @@ UpdatedOn | DateTime | When was Role updated, local time
 UpdatedOnUtc | DateTime | When was Role updated, UTC time
 RoleID | Integer | ID of Role 
 
-## 6.Roles.Type
+# 6.Roles.Type
 This sheet uses data in 6.Roles sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides list of Roles.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | CreatedBy
- | | | | UpdatedBy
  | | Controller | | 
  | | RoleName | | 
  | | | RoleID (Count) | 
+ | | | | CreatedBy
+ | | | | UpdatedBy
 
 Example report showing all Roles with "ReadOnly" in their name:
 
 ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/6.Roles.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/6.Roles.Type.png?raw=true)
 
-## 7.Permissions
+# 7.Permissions
 This sheet provides information about all Permissions in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -187,7 +194,7 @@ EntityID | Integer | ID of the entity
 RoleID | Integer | ID of Role
 PermissionID | Integer | ID of Permission 
 
-## 7.Permissions.Type
+# 7.Permissions.Type
 This sheet uses data in 7.Permissions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Permissions assigned to Roles by their Allowed setting.
@@ -206,7 +213,7 @@ Example report showing all Roles with "Admin" in their name and their Allowed se
 ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/7.Permissions.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/7.Permissions.Type.png?raw=true)
 
-## 8.User Permissions
+# 8.User Permissions
 This sheet provides information about all Users and their assigned Permissions in all via direct Role and indirect Group assignments for all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -227,7 +234,7 @@ RoleID | Integer | ID of Role
 GroupID | Integer | ID of Group 
 PermissionID | Integer | ID of Permission
 
-## 8.User Permissions.Type
+# 8.User Permissions.Type
 This sheet uses data in 8.User Permissions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Permissions assigned to Users via Roles or Groups by their Allowed setting.
@@ -248,7 +255,7 @@ Example report showing all permissions for user with "odievich" in their name an
 ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.UserPermissions.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/UsersGroupsRolesPermissions/8.UserPermissions.Type.png?raw=true)
 
-## 9.Group Memberships
+# 9.Group Memberships
 This sheet provides information about all Group memberships in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -259,7 +266,7 @@ UserName | String | Name of the User
 GroupID | Integer | ID of Group 
 UserID | Integer | ID of User 
 
-## 10.Role Memberships
+# 10.Role Memberships
 This sheet provides information about all Role memberships in all Controllers covered by this report.
 
 Column | Data Type | Purpose
