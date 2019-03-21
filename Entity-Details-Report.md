@@ -1,19 +1,31 @@
 # Overview
-"Entity Timeline View" is part of Entity Details report that is generated for Application and all of its Tiers, Nodes, Business Transactions, Backends, Service Endpoints and Errors. 
+Entity Details report is generated for Application and all of its Tiers, Nodes, Business Transactions, Backends, Service Endpoints and Errors for APM Aplications.
 
-Entity Timeline provides a chronological visualization of Events and Snapshots, enabling identification of re-occurring or persistent issues.
-
-It provides a single-pane view into many things, including:
+"Entity Timeline" view is the main part of this report that provides a chronological visualization of Events and Snapshots, enabling identification of re-occurring or persistent issues, including:
 * 1-minute granularity Metrics in the 1 hour time frame for each hour in the exported range
 * Filterable list of Events and Health Rule Violations, arranged in the timeline of that hour, with details of the Event
 * Filterable list of Snapshots, broken by Business Transaction and User Experience, arranged in the timeline of that hour, and hotlinked to the specific Snapshot
 
+Entity Details report is produced when:
+* Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
+* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+* Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true` 
+OR 
+Events are extracted via [Input.Events](Job-File#events-boolean)=`true`
+OR
+Flowmaps are extracted via [Input.Flowmaps](Job-File#flowmaps-boolean)=`true`
+OR
+Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
+* Report is requested via [Output.EntityDetails](Job-File#entitydetails-boolean)=`true`
+
 # Report File Locations
-Entity Details reports are produced when any of the Input\Snapshots|Flowmaps|Metrics|Events=True and Output.EntityDetails=True. 
+Snapshots report report has the following file name:
 
-Entity Metric Graphs report has the following file format `Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP>\EntityDetails.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
+    Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP>\EntityDetails.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
 
-For example, `Report\demo2.appdynamics.com\ECommerce.41\APP\demo2Ecommerce.2017091914-2017091916.demo2.appdynamics.com.ECommerce.41.xlsx`
+For example:
+    
+    Report\demo2.appdynamics.com\ECommerce.41\APP\demo2Ecommerce.2017091914-2017091916.demo2.appdynamics.com.ECommerce.41.xlsx
 
 # Report Contents
 Data | Pivot
@@ -26,8 +38,9 @@ Data | Pivot
 [6.Timeline](#6timeline) | 
 [7.Events](#7events) | 
 [8.Snapshots](#8snapshots) | 
+[9.Metric Detail](#9metric-detail) | 
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -36,9 +49,10 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+# 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet's tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -46,24 +60,31 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of all APM Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 4.Calls and Response
+# 4.Calls and Response
 This sheet provides full range and hourly breakdowns identical to those in [Entity Metrics](Entity-Metrics-Report) report, only for this specific Entity.
 
-## 5.Activity Flow
+# 5.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller identical to those in [Entity Metrics](Entity-Metrics-Report) report, only for this specific Entity.
 
-## 6.Timeline
+# 6.Timeline
 This sheet provides consolidated view of Metrics, Events and Snapshots for this Entity.
 
 Each hour range is represented with 60 columns, one per minute, with Metric graph above it. 
@@ -119,9 +140,11 @@ In this example the table is filtered to Checkout and to remove Normal snapshots
 ![](../blob/master/docs/reports/EntityDetails/6.Timeline.SnapshotsTable.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityDetails/6.Timeline.SnapshotsTable.png?raw=true)
 
-## 7.Events
+# 7.Events
 This sheet provides data identical to that in [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report, filtered to Events applicable to this Entity.
 
-## 8.Snapshots
+# 8.Snapshots
 This sheet provides data identical to that in [Snapshots](Snapshots-Report) report, filtered to Snapshots applicable to this Entity.
 
+# 9.Metric Detail
+All data for the metric graphs specified in the mapping file is stored in this sheet.
