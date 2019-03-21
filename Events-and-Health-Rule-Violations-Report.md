@@ -1,20 +1,30 @@
 # Overview
-Events and Health Rule Violations report provides information about Events and Health Rule Violations in the requested time range in all Applications, as well as Controller Audit log events.
+Events and Health Rule Violations report provides information about Events and Health Rule Violations in the requested time range in all Applications of all types, as well as Controller Audit log events and Controller Notifications.
+
+Events and Health Rule Violations report is produced when:
+* Events are extracted via [Input.Events](Job-File#events-boolean)=`true`
+* Report is requested via [Output.Events](Job-File#events-boolean-1)=`true`
 
 # Report File Locations
 Events and Health Rule Violations report is produced when Input\Events=True and Output.Events=True
 
-Events and Health Rule Violations report has the following file format `Report\Events.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+Events and Health Rule Violations report has the following file name:
 
-For example, `Events.demo2Ecommerce.2017091914-2017091916.xlsx`
+    Report\Events.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+
+For example:
+
+    Events.demo2Ecommerce.2017091914-2017091916.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
 
-* Report\EVT\application.events.csv
-* Report\EVT\events.csv
-* Report\EVT\hrviolationevents.csv
-* Report\EVT\auditevents.csv
+* Report\ENT\controllers.csv
+* Report\EVTAPP\application.events.csv
+* Report\EVTAPP\events.csv
+* Report\EVTAPP\hrviolationevents.csv
+* Report\EVTCNTR\auditevents.csv
+* Report\EVTCNTR\notifications.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/EventsAndHealthRuleViolations.png?raw=true)
@@ -27,11 +37,12 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Appplications](#4applications) | 
-[5.Events](#5events) | [5.Events.Type](#5eventstype) <br/> [5.Events.Timeline](#5eventstimeline)
+[5.Events](#5events) | [5.Events.Type](#5eventstype), [5.Events.Timeline](#5eventstimeline)
 [6.HR Violations](#6hr-violations) | [6.HR Violations.Type](#6hr-violationstype)
-[7.Audit Events](#7audit-events) | [7.Audit Events.Type](#7audit-eventstype) <br/> [7.Audit Events.Timeline](#7audit-eventstimeline)
+[7.Audit Events](#7audit-events) | [7.Audit Events.Type](#7audit-eventstype), [7.Audit Events.Timeline](#7audit-eventstimeline)
+[8.Notifications](#8notifications) | 
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -40,9 +51,10 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+# 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet's tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -50,24 +62,32 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of all APM Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 4.Applications
+# 4.Applications
 This sheet provides Event summary information about all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
+Type | String | Type of the Application
 NumEvents | Integer | Total number of Events
 NumEventsInfo | Integer | Total number of Events with Info severity
 NumEventsWarning | Integer | Total number of Events with Warning severity
@@ -82,11 +102,10 @@ FromUtc | DateTime | Beginning of time range queried, UTC time
 ToUtc | DateTime | End of time range queried, UTC time
 Duration | Integer | Duration of time range queried, in minutes
 ApplicationID | Integer | ID of Application in Controller
-DetailLink | Hyperlink | Link to the Entity Details report
 ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 
-## 5.Events
+# 5.Events
 This sheet lists all Events that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -102,6 +121,7 @@ SubType | String | Subtype of the Event as reported by Controller
 Severity | String | Severity of the Event (INFO, WARN, ERROR)
 TierName | String | Name of Tier to which this Event applies, if applicable
 NodeName | String | Name of Node to which this Event applies, if applicable
+MachineName | String | Name of Machine to which this Event applies, if applicable
 BTName | String | Name of Business Transaction to which this Event applies, if applicable
 TriggeredEntityType | String | Type of Entity that triggered this Event
 TriggeredEntityName | String | Name of Entity that triggered this Event
@@ -110,6 +130,7 @@ ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application if this Event applies to it
 NodeID | Integer | ID of Node in Application if this Event applies to it
 MachineID | Integer | ID of Machine in Application if this Event applies to it
+BTID | Integer | Name of Business Transaction if this Event applies to it
 ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 TierLink | URL | Link to Tier in Controller for this time range
@@ -117,7 +138,7 @@ NodeLink | URL | Link to Node in Controller for this time range
 BTLink | URL | Link to Business Transaction in Controller for this time range
 EventLink | URL | Link to Event in Controller
 
-## 5.Events.Type
+# 5.Events.Type
 This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Events by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
@@ -139,22 +160,22 @@ Example report showing a fairly busy Controller with lots of Event types happeni
 ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Type.png?raw=true)
 
-## 5.Events.Timeline
+# 5.Events.Timeline
 This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of events by Severity, Type and SubType. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
- | | | | TriggeredEntityName
  | Severity | | | 
  | Type | | | 
  | Subtype | | | 
  | | Occurred | | 
  | | | EventID (Count) | 
+ | | | | ApplicationName
+ | | | | TierName
+ | | | | BTName
+ | | | | TriggeredEntityName
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
  
@@ -166,7 +187,7 @@ Filtering on Severity=WARN and Type=POLICY_OPEN_WARNING, we can see results per 
 ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Timeline.Filtered.png?raw=true)
 [Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Timeline.Filtered.png?raw=true)
 
-## 6.HR Violations
+# 6.HR Violations
 This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -193,7 +214,7 @@ HealthRuleLink | URL | Link to Heath Rules in Controller for this Application
 EntityLink | URL | Link to Entity in Controller for this time range
 EventLink | URL | Link to Event in Controller
 
-## 6.HR Violations.Type
+# 6.HR Violations.Type
 This sheet uses data in 6.HR Violations sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Health Rule Violations by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
@@ -206,7 +227,6 @@ Columns | Rows | Values | Filters
  | | Status | | 
  | | HealthRuleName | | 
  | | EntityType | | 
- | | BTName | | 
  | | EntityName | | 
  | | | EventID (Count) | 
 
@@ -220,24 +240,23 @@ Here is the drill down to one of the Health Rule Violations where we see it trig
 ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
 [Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
 
-## 7.Audit Events
+# 7.Audit Events
 This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-ApplicationID | Integer | ID of Application in Controller
 UserName | String | User name of the user being audited
 LoginType | String | Type of login (INTERNAL, SAML, LDAP)
 AccountName | String | Name of the account used by user
+Action | String | Action described by this audit event
 EntityName | String | Name of Entity associated with audit event
 EntityType | String | Type of Entity associated with audit event
 EntityID | Integer | ID of Entity associated with audit event
 Occurred | DateTime | Beginning of Health Rule Violation, local time
 OccurredUtc | DateTime | Beginning of Health Rule Violation, UTC time
 
-## 7.Audit Events.Type
+# 7.Audit Events.Type
 This sheet uses data in 7.Audit Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Health Rule Violations by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
@@ -257,21 +276,26 @@ Example report showing list of all Audit events broken down by type of Entity an
 ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
 
-## 7.Audit Events.Timeline
+# 7.Audit Events.Timeline
 This sheet uses data in 7.Audit Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of events by Severity, Type and SubType. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | UserName
  | Action | | | 
  | EntityType | | | 
  | EntityName | | | 
  | | Occurred | | 
  | | | EntityID (Count) | 
+ | | | | UserName
 
 In this example, we are showing comparisons between various times of the report, broken down by types of Audit Events:
  
 ![](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
+
+# 8.Notifications
+This sheet lists all Notifications that are currently displayed in upper-right hand corner of the Controller.
+
+The format of the table is the same as [5.Events](#5events).
