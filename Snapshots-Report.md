@@ -1,12 +1,19 @@
 # Overview
-Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots.
+Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots in APM Applications.
+
+Snapshots report is produced when:
+* Job file included at least one APM application [Target.Type](Job-File#type-string)='APM'
+* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+* Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
+* Report is requested via [Output.Snapshots](Job-File#snapshots-boolean-1)=`true`
 
 # Report File Locations
-Snapshot report is produced when Input\Snapshots=True and Output.Snapshots=True. 
+Snapshots report report has the following file name:
 
-Snapshots report that includes Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data has the following file format: `Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+    Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-For example, `Snapshots.demo1demo2.ECommerce.2017123001-2017123003.xlsx`
+For example: 
+    Snapshots.demo1demo2.ECommerce.2017123001-2017123003.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
@@ -37,7 +44,7 @@ Data | Pivot
 [9.Errors](#9errors) | [9.Errors.Type](#9errorstype) <br/> [9.Errors.Timeline](#9errorstimeline)
 [10.Business Data](#10business-data) | [10.Business Data.Type](#10business-datatype) <br/> [10.Business Data.Timeline](#10business-datatimeline)
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -46,9 +53,10 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+# 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet's tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -56,18 +64,25 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of all APM Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 4.Applications
+# 4.Applications
 This sheet provides Snapshot summary information about all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -91,7 +106,7 @@ DetailLink | Hyperlink | Link to the Entity Details report
 ControllerLink | URL | Link to Controller for this time range
 ApplicationLink | URL | Link to Application in Controller for this time range
 
-## 5.Snapshots
+# 5.Snapshots
 This sheet provides summary information about all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -109,12 +124,12 @@ RequestID | GUID | Unique ID of this Snapshot
 Occurred | DateTime | When Snapshot was taken, local time
 OccurredUtc | DateTime | When Snapshot was taken, UTC time
 Duration | Integer | Total duration of Snapshot, in milliseconds
-DurationRange | String | String representing bucket into which Duration fits. See [Duration Ranges](#duration-ranges)
+DurationRange | String | String representing bucket into which Duration fits.<br/>See [Duration Ranges](#duration-ranges)
 EndToEndDuration | Integer | Calculated duration of snapshot from beginning of the earliest Segment to end of Last one
 DurationEndToEndRange | String | String representing bucket into which EndToEndDuration fits
 IsEndToEndDurationDifferent | Boolean | Whether EndToEndDuration is different than Duration
 URL | String | URL of original request, if it was a web transaction
-CallChains | String | Multi-line representation of all the calls between Tiers, Backends and Applications that occurred. See [Call Chains](#call-chains)
+CallChains | String | Multi-line representation of all the calls between Tiers, Backends and Applications that occurred.<br/>See [Call Chains](#call-chains)
 ExitTypes | String | List of Exit Types and number of calls made by all Segments during entire execution of Snapshot
 CallGraphType | String | Type of Call Graph (FULL, PARTIAL, NONE)
 IsArchived | Boolean | Whether Snapshot is archived
@@ -138,20 +153,15 @@ ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application 
 NodeID | Integer | ID of Node in Application 
 BTID | Integer | ID of Business Transaction in Application
-FlameGraphLink | Hyperlink | Link to the Flame Graph report
-Works only if Flame Graph was rendered
 SnapshotLink | URL | Link to Snapshot in the Controller
 
-## 5.Snapshots.Type
+# 5.Snapshots.Type
 This sheet uses data in 5.Snapshots sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Snapshots by Business Transaction and summarized by User Experience in all Controllers, Applications and Tiers. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | HasErrors
- | | | | CallGraphType
- | | | | DurationRange
  | UserExperience | | | 
  | | Controller | | 
  | | ApplicationName | | 
@@ -159,19 +169,25 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | BTName | | 
  | | | RequestID (Count) | 
+ | | | | HasErrors
+ | | | | CallGraphType
+ | | | | DurationRange
 
 Here is an example of 5K+ Snapshots grouped by Business Transaction and broken out by User Experience:
 
 ![](../blob/master/docs/reports/Snapshots/5.Snapshots.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Type.png?raw=true)
 
-## 5.Snapshots.Timeline
+# 5.Snapshots.Timeline
 This sheet uses data in 5.Snapshots sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of Snapshots by User Experience. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | UserExperience | | | 
+ | | Occurred | | 
+ | | | Duration (Average) | 
  | | | | Controller
  | | | | ApplicationName
  | | | | TierName
@@ -179,9 +195,6 @@ Columns | Rows | Values | Filters
  | | | | HasErrors
  | | | | CallGraphType
  | | | | DurationRange
- | UserExperience | | | 
- | | Occurred | | 
- | | | Duration (Average) | 
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
 
@@ -193,7 +206,7 @@ Filtering on UserExperience=VERY_SLOW and DurationRange:12: 20000<t<=50000, we c
 ![](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered.png?raw=true)
 
-## 6.Segments
+# 6.Segments
 This sheet provides summary information about all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -210,7 +223,8 @@ UserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR
 SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
 RequestID | GUID | Unique ID of this Snapshot
 SegmentID | Integer | Unique ID of this Segment in this Snapshot
-ParentSegmentID | Integer | The Segment that initiated call to this Segment. 0 if this Segment is the originating Segment
+FromSegmentID | Integer | The Segment that initiated call to this Segment. 0 if this Segment is the originating Segment
+FromTierName | String | The Tier of Segment that initiated call to this Segment
 Occurred | DateTime | When Segment was taken, local time
 OccurredUtc | DateTime | When Segment was taken, UTC time
 Timeline | String | Execution timeline. See [Segment Timeline](#segment-timeline)
@@ -257,16 +271,13 @@ NodeID | Integer | ID of Node in Application
 BTID | Integer | ID of Business Transaction in Application
 SegmentLink | URL | Link to Segment in the Controller
 
-## 6.Segments.Type
+# 6.Segments.Type
 This sheet uses data in 6.Segments sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Segments by Business Transaction and summarized by User Experience in all Controllers, Applications and Tiers. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | HasErrors
- | | | | CallGraphType
- | | | | DurationRange
  | UserExperience | | | 
  | | Controller | | 
  | | ApplicationName | | 
@@ -274,19 +285,25 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | BTName | | 
  | | | SegmentID (Count) | 
+ | | | | HasErrors
+ | | | | CallGraphType
+ | | | | DurationRange
 
 Here is an example of 13K+ Segments grouped by Business Transaction and broken out by User Experience:
 
 ![](../blob/master/docs/reports/Snapshots/6.Segments.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Type.png?raw=true)
 
-## 6.Segments.Timeline
+# 6.Segments.Timeline
 This sheet uses data in 6.Segments sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of Snapshots by User Experience. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | UserExperience | | | 
+ | | Occurred | | 
+ | | | Duration (Average) | 
  | | | | Controller
  | | | | ApplicationName
  | | | | TierName
@@ -294,9 +311,6 @@ Columns | Rows | Values | Filters
  | | | | HasErrors
  | | | | CallGraphType
  | | | | DurationRange
- | UserExperience | | | 
- | | Occurred | | 
- | | | Duration (Average) | 
 
 In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
 
@@ -308,7 +322,7 @@ Filtering on UserExperience=ERROR, HasErrors=TRUE and CallGraphType=PARTIAL, we 
 ![](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered.png?raw=true)
 
-## 7.Exit Calls
+# 7.Exit Calls
 This sheet provides summary information about all Exit Calls made by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -325,8 +339,10 @@ SegmentUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL
 SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
 RequestID | GUID | Unique ID of this Snapshot
 SegmentID | Integer | Unique ID of this Segment in this Snapshot
+SequenceNumber | Integer | Snapshot/Segment Sequence counter
 ToEntityName | String | Name of Entity that this call was made to
 ToEntityType | String | Type of Entity that this call was made to
+ToSegmentID	| Integer | Segment ID of where the call is going to
 Occurred | DateTime | When Segment was taken, local time
 OccurredUtc | DateTime | When Segment was taken, UTC time
 Duration | Integer | Duration of Exit Call, in milliseconds, for all calls in this line
@@ -374,43 +390,38 @@ NodeID | Integer | ID of Node in Application
 BTID | Integer | ID of Business Transaction in Application
 ToEntityID | Integer | ID of Entity that was called
 
-## 7.Exit Calls.Type
+# 7.Exit Calls.Type
 This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Exit Calls by Type, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | ToEntityType
- | | | | ToEntityName
- | | | | RequestID
- | | | | DurationRange
  | | ExitType | | 
  | | Detail | | 
  | | Controller | | 
  | | ApplicationName | | 
  | | TierName | | 
  | | BTName | | 
- | | | NumCalls (Sum) | 
+ | | | Calls (Sum) | 
  | | | Duration (Average) | 
+ | | | | ToEntityType
+ | | | | ToEntityName
+ | | | | RequestID
+ | | | | DurationRange
 
 Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
 
 ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
 
-## 7.Exit Calls.Errors
+# 7.Exit Calls.Errors
 This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Exit Calls by Errors, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | ToEntityType
- | | | | ToEntityName
- | | | | RequestID
- | | | | DurationRange
- | | | | HasErrors
  | | ExitType | | 
  | | ErrorDetail | | 
  | | Detail | | 
@@ -418,21 +429,29 @@ Columns | Rows | Values | Filters
  | | ApplicationName | | 
  | | TierName | | 
  | | BTName | | 
- | | | NumCalls (Sum) | 
+ | | | Calls (Sum) | 
  | | | Duration (Average) | 
+ | | | | ToEntityType
+ | | | | ToEntityName
+ | | | | RequestID
+ | | | | DurationRange
+ | | | | HasErrors
 
  Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
 
  ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Errors.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Errors.png?raw=true)
 
-## 7.Exit Calls.Timeline
+# 7.Exit Calls.Timeline
 This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of calls by the Exit Type. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | ExitType | | | 
+ | | Occurred | | 
+ | | | Duration (Average) | 
  | | | | Controller
  | | | | ApplicationName
  | | | | TierName
@@ -441,9 +460,6 @@ Columns | Rows | Values | Filters
  | | | | ToEntityName
  | | | | DurationRange
  | | | | Detail
- | ExitType | | | 
- | | Occurred | | 
- | | | Duration (Average) | 
 
 Once you do, here is an example showing Average duration of all types of exit call calls in 2 hour range:
 
@@ -455,7 +471,7 @@ Filtering on the JDBC exit type and expanding the time, the report looks a bit m
 ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
 
-## 8.SEP Calls
+# 8.SEP Calls
 This sheet provides summary information about all Service Endpoints crossed by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -482,14 +498,13 @@ NodeID | Integer | ID of Node in Application
 BTID | Integer | ID of Business Transaction in Application
 SEPID | Integer | ID of Service Endpoint that was called
 
-## 8.SEP Calls.Type
+# 8.SEP Calls.Type
 This sheet uses data in 8.SEP Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Service Endpoint Calls by Service Endpoint Type, groups them by their Business Transaction and summarized by Number of Calls. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | RequestID
  | | Controller | | 
  | | ApplicationName | | 
  | | AgentType | | 
@@ -497,6 +512,7 @@ Columns | Rows | Values | Filters
  | | BTName | | 
  | | SEPName | | 
  | | | SegmentID (Count) | 
+ | | | | RequestID
 
 Here is an example showing Service Endpoint Calls across multiple Controllers:
 
@@ -513,20 +529,20 @@ And here is comparison of number of calls to specific Service Endpoint between 2
 ![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3.png?raw=true)
 
-## 8.SEP Calls.Timeline
+# 8.SEP Calls.Timeline
 This sheet uses data in 8.SEP Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of count of Service Endpoint Types.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | SEPType | | | 
+ | | Occurred | | 
+ | | | SegmentID (Count) | 
  | | | | Controller
  | | | | ApplicationName
  | | | | TierName
  | | | | BTName
- | SEPType | | | 
- | | Occurred | | 
- | | | SegmentID (Count) | 
 
 Once you do, here is an example showing Average duration of all types of Service Endpoint Calls that occurred in 2 hour range:
 
@@ -538,7 +554,7 @@ Filtering on SERVLET type, and expanding the time ranges, we see the following:
 ![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded.png?raw=true)
 
-## 9.Errors
+# 9.Errors
 This sheet provides summary information about all Errors that occurred in all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -569,34 +585,38 @@ NodeID | Integer | ID of Node in Application
 BTID | Integer | ID of Business Transaction in Application
 ErrorID | Integer | ID of Error that occurred
 
-## 9.Errors.Type
+# 9.Errors.Type
 This sheet uses data in 9.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Errors by Type, groups them by their Business Transaction and summarized by number of Errors with specific Message. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | RequestID
- | ErrorType | | | 
+ | | ErrorType | | 
+ | | ErrorName | | 
+ | | ErrorMessage | | 
  | | Controller | | 
  | | ApplicationName | | 
- | | AgentType | | 
  | | TierName | | 
- | | ErrorMessage | | 
+ | | BTName | | 
  | | | SegmentID (Count) | 
+ | | | | RequestID
 
 Here is an example of Errors summarized by message:
 
 ![](../blob/master/docs/reports/Snapshots/9.Errors.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Type.png?raw=true)
 
-## 9.Errors.Timeline
+# 9.Errors.Timeline
 This sheet uses data in 9.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of count of Errors.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | ErrorType | | | 
+ | | Occurred | | 
+ | | | SegmentID (Count) | 
  | | | | Controller
  | | | | ApplicationName
  | | | | TierName
@@ -604,16 +624,13 @@ Columns | Rows | Values | Filters
  | | | | ErrorName
  | | | | ErrorMessage
  | | | | ErrorDetail
- | ErrorType | | | 
- | | Occurred | | 
- | | | SegmentID (Count) | 
 
 Here is an example showing Errors in Checkout transaction across multiple Applications in multiple Controllers:
 
 ![](../blob/master/docs/reports/Snapshots/9.Errors.Timeline.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Timeline.png?raw=true)
 
-## 10.Business Data
+# 10.Business Data
 This sheet provides summary information about all Business Data (Data Collectors) that were collected by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -640,14 +657,13 @@ TierID | Integer | ID of Tier in Application
 NodeID | Integer | ID of Node in Application 
 BTID | Integer | ID of Business Transaction in Application
 
-## 10.Business Data.Type
+# 10.Business Data.Type
 This sheet uses data 10.Business Data sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Exit Calls by Type, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | RequestID
  | DataType | | | 
  | | Controller | | 
  | | ApplicationName | | 
@@ -655,28 +671,29 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | DataName | | 
  | | | SegmentID (Count) | 
+ | | | | RequestID
 
 Here is an example of Business Data, filtered to only show MIDCs (Code), and to only show something starting with "customer, summarized by number of occurrences:
 
 ![](../blob/master/docs/reports/Snapshots/10.BusinessData.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Type.png?raw=true)
 
-## 10.Business Data.Timeline
+# 10.Business Data.Timeline
 This sheet uses data 10.Business Data sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of count of Business Data.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | DataType | | | 
+ | | Occurred | | 
+ | | | SegmentID (Count) | 
  | | | | Controller
  | | | | ApplicationName
  | | | | TierName
  | | | | BTName
  | | | | DataName
  | | | | DataValue
- | DataType | | | 
- | | Occurred | | 
- | | | SegmentID (Count) | 
 
 Here is an example showing all types of Business Data across multiple Applications in multiple Controllers in 2 hours:
 
@@ -688,7 +705,7 @@ Filtering on DataType=Code, DataName=customerCity and BTName=Checkout, we can se
 ![](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered.png?raw=true)
 [Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered.png?raw=true)
 
-## Call Chains
+# Call Chains
 Call chains are displayed for Segments and Snapshots (which as sums of Segments).
 
 Here is an example Call Chain:
@@ -715,7 +732,7 @@ How to read Call Chain:
 * Multiple calls are counted explicity
   * [WEB_SERVICE]/[10:(20 ms, 19 ms, 21 ms, 20 ms, 19 ms, 30 ms, 21 ms, 27 ms, 29 ms, 23 ms)] is a a result of one segment making 10 WEB_SERVICE calls during this Snapshot
 
-## Segment Timeline
+# Segment Timeline
 The Timeline column in Segments is a string representation of the waterfall.
 
 * Every character in the timeline represents an interval of time
@@ -740,7 +757,7 @@ How to read Timeline:
 * First line represents first segment duration of 50304 ms, with 10, 20, 30 and 40 representing seconds, ^ signs showing Exit Calls early in the call, right before 10 seconds, between 20 and 30 seconds and 30 and 40 seconds
 * Other segments are shown below in the waterfall
 
-## Duration Ranges
+# Duration Ranges
 The ExecRange column in Snapshot, Segment and Exit Call is calculated using the Duration of the event. 
 
 The dimension calculates using the value of time using the following values:
