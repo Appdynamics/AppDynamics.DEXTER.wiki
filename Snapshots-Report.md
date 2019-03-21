@@ -12,7 +12,8 @@ Snapshots report report has the following file name:
 
     Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-For example: 
+For example:
+
     Snapshots.demo1demo2.ECommerce.2017123001-2017123003.xlsx
 
 # Data File Locations
@@ -227,7 +228,7 @@ FromSegmentID | Integer | The Segment that initiated call to this Segment. 0 if 
 FromTierName | String | The Tier of Segment that initiated call to this Segment
 Occurred | DateTime | When Segment was taken, local time
 OccurredUtc | DateTime | When Segment was taken, UTC time
-Timeline | String | Execution timeline. See [Segment Timeline](#segment-timeline)
+Timeline | String | Execution timeline.<br/>See [Segment Timeline](#segment-timeline)
 TimelineResolution | Integer | Duration of one character in Timeline in milliseconds. One of the following values: 10, 50, 100, 250, 500, 1000
 Duration | Integer | Duration of Segment, in milliseconds
 DurationRange | String | String representing bucket into which Duration fits
