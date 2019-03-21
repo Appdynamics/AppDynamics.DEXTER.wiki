@@ -2,7 +2,7 @@
 Detected DB Entities report shows information about each and every detected Entity in DB Collectors (Collectors, Queries, Users, Sessions, Blocking Sessions, Clients, Databases, Modules, Programs, Wait States and Related Business Transactions).
 
 Detected DB Entities report is produced when:
-* Job file included at least one DB Collector [Target.Type](Job-File#type-string)='DB'
+* Job file included at least one DB Collector [Target.Type](Job-File#type-string)=`DB`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Report is requested via [Output.DetectedEntities](Job-File#detectedentities-boolean-1)=`true`
 
