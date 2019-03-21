@@ -116,7 +116,7 @@ EventID | Integer | ID of the Event
 Occurred | DateTime | When Event occurred, local time
 OccurredUtc | DateTime | When Event occurred, UTC time
 Summary | String | Summary of the Event
-Type | String | Type of the Event. See [this](Phases-and-Job-Steps#extracteventsandhealthruleviolations-6) for types of Events supported
+Type | String | Type of the Event<br/>See [Types of Events supported](Phases-and-Job-Steps#extractapplicationeventsandhealthruleviolations-7)
 SubType | String | Subtype of the Event as reported by Controller
 Severity | String | Severity of the Event (INFO, WARN, ERROR)
 TierName | String | Name of Tier to which this Event applies, if applicable
