@@ -6,7 +6,7 @@ This makes it very valuable in times when you want to rapidly assess hundreds of
 The scatter plot chart above each table provides description of Calls vs Response for each row. As the table is filtered, the data in the chart will change.
 
 Entity Metrics report is produced when:
-* Job file included at least one APM application [Target.Type](Job-File#type-string)='APM'
+* Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true` OR Flowmaps are extracted via [Input.Flowmaps](Job-File#flowmaps-boolean)=`true`
 * Report is requested via [Output.EntityMetrics](Job-File#entitymetrics-boolean)=`true`
