@@ -12,7 +12,7 @@ Entity Metric Graphs report is produced when:
 * Report is requested via [Output.EntityMetricGraphs](Job-File#entitymetricgraphs-boolean)=`true`
 
 # Report File Locations
-Entity Metric Graphs report has the following file format:
+Entity Metric Graphs report has the following file name:
 
     Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>\MetricGraphs.<APP|TIER|NODE|BT|BACK|ERR|SEP|IP>.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx
 
@@ -42,7 +42,7 @@ Data | Pivot
 [\<Entity Type\>Calls Scatter](#4app5tiers6nodes7backends8bts9seps11ipscalls-scatter) | 
 [Entity Metrics](#entitymetrics) | 
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -51,9 +51,10 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheetâ€™s tables.
+# 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet's tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -61,18 +62,25 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of all APM Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 4.App\|5.Tiers\|6.Nodes\|7.Backends\|8.BTs\|9.SEPs\|10.Errors\|11.IPs.\<GraphName\>
+# 4.App\|5.Tiers\|6.Nodes\|7.Backends\|8.BTs\|9.SEPs\|10.Errors\|11.IPs.\<GraphName\>
 This sheet provides consolidated view of all Metrics available for this Entity for this metric Graph. Each Graph defined in the EntityMetricsExtractMapping.csv is on a separate sheet
 
 Each Entity that had activity has a series of rows.
@@ -87,7 +95,7 @@ It is possible to see other graphs, like on this JVM GC graph for Nodes:
 ![](../blob/master/docs/reports/EntityMetricGraphs/6.Nodes.JVMGCGCMemPool.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetricGraphs/6.Nodes.JVMGCGCMemPool.png?raw=true)
 
-## 4.App\|5.Tiers\|6.Nodes\|7.Backends\|8.BTs\|9.SEPs\|11.IPs.Calls Scatter
+# 4.App\|5.Tiers\|6.Nodes\|7.Backends\|8.BTs\|9.SEPs\|11.IPs.Calls Scatter
 This sheet provides ART vs CPM and ART vs EPM scatter plots using Metrics available for this Entity
 
 Each Entity that had activity has a series of rows.
@@ -97,5 +105,5 @@ Each hour range is represented with the graph with the relevant metrics.
 ![](../blob/master/docs/reports/EntityMetricGraphs/4.Applications.CallsScatter.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetricGraphs/4.Applications.CallsScatter.png?raw=true)
 
-## Entity.Metrics
+# Entity.Metrics
 All data for the metric graphs specified in the mapping file is stored in this sheet.
