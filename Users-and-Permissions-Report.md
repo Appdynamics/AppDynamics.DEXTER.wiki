@@ -6,7 +6,7 @@ Users, Groups, Roles and Permissions report is produced when:
 * Report is requested via [Output.UsersGroupsRolesPermissions](Job-File#usersgroupsrolespermissions-boolean-1)=`true`
 
 # Report File Locations
-Detected Entities report has the following file name:
+Users, Groups, Roles and Permissions report has the following file name:
 
     Report\UsersGroupsRoles.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
@@ -52,7 +52,7 @@ ApplicationID | Integer | ID of Application in Controller
 ApplicationType | String | Type of the Application
 
 # 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheetâ€™s tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
