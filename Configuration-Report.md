@@ -1121,12 +1121,12 @@ MetricName | String | | Name of Custom Metric
 Frequency | Integer | | Frequency of execution of the query for this Custom Metric
 Query | String | | SQL query to execute to produce this Custom Metric
 SQLClauseType | String | | Type of SQL clause DML: SELECT, INSERT, UPDATE, DELETE, TRUNCATE; DDL: CREATE, ALTER, DROP; Security: GRANT, REVOKE; Stored Procedures: PROCCALL
-SQLJoinType | String | Join types: INNER, LEFT, RIGHT, FULL, SELF, CROSS
-SQLGroupBy | Boolean | Whether GROUP BY clause is present
-SQLHaving | Boolean | Whether HAVING clause is present
-SQLOrderBy | Boolean | Whether ORDER BY clause is present
-SQLUnion | Boolean | Whether UNION clause is present
-SQLWhere | Boolean | Whether WHERE clause is present
+SQLJoinType | String | | Join types: INNER, LEFT, RIGHT, FULL, SELF, CROSS
+SQLGroupBy | Boolean | | Whether GROUP BY clause is present
+SQLHaving | Boolean | | Whether HAVING clause is present
+SQLOrderBy | Boolean | | Whether ORDER BY clause is present
+SQLUnion | Boolean | | Whether UNION clause is present
+SQLWhere | Boolean | | Whether WHERE clause is present
 IsEvent | Boolean | | Not sure what this is
 ConfigID | Integer | | ID of Collector Definition
 MetricID | String | | ID of this Custom Metric
