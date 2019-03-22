@@ -70,42 +70,42 @@ WEB:
 Type | Data | Pivot
 -- | -- | -- 
 General |[1.Parameters](#1parameters) | 
- | [2.Contents](#2contents) | 
- | [3.Controllers](#3controllers) | 
- | [4.Applications.All](#4applicationsall) | 
-Controller-Wide | [4.Controller Settings](#4controller-settings) |
+ | | [2.Contents](#2contents) | 
+ | | [3.Controllers](#3controllers) | 
+ | | [4.Applications.All](#4applicationsall) | 
+Controller-Wide | [5.Controller Settings](#5controller-settings) |
 Alerting | [6.Email Alert Templates](#6email-alert-templates) | 
- | [7.HTTP Alert Templates](#7-http-alert-templates) | 
- | [8.Health Rules Summary](#8-health-rules-summary) | 
- | [9.Health Rules](#9health-rules) | [9.Health Rules.Type](#9health-rulestype)
- | [10.Policies](#10policies) | [10.Policies.Type](#10policies-type)
- | [11.Actions](#11actions) | [11.Actions.Type](#11actions-type)
- | [12.Policy Actions](#12policy-actions) | 
+ | | [7.HTTP Alert Templates](#7http-alert-templates) | 
+ | | [8.Health Rules Summary](#8health-rules-summary) | 
+ | | [9.Health Rules](#9health-rules) | [9.Health Rules.Type](#9health-rulestype)
+ | | [10.Policies](#10policies) | [10.Policies.Type](#10policiestype)
+ | | [11.Actions](#11actions) | [11.Actions.Type](#11actionstype)
+ | | [12.Policy Actions](#12policy-actions) | 
 APM Applications| [20.APM Application Config](#20apm-application-configuration) | 
- | [21.APM BT Discovery Rules](#21apm-bt-discovery-rules) | 
- | [22.APM BT Entry Rules](#12apm-bt-entry-rules-20) | [22.APM BT Entry Rules.Type](#22apm-bt-entry-rules-20type), [22.APM BT Entry Rules.Location](#22apm-bt-entry-rules-20location)
- | [23.APM BT Scopes](#23apm-bt-scopes) | 
- | [24.APM BT Discovery Rules 2.0](#24apm-bt-discovery-rules-20) | 
- | [25.APM BT Entry Rules 2.0](#25apm-bt-entry-rules-20) | [25.APM BT Entry 2.0.Type](#25apm-bt-entry-rules-20type), [25.APM BT Entry 2.0.Location](#25apm-bt-entry-rules-20location)
- | [26.APM Backend Discovery Rules](#26apm-backend-discovery-rules) | [26.APM Backend Disc Rules.Type](#26apm=backend-discovery-rulestype)
- | [27.APM Custom Exit Rules](#27apm-custom-exit-rules) | [27.APM Custom Exit Rules.Type](#27apm-custom-exit-rulestype)
- | [28.APM Tier Settings](#28apm-tier-settings) | 
- | [29.APM BT Settings](#29apm-bt-settings) | 
- | [30.APM Agent Properties](#30apm-agent-properties) | [30.APM Agent Properties.Type](#30apm-agent-propertiestype)
- | [31.APM Information Points](#31apm-information-points) | 
- | [32.APM MIDCs](#32apm-midcs) | 
- | [33.APM HTTP DCs](#33apm-http-dcs) | 
- | [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
- | [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
- | [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
+ | | [21.APM BT Discovery Rules](#21apm-bt-discovery-rules) | 
+ | | [22.APM BT Entry Rules](#22apm-bt-entry-rules) | [22.APM BT Entry Rules.Type](#22apm-bt-entry-rulestype), [22.APM BT Entry Rules.Location](#22apm-bt-entry-ruleslocation)
+ | | [23.APM BT Scopes](#23apm-bt-scopes) | 
+ | | [24.APM BT Discovery Rules 2.0](#24apm-bt-discovery-rules-20) | 
+ | | [25.APM BT Entry Rules 2.0](#25apm-bt-entry-rules-20) | [25.APM BT Entry 2.0.Type](#25apm-bt-entry-rules-20type), [25.APM BT Entry 2.0.Location](#25apm-bt-entry-rules-20location)
+ | | [26.APM Backend Discovery Rules](#26apm-backend-discovery-rules) | [26.APM Backend Disc Rules.Type](#26apm-backend-disc-rulestype)
+ | | [27.APM Custom Exit Rules](#27apm-custom-exit-rules) | [27.APM Custom Exit Rules.Type](#27apm-custom-exit-rulestype)
+ | | [28.APM Tier Settings](#28apm-tier-settings) | 
+ | | [29.APM BT Settings](#29apm-bt-settings) | 
+ | | [30.APM Agent Properties](#30apm-agent-properties) | [30.APM Agent Properties.Type](#30apm-agent-propertiestype)
+ | | [31.APM Information Points](#31apm-information-points) | 
+ | | [32.APM MIDCs](#32apm-midcs) | 
+ | | [33.APM HTTP DCs](#33apm-http-dcs) | 
+ | | [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
+ | | [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
+ | | [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
 DB Applications | [50.DB Application Config](#20db-application-config) | 
- | [51.DB Collector Definitions](#51db-collector-definitions) | 
- | [52.DB Custom Metrics](#52db-custom-metrics) | 
+ | | [51.DB Collector Definitions](#51db-collector-definitions) | 
+ | | [52.DB Custom Metrics](#52db-custom-metrics) | 
 WEB Applications | [60.WEB Application Config](#60web-application-config) | 
- | [61.WEB Page Rules](#61web-page-rules) | 
- | [62.WEB Synthetic Jobs](#61web-synthetic-jobs) | 
+ | | [61.WEB Page Rules](#61web-page-rules) | 
+ | | [62.WEB Synthetic Jobs](#61web-synthetic-jobs) | 
 MOBILE Applications | [70.MOBILE Application Config](#70mobile-application-config) | 
- | [71.MOBILE Network Req Rules](#71mobile-network-req-rules) | 
+ | | [71.MOBILE Network Req Rules](#71mobile-network-req-rules) | 
 Differences | [100.Config Differences](#100config-differences) | [100.Config Differences.Type](#100config-differencestype)
 
 # 1.Parameters
@@ -165,7 +165,7 @@ UpdatedOnUtc | DateTime | When the Application was updated, UTC time
 ApplicationID | Integer | ID of Application in Controller
 ParentApplicationID | Integer | ID of Parent Application. Used by MOBILE Applications
 
-# 4.Controller Settings
+# 5.Controller Settings
 This sheet provides Controller settings information in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -299,14 +299,14 @@ Default configuration provides count of Health Rules, grouping them by their Rul
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | IsEnabled
- | | | | IsDefault
- | | | | IsAlwaysEnabled
  | RoleType | | | 
  | | Controller | | 
  | | ApplicationName | | 
  | | RuleName | | 
  | | | RuleName (Count) | 
+ | | | | IsEnabled
+ | | | | IsDefault
+ | | | | IsAlwaysEnabled
 
 Here is an example showing non-default Health Rules in multiple Applications:
 
@@ -564,8 +564,6 @@ Default configuration provides breakdown of BT Entry Rules by Entry Point Type, 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | IsExclusion
- | | | | IsEnabled
  | EntryPointType | | | 
  | | Controller | | 
  | | ApplicationName | | 
@@ -573,6 +571,8 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | RuleName | | 
  | | | RuleName (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
 
 Here is an example showing variety of rules for various APM agent types:
  
@@ -683,8 +683,6 @@ Default configuration provides breakdown of BT Entry by Entry Point Type, groups
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | IsExclusion
- | | | | IsEnabled
  | EntryPointType | | | 
  | | Controller | | 
  | | ApplicationName | | 
@@ -692,6 +690,8 @@ Columns | Rows | Values | Filters
  | | ScopeName | | 
  | | RuleName | | 
  | | | RuleName (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
 
 Here is an example showing variety of rules for various APM agent types:
 
@@ -705,8 +705,6 @@ Default configuration provides shows which rule is registered in which Applicati
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | IsExclusion
- | | | | IsEnabled
  | | AgentType | | 
  | | EntryPointType | | 
  | | ScopeName | | 
@@ -715,6 +713,8 @@ Columns | Rows | Values | Filters
  | | ApplicationName | | 
  | | | RuleName (Count) | 
  | | | NumDetectedBTs (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
 
 Here is an example of report showing some rule under the Default Scope registered in  2 controllers and 2 Applications, and various detected Business Transactions:
 
@@ -750,14 +750,13 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 26.APM Backend Discovery Rules.Type
+# 26.APM Backend Disc Rules.Type
 This sheet uses data in 11.Backend Discovery Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Backend Discovery by Exit Type, groups them by their Agent Type and Tier Name.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | IsEnabled
  | ExitType | | | 
  | | Controller | | 
  | | ApplicationName | | 
@@ -765,6 +764,7 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | RuleName | | 
  | | | RuleName (Count) | 
+ | | | | IsEnabled
 
 Here is an example showing variety of non-default rules set by the agent types:
 
@@ -866,7 +866,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 30.Agent Properties
+# 30.APM Agent Properties
 This sheet provides Agent Property information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -901,7 +901,6 @@ Default configuration provides view into Agent Properties, grouping them by thei
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | IsDefault
  | PropertyType | | | 
  | | Controller | | 
  | | ApplicationName | | 
@@ -909,6 +908,7 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | PropertyName | | 
  | | | PropertyName (Count) | 
+ | | | | IsDefault
 
 Here is an example showing non-default Agent Properties in multiple Applications and/or Tiers:
 
@@ -1070,7 +1070,7 @@ ReferenceValue | String | Value of property in reference Application that is bei
 DifferenceValue | String | Value of property in Application that is being compared
 
 # 100.Config Differences.Type
-This sheet uses data in 30.Config Differences sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+This sheet uses data in 100.Config Differences sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Rules by Type summarized by difference type in all Controllers and Applications
 
@@ -1088,10 +1088,10 @@ Columns | Rows | Values | Filters
 
 Here is an example of all differences between two Applications shown in Pivot form:
 
-![](../blob/master/docs/reports/Configuration/30.ConfigDifferences.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/30.ConfigDifferences.Type.png?raw=true)
+![](../blob/master/docs/reports/Configuration/100.ConfigDifferences.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/100.ConfigDifferences.Type.png?raw=true)
 
 Here is an example of all DIFFERENT differences between two Applications in tabular form:
 
-![](../blob/master/docs/reports/Configuration/30.ConfigDifferences.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/30.ConfigDifferences.png?raw=true)
+![](../blob/master/docs/reports/Configuration/100.ConfigDifferences.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/100.ConfigDifferences.png?raw=true)
