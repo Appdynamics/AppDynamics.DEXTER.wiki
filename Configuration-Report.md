@@ -1254,26 +1254,26 @@ This sheet provides Application Configuration information about all MOBILE Appli
 Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
-ApplicationName | String | | TODO
-ApplicationDescription | String | | TODO
-ApplicationKey | String | | TODO
-NumNetworkRulesInclude | String | | TODO
-NumNetworkRulesExclude | String | | TODO
-IsEnabled | String | | TODO
-SlowThresholdType | String | | TODO
-SlowThreshold | String | | TODO
-VerySlowThresholdType | String | | TODO
-VerySlowThreshold | String | | TODO
-StallThresholdType | String | | TODO
-StallThreshold | String | | TODO
-Percentiles | String | | TODO
-SessionTimeout | String | | TODO
-CrashThreshold | String | | TODO
-IsIPDisplayed | String | | TODO
-EnableScreenshot | String | | TODO
-AutoScreenshot | String | | TODO
-UseCellular | String | | TODO
-ApplicationID | String | | TODO
+ApplicationName | String | | Name of Application
+ApplicationDescription | String | | Description of Application
+ApplicationKey | String | | Application Key
+NumNetworkRulesInclude | Integer | | Number of Network Request Include rules
+NumNetworkRulesExclude | Integer | | Number of Network Request Exclude rules
+IsEnabled | Boolean | | Is this EUM Application enabled
+SlowThresholdType | String | | Type of Slow Page Threshold
+SlowThreshold | Integer | | What is considered Slow
+VerySlowThresholdType | String | | Type of Very Slow Page Threshold
+VerySlowThreshold | String | | What is considered Very Slow
+StallThresholdType | String | | Type of Stall Page Threshold
+StallThreshold | String | | What is considered Stall
+Percentiles | String | | List of enabled percentiles for page performance
+SessionTimeout | Integer | | Session timeout setting
+CrashThreshold | Integer | | Number of crashes to serve as some sort of thresholds
+IsIPDisplayed | Boolean | | Is IP Address captured and displayed
+EnableScreenshot | Boolean | | Enable taking of screenshots
+AutoScreenshot | Boolean | | Enable taking of screenshots. Not sure what this means
+UseCellular | Boolean | | Should cellular data be used for reporting
+ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
@@ -1283,29 +1283,29 @@ This sheet provides information about all Mobile Network Request Rules in all WE
 Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
-ApplicationName | String | | TODO
-RuleName | String | | TODO
-DetectionType | String | | TODO
-IsEnabled | String | | TODO
-IsDefault | String | | TODO
-Priority | String | | TODO
-MatchURL | String | | TODO
-MatchIPAddress | String | | TODO
-MatchMobileApp | String | | TODO
-MatchUserAgent | String | | TODO
-MatchUserAgentType | String | | TODO
-NamingType | String | | TODO
-AnchorType | String | | TODO
-UrlSegments | String | | TODO
-AnchorSegments | String | | TODO
-RegexGroups | String | | TODO
-QueryStrings | String | | TODO
-DomainNameType | String | | TODO
-UseProtocol | String | | TODO
-UseDomain | String | | TODO
-UseURL | String | | TODO
-UseHTTP | String | | TODO
-UseRegex | String | | TODO
+ApplicationName | String | | Name of Application
+RuleName | String | | Name of the Rule
+DetectionType | String | | Type of the rule (INCLUDE, EXCLUDE)
+IsEnabled | Boolean | | Is rule enabled
+IsDefault | Boolean | | Is rule default
+Priority | Integer | | Rule priority
+MatchURL | String | | URL match
+MatchIPAddress | String | | IP address match
+MatchMobileApp | String | | Mobile Application name match. Not sure how it works
+MatchUserAgent | String | | User Agent string match
+MatchUserAgentType | String | | User Agent Type match
+NamingType | String | | Type of naming option chosen
+AnchorType | String | | Type of anchor naming option chosen
+UrlSegments | Object | | URL segments to use in naming
+AnchorSegments | Object | | Anchor segments to use in naming
+RegexGroups | String | | Regex groups to use in naming
+QueryStrings | String | | Querystrings to use in naming
+DomainNameType | String | | Type of the Domain name to use in naming
+UseProtocol | Boolean | | Use Protocol in naming
+UseDomain | Boolean | | Use Domain in naming
+UseURL | Boolean | | Use URL in naming
+UseHTTP | Boolean | | Use scheme in naming
+UseRegex | Boolean | | Use Regular Expression in naming
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
