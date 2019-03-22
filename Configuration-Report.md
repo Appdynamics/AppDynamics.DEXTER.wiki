@@ -1186,30 +1186,30 @@ This sheet provides information about all Web and Virtual, AJAX Request and IFra
 Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
-ApplicationName | String | | TODO
-RuleName | String | | TODO
-DetectionType | String | | TODO
-EntityCategory | String | | TODO
-IsEnabled | String | | TODO
-IsDefault | String | | TODO
-Priority | String | | TODO
-MatchURL | String | | TODO
-MatchIPAddress | String | | TODO
-MatchMobileApp | String | | TODO
-MatchUserAgent | String | | TODO
-MatchUserAgentType | String | | TODO
-NamingType | String | | TODO
-AnchorType | String | | TODO
-UrlSegments | String | | TODO
-AnchorSegments | String | | TODO
-RegexGroups | String | | TODO
-QueryStrings | String | | TODO
-DomainNameType | String | | TODO
-UseProtocol | String | | TODO
-UseDomain | String | | TODO
-UseURL | String | | TODO
-UseHTTP | String | | TODO
-UseRegex | String | | TODO
+ApplicationName | String | | Name of Application
+RuleName | String | | Name of the Rule
+DetectionType | String | | Type of the rule (INCLUDE, EXCLUDE)
+EntityCategory | String | | Type of entity targeted by rule (Ajax, AjaxEventsSvc, Pages&IFrames, VirtualPage)
+IsEnabled | Boolean | | Is rule enabled
+IsDefault | Boolean | | Is rule default
+Priority | Integer | | Rule priority
+MatchURL | String | | URL match
+MatchIPAddress | String | | IP address match
+MatchMobileApp | String | | Mobile Application name match. Not sure how it works
+MatchUserAgent | String | | User Agent string match
+MatchUserAgentType | String | | User Agent Type match
+NamingType | String | | Type of naming option chosen
+AnchorType | String | | Type of anchor naming option chosen
+UrlSegments | Object | | URL segments to use in naming
+AnchorSegments | Object | | Anchor segments to use in naming
+RegexGroups | String | | Regex groups to use in naming
+QueryStrings | String | | Querystrings to use in naming
+DomainNameType | String | | Type of the Domain name to use in naming
+UseProtocol | Boolean | | Use Protocol in naming
+UseDomain | Boolean | | Use Domain in naming
+UseURL | Boolean | | Use URL in naming
+UseHTTP | Boolean | | Use scheme in naming
+UseRegex | Boolean | | Use Regular Expression in naming
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
@@ -1220,31 +1220,31 @@ This sheet provides information about all Web Synthetic Jobs in all WEB Applicat
 Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
-ApplicationName | String | | TODO
-JobName | String | | TODO
-JobType | String | | TODO
-IsUserEnabled | String | | TODO
-IsSystemEnabled | String | | TODO
-FailOnError | String | | TODO
-IsPrivateAgent | String | | TODO
-Rate | String | | TODO
-RateUnit | String | | TODO
-Days | String | | TODO
-Browsers | String | | TODO
-Locations | String | | TODO
-NumLocations | String | | TODO
-ScheduleMode | String | | TODO
-URL | String | | TODO
-Script | String | | TODO
-Network | String | | TODO
-Config | String | | TODO
-PerfCriteria | String | | TODO
-CreatedOn | String | | TODO
-CreatedOnUtc | String | | TODO
-UpdatedOn | String | | TODO
-UpdatedOnUtc | String | | TODO
+ApplicationName | String | | Name of Application
+JobName | String | | Name of the Synthetic Job
+JobType | String | | Type of the Synthetic Job
+IsUserEnabled | Boolean | | Is User mode enabled
+IsSystemEnabled | Boolean | | Is System mode enabled. Not sure what this is
+FailOnError | Boolean | | Should this job fail on error
+IsPrivateAgent | Boolean | | Is Privately hosted agent used
+Rate | Integer | | Frequency of execution
+RateUnit | String | | Unit of frequency of execution
+Days | Array | | List of days to execute Synthetic Job
+Browsers | Array | | List of browsers to use to execute Synthetic Job
+Locations | Array | | List of locations to use to execute Synthetic Job
+NumLocations | Integer | | Number of Locations to execute Synthetic Job
+ScheduleMode | String | | Type of schedule (NONE, ROUND_ROBIN_LOCATIONS)
+URL | String | | URL to call, if job type is NONE
+Script | String | | Script to execute, if job type is not NONE
+Network | Object | | Settings for network speed for Synthetic Job
+Config | Object | | Additional settings for Synthetic Job
+PerfCriteria | Object | | Performance criteria evaluation for Synthetic Job
+CreatedOn | String | | When was Synthetic Job Created, Local
+CreatedOnUtc | String | | When was Synthetic Job Updated, Local
+UpdatedOn | String | | When was Synthetic Job Updated, Local
+UpdatedOnUtc | String | | When was Synthetic Job Updated, UTC
 ApplicationID | Integer | | ID of Application in Controller
-JobID | String | | TODO
+JobID | String | | ID of the Synthetic Job in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
