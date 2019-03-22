@@ -308,13 +308,13 @@ Default configuration provides count of Health Rules, grouping them by their Rul
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | RoleType| 
-Controller
-ApplicationName
-RuleName
-| RuleName (Count) | 
-| | IsEnabled
-| | IsDefault
-| | IsAlwaysEnabled
+ | | Controller
+ | | ApplicationName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsEnabled
+ | | | | IsDefault
+ | | | | IsAlwaysEnabled
 
 Here is an example showing non-default Health Rules in multiple Applications:
 
@@ -386,14 +386,7 @@ Default configuration provides TODO.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
-| | IsEnabled
-| | IsDefault
-| | IsAlwaysEnabled
- | RoleType| 
-Controller
-ApplicationName
-RuleName
-| RuleName (Count) | 
+TODO
 
 Here is an example showing TODO:
 
@@ -440,14 +433,7 @@ Default configuration provides TODO.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
-| | IsEnabled
-| | IsDefault
-| | IsAlwaysEnabled
- | RoleType| 
-Controller
-ApplicationName
-RuleName
-| RuleName (Count) | 
+TODO
 
 Here is an example showing TODO:
 
@@ -573,14 +559,14 @@ Default configuration provides breakdown of BT Entry Rules by Entry Point Type, 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | EntryPointType| 
-Controller
-ApplicationName
-AgentType
-TierName
-RuleName
-| RuleName (Count) | 
-| | IsExclusion
-| | IsEnabled
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
 
 Here is an example showing variety of rules for various APM agent types:
  
@@ -594,16 +580,16 @@ Default configuration provides shows which rule is registered in which Applicati
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
-| | IsExclusion
-| | IsEnabled
-AgentType
-EntryPointType
-TierName
-RuleName
-Controller
-ApplicationName
-| RuleName (Count) | 
-| NumDetectedBTs (Count) | 
+ | | AgentType
+ | | EntryPointType
+ | | TierName
+ | | RuleName
+ | | Controller
+ | | ApplicationName
+ | | | RuleName (Count) | 
+ | | | NumDetectedBTs (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
 
 Here is an example of report showing single rule registered in 3 controllers, 116 Applications, and various detected Business Transactions:
 
@@ -692,14 +678,14 @@ Default configuration provides breakdown of BT Entry by Entry Point Type, groups
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | EntryPointType| 
-Controller
-ApplicationName
-AgentType
-ScopeName
-RuleName
-| RuleName (Count) | 
-| | IsExclusion
-| | IsEnabled
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | ScopeName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
 
 Here is an example showing variety of rules for various APM agent types:
 
@@ -713,16 +699,16 @@ Default configuration provides shows which rule is registered in which Applicati
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
-AgentType
-EntryPointType
-ScopeName
-RuleName
-Controller
-ApplicationName
-| RuleName (Count) | 
-| NumDetectedBTs (Count) | 
-| | IsExclusion
-| | IsEnabled
+ | | AgentType
+ | | EntryPointType
+ | | ScopeName
+ | | RuleName
+ | | Controller
+ | | ApplicationName
+ | | | RuleName (Count) | 
+ | | | NumDetectedBTs (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
 
 Here is an example of report showing some rule under the Default Scope registered in  2 controllers and 2 Applications, and various detected Business Transactions:
 
@@ -766,13 +752,13 @@ Default configuration provides breakdown of Backend Discovery by Exit Type, grou
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | ExitType| 
-Controller
-ApplicationName
-AgentType
-TierName
-RuleName
-| RuleName (Count) | 
-| | IsEnabled
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsEnabled
 
 Here is an example showing variety of non-default rules set by the agent types:
 
@@ -814,12 +800,12 @@ Default configuration provides breakdown of Custom Exit rules by Exit Type, grou
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | ExitType| 
-Controller
-ApplicationName
-AgentType
-TierName
-RuleName
-| RuleName (Count) | 
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | RuleName
+ | | | RuleName (Count) | 
 
 Here is an example showing couple of custom POCO rules set in an Application:
 
@@ -910,13 +896,13 @@ Default configuration provides view into Agent Properties, grouping them by thei
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | PropertyType| 
-Controller
-ApplicationName
-AgentType
-TierName
-PropertyName
-| PropertyName (Count) | 
-| | IsDefault
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | PropertyName
+ | | | PropertyName (Count) | 
+ | | | | IsDefault
 
 Here is an example showing non-default Agent Properties in multiple Applications and/or Tiers:
 
@@ -1050,16 +1036,41 @@ NodeID | String | ID of Node
 BTName | String | Name of Business Transaction
 BTID | String | ID of Business Transaction
 
+# 50.DB Application Config
+TODO
+
+# 51.DB Collector Definitions
+TODO
+
+# 52.DB Custom Metrics
+
+TODO
+
+# 60.WEB Application Config
+TODO
+
+# 61.WEB Page Rules
+TODO
+
+# 62.WEB Synthetic Jobs
+TODO
+
+# 70.MOBILE Application Config
+TODO
+
+# 71.MOBILE Network Req Rules
+TODO
+
 # 100.Config Differences
 This sheet shows differences between all configuration rules, including missing and extra values.
 
-Record with Difference=DIFFERENT means that the rule was present in both Applications being compared, and it's value in Property is different.
+Record with Difference=`DIFFERENT` means that the rule was present in both Applications being compared, and its value in Property is different.
 Both values are shown in ReferenceValue and DifferenceValue.
 
-Record with Difference=MISSING means that the rule was present in Application being compared to (ReferenceApp) but not in Application being compared (DifferenceApp).
+Record with Difference=`MISSING` means that the rule was present in Application being compared to (ReferenceApp) but not in Application being compared (DifferenceApp).
 Short rule representation in Application being compared to (ReferenceApp) is shown in ReferenceValue.
 
-Record with Difference=EXTRA means that the rule was not present in Application being compared to (ReferenceApp) but was present in Application being compared (DifferenceApp).
+Record with Difference=`EXTRA` means that the rule was not present in Application being compared to (ReferenceApp) but was present in Application being compared (DifferenceApp).
 Short rule representation in Application being compared to (DifferenceApp) is shown in DifferenceValue.
 
 Column | Data Type | Purpose
@@ -1087,11 +1098,11 @@ Columns | Rows | Values | Filters
  | DifferenceController| 
  | DifferenceApp| 
  | Difference| 
-RuleType
-RuleSubType
-TierName
-EntityName
-Property
+ | | RuleType
+ | | RuleSubType
+ | | TierName
+ | | EntityName
+ | | Property
 | EntityName (Count) | 
 
 Here is an example of all differences between two Applications shown in Pivot form:
