@@ -384,7 +384,7 @@ ApplicationLink | Integer | | Link to Application in Controller
 # 10.Policies.Type
 This sheet uses data in 10.Policies sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides TODO.
+Default configuration provides list of all Policies in Application and their associated Actions by type of the Policy.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
@@ -399,10 +399,10 @@ Columns | Rows | Values | Filters
  | | | | NumActions
  | | | | NumHRs
  
-Here is an example showing TODO:
+Here is an example showing all Enabled Policies in two APM Applications:
 
-![](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+![](../blob/master/docs/reports/Configuration/10.Policies.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/10.Policies.Type.png?raw=true)
 
 # 11.Actions
 This sheet provides Alert and Respond Actions for all Applications of all types in all Controllers covered by this report.
@@ -440,7 +440,7 @@ ApplicationLink | Integer | | Link to Application in Controller
 # 11.Actions.Type
 This sheet uses data in 11.Actions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides TODO.
+Default configuration provides list of all Actions in in Application and their associated destinations by Action Type.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
@@ -452,10 +452,10 @@ Columns | Rows | Values | Filters
  | | | ActionID (Count) | 
  | | | | Priority
 
-Here is an example showing TODO:
+Here is an example showing list of Actions in Application:
 
-![](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+![](../blob/master/docs/reports/Configuration/11.Actions.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/11.Actions.Type.png?raw=true)
 
 # 12.Policy Actions
 This sheet provides mapping between Alert and Respond Policies and their assigned actions for all Applications of all types in all Controllers covered by this report.
