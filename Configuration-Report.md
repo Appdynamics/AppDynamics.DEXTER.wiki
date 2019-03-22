@@ -597,12 +597,12 @@ Default configuration provides shows which rule is registered in which Applicati
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | AgentType
- | | EntryPointType
- | | TierName
- | | RuleName
- | | Controller
- | | ApplicationName
+ | | AgentType | |
+ | | EntryPointType | |
+ | | TierName | |
+ | | RuleName | |
+ | | Controller | |
+ | | ApplicationName | |
  | | | RuleName (Count) | 
  | | | NumDetectedBTs (Count) | 
  | | | | IsExclusion
@@ -694,12 +694,12 @@ Default configuration provides breakdown of BT Entry by Entry Point Type, groups
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | EntryPointType| 
- | | Controller
- | | ApplicationName
- | | AgentType
- | | ScopeName
- | | RuleName
+ | EntryPointType | | |
+ | | Controller | |
+ | | ApplicationName | |
+ | | AgentType | |
+ | | ScopeName | |
+ | | RuleName | |
  | | | RuleName (Count) | 
  | | | | IsExclusion
  | | | | IsEnabled
@@ -716,12 +716,12 @@ Default configuration provides shows which rule is registered in which Applicati
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | AgentType
- | | EntryPointType
- | | ScopeName
- | | RuleName
- | | Controller
- | | ApplicationName
+ | | AgentType | |
+ | | EntryPointType | |
+ | | ScopeName | |
+ | | RuleName | |
+ | | Controller | |
+ | | ApplicationName | |
  | | | RuleName (Count) | 
  | | | NumDetectedBTs (Count) | 
  | | | | IsExclusion
