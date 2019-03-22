@@ -575,12 +575,12 @@ Default configuration provides breakdown of BT Entry Rules by Entry Point Type, 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | EntryPointType| 
- | | Controller
- | | ApplicationName
- | | AgentType
- | | TierName
- | | RuleName
+ | EntryPointType | | | 
+ | | Controller | |
+ | | ApplicationName | |
+ | | AgentType | |
+ | | TierName | |
+ | | RuleName | |
  | | | RuleName (Count) | 
  | | | | IsExclusion
  | | | | IsEnabled
