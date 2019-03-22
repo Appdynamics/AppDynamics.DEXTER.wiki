@@ -1278,7 +1278,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 71.MOBILE Network Req Rules
-This sheet provides information about all Mobile Network Request Rules in all WEB Applications in all Controllers covered by this report.
+This sheet provides information about all Mobile Network Request Rules in all MOBILE Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | --
