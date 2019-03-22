@@ -1,49 +1,120 @@
 # Overview
-Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots in APM Applications.
+Configuration report provides information about Controller Settings and Application configuration for all Application types.
 
-Snapshots report is produced when:
-* Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
+It also shows differences between various configuration entities as compared against either an empty APM Application or one of the APM Applications in the Controller.
+
+Configuration report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
-* Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
-* Report is requested via [Output.Snapshots](Job-File#snapshots-boolean-1)=`true`
+* Configuration is extracted via [Input.Configuration](Job-File#configuration-boolean)=`true`
+* Report is requested via [Output.Configuration](Job-File#configuration-boolean-1)=`true`
 
 # Report File Locations
-Snapshots report report has the following file name:
+Configuration report has the following file name:
 
-    Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Configuration.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
 For example:
 
-    Snapshots.demo1demo2.ECommerce.2017123001-2017123003.xlsx
+    Configuration.demo2Ecommerce.2017091914-2017091916.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
 
-* Report\SNAP\application.snapshots.csv
-* Report\SNAP\snapshots.businessdata.csv
-* Report\SNAP\snapshots.csv
-* Report\SNAP\snapshots.errors.csv
-* Report\SNAP\snapshots.exits.csv
-* Report\SNAP\snapshots.segments.csv
-* Report\SNAP\snapshots.serviceendpoints.csv
+Controller:
+* Report\CFG\controller.settings.csv
+* Report\CFG\templates.email.csv
+* Report\CFG\templates.http.csv
 
-# Data Schema
-![](../blob/master/docs/reports/Schema/Snapshots.png?raw=true)
-[Full Size](../blob/master/docs/reports/Schema/Snapshots.png?raw=true)
+All Application Types:
+* Report\CFGAPP\actions.csv
+* Report\CFGAPP\application.config.healthrules.csv
+* Report\CFGAPP\healthrules.csv
+* Report\CFGAPP\policies.csv
+* Report\CFGAPP\policy.to.action.csv
+
+APM:
+* Report\CFGAPM\application.config.apm.csv
+* Report\CFGAPM\agent.properties.csv
+* Report\CFGAPM\backend.rules.csv
+* Report\CFGAPM\btdiscovery.rules.2.0.csv
+* Report\CFGAPM\btdiscovery.rules.csv
+* Report\CFGAPM\btentry.rules.2.0.csv
+* Report\CFGAPM\btentry.rules.csv
+* Report\CFGAPM\btentry.scopes.csv
+* Report\CFGAPM\bts.configuration.csv
+* Report\CFGAPM\callgraphs.configuration.csv
+* Report\CFGAPM\customexit.rules.csv
+* Report\CFGAPM\datacollectors.http.csv
+* Report\CFGAPM\datacollectors.midc.csv
+* Report\CFGAPM\devmode.nodes.csv
+* Report\CFGAPM\infopoints.csv
+* Report\CFGAPM\sep.rules.csv
+* Report\CFGAPM\tiers.configuration.csv
+* Report\CMPR\configuration.differences.csv
+
+DB: 
+* Report\CFGDB\application.config.db.csv
+* Report\CFGDB\collectordefinitions.csv
+* Report\CFGDB\custommetrics.csv
+
+MOBILE: 
+* Report\CFGMOBILE\application.config.mobile.csv
+* Report\CFGMOBILE\networkrules.csv
+
+WEB:
+* Report\CFGWEB\application.config.web.csv
+* Report\CFGWEB\pagerules.csv
+* Report\CFGWEB\syntheticjobs.csv
 
 # Report Contents
 Data | Pivot
 -- | -- 
+General | 
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
-[4.Appplications](#4applications) | 
-[5.Snapshots](#5snapshots) | [5.Snapshots.Type](#5snapshotstype), [5.Snapshots.Timeline](#5snapshotstimeline)
-[6.Segments](#6segments) | [6.Segments.Type](#6segmentstype), [6.Segments.Timeline](#6segmentstimeline)
-[7.Exit Calls](#7exit-calls) | [7.Exit Calls.Type](#7exit-callstype), [7.Exit Calls.Errors](#7exit-callserrors), [7.Exit Calls.Timeline](#7exit-callstimeline)
-[8.SEP Calls](#8sep-calls) | [8.SEP Calls.Type](#8sep-callstype), [8.SEP Calls.Timeline](#8sep-callstimeline)
-[9.Errors](#9errors) | [9.Errors.Type](#9errorstype), [9.Errors.Timeline](#9errorstimeline)
-[10.Business Data](#10business-data) | [10.Business Data.Type](#10business-datatype), [10.Business Data.Timeline](#10business-datatimeline)
+[4.Applications.All](#4applicationsall) | 
+Controller-Wide | 
+[5.Controller Settings](#5controller-settings) |
+Alerting | 
+[6.Email Alert Templates](#6email-alert-templates) | 
+[7.HTTP Alert Templates](#7http-alert-templates) | 
+[8.Health Rules Summary](#8health-rules-summary) | 
+[9.Health Rules](#9health-rules) | [9.Health Rules.Type](#9health-rulestype)
+[10.Policies](#10policies) | [10.Policies.Type](#10policiestype)
+[11.Actions](#11actions) | [11.Actions.Type](#11actionstype)
+[12.Policy Actions](#12policy-actions) | 
+APM Applications| 
+[20.APM Application Config](#20apm-application-configuration) | 
+[21.APM BT Discovery Rules](#21apm-bt-discovery-rules) | 
+[22.APM BT Entry Rules](#22apm-bt-entry-rules) | [22.APM BT Entry Rules.Type](#22apm-bt-entry-rulestype), [22.APM BT Entry Rules.Location](#22apm-bt-entry-ruleslocation)
+[23.APM BT Scopes](#23apm-bt-scopes) | 
+[24.APM BT Discovery Rules 2.0](#24apm-bt-discovery-rules-20) | 
+[25.APM BT Entry Rules 2.0](#25apm-bt-entry-rules-20) | [25.APM BT Entry 2.0.Type](#25apm-bt-entry-rules-20type), [25.APM BT Entry 2.0.Location](#25apm-bt-entry-rules-20location)
+[26.APM Backend Discovery Rules](#26apm-backend-discovery-rules) | [26.APM Backend Disc Rules.Type](#26apm-backend-disc-rulestype)
+[27.APM Custom Exit Rules](#27apm-custom-exit-rules) | [27.APM Custom Exit Rules.Type](#27apm-custom-exit-rulestype)
+[28.APM Tier Settings](#28apm-tier-settings) | 
+[29.APM BT Settings](#29apm-bt-settings) | 
+[30.APM Agent Properties](#30apm-agent-properties) | [30.APM Agent Properties.Type](#30apm-agent-propertiestype)
+[31.APM Information Points](#31apm-information-points) | 
+[32.APM MIDCs](#32apm-midcs) | 
+[33.APM HTTP DCs](#33apm-http-dcs) | 
+[34.APM Call Graph Settings](#34apm-call-graph-settings) | 
+[35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
+[36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
+DB Applications | 
+[50.DB Application Config](#20db-application-config) | 
+[51.DB Collector Definitions](#51db-collector-definitions) | 
+[52.DB Custom Metrics](#52db-custom-metrics) | 
+WEB Applications | 
+[60.WEB Application Config](#60web-application-config) | 
+[61.WEB Page Rules](#61web-page-rules) | 
+[62.WEB Synthetic Jobs](#61web-synthetic-jobs) | 
+MOBILE Applications | 
+[70.MOBILE Application Config](#70mobile-application-config) | 
+[71.MOBILE Network Req Rules](#71mobile-network-req-rules) | 
+Differences | 
+[100.Config Differences](#100config-differences) | [100.Config Differences.Type](#100config-differencestype)
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
@@ -73,7 +144,7 @@ Column | Data Type | Purpose
 Controller | URL | Controller that was queried
 Version | String | Version of the Controller
 VersionDetail | String | Full version string of the Controller
-NumApps | Integer | Number of all APM Applications registered in the Controller
+NumApps | Integer | Number of All Applications registered in the Controller
 NumAPMApps | Integer | Number of APM Applications registered in the Controller
 NumWEBApps | Integer | Number of WEB Applications registered in the Controller
 NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
@@ -83,701 +154,963 @@ NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
 NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-# 4.Applications
-This sheet provides Snapshot summary information about all Applications in all Controllers covered by this report.
+# 4.Applications.All
+This sheet lists all Applications of any Type in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
-NumSnapshots | Integer | Total number of Snapshots
-NumSnapshotsNormal | Integer | Total number of Snapshots with Normal user experience
-NumSnapshotsSlow | Integer | Total number of Snapshots with Slow user experience
-NumSnapshotsVerySlow | Integer | Total number of Snapshots with Very Slow user experience
-NumSnapshotsStall | Integer | Total number of Snapshots with Stall user experience
-NumSnapshotsError | Integer | Total number of Snapshots with Error user experience
-HasActivity | Boolean | Whether this Entity had any activity
-From | DateTime | Beginning of time range queried, local time
-To | DateTime | End of time range queried, local time
-FromUtc | DateTime | Beginning of time range queried, UTC time
-ToUtc | DateTime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
+Description | String | Description of Application, if set
+Type | String | Type of the Application
+Types | Array | Types of Application in this application. Most commonly seen are APM and WEB grouped together
+CreatedBy | String | Who created this Application
+CreatedOn | DateTime | When the Application was created, local time
+CreatedOnUtc | DateTime | When the Application was created, UTC time
+UpdatedBy | String | Who updated this Application last
+UpdatedOn | DateTime | When the Application was updated, local time
+UpdatedOnUtc | DateTime | When the Application was updated, UTC time
 ApplicationID | Integer | ID of Application in Controller
-DetailLink | Hyperlink | Link to the Entity Details report
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
+ParentApplicationID | Integer | ID of Parent Application. Used by MOBILE Applications
 
-# 5.Snapshots
-This sheet provides summary information about all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
+# 5.Controller Settings
+This sheet provides Controller settings information in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+Name | String | | Name of Controller Setting
+Value | Various | Y | Value of Controller Setting
+Description | String | Y | Description of Controller Setting
+Scope | String | Y | Not sure what this is
+Updateable | Boolean | Y | Not sure what this is
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+
+# 6.Email Alert Templates
+This sheet provides Email Alerts for All Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+Name | String | | Name of the template
+OneEmailPerEvent | Boolean | | Whether event generates one email or many
+EventLimit | Integer | | Limit of number of events generated
+To | String | | Email To
+CC | String | | Email CC
+BCC | String | | Email BCC
+TestTo | String | | Test Email TO
+TestCC | String | | Test Email CC
+TestBCC | String | | Test Email  BCC
+TestLogLevel | String | | Test Log Level 
+Headers | Array | | List of headers
+Subject | String | | Email Subject
+TextBody | String | | Email body in text
+HTMLBody | String | | Email body in HTML
+IncludeHTMLBody | Boolean | | Should email be in HTML
+Properties | Array | | Name/value pairs of custom properties
+TestProperties | Array | | Name/value pairs of custom properties for test
+EventTypes | Array | | List of event types this is assigned to
+TemplateID | Integer | | ID of Email Alert Template
+
+# 7.HTTP Alert Templates
+This sheet provides HTTP Alerts for All Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+Name | String | | Name of the template
+Method | String | | HTTP Method (GET, POST, etc)
+Scheme | String | | HTTP Scheme (HTTP or HTTPS)
+Host | String | | HTTP host of target destination
+Port | String | | HTTP port of target destination
+Path | String | | HTTP path of target destination
+Query | String | | HTTP query of target destination
+AuthType | String | | Type of HTTP authentication (NONE, BASIC)
+AuthUsername | String | | Username to authenticate with
+AuthPassword | String | | Password to authenticate with
+Headers | Array | | List of HTTP headers to send
+ContentType | String | | HTTP Content type to send
+FormData | Array | | List of HTTP Form parameters to send
+Payload | String | | Payload of the request
+ConnectTimeout | Integer | | Timeout of request connection
+SocketTimeout | Integer | | Timeout of request socket 
+ResponseAny | Array | | List of accepted response content types and statuses
+ResponseNone | Array | | List of accepted response content types and statuses
+TemplateID | Integer | | ID of HTTP Alert Template
+
+# 8.Health Rules Summary
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+Type | String | | Type of the Application
+NumHealthRules | String | | Number of Health rules in Application
+NumPolicies | String | | Number of Policies in Application
+NumActions | String | | Number of Actions in Application
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller 
+ApplicationLink | Integer | | Link to Application in Controller
+
+# 9.Health Rules
+This sheet provides Health Rule information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+RuleName | String | | Name of the rule
+Description | String | Y | Description of the rule
+IsEnabled | Boolean | Y | Is the rule enabled
+IsDefault | Boolean | Y | Is the rule considered default
+IsAlwaysEnabled | Boolean | Y | Is the rule always enabled
+Schedule | String | Y | Schedule of the rule execution, if IsAlwaysEnabled is not true
+DurationOfEvalPeriod | Integer | Y | Duration of evaluation period
+WaitTimeAfterViolation | Integer | Y | How long to wait until reevaluation
+HRRuleType | String | Y | Type of the entity this rule targets
+AffectsEntityType | String | Y | Type of the entities this rule affects
+AffectsEntityMatchCriteria | String | Y | Entity match criteria for entities this rule affects
+AffectsEntityMatchType | String | Y | Entity match criteria evaluation operator
+AffectsEntityMatchPattern | String | Y | Entity match criteria evaluation pattern
+AffectsEntityMatchIsInverse | String | Y | Is Entity match criteria considered a NOT
+CriticalEntityConditionType | String | Y | Type of condition evaluation. Either AND or OR
+CriticalNumConditions | String | Y | Number of conditions 
+CriticalAggregateType | String | Y | Type of aggregation for the Entities
+WarningEntityConditionType | String | Y | Type of condition evaluation. Either AND or OR
+WarningNumConditions | String | Y | Number of conditions
+WarningAggregateType | String | Y | Type of aggregation for the Entities
+Crit1Name | String | Y | Name of the condition
+Crit1MetricFunction | String | Y | Type of the metric value (VALUE, COUNT, etc)
+Crit1MetricName | String | Y | Metric being evaluated
+Crit1Type | String | Y | Type of comparison
+Crit1Operator | String | Y | Operator of comparison
+Crit1Value | String | Y | Value of comparison
+Crit1Expression | String | Y | Expression used to compare, if used
+Crit1BaselineUsed | String | Y | Which baseline is used for comparison
+Crit1TriggerOnNoData | String | Y | Should this condition trigger on no data
+Crit1MetricExpressionConfig | String | Y | Raw value of this condition in XML
+AffectedEntitiesRawValue | String | Y | Raw value of the Affected entities of this health rule in XML
+CriticalConditionRawValue | String | Y | Raw value of the Critical Condition entities of this health rule in XML
+WarningConditionRawValue | String | Y | Raw value of the Warning Condition of this health rule in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+The section for Crit1 is repeated 5 times for Critical and 5 times for Warning. 
+
+If your health rule has more than 5 criteria, they are going to be in the CriticalConditionRawValue and WarningConditionRawValue
+
+# 9.Health Rules.Type
+This sheet uses data in 9.Health Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides count of Health Rules, grouping them by their Rule Type and Rule Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | RoleType| 
+ | | Controller
+ | | ApplicationName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsEnabled
+ | | | | IsDefault
+ | | | | IsAlwaysEnabled
+
+Here is an example showing non-default Health Rules in multiple Applications:
+
+![](../blob/master/docs/reports/Configuration/9.HealthRules.Type1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/9.HealthRules.Type1.png?raw=true)
+
+Here is an example showing all non-default, enabled Health Rules in 3 Controllers:
+
+![](../blob/master/docs/reports/Configuration/9.HealthRules.Type2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/9.HealthRules.Type2.png?raw=true)
+
+# 10.Policies
+This sheet provides Alert and Respond Policies for all Applications of all types in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+PolicyName| 
+PolicyType| 
+NumActions| 
+Actions| 
+Duration| 
+IsEnabled| 
+IsBatchActionsPerMinute| 
+CreatedBy| 
+ModifiedBy| 
+RequestExperiences| 
+CustomEventFilters| 
+MissingEntities| 
+FilterProperties| 
+MaxRows| 
+ApplicationIDs| 
+BTIDs| 
+TierIDs| 
+NodeIDs| 
+ErrorIDs| 
+NumHRs| 
+HRIDs| 
+HRNames| 
+HRVStartedWarning| 
+HRVStartedCritical| 
+HRVWarningToCritical| 
+HRVCriticalToWarning| 
+HRVContinuesCritical| 
+HRVContinuesWarning| 
+HRVEndedCritical| 
+HRVEndedWarning| 
+HRVCanceledCritical| 
+HRVCanceledWarning| 
+RequestSlow| 
+RequestVerySlow| 
+RequestStall| 
+AllError| 
+AppCrash| 
+AppCrashCLR| 
+AppRestart| 
+EventFilterRawValue| 
+EntityFiltersRawValue| 
+ApplicationID | Integer | | ID of Application in Controller
+PolicyID| 
+ControllerLink | URL | | Link to Controller 
+ApplicationLink | Integer | | Link to Application in Controller
+
+# 10.Policies.Type
+This sheet uses data in 10.Policies sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides TODO.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+TODO
+
+Here is an example showing TODO:
+
+![](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+
+# 11.Actions
+This sheet provides Alert and Respond Actions for all Applications of all types in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+ActionName| 
+ActionType| 
+Description| 
+Priority| 
+IsAdjudicate| 
+AdjudicatorEmail| 
+ScriptPath| 
+LogPaths| 
+ScriptOutputPaths| 
+CollectScriptOutputs| 
+TimeoutMinutes| 
+To| 
+CC| 
+BCC| 
+Subject| 
+CustomProperties| 
+ActionTemplate| 
+TemplateID| 
+CustomType| 
+NumSamples| 
+SampleInterval| 
+ApplicationID | Integer | | ID of Application in Controller
+ActionID| 
+ControllerLink | URL | | Link to Controller 
+ApplicationLink | Integer | | Link to Application in Controller
+
+# 11.Actions.Type
+This sheet uses data in 11.Actions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides TODO.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+TODO
+
+Here is an example showing TODO:
+
+![](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+
+# 12.Policy Actions
+This sheet provides mapping between Alert and Respond Policies and their assigned actions for all Applications of all types in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+PolicyName| 
+PolicyType| 
+ActionName| 
+ActionType| 
+PolicyID| 
+ActionID| 
+
+# 20.APM Application Configuration
+This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+ApplicationDescription | StringDescription of Application
+NumBTDiscoveryRules | Integer | Y | Number of BT Discovery Rules (6. BT Discovery Rules)
+NumBTEntryRules | Integer | Y | Number of BT Entry Rules (7. BT Entry Rules)
+NumBTExcludeRules | Integer | Y | Number of BT Entry Exclude Rules (7. BT Entry Rules)
+NumBackendRules | Integer | Y | Number of Backend Discovery Rules (8.Backend Discovery Rules)
+NumInfoPointRules | Integer | Y | Number of Information Point Rules (14.Information Points)
+NumAgentProps | Integer | Y | Number of Agent Properties (13.Agent Properties)
+NumHealthRules | Integer | Y | Number of Health Rules (10.Health Rules)
+NumErrorRules | Integer | Y | Number of Error Rules
+NumHTTPDCVariablesCollected | Integer | Y | Number of HTTP Data Collector variables collected (16.HTTP DCs)
+NumMIDCVariablesCollected | Integer | Y | Number of Method Invocation Data Collector variables collected (15.MIDCs)
+NumHTTPDCs | Integer | Y | Number of HTTP Data Collector settings (16.HTTP DCs)
+NumMIDCs | Integer | Y | Number of Method Invocation Data Collector settings (15.MIDCs)
+NumBaselines | Integer | Y | Number of Baselines
+NumMDSScopes | Integer | Y | Number of MDS scopes (not implemented yet)
+NumMDSRules | Integer | Y | Number of MDS rules (not implemented yet)
+NumTiers | Integer | Y | Number of detected Tiers with configuration settings (11.Tier Settings)
+NumBTs | Integer | Y | Number of detected Business Transactions with configuration settings (12.BT Settings)
+IsMDSEnabled | Boolean | Y | Is MDS enabled at the application
+IsHREngineEnabled | Boolean | Y | Are health rules enabled in this application
+IsDeveloperModeEnabled | Boolean | Y | Is Developer mode on
+IsBTLockdownEnabled | Boolean | Y | Is BT Lockdown mode on
+IsAsyncSupported | Boolean | Y | Not sure what this is
+SnapshotEvalInterval | Integer | Y | Not sure what this is
+SnapshotQuietTime | Integer | Y | Not sure what this is
+BTSLAConfig | String | Y | Not sure where those are defined in the UI
+BTSnapshotCollectionConfig | String | Y | Diagnostic session settings for user BTs
+BTRequestThresholdConfig | String | Y | Slow transaction thresholds for user BTs
+BTBackgroundSnapshotCollectionConfig | String | Y | Diagnostic session settings for background BTs
+BTBackgroundRequestThresholdConfig | String | Y | Slow transaction thresholds for background BTs
+EUMConfigExclude | String | Y | EUM excludes
+EUMConfigMobilePage | String | Y | EUM mobile page rules
+EUMConfigMobileAgent | String | Y | EUM mobile agent rules
+AnalyticsConfig | String | Y | Analytics configuration. Not sure where it is defined
+WorkflowsConfig | String | Y | Workflows configuration. Not sure where it is defined
+TasksConfig | String | Y | Tasks configuration. Not sure where it is defined
+BTGroupsConfig | String | Y | Business Transaction groups configuration
+MetricBaselinesConfig | String | Y | Metric baseline definitions
+ErrorAgentConfig | String | Y | Error configuration rules
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 21.APM BT Discovery Rules
+This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM agent
+EntryPointType | String | | Type of entry point
+NamingConfigType | String | Y | Configuration naming strategy
+IsMonitoringEnabled | Bool | Y | Is transaction monitoring enabled
+DiscoveryType | String | Y | Type of discovery type
+IsDiscoveryEnabled | Bool | Y | Is automatic transaction naming enabled
+RuleRawValue | String | Y | Raw value of the rule in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 22.APM BT Entry Rules
+This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM agent
+EntryPointType | String | Y | Type of entry point
+RuleName | String | Y | Name of the rule
+Priority | Integer | Y | Priority of the rule
+IsEnabled | Boolean | Y | Is the rule enabled
+IsBackground | Boolean | Y | Is transaction considered background task
+IsExcluded | Boolean | Y | Is the rule excluded. Not clear when this is ever set
+IsExclusion | Boolean | Y | Is the rule considered an exclusion rule
+MatchClass | String | Y | Class to match and rules to match it with
+MatchMethod | String | Y | Method to match and rules to match it with
+MatchURI | String | Y | URI to match and rules to match it with
+Parameters | String | Y | Parameters to match and rules to match them with
+SplitConfig | String | Y | Transaction splitting configuration
+RuleRawValue | String| | Raw value of rule in XML
+NumDetectedBTs | Integer | | Number of Business Transactions detected by this rule
+DetectedBTs | String | | List of Business Transactions detected by this rule
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 22.APM BT Entry Rules.Type
+This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of BT Entry Rules by Entry Point Type, groups them by their Agent Type and Tier Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | EntryPointType| 
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
+
+Here is an example showing variety of rules for various APM agent types:
+ 
+![](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Type.png?raw=true)
+
+# 22.APM BT Entry Rules.Location
+This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | AgentType
+ | | EntryPointType
+ | | TierName
+ | | RuleName
+ | | Controller
+ | | ApplicationName
+ | | | RuleName (Count) | 
+ | | | NumDetectedBTs (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
+
+Here is an example of report showing single rule registered in 3 controllers, 116 Applications, and various detected Business Transactions:
+
+![](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location1.png?raw=true)
+
+Here is an example of detail showing the rule registered in multiple Applications:
+
+![](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location2.png?raw=true)
+
+# 23.APM BT Scopes
+This sheet provides Business Transaction Scopes information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+ScopeName | String | | Name of Scope
+ScopeType | String | | Type of Scope (All or some Tiers)
+Description | String | Y | Description of Scope
+Version | Integer | Y | Version of Scope
+IncludedTiers | Integer | Y | List of Tiers that this Scope targets
+NumTiers | Integer | Y | Number of Tiers that this Scope targets
+IncludedRules | String | Y | List of BT Rules that this Scope is assigned to
+NumRules | Integer | Y | Number of BT Rules that this Scope is assigned to
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 24.APM BT Discovery Rules 2.0
+This sheet provides Business Transaction Discovery 2.0 rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+EntryPointType | String | | Type of entry point
+RuleName | String | | Name of BT Rule
+Description | String | Y | Description of BT Rule
+Version | Integer | Y | Version of BT Rule
+ScopeName | String | | Name of Scope this BT Rule is assigned to
+Priority | Integer | Y | Priority of this BT Rule. Seems to be always 0 for default settings
+IsEnabled | Boolean | Y | Is this BT Rule enabled
+NamingConfigType | String | Y | Configuration naming strategy
+IsMonitoringEnabled | Bool | Y | Is transaction monitoring enabled
+IsDiscoveryEnabled | Bool | Y | Is automatic transaction naming enabled
+HTTPAutoDiscovery | String | Y | Raw value of the rule in JSON
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 25.APM BT Entry Rules 2.0
+This sheet provides Business Transaction Entry 2.0 rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+EntryPointType | String | | Type of entry point
+RuleName | String | | Name of BT Rule
+Description | String | Y | Description of BT Rule
+Version | Integer | Y | Version of BT Rule
+ScopeName | String | Y | Name of Scope this BT Rule is assigned to
+Priority | Integer | Y | Priority of this BT Rule
+IsEnabled | Boolean | Y | Is the rule enabled
+IsBackground | Boolean | Y | Is transaction considered background task
+IsExclusion | Boolean | Y | Is the rule considered an exclusion rule
+MatchConditions | String | Y | Match conditions in JSON format
+Actions | String | Y | Actions in JSON format
+Properties | String | Y | Properties in JSON format
+NumDetectedBTs | Integer | | Number of Business Transactions detected by this rule
+DetectedBTs | String | | List of Business Transactions detected by this rule
+RuleRawValue | String | | Raw value of rule in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 25.APM BT Entry Rules 2.0.Type
+This sheet uses data in 10.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of BT Entry by Entry Point Type, groups them by their Agent Type and Tier Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | EntryPointType| 
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | ScopeName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
+
+Here is an example showing variety of rules for various APM agent types:
+
+![](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Type.png?raw=true)
+
+# 25.APM BT Entry Rules 2.0.Location
+This sheet uses data in 10.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | AgentType
+ | | EntryPointType
+ | | ScopeName
+ | | RuleName
+ | | Controller
+ | | ApplicationName
+ | | | RuleName (Count) | 
+ | | | NumDetectedBTs (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
+
+Here is an example of report showing some rule under the Default Scope registered in  2 controllers and 2 Applications, and various detected Business Transactions:
+
+![](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location1.png?raw=true)
+
+Here is an example of detail showing the rule that is unassigned to a Scope:
+
+![](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location2.png?raw=true)
+
+# 26.APM Backend Discovery Rules
+This sheet provides Backend Discovery rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM agent
+ExitType | String | | Type of exit point
+RuleName | String | | Name of the rule
+Priority | Integer | Y | Priority of the rule
+IsCorrelationSupported | Boolean | Y | Is correlation supported for this exit
+IsCorrelationEnabled | Boolean | Y | Is correlation enabled for this exit
+IsEnabled | Boolean | Y | Is the rule enabled
+IdentityOptions | String | Y | Identity options for finding backends
+DiscoveryConditions | String | Y | Discovery conditions for matching backends
+RuleRawValue | String | | Raw value of rule in XML
+NumDetectedBackends | String | | Number of Backends detected by this rule
+DetectedBackends | String | | List of Backends detected by this rule
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 26.APM Backend Disc Rules.Type
+This sheet uses data in 11.Backend Discovery Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Backend Discovery by Exit Type, groups them by their Agent Type and Tier Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | ExitType| 
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | RuleName
+ | | | RuleName (Count) | 
+ | | | | IsEnabled
+
+Here is an example showing variety of non-default rules set by the agent types:
+
+![](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type1.png?raw=true)
+
+Here is an example showing variety of non-default rules set by the agent types for 3 Controllers:
+
+![](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type2.png?raw=true)
+
+# 27.APM Custom Exit Rules
+This sheet provides Custom Exit rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM agent
+ExitType | String | | Type of exit point
+RuleName | String | | Name of the rule
+MatchClass | String | Y | Class to match
+MatchMethod | String | Y | Method to match
+MatchType | String | Y | Type of the match
+MatchParameterTypes | String | Y | Parameters for the overloaded methods
+IsApplyToAllBTs | Bool | Y | Not exactly sure where this is set
+DataCollectorsConfig | String | Y | Configuration of data collectors for the exit point
+InfoPointsConfig | String | Y | Configuration of custom metrics for the exit point
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 27.APM Custom Exit Rules.Type
+This sheet uses data in 12.Custom Exit Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Custom Exit rules by Exit Type, groups them by their Agent Type and Tier Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | ExitType| 
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | RuleName
+ | | | RuleName (Count) | 
+
+Here is an example showing couple of custom POCO rules set in an Application:
+
+![](../blob/master/docs/reports/Configuration/27.APM.CustomExitRules.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/27.APM.CustomExitRules.Type.png?raw=true)
+
+# 28.APM Tier Settings
+This sheet provides Tier Settings information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier
+TierType | String | | Type of Tier
+NumBTs | Integer | | Number of Business Transactions in Tier
+NumBTTypes | Integer | | Number of types of Business Transactions in Tier
+IsDynamicScalingEnabled | Boolean | Y | Is dynamic scaling enabled. No idea where this is set
+MemoryConfig | String | Y | Raw value of memory configuration for this Tier. No idea where this is set
+CacheConfig | String | Y | Raw value of cache configuration for this Tier. No idea where this is set
+CustomCacheConfig | String | Y | Raw value of custom cache configuration for this Tier. No idea where this is set
+TierID | Integer | ID | of Tier in Controller
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 29.APM BT Settings
+This sheet provides Business Transaction Settings information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier
+BTName | StringBusiness Transaction name
+BTType | StringBusiness Transaction type
+IsExcluded | Boolean | Y | Is this Business Transaction excluded
+IsBackground | Boolean | Y | Is this Business Transaction background
+IsEUMEnabled | Boolean | Y | Is EUM injection enabled for this Business Transaction
+IsEUMPossible | Boolean | Y | Is EUM injection possible for this Business Transaction
+IsAnalyticsEnabled | Boolean | Y | Is this Business Transaction enabled for Analytics
+NumAssignedMIDCs | StringNumber of assigned Data Collectors
+AssignedMIDCs | String | | List of assigned Data Collectors
+BTSLAConfig | String | Y | Not sure where those are defined in the UI
+BTSnapshotCollectionConfig | String | Y | Diagnostic session settings for this user BTs
+BTRequestThresholdConfig | String | Y | Slow transaction thresholds for this user BTs
+BTBackgroundSnapshotCollectionConfig | String | Y | Diagnostic session settings for this background BTs
+BTBackgroundRequestThresholdConfig | String | Y | Slow transaction thresholds for this background BTs
+TierID | Integer | | ID of Tier in Controller
+BTID | Integer | | ID of Business Transaction in Controller
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 30.APM Agent Properties
+This sheet provides Agent Property information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM Agent
+PropertyName | String | Y | Name of Agent Property
+PropertyType | String | Y | Data type of Agent Property (INTEGER, FLOATING_POINT, STRING, BOOLEAN)
+Description | String | Y | Description of Agent Property
+IsDefault | Boolean | Y | Is the current value default
+StringValue | String | Y | Value of the Agent Property, when PropertyType=STRING and PropertyType=FLOATING_POINT
+IntegerValue | Integer | Y | Value of the Agent Property, when PropertyType=INTEGER
+BooleanValue | Boolean | Y | Value of the Agent Property, when PropertyType=BOOLEAN
+StringDefaultValue | String | Y | Default value of the Agent Property, when PropertyType=STRING
+StringMaxLength | String | Y | Maximum string length of the Agent Property, when PropertyType=STRING
+StringAllowedValues | String | Y | Not sure where it is set
+IntegerDefaultValue | Integer | Y | Default value of the Agent Property, when PropertyType=INTEGER
+IntegerMinValue | Integer | Y | Minimum integer value of the Agent Property, when PropertyType=INTEGER
+IntegerMaxValue | Integer | Y | Maximum integer value of the Agent Property, when PropertyType=INTEGER
+BooleanDefaultValue | Boolean | Y | Default value of the Agent Property, when PropertyType=BOOLEAN
+IsRequired | Boolean | Y | Is this property required. Not sure where it is set
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 30.APM Agent Properties.Type
+This sheet uses data in 16.Agent Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides view into Agent Properties, grouping them by their Tier Name and Agent Type.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | PropertyType| 
+ | | Controller
+ | | ApplicationName
+ | | AgentType
+ | | TierName
+ | | PropertyName
+ | | | PropertyName (Count) | 
+ | | | | IsDefault
+
+Here is an example showing non-default Agent Properties in multiple Applications and/or Tiers:
+
+![](../blob/master/docs/reports/Configuration/30.AgentProperties.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/30.AgentProperties.Type.png?raw=true)
+ 
+# 31.APM Information Points
+This sheet provides Information Point rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of Agent
+RuleName | String | | Name of Rule
+MatchClass | String | Y | Class to match
+MatchMethod | String | Y | Method to Match
+MatchType | String | Y | Type of the match
+MatchParameterTypes | String | Y | Parameters for the overloaded methods
+MatchCondition | String | Y | Match conditions
+InfoPointsConfig | String | Y | Information Point metric definition
+RuleRawValue | String | | Raw rule configuration in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 32.APM MIDCs
+This sheet provides Method Invocation Data Collector rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+CollectorName | String | | Name of the rule
+MatchClass | String | Y | Class to match
+MatchMethod | String | Y | Method to match
+MatchType | String | Y | Type of the match
+MatchParameterTypes | String | Y | Parameters for the overloaded methods
+DataGathererName | String | Y | Display name of the Data Collector to capture
+DataGathererType | String | Y | Type of the Data Collector (POSITION_GATHERER_TYPE, RETURN_VALUE_GATHERER_TYPE, INVOKED_OBJECT_GATHERER_TYPE)
+DataGathererPosition | String | Y | Position of the variable if DataGathererType=POSITION_GATHERER_TYPE
+DataGathererTransform | String | Y | Type of getter chain to run on the variable
+DataGathererGetter | String | Y | Getter chain to run on the variable
+IsAssignedToNewBTs | Boolean | Y | Is this Data Collector assigned to newly registered Business Transactions
+IsAPM | Boolean | Y | Is this Data Collector used by APM Agents
+IsAnalytics | Boolean | Y | Is this Data Collector used by Analytics Agents
+IsAssignedToBTs | Boolean | | Is this Data Collector actually assigned to the Business Transactions
+NumAssignedBTs | Integer | | Number of assigned Business Transactions
+AssignedBTs | String | | List of of assigned Business Transactions
+RuleRawValue | String | | Raw rule configuration in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 33.APM HTTP DCs
+This sheet provides HTTP Data Collector rules information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+CollectorName | String | | Name of the rule
+DataGathererName | String | Y | Display name of the HTTP Data Collector to capture
+DataGathererValue | String | Y | Name of the HTTP Data Collector to capture
+IsURLEnabled | Boolean | Y | Is URL gathered
+IsSessionIDEnabled | Boolean | Y | Is Session ID gathered
+IsUserPrincipalEnabled | Boolean | Y | Is user info gathered
+IsAssignedToNewBTs | Boolean | Y | Is this Data Collector assigned to newly registered Business Transactions
+IsAPM | Boolean | Y | Is this Data Collector used by APM Agents
+IsAnalytics | Boolean | Y | Is this Data Collector used by Analytics Agents
+IsAssignedToBTs | BooleanIs this Data Collector actually assigned to the Business Transactions
+NumAssignedBTs | Integer | | Number of assigned Business Transactions
+AssignedBTs | String | | List of of assigned Business Transactions
+RuleRawValue | String | | Raw rule configuration in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 34.APM Call Graph Settings
+This sheet provides Call Graph Settings information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM Agent
+SamplingRate | Integer | Y | Call stack sampling rate in milliseconds
+IncludePackages | String | Y | List of packages included from call stack sampling
+NumIncludePackages | Integer | Y | Number of packages included from call stack sampling
+ExcludePackages | String | Y | List of packages excluded from call stack sampling
+NumExcludePackages | Integer | Y | Number of packages excluded from call stack sampling
+MinSQLDuration | Integer | Y | Minimum duration of SQL statements in milliseconds
+IsRawSQLEnabled | Boolean | Y | Is Raw SQL capture enabled
+IsHotSpotEnabled | Boolean | Y | Is Hot Spot collection enabled
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 35.APM Service Endpoint Rules
+This sheet provides Service Endpoint information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM agent
+RuleName | String | Y | Name of the rule
+EntryPointType | String | Y | Type of entry point
+NamingConfigType | String | Y | Configuration naming strategy
+IsMonitoringEnabled | Bool | Y | Is transaction monitoring enabled
+DiscoveryType | String | Y | Type of discovery type
+IsDiscoveryEnabled | Bool | Y | Is automatic transaction naming enabled
+IsOverride | Bool | Y | Is override. Not sure what this is 
+RuleRawValue | String | Y | Raw value of the rule in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 36.APM Developer Mode Nodes
+This sheet provides list of Nodes places in Developer Mode in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
-TierName | String | Name of Tier where this Business Transaction started
-TierType | String | Type of Tier where this Business Transaction started
-NodeName | String | Name of Node where this Business Transaction started
-AgentType | String | Type of Agent reporting to this Tier
+TierName | String | Name of Tier
+TierID | String | ID of Tier
+NodeName | String | Name of Node
+NodeID | String | ID of Node
 BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-UserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR)
-RequestID | GUID | Unique ID of this Snapshot
-Occurred | DateTime | When Snapshot was taken, local time
-OccurredUtc | DateTime | When Snapshot was taken, UTC time
-Duration | Integer | Total duration of Snapshot, in milliseconds
-DurationRange | String | String representing bucket into which Duration fits.<br/>See [Duration Ranges](#duration-ranges)
-EndToEndDuration | Integer | Calculated duration of snapshot from beginning of the earliest Segment to end of Last one
-DurationEndToEndRange | String | String representing bucket into which EndToEndDuration fits
-IsEndToEndDurationDifferent | Boolean | Whether EndToEndDuration is different than Duration
-URL | String | URL of original request, if it was a web transaction
-CallChains | String | Multi-line representation of all the calls between Tiers, Backends and Applications that occurred.<br/>See [Call Chains](#call-chains)
-ExitTypes | String | List of Exit Types and number of calls made by all Segments during entire execution of Snapshot
-CallGraphType | String | Type of Call Graph (FULL, PARTIAL, NONE)
-IsArchived | Boolean | Whether Snapshot is archived
-HasErrors | Boolean | Whether Snapshot has errors
-NumErrors | Integer | Number of Errors in all Segments of this Snapshot, if it has Errors
-DiagSessionID | GUID | Diagnostic Session ID, if this snapshot was started by one
-TakenSummary | String | Summary narrative for why the Snapshot was taken
-TakenReason | String | Reason the Snapshot was taken
-NumSegments | Integer | Number of Segments in Snapshot
-NumCallGraphs | Integer | Number of Segments that have a Call Graph in this Snapshot
-NumCalledBackends | Integer | Number of called Backends by all the Segments in this Snapshot
-NumCalledTiers | Integer | Number of called Tiers by all the Segments in this Snapshot
-NumCalledApplications | Integer | Number of called Applications by all the Segments in this Snapshot
-NumCallsToBackends | Integer | Number of calls to Backends by all the Segments in this Snapshot
-NumCallsToTiers | Integer | Number of calls to Tiers by all the Segments in this Snapshot
-NumCallsToApplications | Integer | Number of calls to Applications by all the Segments in this Snapshot
-NumSEPs | Integer | Number of SEPs crossed by all Segments in this Snapshot
-NumHTTPDCs | Integer | Number of Business Data entries that were collected via HTTP Data Collectors by all Segments in this Snapshot
-NumMIDCs | Integer | Number of Business Data entries that were collected via MIDCs by all Segments in this Snapshot
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application 
-NodeID | Integer | ID of Node in Application 
-BTID | Integer | ID of Business Transaction in Application
-SnapshotLink | URL | Link to Snapshot in the Controller
+BTID | String | ID of Business Transaction
 
-# 5.Snapshots.Type
-This sheet uses data in 5.Snapshots sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 50.DB Application Config
+TODO
 
-Default configuration provides breakdown of Snapshots by Business Transaction and summarized by User Experience in all Controllers, Applications and Tiers. 
+# 51.DB Collector Definitions
+TODO
 
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | UserExperience | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | AgentType | | 
- | | TierName | | 
- | | BTName | | 
- | | | RequestID (Count) | 
- | | | | HasErrors
- | | | | CallGraphType
- | | | | DurationRange
+# 52.DB Custom Metrics
 
-Here is an example of 5K+ Snapshots grouped by Business Transaction and broken out by User Experience:
+TODO
 
-![](../blob/master/docs/reports/Snapshots/5.Snapshots.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Type.png?raw=true)
+# 60.WEB Application Config
+TODO
 
-# 5.Snapshots.Timeline
-This sheet uses data in 5.Snapshots sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 61.WEB Page Rules
+TODO
 
-Default configuration provides per-minute summary of Snapshots by User Experience. 
+# 62.WEB Synthetic Jobs
+TODO
 
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | UserExperience | | | 
- | | Occurred | | 
- | | | Duration (Average) | 
- | | | | Controller
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
- | | | | HasErrors
- | | | | CallGraphType
- | | | | DurationRange
+# 70.MOBILE Application Config
+TODO
 
-In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
+# 71.MOBILE Network Req Rules
+TODO
 
-![](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.png?raw=true)
+# 100.Config Differences
+This sheet shows differences between all configuration rules, including missing and extra values.
 
-Filtering on UserExperience=VERY_SLOW and DurationRange:12: 20000<t<=50000, we can see results per hour, clearly showing that those kinds of events are happening in early minutes of 6PM:
+Record with Difference=`DIFFERENT` means that the rule was present in both Applications being compared, and its value in Property is different.
+Both values are shown in ReferenceValue and DifferenceValue.
 
-![](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/5.Snapshots.Timeline.Filtered.png?raw=true)
+Record with Difference=`MISSING` means that the rule was present in Application being compared to (ReferenceApp) but not in Application being compared (DifferenceApp).
+Short rule representation in Application being compared to (ReferenceApp) is shown in ReferenceValue.
 
-# 6.Segments
-This sheet provides summary information about all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
+Record with Difference=`EXTRA` means that the rule was not present in Application being compared to (ReferenceApp) but was present in Application being compared (DifferenceApp).
+Short rule representation in Application being compared to (DifferenceApp) is shown in DifferenceValue.
 
 Column | Data Type | Purpose
 -- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier where this Business Transaction started
-TierType | String | Type of Tier where this Business Transaction started
-NodeName | String | Name of Node where this Business Transaction started
-AgentType | String | Type of Agent reporting to this Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-UserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Segment
-SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
-RequestID | GUID | Unique ID of this Snapshot
-SegmentID | Integer | Unique ID of this Segment in this Snapshot
-FromSegmentID | Integer | The Segment that initiated call to this Segment. 0 if this Segment is the originating Segment
-FromTierName | String | The Tier of Segment that initiated call to this Segment
-Occurred | DateTime | When Segment was taken, local time
-OccurredUtc | DateTime | When Segment was taken, UTC time
-Timeline | String | Execution timeline.<br/>See [Segment Timeline](#segment-timeline)
-TimelineResolution | Integer | Duration of one character in Timeline in milliseconds. One of the following values: 10, 50, 100, 250, 500, 1000
-Duration | Integer | Duration of Segment, in milliseconds
-DurationRange | String | String representing bucket into which Duration fits
-CPUDuration | Integer | CPU time spent executing this Segment
-WaitDuration | Integer | Time spent waiting
-BlockDuration | Integer | Time spent blocked by something else
-E2ELatency | Integer | End to end latency, for times when you have async invocations
-URL | String | URL of original request, if it was a web transaction
-CallChains | String | Multi-line representation of all the calls to Tiers, Backends and Applications that occurred in this Segment
-ExitTypes | String | List of Exit Types and number of calls made by this Segments during execution
-UserPrincipal | String | User that was associated with this execution
-HTTPSessionID | String | HTTP Session ID, if this call was HTTP based and it was available
-ThreadID | Integer | Thread ID of the executing thread
-ThreadName | String | Name of executing thread
-CallGraphType | String | Type of Call Graph (FULL, PARTIAL, NONE)
-IsArchived | Boolean | Whether this Segment is archived
-IsAsync | Boolean | Whether this Segment has async activity
-IsFirstInChain | Boolean | Whether this Segment first in the chain of all Segments in Snapshot
-HasErrors | Boolean | Whether this Segment has Errors
-NumErrors | Integer | Number of Errors in this Segment, if it has Errors
-DiagSessionID | GUID | Diagnostic Session ID, if this snapshot was started by one
-TakenSummary | String | Summary narrative for why the Segment was taken
-TakenReason | String | Reason the Segment was taken
-TakenPolicy | String | Reason the Segment was taken
-IsDelayedDeepDive, | Boolean | Was this Segment part of delayed deep dive policy
-DelayedDeepDiveOffSet | String | Offset from the beginning of snapshot if there was a delayed deep dive
-WarningThreshold | String | Dynamic baseline threshold for Warning managed by agent that took this Segment
-CriticalThreshold | String | Dynamic baseline threshold for Critical managed by agent that took this Segment
-NumCalledBackends | Integer | Number of called Backends by this Segment
-NumCalledTiers | Integer | Number of called Tiers by this Segment
-NumCalledApplications | Integer | Number of called Applications by this Segment
-NumCallsToBackends | Integer | Number of calls to Backends by this Segment
-NumCallsToTiers | Integer | Number of calls to Tiers by this Segment
-NumCallsToApplications | Integer | Number of calls to Applications by this Segment
-NumSEPs | Integer | Number of SEPs crossed by this Segment
-NumHTTPDCs | Integer | Number of Business Data entries that were collected via HTTP Data Collectors by this Segment
-NumMIDCs | Integer | Number of Business Data entries that were collected via MIDCs by this Segment
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application 
-NodeID | Integer | ID of Node in Application 
-BTID | Integer | ID of Business Transaction in Application
-SegmentLink | URL | Link to Segment in the Controller
+EntityName | String | Name of configuration rule being compared
+RuleType | String | Type of configuration rule
+RuleSubType | String | Subtype of configuration rule
+TierName | String | Name of Tier that this rule applies to, if present
+ReferenceConroller | URL | Name of Controller in which the reference Application is in
+ReferenceApp | String | Name of reference Application that is being compared to
+DifferenceController | Integer | Name of Controller in which the Application that is being compared is in
+DifferenceApp | String | Name of Application that is being compared
+Difference | String | Type of difference, either DIFFERENT, MISSING or EXTRA
+Property | String | Name of the property that is different, missing or extra
+ReferenceValue | String | Value of property in reference Application that is being compared to
+DifferenceValue | String | Value of property in Application that is being compared
 
-# 6.Segments.Type
-This sheet uses data in 6.Segments sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+# 100.Config Differences.Type
+This sheet uses data in 100.Config Differences sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Segments by Business Transaction and summarized by User Experience in all Controllers, Applications and Tiers. 
+Default configuration provides breakdown of Rules by Type summarized by difference type in all Controllers and Applications
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | UserExperience | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | AgentType | | 
- | | TierName | | 
- | | BTName | | 
- | | | SegmentID (Count) | 
- | | | | HasErrors
- | | | | CallGraphType
- | | | | DurationRange
-
-Here is an example of 13K+ Segments grouped by Business Transaction and broken out by User Experience:
-
-![](../blob/master/docs/reports/Snapshots/6.Segments.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Type.png?raw=true)
-
-# 6.Segments.Timeline
-This sheet uses data in 6.Segments sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides per-minute summary of Snapshots by User Experience. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | UserExperience | | | 
- | | Occurred | | 
- | | | Duration (Average) | 
- | | | | Controller
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
- | | | | HasErrors
- | | | | CallGraphType
- | | | | DurationRange
-
-In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
-
-![](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.png?raw=true)
-
-Filtering on UserExperience=ERROR, HasErrors=TRUE and CallGraphType=PARTIAL, we can see results per hour, clearly showing that those kinds of events are happening in early minutes of 6PM:
-
-![](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/6.Segments.Timeline.Filtered.png?raw=true)
-
-# 7.Exit Calls
-This sheet provides summary information about all Exit Calls made by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier where this Business Transaction started
-TierType | String | Type of Tier where this Business Transaction started
-NodeName | String | Name of Node where this Business Transaction started
-AgentType | String | Type of Agent reporting to this Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-SegmentUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Segment
-SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
-RequestID | GUID | Unique ID of this Snapshot
-SegmentID | Integer | Unique ID of this Segment in this Snapshot
-SequenceNumber | Integer | Snapshot/Segment Sequence counter
-ToEntityName | String | Name of Entity that this call was made to
-ToEntityType | String | Type of Entity that this call was made to
-ToSegmentID	| Integer | Segment ID of where the call is going to
-Occurred | DateTime | When Segment was taken, local time
-OccurredUtc | DateTime | When Segment was taken, UTC time
-Duration | Integer | Duration of Exit Call, in milliseconds, for all calls in this line
-DurationRange | String | String representing bucket into which Duration fits
-AvgDuration | Integer | Duration of Exit Call, in milliseconds, for single call. Different from Duration if NumCalls > 0
-ExitType | String | Type of Exit Call
-Detail | String | Detail information of the Exit Call
-Framework | String | Type of framework as determined by indexing process using mapping from MethodNamespaceTypeMapping.csv
-Method | String | Method that made the Exit Call
-IsAsync | Boolean | Whether this Exit Call was asynchronous
-URL | String | URL of original request, if it was a web transaction
-CallChain | String | Single-line representation of the call chain
-NumCalls | Integer | Number of calls made by this method
-HasErrors | Boolean | Whether this Segment has Errors
-ErrorDetail | String | Detail of the Error, if it happened
-SQLClauseType | String | For Type=JDBC, DB and ADODOTNET, Type of SQL clause DML: SELECT, INSERT, UPDATE, DELETE, TRUNCATE; DDL: CREATE, ALTER, DROP; Security: GRANT, REVOKE; Stored Procedures: PROCCALL
-SQLJoinType | String | Join types: INNER, LEFT, RIGHT, FULL, SELF, CROSS
-SQLGroupBy | Boolean | Whether GROUP BY clause is present
-SQLHaving | Boolean | Whether HAVING clause is present
-SQLOrderBy | Boolean | Whether ORDER BY clause is present
-SQLUnion | Boolean | Whether UNION clause is present
-SQLWhere | Boolean | Whether WHERE clause is present
-URLCleaned | String | For Type=URL, WEB_SERVICE and WCF, Cleaned up version of URL with any GUIDs removed
-URLScheme | String | URL scheme
-URLHost | String | URL host
-URLPort | String | URL port
-URLPath | String | URL path
-URLQuery | String | URL query string
-URLFragment | String | URL fragment
-URLNumQueryParams | Integer | Number of URL query string parameters
-NumProps | Integer | Number of properties associated with Exit Call
-PropQueryType | String | Value of QueryType property
-PropStatementType | String | Value of StatementType property
-PropURL | String | Value of URL property
-PropServiceName | String | Value of ServiceName property
-PropOperationName | String | Value of OperationName property
-PropName | String | Value of Name property
-PropAsync | String | Value of Async property
-Prop#Name (1-5) | String | Name of property
-Prop#Value (1-5) | String | Value of property
-PropsAll | String | Name/value pairs for exits, separated by ;, raw data from the values above
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application 
-NodeID | Integer | ID of Node in Application 
-BTID | Integer | ID of Business Transaction in Application
-ToEntityID | Integer | ID of Entity that was called
-
-# 7.Exit Calls.Type
-This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Exit Calls by Type, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | ExitType | | 
- | | Detail | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | BTName | | 
- | | | Calls (Sum) | 
- | | | Duration (Average) | 
- | | | | ToEntityType
- | | | | ToEntityName
- | | | | RequestID
- | | | | DurationRange
-
-Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
-
-![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Type.png?raw=true)
-
-# 7.Exit Calls.Errors
-This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Exit Calls by Errors, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | ExitType | | 
- | | ErrorDetail | | 
- | | Detail | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | BTName | | 
- | | | Calls (Sum) | 
- | | | Duration (Average) | 
- | | | | ToEntityType
- | | | | ToEntityName
- | | | | RequestID
- | | | | DurationRange
- | | | | HasErrors
-
- Here is an example showing JDBC calls of type Query with Average duration, Total Duration and Number of calls:
-
- ![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Errors.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Errors.png?raw=true)
-
-# 7.Exit Calls.Timeline
-This sheet uses data in 7.Exit Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides per-minute summary of calls by the Exit Type. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | ExitType | | | 
- | | Occurred | | 
- | | | Duration (Average) | 
- | | | | Controller
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
- | | | | ToEntityType
- | | | | ToEntityName
- | | | | DurationRange
- | | | | Detail
-
-Once you do, here is an example showing Average duration of all types of exit call calls in 2 hour range:
-
-![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.png?raw=true)
-
-Filtering on the JDBC exit type and expanding the time, the report looks a bit more detailed:
-
-![](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/7.ExitCalls.Timeline.Filtered.png?raw=true)
-
-# 8.SEP Calls
-This sheet provides summary information about all Service Endpoints crossed by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier where this Business Transaction started
-TierType | String | Type of Tier where this Business Transaction started
-NodeName | String | Name of Node where this Business Transaction started
-AgentType | String | Type of Agent reporting to this Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-SegmentUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Segment
-SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
-RequestID | GUID | Unique ID of this Snapshot
-SegmentID | Integer | Unique ID of this Segment in this Snapshot
-Occurred | DateTime | When Service Endpoint was called, local time
-OccurredUtc | DateTime | When Service Endpoint was called, UTC time
-SEPName | String | Name of Service Endpoint that was called
-SEPType | String | Type of Service Endpoint
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application 
-NodeID | Integer | ID of Node in Application 
-BTID | Integer | ID of Business Transaction in Application
-SEPID | Integer | ID of Service Endpoint that was called
-
-# 8.SEP Calls.Type
-This sheet uses data in 8.SEP Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Service Endpoint Calls by Service Endpoint Type, groups them by their Business Transaction and summarized by Number of Calls. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | Controller | | 
- | | ApplicationName | | 
- | | AgentType | | 
- | | TierName | | 
- | | BTName | | 
- | | SEPName | | 
- | | | SegmentID (Count) | 
- | | | | RequestID
-
-Here is an example showing Service Endpoint Calls across multiple Controllers:
-
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type1.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type1.png?raw=true)
-
-Here are all the SERVLET Service Endpoint across 10 Applications across 2 Controllers, broken out by frequency of calls:
-
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type2.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type2.png?raw=true)
-
-And here is comparison of number of calls to specific Service Endpoint between 2 Applications in 2 Controllers:
-
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Type3.png?raw=true)
-
-# 8.SEP Calls.Timeline
-This sheet uses data in 8.SEP Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides per-minute summary of count of Service Endpoint Types.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | SEPType | | | 
- | | Occurred | | 
- | | | SegmentID (Count) | 
- | | | | Controller
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
-
-Once you do, here is an example showing Average duration of all types of Service Endpoint Calls that occurred in 2 hour range:
-
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.png?raw=true)
-
-Filtering on SERVLET type, and expanding the time ranges, we see the following:
-
-![](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/8.SEPCalls.Timeline.Expanded.png?raw=true)
-
-# 9.Errors
-This sheet provides summary information about all Errors that occurred in all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier where this Business Transaction started
-TierType | String | Type of Tier where this Business Transaction started
-NodeName | String | Name of Node where this Business Transaction started
-AgentType | String | Type of Agent reporting to this Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-SegmentUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Segment
-SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
-RequestID | GUID | Unique ID of this Snapshot
-SegmentID | Integer | Unique ID of this Segment in this Snapshot
-Occurred | DateTime | When Error occurred, local time
-OccurredUtc | DateTime | When Error occurred, UTC time
-ErrorName | String | Name of Error that occurred
-ErrorType | String | Type of Error
-ErrorCategory | String | Category of Error
-ErrorMessage | String | Message of the Error parsed from Exception call stack and message
-ErrorStack | String | Call stack of the Exception message
-ErrorDetail | String | Detail of the Error, including call stack if available 
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application 
-NodeID | Integer | ID of Node in Application 
-BTID | Integer | ID of Business Transaction in Application
-ErrorID | Integer | ID of Error that occurred
-
-# 9.Errors.Type
-This sheet uses data in 9.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Errors by Type, groups them by their Business Transaction and summarized by number of Errors with specific Message. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | ErrorType | | 
- | | ErrorName | | 
- | | ErrorMessage | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | BTName | | 
- | | | SegmentID (Count) | 
- | | | | RequestID
-
-Here is an example of Errors summarized by message:
-
-![](../blob/master/docs/reports/Snapshots/9.Errors.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Type.png?raw=true)
-
-# 9.Errors.Timeline
-This sheet uses data in 9.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides per-minute summary of count of Errors.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | ErrorType | | | 
- | | Occurred | | 
- | | | SegmentID (Count) | 
- | | | | Controller
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
- | | | | ErrorName
- | | | | ErrorMessage
- | | | | ErrorDetail
-
-Here is an example showing Errors in Checkout transaction across multiple Applications in multiple Controllers:
-
-![](../blob/master/docs/reports/Snapshots/9.Errors.Timeline.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/9.Errors.Timeline.png?raw=true)
-
-# 10.Business Data
-This sheet provides summary information about all Business Data (Data Collectors) that were collected by all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier where this Business Transaction started
-TierType | String | Type of Tier where this Business Transaction started
-NodeName | String | Name of Node where this Business Transaction started
-AgentType | String | Type of Agent reporting to this Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-SegmentUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Segment
-SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
-RequestID | GUID | Unique ID of this Snapshot
-SegmentID | Integer | Unique ID of this Segment in this Snapshot
-Occurred | DateTime | When Data Collector was collected, local time
-OccurredUtc | DateTime | When Data Collector was collected, UTC time
-DataName | String | Name of Data Collector
-DataValue | String | Value of Data Collector
-DataType | String | Type of Data Collector (Transaction, HTTP, Exit, Code)
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application 
-NodeID | Integer | ID of Node in Application 
-BTID | Integer | ID of Business Transaction in Application
-
-# 10.Business Data.Type
-This sheet uses data 10.Business Data sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Exit Calls by Type, groups them by their Business Transaction and summarized by Number of Calls, Average Duration and Total Duration. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | DataType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | AgentType | | 
- | | TierName | | 
- | | DataName | | 
- | | | SegmentID (Count) | 
- | | | | RequestID
-
-Here is an example of Business Data, filtered to only show MIDCs (Code), and to only show something starting with "customer, summarized by number of occurrences:
-
-![](../blob/master/docs/reports/Snapshots/10.BusinessData.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Type.png?raw=true)
-
-# 10.Business Data.Timeline
-This sheet uses data 10.Business Data sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides per-minute summary of count of Business Data.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | DataType | | | 
- | | Occurred | | 
- | | | SegmentID (Count) | 
- | | | | Controller
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
- | | | | DataName
- | | | | DataValue
-
-Here is an example showing all types of Business Data across multiple Applications in multiple Controllers in 2 hours:
-
-![](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.png?raw=true)
-
-Filtering on DataType=Code, DataName=customerCity and BTName=Checkout, we can see how frequently this occurred in the 2 hour range:
-
-![](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/Snapshots/10.BusinessData.Timeline.Filtered.png?raw=true)
-
-# Call Chains
-Call chains are displayed for Segments and Snapshots (which as sums of Segments).
-
-Here is an example Call Chain:
-
-```
-(ECommerce-Services)->[HTTP]/[469 ms]-><api.shipping.com>;
-(ECommerce-Services)->[HTTP]/[5:(2 ms, 1 ms, 2 ms, 2 ms, 2 ms)]->(Inventory-Services);
-(ECommerce-Services)->[JMS]/[2 ms async]-><Active MQ-CustomerQueue>;
-(ECommerce-Services)->[JMS]/[5:(2 ms async, 2 ms async, 8 ms async, 3 ms async, 2 ms async)]-><Active MQ-fulfillmentQueue>;
-(ECommerce-Services)->[JMS]/[2:(1 ms async, 2 ms async)]-><Active MQ-OrderQueue>;
-(ECommerce-Services)->[WEB_SERVICE]/[10:(20 ms, 19 ms, 21 ms, 20 ms, 19 ms, 30 ms, 21 ms, 27 ms, 29 ms, 23 ms)]->(Inventory-Services);
-(ECommerce-Services)->[WEB_SERVICE]->(Inventory-Services)->[JDBC]/[13 ms]-><INVENTORY-MySQL DB-DB-5.7.13-0ubuntu0.16.04.2>;
-```
-
-How to read Call Chain:
-* Tiers are in parenthesis ()
-  * (ECommerce-Services) is a Tier
-* Backends are in angle brackets <>
-  * <INVENTORY-MySQL DB-DB-5.7.13-0ubuntu0.16.04.2> is a Backend
-* Applications are in curly brackets {}
-  * {Ecommerce-Fulfillment} is an Application
-* Calls between are in square brackets []
-  * [HTTP]/[469 ms] is an HTTP call that took 469 ms
-* Multiple calls are counted explicity
-  * [WEB_SERVICE]/[10:(20 ms, 19 ms, 21 ms, 20 ms, 19 ms, 30 ms, 21 ms, 27 ms, 29 ms, 23 ms)] is a a result of one segment making 10 WEB_SERVICE calls during this Snapshot
-
-# Segment Timeline
-The Timeline column in Segments is a string representation of the waterfall.
-
-* Every character in the timeline represents an interval of time
-* Duration of the time is specified in TimelineResolution column
-* "-" dash character represents execution interval 
-* "^" caret character represents execution interval AND an Exit Call
-* Number (1, 2, 10, 20 and so forth) represents number of seconds
-
-Here is an example for TimelineResolution=1000:
-
-```
-^-------^10--------20----^---30--^-----40---------
-^-------
-         ^-------
-                 ^-------
-                         ^-------
-                                 ^------^
-                                          ^-------
-```
-
-How to read Timeline:
-* First line represents first segment duration of 50304 ms, with 10, 20, 30 and 40 representing seconds, ^ signs showing Exit Calls early in the call, right before 10 seconds, between 20 and 30 seconds and 30 and 40 seconds
-* Other segments are shown below in the waterfall
-
-# Duration Ranges
-The ExecRange column in Snapshot, Segment and Exit Call is calculated using the Duration of the event. 
-
-The dimension calculates using the value of time using the following values:
-* -1: t<0
-* 00: t=0
-* 01: 0<t<=10
-* 02: 10<t<=50
-* 03: 50<t<=100
-* 04: 100<t<=200
-* 05: 200<t<=500
-* 06: 500<t<=1000
-* 07: 1000<t<=2000
-* 08: 2000<t<=5000
-* 09: 5000<t<=10000
-* 10: 10000<t<=15000
-* 11: 15000<t<=20000
-* 12: 20000<t<=50000
-* 13: 50000<t<=100000
-* 14: 100000<t<=150000
-* 15: 150000<t<=200000
-* 16: 200000<t<=300000
-* 17: t>300000
+ | DifferenceController| 
+ | DifferenceApp| 
+ | Difference| 
+ | | RuleType
+ | | RuleSubType
+ | | TierName
+ | | EntityName
+ | | Property
+| EntityName (Count) | 
+
+Here is an example of all differences between two Applications shown in Pivot form:
+
+![](../blob/master/docs/reports/Configuration/100.ConfigDifferences.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/100.ConfigDifferences.Type.png?raw=true)
+
+Here is an example of all DIFFERENT differences between two Applications in tabular form:
+
+![](../blob/master/docs/reports/Configuration/100.ConfigDifferences.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/100.ConfigDifferences.png?raw=true)
