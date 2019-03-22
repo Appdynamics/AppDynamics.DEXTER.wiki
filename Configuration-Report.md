@@ -103,13 +103,13 @@ APM Applications|
 [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
 [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
 DB Applications | 
-[50.DB Application Config](#20db-application-config) | 
+[50.DB Application Config](#50db-application-config) | 
 [51.DB Collector Definitions](#51db-collector-definitions) | 
 [52.DB Custom Metrics](#52db-custom-metrics) | 
 WEB Applications | 
 [60.WEB Application Config](#60web-application-config) | 
 [61.WEB Page Rules](#61web-page-rules) | 
-[62.WEB Synthetic Jobs](#61web-synthetic-jobs) | 
+[62.WEB Synthetic Jobs](#62web-synthetic-jobs) | 
 MOBILE Applications | 
 [70.MOBILE Application Config](#70mobile-application-config) | 
 [71.MOBILE Network Req Rules](#71mobile-network-req-rules) | 
@@ -185,7 +185,7 @@ Description | String | Y | Description of Controller Setting
 Scope | String | Y | Not sure what this is
 Updateable | Boolean | Y | Not sure what this is
 ApplicationID | Integer | | ID of Application in Controller
-ControllerLink | URL | | Link to Controller for this time range
+ControllerLink | URL | | Link to Controller
 
 # 6.Email Alert Templates
 This sheet provides Email Alerts for All Controllers covered by this report.
@@ -194,24 +194,24 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 Name | String | | Name of the template
-OneEmailPerEvent | String | | TODO
-EventLimit | String | | TODO
-To | String | | TODO
-CC | String | | TODO
-BCC | String | | TODO
-TestTo | String | | TODO
-TestCC | String | | TODO
-TestBCC | String | | TODO
-TestLogLevel | String | | TODO
-Headers | String | | TODO
-Subject | String | | TODO
-TextBody | String | | TODO
-HTMLBody | String | | TODO
-IncludeHTMLBody | String | | TODO
-Properties | String | | TODO
-TestProperties | String | | TODO
-EventTypes | String | | TODO
-TemplateID | String | | TODO
+OneEmailPerEvent | Boolean | | Whether event generates one email or many
+EventLimit | Integer | | Limit of number of events generated
+To | String | | Email To
+CC | String | | Email CC
+BCC | String | | Email BCC
+TestTo | String | | Test Email TO
+TestCC | String | | Test Email CC
+TestBCC | String | | Test Email  BCC
+TestLogLevel | String | | Test Log Level 
+Headers | Array | | List of headers
+Subject | String | | Email Subject
+TextBody | String | | Email body in text
+HTMLBody | String | | Email body in HTML
+IncludeHTMLBody | Boolean | | Should email be in HTML
+Properties | Array | | Name/value pairs of custom properties
+TestProperties | Array | | Name/value pairs of custom properties for test
+EventTypes | Array | | List of event types this is assigned to
+TemplateID | Integer | | ID of Email Alert Template
 
 # 7.HTTP Alert Templates
 This sheet provides HTTP Alerts for All Controllers covered by this report.
@@ -219,38 +219,38 @@ This sheet provides HTTP Alerts for All Controllers covered by this report.
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
-Name| 
-Method| 
-Scheme| 
-Host| 
-Port| 
-Path| 
-Query| 
-AuthType| 
-AuthUsername| 
-AuthPassword| 
-Headers| 
-ContentType| 
-FormData| 
-Payload| 
-ConnectTimeout| 
-SocketTimetout| 
-ResponseAny| 
-ResponseNone| 
-TemplateID| 
+Name | String | | Name of the template
+Method | String | | HTTP Method (GET, POST, etc)
+Scheme | String | | HTTP Scheme (HTTP or HTTPS)
+Host | String | | HTTP host of target destination
+Port | Number | | HTTP port of target destination
+Path | String | | HTTP path of target destination
+Query | String | | HTTP query of target destination
+AuthType | String | | Type of HTTP authentication (NONE, BASIC)
+AuthUsername | String | | Username to authenticate with
+AuthPassword | String | | Password to authenticate with
+Headers | Array | | List of HTTP headers to send
+ContentType | String | | HTTP Content type to send
+FormData | Array | | List of HTTP Form parameters to send
+Payload | String | | Payload of the request
+ConnectTimeout | Integer | | Timeout of request connection
+SocketTimeout | Integer | | Timeout of request socket 
+ResponseAny | Array | | List of accepted response content types and statuses
+ResponseNone | Array | | List of accepted response content types and statuses
+TemplateID | Integer | | ID of HTTP Alert Template
 
 # 8.Health Rules Summary
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
-ApplicationName| 
-Type| 
-NumHealthRules| 
-NumPolicies| 
-NumActions| 
-ApplicationID| 
-ControllerLink| 
-ApplicationLink| 
+ApplicationName | String | | Name of Application
+Type | String | | Type of the Application
+NumHealthRules | Integer | | Number of Health rules in Application
+NumPolicies | Integer | | Number of Policies in Application
+NumActions | Integer | | Number of Actions in Application
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller 
+ApplicationLink | Integer | | Link to Application in Controller
 
 # 9.Health Rules
 This sheet provides Health Rule information in all Applications in all Controllers covered by this report.
@@ -293,8 +293,10 @@ AffectedEntitiesRawValue | String | Y | Raw value of the Affected entities of th
 CriticalConditionRawValue | String | Y | Raw value of the Critical Condition entities of this health rule in XML
 WarningConditionRawValue | String | Y | Raw value of the Warning Condition of this health rule in XML
 ApplicationID | Integer | | ID of Application in Controller
+HealthRuleID | Integer | | ID of Health Rule in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
+HealthRuleLink | URL | | Link to Health Rules in Application in Controller
 
 The section for Crit1 is repeated 5 times for Critical and 5 times for Warning. 
 
@@ -307,13 +309,13 @@ Default configuration provides count of Health Rules, grouping them by their Rul
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | RoleType| 
- | | Controller
- | | ApplicationName
- | | RuleName
+ | HRRuleType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | RuleName | | 
  | | | RuleName (Count) | 
- | | | | IsEnabled
  | | | | IsDefault
+ | | | | IsEnabled
  | | | | IsAlwaysEnabled
 
 Here is an example showing non-default Health Rules in multiple Applications:
@@ -332,7 +334,7 @@ This sheet provides Alert and Respond Policies for all Applications of all types
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
-ApplicationName| 
+ApplicationName | String | | Name of Application
 PolicyName| 
 PolicyType| 
 NumActions| 
@@ -374,10 +376,10 @@ AppCrashCLR|
 AppRestart| 
 EventFilterRawValue| 
 EntityFiltersRawValue| 
-ApplicationID| 
-PolicyID| 
-ControllerLink| 
-ApplicationLink| 
+ApplicationID | Integer | | ID of Application in Controller
+PolicyID | Integer | | ID of Policy in Controller
+ControllerLink | URL | | Link to Controller 
+ApplicationLink | Integer | | Link to Application in Controller
 
 # 10.Policies.Type
 This sheet uses data in 10.Policies sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -399,7 +401,7 @@ This sheet provides Alert and Respond Actions for all Applications of all types 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
-ApplicationName| 
+ApplicationName | String | | Name of Application
 ActionName| 
 ActionType| 
 Description| 
@@ -421,10 +423,10 @@ TemplateID|
 CustomType| 
 NumSamples| 
 SampleInterval| 
-ApplicationID| 
+ApplicationID | Integer | | ID of Application in Controller
 ActionID| 
-ControllerLink| 
-ApplicationLink| 
+ControllerLink | URL | | Link to Controller 
+ApplicationLink | Integer | | Link to Application in Controller
 
 # 11.Actions.Type
 This sheet uses data in 11.Actions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -446,7 +448,7 @@ This sheet provides mapping between Alert and Respond Policies and their assigne
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
-ApplicationName| 
+ApplicationName | String | | Name of Application
 PolicyName| 
 PolicyType| 
 ActionName| 
