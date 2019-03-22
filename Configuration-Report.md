@@ -335,47 +335,47 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
-PolicyName| 
-PolicyType| 
-NumActions| 
-Actions| 
-Duration| 
-IsEnabled| 
-IsBatchActionsPerMinute| 
-CreatedBy| 
-ModifiedBy| 
-RequestExperiences| 
-CustomEventFilters| 
-MissingEntities| 
-FilterProperties| 
-MaxRows| 
-ApplicationIDs| 
-BTIDs| 
-TierIDs| 
-NodeIDs| 
-ErrorIDs| 
-NumHRs| 
-HRIDs| 
-HRNames| 
-HRVStartedWarning| 
-HRVStartedCritical| 
-HRVWarningToCritical| 
-HRVCriticalToWarning| 
-HRVContinuesCritical| 
-HRVContinuesWarning| 
-HRVEndedCritical| 
-HRVEndedWarning| 
-HRVCanceledCritical| 
-HRVCanceledWarning| 
-RequestSlow| 
-RequestVerySlow| 
-RequestStall| 
-AllError| 
-AppCrash| 
-AppCrashCLR| 
-AppRestart| 
-EventFilterRawValue| 
-EntityFiltersRawValue| 
+PolicyName | String | | Name of the Policy
+PolicyType | String | | Type of the Policy
+NumActions | Integer | | Number of Actions that use this Policy
+Actions | String | | List of Actions that use this policy, semicolon-delimited
+Duration | Integer | | Duration of Policy in minutes. Not exactly sure what that is
+IsEnabled | Boolean | | Is Policy enabled
+IsBatchActionsPerMinute | Boolean | | Should Policy-triggered Actions be executed in single batch per minute
+CreatedBy | String | | Who created this Policy
+ModifiedBy | String | | Who modified this Policy last
+RequestExperiences | Array | | List of User Experience levels this Policy applies to
+CustomEventFilters | Array | | List of Custom Events this Policy applies to
+MissingEntities | Array | | Not sure what this is
+FilterProperties | String | | Custom filter on the properties. Not sure what this is
+MaxRows | Integer | | Not sure what this is.
+ApplicationIDs | Array | | List of Applications that this Policy applies to
+BTIDs | Array | | List of Business Transactions that this Policy applies to
+TierIDs | Array | | List of Tiers that this Policy applies to 
+NodeIDs | Array | | List of Nodes that this Policy applies to
+ErrorIDs | Array | | List of Errors that this Policy applies to
+NumHRs | Integer | | Number of Health Rules that this Policy applies to
+HRIDs | Array | | List of Health Rules that this Policy applies to
+HRNames | String | | List of Health Rules  that this Policy applies to, semicolon-delimited
+HRVStartedWarning | Boolean | | Is Health Rule Violation Started Warning checked
+HRVStartedCritical | Boolean | |  Is Health Rule Violation Started Critical checked
+HRVWarningToCritical | Boolean | |  Is Health Rule Violation Warning to Critical checked
+HRVCriticalToWarning | Boolean | |  Is Health Rule Violation Critical to Warning checked
+HRVContinuesCritical | Boolean | |  Is Health Rule Violation Continues Critical checked
+HRVContinuesWarning | Boolean | |  Is Health Rule Violation Continues Warning checked
+HRVEndedCritical | Boolean | |  Is Health Rule Violation Ended Critical checked
+HRVEndedWarning | Boolean | |  Is Health Rule Violation Ended Warning checked
+HRVCanceledCritical | Boolean | |  Is Health Rule Violation Cancelled Critical checked
+HRVCanceledWarning | Boolean | |  Is Health Rule Violation Cancelled Warning checked
+RequestSlow | Boolean | | Is Slow Requests Slow checked
+RequestVerySlow | Boolean | | Is Slow Requests Very Slow checked
+RequestStall | Boolean | | Is Slow Requests Stall checked
+AllError | Boolean | | Is Errors checked
+AppCrash | Boolean | | Is Server Crashes JVM Crash checked
+AppCrashCLR | Boolean | | Is Server Crashes CLR Crash checked
+AppRestart | Boolean | | Is Application Changes App Server Restart checked
+EventFilterRawValue | String | | Raw value of the Event Filter object
+EntityFiltersRawValue | String | | Raw value of Entity Filter object
 ApplicationID | Integer | | ID of Application in Controller
 PolicyID | Integer | | ID of Policy in Controller
 ControllerLink | URL | | Link to Controller 
@@ -388,8 +388,17 @@ Default configuration provides TODO.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
-TODO
-
+ | PolicyType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | PolicyName | | 
+ | | Actions | | 
+ | | | PolicyID (Count) | 
+ | | | | IsEnabled
+ | | | | IsBatchActionsPerMinute
+ | | | | NumActions
+ | | | | NumHRs
+ 
 Here is an example showing TODO:
 
 ![](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
@@ -402,29 +411,29 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
-ActionName| 
-ActionType| 
-Description| 
-Priority| 
-IsAdjudicate| 
-AdjudicatorEmail| 
-ScriptPath| 
-LogPaths| 
-ScriptOutputPaths| 
-CollectScriptOutputs| 
-TimeoutMinutes| 
-To| 
-CC| 
-BCC| 
-Subject| 
-CustomProperties| 
-ActionTemplate| 
-TemplateID| 
-CustomType| 
-NumSamples| 
-SampleInterval| 
+ActionName | String | | Name of the Action
+ActionType | String | | Type of the Action (SCRIPT_ACTION, CUSTOM_ACTION, SMS_ACTION, EMAIL_ACTION, HTTP_REQUEST_ACTION, CUSTOM_EMAIL_ACTION, THREAD_DUMP_ACTION)
+Description | String | | Description of the Action
+Priority | Integer | | Priority of the Action
+IsAdjudicate | Boolean | | Is approval of this action required
+AdjudicatorEmail | String | | Email of the person who should approve this action
+ScriptPath | String | | Path to script to execute if ActionType=SCRIPT_ACTION
+LogPaths | String | | Path to log for script output if ActionType=SCRIPT_ACTION
+ScriptOutputPaths | String | | Path to script output if ActionType=SCRIPT_ACTION
+CollectScriptOutputs | Boolean | | Should script outputs be collected
+TimeoutMinutes | Number | | Timeout for script running
+To | String | | Email To
+CC | String | | Email CC
+BCC | String | | Email BCC
+Subject | String | | Email Subject
+CustomProperties | String | | Custom properties to pass into custom action
+ActionTemplate | String | | Chosen HTTP or EMAIL action template 
+TemplateID | Integer | | HTTP or Email Action Template ID 
+CustomType | String | | Type of the Custom Action if ActionType=CUSTOM_ACTION
+NumSamples | Integer | | Number of thread samples if ActionType=THREAD_DUMP_ACTION
+SampleInterval | Integer | | Sample interval if ActionType=THREAD_DUMP_ACTION
 ApplicationID | Integer | | ID of Application in Controller
-ActionID| 
+ActionID | String | | ID of Action in Controller
 ControllerLink | URL | | Link to Controller 
 ApplicationLink | Integer | | Link to Application in Controller
 
@@ -435,7 +444,13 @@ Default configuration provides TODO.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
-TODO
+ | ActionType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | ActionName | | 
+ | | To | | 
+ | | | ActionID (Count) | 
+ | | | | Priority
 
 Here is an example showing TODO:
 
@@ -449,12 +464,12 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
-PolicyName| 
-PolicyType| 
-ActionName| 
-ActionType| 
-PolicyID| 
-ActionID| 
+PolicyName | String | | Name of the Policy
+PolicyType | String | | Type of the Policy
+ActionName | String | | Name of the Action
+ActionType | String | | Type of the Action
+PolicyID | String | | ID of Policy in Controller
+ActionID | String | | ID of Action in Controller
 
 # 20.APM Application Configuration
 This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
