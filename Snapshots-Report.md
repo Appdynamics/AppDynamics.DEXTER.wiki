@@ -103,13 +103,13 @@ APM Applications|
 [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
 [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
 DB Applications | 
-[50.DB Application Config](#20db-application-config) | 
+[50.DB Application Config](#50db-application-config) | 
 [51.DB Collector Definitions](#51db-collector-definitions) | 
 [52.DB Custom Metrics](#52db-custom-metrics) | 
 WEB Applications | 
 [60.WEB Application Config](#60web-application-config) | 
 [61.WEB Page Rules](#61web-page-rules) | 
-[62.WEB Synthetic Jobs](#61web-synthetic-jobs) | 
+[62.WEB Synthetic Jobs](#62web-synthetic-jobs) | 
 MOBILE Applications | 
 [70.MOBILE Application Config](#70mobile-application-config) | 
 [71.MOBILE Network Req Rules](#71mobile-network-req-rules) | 
@@ -223,7 +223,7 @@ Name | String | | Name of the template
 Method | String | | HTTP Method (GET, POST, etc)
 Scheme | String | | HTTP Scheme (HTTP or HTTPS)
 Host | String | | HTTP host of target destination
-Port | String | | HTTP port of target destination
+Port | Number | | HTTP port of target destination
 Path | String | | HTTP path of target destination
 Query | String | | HTTP query of target destination
 AuthType | String | | Type of HTTP authentication (NONE, BASIC)
@@ -245,9 +245,9 @@ Column | Data Type | Compared | Purpose
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 Type | String | | Type of the Application
-NumHealthRules | String | | Number of Health rules in Application
-NumPolicies | String | | Number of Policies in Application
-NumActions | String | | Number of Actions in Application
+NumHealthRules | Integer | | Number of Health rules in Application
+NumPolicies | Integer | | Number of Policies in Application
+NumActions | Integer | | Number of Actions in Application
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller 
 ApplicationLink | Integer | | Link to Application in Controller
@@ -293,8 +293,10 @@ AffectedEntitiesRawValue | String | Y | Raw value of the Affected entities of th
 CriticalConditionRawValue | String | Y | Raw value of the Critical Condition entities of this health rule in XML
 WarningConditionRawValue | String | Y | Raw value of the Warning Condition of this health rule in XML
 ApplicationID | Integer | | ID of Application in Controller
+HealthRuleID | Integer | | ID of Health Rule in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
+HealthRuleLink | URL | | Link to Health Rules in Application in Controller
 
 The section for Crit1 is repeated 5 times for Critical and 5 times for Warning. 
 
@@ -307,13 +309,13 @@ Default configuration provides count of Health Rules, grouping them by their Rul
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | RoleType| 
- | | Controller
- | | ApplicationName
- | | RuleName
+ | HRRuleType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | RuleName | | 
  | | | RuleName (Count) | 
- | | | | IsEnabled
  | | | | IsDefault
+ | | | | IsEnabled
  | | | | IsAlwaysEnabled
 
 Here is an example showing non-default Health Rules in multiple Applications:
