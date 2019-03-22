@@ -472,7 +472,7 @@ PolicyID | String | | ID of Policy in Controller
 ActionID | String | | ID of Action in Controller
 
 # 20.APM Application Configuration
-This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
+This sheet provides Application Configuration information about all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -522,7 +522,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 21.APM BT Discovery Rules
-This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
+This sheet provides Business Transaction Discovery rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -541,7 +541,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 22.APM BT Entry Rules
-This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
+This sheet provides Business Transaction Discovery rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -619,7 +619,7 @@ Here is an example of detail showing the rule registered in multiple Application
 [Full Size](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location2.png?raw=true)
 
 # 23.APM BT Scopes
-This sheet provides Business Transaction Scopes information in all Applications in all Controllers covered by this report.
+This sheet provides Business Transaction Scopes information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -638,7 +638,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 24.APM BT Discovery Rules 2.0
-This sheet provides Business Transaction Discovery 2.0 rules information in all Applications in all Controllers covered by this report.
+This sheet provides Business Transaction Discovery 2.0 rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -661,7 +661,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 25.APM BT Entry Rules 2.0
-This sheet provides Business Transaction Entry 2.0 rules information in all Applications in all Controllers covered by this report.
+This sheet provides Business Transaction Entry 2.0 rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -738,7 +738,7 @@ Here is an example of detail showing the rule that is unassigned to a Scope:
 [Full Size](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location2.png?raw=true)
 
 # 26.APM Backend Discovery Rules
-This sheet provides Backend Discovery rules information in all Applications in all Controllers covered by this report.
+This sheet provides Backend Discovery rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -788,7 +788,7 @@ Here is an example showing variety of non-default rules set by the agent types f
 [Full Size](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type2.png?raw=true)
 
 # 27.APM Custom Exit Rules
-This sheet provides Custom Exit rules information in all Applications in all Controllers covered by this report.
+This sheet provides Custom Exit rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -830,7 +830,7 @@ Here is an example showing couple of custom POCO rules set in an Application:
 [Full Size](../blob/master/docs/reports/Configuration/27.APM.CustomExitRules.Type.png?raw=true)
 
 # 28.APM Tier Settings
-This sheet provides Tier Settings information in all Applications in all Controllers covered by this report.
+This sheet provides Tier Settings information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -850,7 +850,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 29.APM BT Settings
-This sheet provides Business Transaction Settings information in all Applications in all Controllers covered by this report.
+This sheet provides Business Transaction Settings information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -878,7 +878,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 30.APM Agent Properties
-This sheet provides Agent Property information in all Applications in all Controllers covered by this report.
+This sheet provides Agent Property information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -927,7 +927,7 @@ Here is an example showing non-default Agent Properties in multiple Applications
 [Full Size](../blob/master/docs/reports/Configuration/30.AgentProperties.Type.png?raw=true)
  
 # 31.APM Information Points
-This sheet provides Information Point rules information in all Applications in all Controllers covered by this report.
+This sheet provides Information Point rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -947,7 +947,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 32.APM MIDCs
-This sheet provides Method Invocation Data Collector rules information in all Applications in all Controllers covered by this report.
+This sheet provides Method Invocation Data Collector rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -975,7 +975,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 33.APM HTTP DCs
-This sheet provides HTTP Data Collector rules information in all Applications in all Controllers covered by this report.
+This sheet provides HTTP Data Collector rules information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -999,7 +999,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 34.APM Call Graph Settings
-This sheet provides Call Graph Settings information in all Applications in all Controllers covered by this report.
+This sheet provides Call Graph Settings information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -1019,7 +1019,7 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 35.APM Service Endpoint Rules
-This sheet provides Service Endpoint information in all Applications in all Controllers covered by this report.
+This sheet provides Service Endpoint information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
@@ -1040,43 +1040,275 @@ ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
 # 36.APM Developer Mode Nodes
-This sheet provides list of Nodes places in Developer Mode in all Applications in all Controllers covered by this report.
+This sheet provides list of Nodes that are in Developer Mode in all APM Applications in all Controllers covered by this report.
 
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-TierID | String | ID of Tier
-NodeName | String | Name of Node
-NodeID | String | ID of Node
-BTName | String | Name of Business Transaction
-BTID | String | ID of Business Transaction
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier
+TierID | String | | ID of Tier
+NodeName | String | | Name of Node
+NodeID | String | | ID of Node
+BTName | String | | Name of Business Transaction
+BTID | String | | ID of Business Transaction
 
 # 50.DB Application Config
-TODO
+This sheet provides Application Configuration information about all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+NumCollectorDefinitions | Integer | | Number of DB Collector Definitions in Controller
+NumCustomMetrics | String | | Number of DB Custom Metrics in Controller
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 51.DB Collector Definitions
-TODO
+This sheet provides information about all Collector Definitions in all DB Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+CollectorName | String | | Name of Collector
+CollectorType | String | | Type of Collector
+CollectorStatus | String | | Status of Collector
+AgentName | String | | Name of Database Agent that is assigned to serve this Collector
+Host | String | | Hostname of the database server
+Port | Integer | | Port of the database server
+UserName | String | | User name of the user used to access the database server
+IsEnabled | Boolean | | Is this Collector enabled
+IsLoggingEnabled | Boolean | | Is logging enabled on this Collector
+DatabaseName | String | | Not sure what this is for
+FailoverPartner | String | | Not sure what this is for
+SID | String | | SID or Service Name to use to connect
+CustomConnectionString | String | | Custom database connection string specified for Collector
+UseWindowsAuth | Boolean | | Use Windows Authentication to connect to database. SQL Server only
+ConnectAsSysDBA | Boolean | | Connect as SysDBA user. Oracle only
+UseServiceName | Boolean | | Use Service Name to connect. Oracle only (?)
+UseSSL | Boolean | | Use SSL connectivity to OS (?)
+IsEnterpriseDB | Boolean | | Not sure what this means
+IsOSMonitoringEnabled | Boolean | | Is OS  Monitoring enabled
+UseLocalWMI | Boolean | | Use Local WMI to collect OS hardware information. Windows only
+HostOS | String | | Host Operating System
+HostDomain | String | | Host Domain
+HostUserName | String | | Username for Host OS monitoring
+UseCertificateAuth | Boolean | | Use certificate authentication for OS harware monitoring
+SSHPort | Integer | | Port for SSH login for OS monitoring
+DBInstanceID | Integer | | Not sure what this is for
+Region | String | | Not sure what this is
+RemoveLiterals | Boolean | | Not sure what this is
+IsLDAPEnabled | Boolean | | Not sure what this is
+CreatedBy | String | | Who created this Collector
+CreatedOn | DateTime | | When was this Collector created
+ModifiedBy | String | | Who last modified this Collector
+ModifiedOn | DateTime | | When was this Collector last modified
+ConfigID | Integer | | ID of Collector Definition
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 52.DB Custom Metrics
+This sheet provides information about all Database Custom Metrics in all DB Applications in all Controllers covered by this report.
 
-TODO
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+CollectorName | String | | Name of Collector
+CollectorType | String | | Type of Collector
+MetricName | String | | Name of Custom Metric
+Frequency | Integer | | Frequency of execution of the query for this Custom Metric
+Query | String | | SQL query to execute to produce this Custom Metric
+SQLClauseType | String | | Type of SQL clause DML: SELECT, INSERT, UPDATE, DELETE, TRUNCATE; DDL: CREATE, ALTER, DROP; Security: GRANT, REVOKE; Stored Procedures: PROCCALL
+SQLJoinType | String | Join types: INNER, LEFT, RIGHT, FULL, SELF, CROSS
+SQLGroupBy | Boolean | Whether GROUP BY clause is present
+SQLHaving | Boolean | Whether HAVING clause is present
+SQLOrderBy | Boolean | Whether ORDER BY clause is present
+SQLUnion | Boolean | Whether UNION clause is present
+SQLWhere | Boolean | Whether WHERE clause is present
+IsEvent | Boolean | | Not sure what this is
+ConfigID | Integer | | ID of Collector Definition
+MetricID | String | | ID of this Custom Metric
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 60.WEB Application Config
-TODO
+This sheet provides Application Configuration information about all WEB Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+ApplicationDescription | String | | Description of Application
+ApplicationKey | String | | Application Key
+NumPageRulesInclude | Integer | | Number of Include Page Rules
+NumPageRulesExclude | Integer | | Number of Exclude Page Rules
+NumVirtPageRulesInclude | Integer | | Number of Include Virtual Page Rules
+NumVirtPageRulesExclude | Integer | | Number of Exclude Virtual Page Rules
+NumAJAXRulesInclude | Integer | | Number of Include AJAX Rules
+NumAJAXRulesExclude | Integer | | Number of Exclude AJAX Rules
+NumSyntheticJobs | Integer | | Number of Synthetic Jobs
+AgentHTTP | String | | Where to load agent from, HTTP
+AgentHTTPS | String | | Where to load agent from, HTTPS
+GeoHTTP | String | | Custom geo server, HTTP
+GeoHTTPS | String | | Custom geo server, HTTPS
+BeaconHTTP | String | | Where to send EUM beacons, HTTP
+BeaconHTTPS | String | | Where to send EUM beacons, HTTPS
+IsEnabled | Boolean | | Is this EUM Application enabled
+IsXsccEnabled | Boolean | | Is Cross-site scripting enabled
+HostOption | String | | Is the agent hosted by AppDynamics or elsewhere
+AgentCode | String | | Code for adding agent to the web pages
+IsJSErrorEnabled | Boolean | | Is JavaScript error reporting enabled
+IsAJAXErrorEnabled | Boolean | | Is AJAX call error reporting enabled
+IgnoreJSErrors | Array | | List of JavaScript errors to be ignored
+IgnorePageNames | Array | | List of Page Names to be ignored
+IgnoreURLs | Array | | List of URLs to be ignored
+SlowThresholdType | String | | Type of Slow Page Threshold
+SlowThreshold | Integer | | What is considered Slow
+VerySlowThresholdType | String | | Type of Very Slow Page Threshold
+VerySlowThreshold | String | | What is considered Very Slow
+StallThresholdType | String | | Type of Stall Page Threshold
+StallThreshold | String | | What is considered Stall
+Percentiles | String | | List of enabled percentiles for page performance
+SessionTimeout | Integer | | Session timeout setting
+IsIPDisplayed | Boolean | | Is IP Address captured and displayed
+EnableSlowSnapshots | Boolean | | Should Slow Snapshots be enabled
+EnablePeriodicSnapshots | Boolean | | Should Periodic Snapshots be enabled
+EnableErrorSnapshots | Boolean | | Should Error Snapshots be enabled
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 61.WEB Page Rules
-TODO
+This sheet provides information about all Web and Virtual, AJAX Request and IFrame Rules in all WEB Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+ApplicationName | String | | TODO
+RuleName | String | | TODO
+DetectionType | String | | TODO
+EntityCategory | String | | TODO
+IsEnabled | String | | TODO
+IsDefault | String | | TODO
+Priority | String | | TODO
+MatchURL | String | | TODO
+MatchIPAddress | String | | TODO
+MatchMobileApp | String | | TODO
+MatchUserAgent | String | | TODO
+MatchUserAgentType | String | | TODO
+NamingType | String | | TODO
+AnchorType | String | | TODO
+UrlSegments | String | | TODO
+AnchorSegments | String | | TODO
+RegexGroups | String | | TODO
+QueryStrings | String | | TODO
+DomainNameType | String | | TODO
+UseProtocol | String | | TODO
+UseDomain | String | | TODO
+UseURL | String | | TODO
+UseHTTP | String | | TODO
+UseRegex | String | | TODO
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 62.WEB Synthetic Jobs
-TODO
+This sheet provides information about all Web Synthetic Jobs in all WEB Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+ApplicationName | String | | TODO
+JobName | String | | TODO
+JobType | String | | TODO
+IsUserEnabled | String | | TODO
+IsSystemEnabled | String | | TODO
+FailOnError | String | | TODO
+IsPrivateAgent | String | | TODO
+Rate | String | | TODO
+RateUnit | String | | TODO
+Days | String | | TODO
+Browsers | String | | TODO
+Locations | String | | TODO
+NumLocations | String | | TODO
+ScheduleMode | String | | TODO
+URL | String | | TODO
+Script | String | | TODO
+Network | String | | TODO
+Config | String | | TODO
+PerfCriteria | String | | TODO
+CreatedOn | String | | TODO
+CreatedOnUtc | String | | TODO
+UpdatedOn | String | | TODO
+UpdatedOnUtc | String | | TODO
+ApplicationID | Integer | | ID of Application in Controller
+JobID | String | | TODO
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 70.MOBILE Application Config
-TODO
+This sheet provides Application Configuration information about all MOBILE Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+ApplicationName | String | | TODO
+ApplicationDescription | String | | TODO
+ApplicationKey | String | | TODO
+NumNetworkRulesInclude | String | | TODO
+NumNetworkRulesExclude | String | | TODO
+IsEnabled | String | | TODO
+SlowThresholdType | String | | TODO
+SlowThreshold | String | | TODO
+VerySlowThresholdType | String | | TODO
+VerySlowThreshold | String | | TODO
+StallThresholdType | String | | TODO
+StallThreshold | String | | TODO
+Percentiles | String | | TODO
+SessionTimeout | String | | TODO
+CrashThreshold | String | | TODO
+IsIPDisplayed | String | | TODO
+EnableScreenshot | String | | TODO
+AutoScreenshot | String | | TODO
+UseCellular | String | | TODO
+ApplicationID | String | | TODO
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 71.MOBILE Network Req Rules
-TODO
+This sheet provides information about all Mobile Network Request Rules in all WEB Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | --
+Controller | URL | | Controller that was queried
+ApplicationName | String | | TODO
+RuleName | String | | TODO
+DetectionType | String | | TODO
+IsEnabled | String | | TODO
+IsDefault | String | | TODO
+Priority | String | | TODO
+MatchURL | String | | TODO
+MatchIPAddress | String | | TODO
+MatchMobileApp | String | | TODO
+MatchUserAgent | String | | TODO
+MatchUserAgentType | String | | TODO
+NamingType | String | | TODO
+AnchorType | String | | TODO
+UrlSegments | String | | TODO
+AnchorSegments | String | | TODO
+RegexGroups | String | | TODO
+QueryStrings | String | | TODO
+DomainNameType | String | | TODO
+UseProtocol | String | | TODO
+UseDomain | String | | TODO
+UseURL | String | | TODO
+UseHTTP | String | | TODO
+UseRegex | String | | TODO
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 100.Config Differences
 This sheet shows differences between all configuration rules, including missing and extra values.
@@ -1112,15 +1344,15 @@ Default configuration provides breakdown of Rules by Type summarized by differen
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | DifferenceController| 
- | DifferenceApp| 
- | Difference| 
- | | RuleType
- | | RuleSubType
- | | TierName
- | | EntityName
- | | Property
-| EntityName (Count) | 
+ | DifferenceController | | |
+ | DifferenceApp | | |
+ | Difference | | |
+ | | RuleType | | 
+ | | RuleSubType | | 
+ | | TierName | | 
+ | | EntityName | | 
+ | | Property | | 
+ | | | EntityName (Count) | 
 
 Here is an example of all differences between two Applications shown in Pivot form:
 
