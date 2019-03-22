@@ -768,12 +768,12 @@ Default configuration provides breakdown of Backend Discovery by Exit Type, grou
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | ExitType| 
- | | Controller
- | | ApplicationName
- | | AgentType
- | | TierName
- | | RuleName
+ | ExitType | | | 
+ | | Controller | |
+ | | ApplicationName | |
+ | | AgentType | |
+ | | TierName | |
+ | | RuleName | |
  | | | RuleName (Count) | 
  | | | | IsEnabled
 
@@ -816,12 +816,12 @@ Default configuration provides breakdown of Custom Exit rules by Exit Type, grou
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | ExitType| 
- | | Controller
- | | ApplicationName
- | | AgentType
- | | TierName
- | | RuleName
+ | ExitType | | |
+ | | Controller | |
+ | | ApplicationName | |
+ | | AgentType | |
+ | | TierName | |
+ | | RuleName | |
  | | | RuleName (Count) | 
 
 Here is an example showing couple of custom POCO rules set in an Application:
@@ -912,12 +912,12 @@ Default configuration provides view into Agent Properties, grouping them by thei
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | PropertyType| 
- | | Controller
- | | ApplicationName
- | | AgentType
- | | TierName
- | | PropertyName
+ | PropertyType | | |
+ | | Controller | |
+ | | ApplicationName | |
+ | | AgentType | |
+ | | TierName | |
+ | | PropertyName | |
  | | | PropertyName (Count) | 
  | | | | IsDefault
 
