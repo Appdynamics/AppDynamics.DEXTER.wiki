@@ -1,63 +1,114 @@
 # Overview
-Configuration report provides information about Controller Settings and per-Application configuration.
+Configuration report provides information about Controller Settings and Application configuration for all Application types.
 
-It also shows differences between various configuration entities as compared against either an empty Application or one of the Applications in the Controller.
+It also shows differences between various configuration entities as compared against either an empty APM Application or one of the APM Applications in the Controller.
+
+Configuration report is produced when:
+* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+* Configuration is extracted via [Input.Configuration](Job-File#configuration-boolean)=`true`
+* Report is requested via [Output.Configuration](Job-File#configuration-boolean-1)=`true`
 
 # Report File Locations
-Configuration report is produced when Input\Configuration=True and Output.Configuration=True. 
+Configuration report has the following file name:
 
-Configuration report has the following file format `Report\Configuration.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+    Report\Configuration.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-For example, `Configuration.demo2Ecommerce.2017091914-2017091916.xlsx`
+For example:
+
+    Configuration.demo2Ecommerce.2017091914-2017091916.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
 
-* Report\CFG\agent.properties.csv
-* Report\CFG\application.configuration.csv
-* Report\CFG\backend.rules.csv
-* Report\CFG\btdiscovery.rules.csv
-* Report\CFG\btentry.rules.csv
-* Report\CFG\bts.configuration.csv
-* Report\CFG\callgraphs.configuration.csv
+Controller:
 * Report\CFG\controller.settings.csv
-* Report\CFG\customexit.rules.csv
-* Report\CFG\datacollectors.http.csv
-* Report\CFG\datacollectors.midc.csv
-* Report\CFG\healthrules.csv
-* Report\CFG\infopoints.csv
-* Report\CFG\tiers.configuration.csv
-* Report\CFG\devmodenodes.csv
+* Report\CFG\templates.email.csv
+* Report\CFG\templates.http.csv
+
+All Application Types:
+* Report\CFGAPP\actions.csv
+* Report\CFGAPP\application.config.healthrules.csv
+* Report\CFGAPP\healthrules.csv
+* Report\CFGAPP\policies.csv
+* Report\CFGAPP\policy.to.action.csv
+
+APM:
+* Report\CFGAPM\application.config.apm.csv
+* Report\CFGAPM\agent.properties.csv
+* Report\CFGAPM\backend.rules.csv
+* Report\CFGAPM\btdiscovery.rules.2.0.csv
+* Report\CFGAPM\btdiscovery.rules.csv
+* Report\CFGAPM\btentry.rules.2.0.csv
+* Report\CFGAPM\btentry.rules.csv
+* Report\CFGAPM\btentry.scopes.csv
+* Report\CFGAPM\bts.configuration.csv
+* Report\CFGAPM\callgraphs.configuration.csv
+* Report\CFGAPM\customexit.rules.csv
+* Report\CFGAPM\datacollectors.http.csv
+* Report\CFGAPM\datacollectors.midc.csv
+* Report\CFGAPM\devmode.nodes.csv
+* Report\CFGAPM\infopoints.csv
+* Report\CFGAPM\sep.rules.csv
+* Report\CFGAPM\tiers.configuration.csv
 * Report\CMPR\configuration.differences.csv
 
-# Report Contents
-Data | Pivot
--- | -- 
-[1.Parameters](#1parameters) | 
-[2.Contents](#2contents) | 
-[3.Controllers](#3controllers) | 
-[4.Controller Settings](#4controller-settings) |
-[5.Application Configuration](#5application-configuration) |
-[6.BT Discovery Rules](#6bt-discovery-rules) |
-[7.BT Entry Rules](#7bt-entry-rules) | [7.BT Entry Rules.Type](#7bt-entry-rulestype) <br/> [7.BT Entry Rules.Location](#7bt-entry-ruleslocation)
-[8.BT Scopes](#8bt-scopes) |
-[9.BT Discovery Rules 2.0](#9bt-discovery-rules-20) |
-[10.BT Entry Rules 2.0](#10bt-entry-rules-20) | [10.BT Entry Rules 2.0.Type](#10bt-entry-rules-20type) <br/> [10.BT Entry Rules 2.0.Location](#10bt-entry-rules-20location)
-[11.Backend Discovery Rules](#11backend-discovery-rules) | [11.Backend Discovery Rules.Type](#11backend-discovery-rulestype)
-[12.Custom Exit Rules](#12custom-exit-rules) | [12.Custom Exit Rules.Type](#12custom-exit-rulestype)
-[13.Health Rules](#13health-rules) | [13.Health Rules.Type](#13health-rulestype)
-[14.Tier Settings](#14tier-settings) |
-[15.BT Settings](#15bt-settings) |
-[16.Agent Properties](#16agent-properties) | [16.Agent Properties.Type](#16agent-propertiestype)
-[17.Information Points](#17information-points) |
-[18.MIDCs](#18midcs) |
-[19.HTTP DCs](#19http-dcs) |
-[20.Call Graph Settings](#20call-graph-settings) |
-[21.Service Endpoint Rules](#21service-endpoint-rules) |
-[22.Developer Mode Nodes](#22developer-mode-nodes) |
-[30.Config Differences](#30config-differences) | [30.Config Differences.Type](#30config-differencestype)
+DB: 
+* Report\CFGDB\application.config.db.csv
+* Report\CFGDB\collectordefinitions.csv
+* Report\CFGDB\custommetrics.csv
 
-## 1.Parameters
+MOBILE: 
+* Report\CFGMOBILE\application.config.mobile.csv
+* Report\CFGMOBILE\networkrules.csv
+
+WEB:
+* Report\CFGWEB\application.config.web.csv
+* Report\CFGWEB\pagerules.csv
+* Report\CFGWEB\syntheticjobs.csv
+
+# Report Contents
+Type | Data | Pivot
+-- | -- | -- 
+General |[1.Parameters](#1parameters) | 
+ | [2.Contents](#2contents) | 
+ | [3.Controllers](#3controllers) | 
+ | [4.Applications.All](#4applicationsall) | 
+Controller-Wide | [4.Controller Settings](#4controller-settings) |
+Alerting | [6.Email Alert Templates](#6email-alert-templates) | 
+ | [7.HTTP Alert Templates](#7-http-alert-templates) | 
+ | [8.Health Rules Summary](#8-health-rules-summary) | 
+ | [9.Health Rules](#9health-rules) | [9.Health Rules.Type](#9health-rulestype)
+ | [10.Policies](#10policies) | [10.Policies.Type](#10policies-type)
+ | [11.Actions](#11actions) | [11.Actions.Type](#11actions-type)
+ | [12.Policy Actions](#12policy-actions) | 
+APM Applications| [20.APM Application Config](#20apm-application-configuration) | 
+ | [21.APM BT Discovery Rules](#21apm-bt-discovery-rules) | 
+ | [22.APM BT Entry Rules](#12apm-bt-entry-rules-20) | [22.APM BT Entry Rules.Type](#22apm-bt-entry-rules-20type), [22.APM BT Entry Rules.Location](#22apm-bt-entry-rules-20location)
+ | [23.APM BT Scopes](#23apm-bt-scopes) | 
+ | [24.APM BT Discovery Rules 2.0](#24apm-bt-discovery-rules-20) | 
+ | [25.APM BT Entry Rules 2.0](#25apm-bt-entry-rules-20) | [25.APM BT Entry 2.0.Type](#25apm-bt-entry-rules-20type), [25.APM BT Entry 2.0.Location](#25apm-bt-entry-rules-20location)
+ | [26.APM Backend Discovery Rules](#26apm-backend-discovery-rules) | [26.APM Backend Disc Rules.Type](#26apm=backend-discovery-rulestype)
+ | [27.APM Custom Exit Rules](#27apm-custom-exit-rules) | [27.APM Custom Exit Rules.Type](#27apm-custom-exit-rulestype)
+ | [28.APM Tier Settings](#28apm-tier-settings) | 
+ | [29.APM BT Settings](#29apm-bt-settings) | 
+ | [30.APM Agent Properties](#30apm-agent-properties) | [30.APM Agent Properties.Type](#30apm-agent-propertiestype)
+ | [31.APM Information Points](#31apm-information-points) | 
+ | [32.APM MIDCs](#32apm-midcs) | 
+ | [33.APM HTTP DCs](#33apm-http-dcs) | 
+ | [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
+ | [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
+ | [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
+DB Applications | [50.DB Application Config](#20db-application-config) | 
+ | [51.DB Collector Definitions](#51db-collector-definitions) | 
+ | [52.DB Custom Metrics](#52db-custom-metrics) | 
+WEB Applications | [60.WEB Application Config](#60web-application-config) | 
+ | [61.WEB Page Rules](#61web-page-rules) | 
+ | [62.WEB Synthetic Jobs](#61web-synthetic-jobs) | 
+MOBILE Applications | [70.MOBILE Application Config](#70mobile-application-config) | 
+ | [71.MOBILE Network Req Rules](#71mobile-network-req-rules) | 
+Differences | [100.Config Differences](#100config-differences) | [100.Config Differences.Type](#100config-differencestype)
+
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -66,9 +117,10 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+# 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet's tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -76,18 +128,44 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of All Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 4.Controller Settings
+# 4.Applications.All
+This sheet lists all Applications of any Type in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+Description | String | Description of Application, if set
+Type | String | Type of the Application
+Types | Array | Types of Application in this application. Most commonly seen are APM and WEB grouped together
+CreatedBy | String | Who created this Application
+CreatedOn | DateTime | When the Application was created, local time
+CreatedOnUtc | DateTime | When the Application was created, UTC time
+UpdatedBy | String | Who updated this Application last
+UpdatedOn | DateTime | When the Application was updated, local time
+UpdatedOnUtc | DateTime | When the Application was updated, UTC time
+ApplicationID | Integer | ID of Application in Controller
+ParentApplicationID | Integer | ID of Parent Application. Used by MOBILE Applications
+
+# 4.Controller Settings
 This sheet provides Controller settings information in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -100,9 +178,289 @@ Scope | String | Y | Not sure what this is
 Updateable | Boolean | Y | Not sure what this is
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller for this time range
-ApplicationLink | URL | | Link to Application in Controller for this time range
 
-## 5.Application Configuration
+# 6.Email Alert Templates
+This sheet provides Email Alerts for All Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+Name | | | 
+OneEmailPerEvent | | | 
+EventLimit | | | 
+To | | | 
+CC | | | 
+BCC | | | 
+TestTo | | | 
+TestCC | | | 
+TestBCC | | | 
+TestLogLevel | | | 
+Headers | | | 
+Subject | | | 
+TextBody | | | 
+HTMLBody | | | 
+IncludeHTMLBody | | | 
+Properties | | | 
+TestProperties | | | 
+EventTypes | | | 
+TemplateID | | | 
+
+# 7.HTTP Alert Templates
+This sheet provides HTTP Alerts for All Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+Name | | | 
+Method | | | 
+Scheme | | | 
+Host | | | 
+Port | | | 
+Path | | | 
+Query | | | 
+AuthType | | | 
+AuthUsername | | | 
+AuthPassword | | | 
+Headers | | | 
+ContentType | | | 
+FormData | | | 
+Payload | | | 
+ConnectTimeout | | | 
+SocketTimetout | | | 
+ResponseAny | | | 
+ResponseNone | | | 
+TemplateID | | | 
+
+# 8.Health Rules Summary
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | | | 
+Type | | | 
+NumHealthRules | | | 
+NumPolicies | | | 
+NumActions | | | 
+ApplicationID | | | 
+ControllerLink | | | 
+ApplicationLink | | | 
+
+# 9.Health Rules
+This sheet provides Health Rule information in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+RuleName | String | | Name of the rule
+Description | String | Y | Description of the rule
+IsEnabled | Boolean | Y | Is the rule enabled
+IsDefault | Boolean | Y | Is the rule considered default
+IsAlwaysEnabled | Boolean | Y | Is the rule always enabled
+Schedule | String | Y | Schedule of the rule execution, if IsAlwaysEnabled is not true
+DurationOfEvalPeriod | Integer | Y | Duration of evaluation period
+WaitTimeAfterViolation | Integer | Y | How long to wait until reevaluation
+HRRuleType | String | Y | Type of the entity this rule targets
+AffectsEntityType | String | Y | Type of the entities this rule affects
+AffectsEntityMatchCriteria | String | Y | Entity match criteria for entities this rule affects
+AffectsEntityMatchType | String | Y | Entity match criteria evaluation operator
+AffectsEntityMatchPattern | String | Y | Entity match criteria evaluation pattern
+AffectsEntityMatchIsInverse | String | Y | Is Entity match criteria considered a NOT
+CriticalEntityConditionType | String | Y | Type of condition evaluation. Either AND or OR
+CriticalNumConditions | String | Y | Number of conditions 
+CriticalAggregateType | String | Y | Type of aggregation for the Entities
+WarningEntityConditionType | String | Y | Type of condition evaluation. Either AND or OR
+WarningNumConditions | String | Y | Number of conditions
+WarningAggregateType | String | Y | Type of aggregation for the Entities
+Crit1Name | String | Y | Name of the condition
+Crit1MetricFunction | String | Y | Type of the metric value (VALUE, COUNT, etc)
+Crit1MetricName | String | Y | Metric being evaluated
+Crit1Type | String | Y | Type of comparison
+Crit1Operator | String | Y | Operator of comparison
+Crit1Value | String | Y | Value of comparison
+Crit1Expression | String | Y | Expression used to compare, if used
+Crit1BaselineUsed | String | Y | Which baseline is used for comparison
+Crit1TriggerOnNoData | String | Y | Should this condition trigger on no data
+Crit1MetricExpressionConfig | String | Y | Raw value of this condition in XML
+AffectedEntitiesRawValue | String | Y | Raw value of the Affected entities of this health rule in XML
+CriticalConditionRawValue | String | Y | Raw value of the Critical Condition entities of this health rule in XML
+WarningConditionRawValue | String | Y | Raw value of the Warning Condition of this health rule in XML
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+The section for Crit1 is repeated 5 times for Critical and 5 times for Warning. 
+
+If your health rule has more than 5 criteria, they are going to be in the CriticalConditionRawValue and WarningConditionRawValue
+
+# 9.Health Rules.Type
+This sheet uses data in 9.Health Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides count of Health Rules, grouping them by their Rule Type and Rule Name.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsEnabled
+ | | | | IsDefault
+ | | | | IsAlwaysEnabled
+ | RoleType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
+
+Here is an example showing non-default Health Rules in multiple Applications:
+
+![](../blob/master/docs/reports/Configuration/9.HealthRules.Type1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/9.HealthRules.Type1.png?raw=true)
+
+Here is an example showing all non-default, enabled Health Rules in 3 Controllers:
+
+![](../blob/master/docs/reports/Configuration/9.HealthRules.Type2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/9.HealthRules.Type2.png?raw=true)
+
+# 10.Policies
+This sheet provides Alert and Respond Policies for all Applications of all types in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | | | 
+PolicyName | | | 
+PolicyType | | | 
+NumActions | | | 
+Actions | | | 
+Duration | | | 
+IsEnabled | | | 
+IsBatchActionsPerMinute | | | 
+CreatedBy | | | 
+ModifiedBy | | | 
+RequestExperiences | | | 
+CustomEventFilters | | | 
+MissingEntities | | | 
+FilterProperties | | | 
+MaxRows | | | 
+ApplicationIDs | | | 
+BTIDs | | | 
+TierIDs | | | 
+NodeIDs | | | 
+ErrorIDs | | | 
+NumHRs | | | 
+HRIDs | | | 
+HRNames | | | 
+HRVStartedWarning | | | 
+HRVStartedCritical | | | 
+HRVWarningToCritical | | | 
+HRVCriticalToWarning | | | 
+HRVContinuesCritical | | | 
+HRVContinuesWarning | | | 
+HRVEndedCritical | | | 
+HRVEndedWarning | | | 
+HRVCanceledCritical | | | 
+HRVCanceledWarning | | | 
+RequestSlow | | | 
+RequestVerySlow | | | 
+RequestStall | | | 
+AllError | | | 
+AppCrash | | | 
+AppCrashCLR | | | 
+AppRestart | | | 
+EventFilterRawValue | | | 
+EntityFiltersRawValue | | | 
+ApplicationID | | | 
+PolicyID | | | 
+ControllerLink | | | 
+ApplicationLink | | | 
+
+# 10.Policies.Type
+This sheet uses data in 10.Policies sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides TODO.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsEnabled
+ | | | | IsDefault
+ | | | | IsAlwaysEnabled
+ | RoleType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
+
+Here is an example showing TODO:
+
+![](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+
+# 11.Actions
+This sheet provides Alert and Respond Actions for all Applications of all types in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | | | 
+ActionName | | | 
+ActionType | | | 
+Description | | | 
+Priority | | | 
+IsAdjudicate | | | 
+AdjudicatorEmail | | | 
+ScriptPath | | | 
+LogPaths | | | 
+ScriptOutputPaths | | | 
+CollectScriptOutputs | | | 
+TimeoutMinutes | | | 
+To | | | 
+CC | | | 
+BCC | | | 
+Subject | | | 
+CustomProperties | | | 
+ActionTemplate | | | 
+TemplateID | | | 
+CustomType | | | 
+NumSamples | | | 
+SampleInterval | | | 
+ApplicationID | | | 
+ActionID | | | 
+ControllerLink | | | 
+ApplicationLink | | | 
+
+# 11.Actions.Type
+This sheet uses data in 11.Actions sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides TODO.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | | | IsEnabled
+ | | | | IsDefault
+ | | | | IsAlwaysEnabled
+ | RoleType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | RuleName | | 
+ | | | RuleName (Count) | 
+
+Here is an example showing TODO:
+
+![](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/TODO.png?raw=true)
+
+# 12.Policy Actions
+This sheet provides mapping between Alert and Respond Policies and their assigned actions for all Applications of all types in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | | | 
+PolicyName | | | 
+PolicyType | | | 
+ActionName | | | 
+ActionType | | | 
+PolicyID | | | 
+ActionID | | | 
+
+# 20.APM Application Configuration
 This sheet provides Application Configuration information about all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -152,7 +510,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 6.BT Discovery Rules
+# 21.APM BT Discovery Rules
 This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -171,7 +529,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 7.BT Entry Rules
+# 22.APM BT Entry Rules
 This sheet provides Business Transaction Discovery rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -199,7 +557,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 7.BT Entry Rules.Type
+# 22.APM BT Entry Rules.Type
 This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of BT Entry Rules by Entry Point Type, groups them by their Agent Type and Tier Name.
@@ -218,10 +576,10 @@ Columns | Rows | Values | Filters
 
 Here is an example showing variety of rules for various APM agent types:
  
-![](../blob/master/docs/reports/Configuration/7.BTEntryRules.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/7.BTEntryRules.Type.png?raw=true)
+![](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Type.png?raw=true)
 
-## 7.BT Entry Rules.Location
+# 22.APM BT Entry Rules.Location
 This sheet uses data in 7.BT Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
@@ -241,15 +599,15 @@ Columns | Rows | Values | Filters
 
 Here is an example of report showing single rule registered in 3 controllers, 116 Applications, and various detected Business Transactions:
 
-![](../blob/master/docs/reports/Configuration/7.BTEntryRules.Location1.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/7.BTEntryRules.Location1.png?raw=true)
+![](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location1.png?raw=true)
 
 Here is an example of detail showing the rule registered in multiple Applications:
 
-![](../blob/master/docs/reports/Configuration/7.BTEntryRules.Location2.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/7.BTEntryRules.Location2.png?raw=true)
+![](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/22.APM.BTEntryRules.Location2.png?raw=true)
 
-## 8.BT Scopes
+# 23.APM BT Scopes
 This sheet provides Business Transaction Scopes information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -268,7 +626,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 9.BT Discovery Rules 2.0
+# 24.APM BT Discovery Rules 2.0
 This sheet provides Business Transaction Discovery 2.0 rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -291,7 +649,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 10.BT Entry Rules 2.0
+# 25.APM BT Entry Rules 2.0
 This sheet provides Business Transaction Entry 2.0 rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -318,7 +676,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 10.BT Entry Rules 2.0.Type
+# 25.APM BT Entry Rules 2.0.Type
 This sheet uses data in 10.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of BT Entry by Entry Point Type, groups them by their Agent Type and Tier Name.
@@ -337,10 +695,10 @@ Columns | Rows | Values | Filters
 
 Here is an example showing variety of rules for various APM agent types:
 
-![](../blob/master/docs/reports/Configuration/10.BTEntryRules2.0.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/10.BTEntryRules2.0.Type.png?raw=true)
+![](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Type.png?raw=true)
 
-## 10.BT Entry Rules 2.0.Location
+# 25.APM BT Entry Rules 2.0.Location
 This sheet uses data in 10.BT Entry Rules 2.0 sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides shows which rule is registered in which Application(s) an in which Controller(s), and provides count of rules in each and number of detected Business Transactions
@@ -360,15 +718,15 @@ Columns | Rows | Values | Filters
 
 Here is an example of report showing some rule under the Default Scope registered in  2 controllers and 2 Applications, and various detected Business Transactions:
 
-![](../blob/master/docs/reports/Configuration/10.BTEntryRules2.0.Location1.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/10.BTEntryRules2.0.Location1.png?raw=true)
+![](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location1.png?raw=true)
 
 Here is an example of detail showing the rule that is unassigned to a Scope:
 
-![](../blob/master/docs/reports/Configuration/10.BTEntryRules2.0.Location2.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/10.BTEntryRules2.0.Location2.png?raw=true)
+![](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/25.APM.BTEntryRules2.0.Location2.png?raw=true)
 
-## 11.Backend Discovery Rules
+# 26.APM Backend Discovery Rules
 This sheet provides Backend Discovery rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -392,7 +750,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 11.Backend Discovery Rules.Type
+# 26.APM Backend Discovery Rules.Type
 This sheet uses data in 11.Backend Discovery Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Backend Discovery by Exit Type, groups them by their Agent Type and Tier Name.
@@ -410,15 +768,15 @@ Columns | Rows | Values | Filters
 
 Here is an example showing variety of non-default rules set by the agent types:
 
-![](../blob/master/docs/reports/Configuration/11.BackendDiscoveryRules.Type1.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/11.BackendDiscoveryRules.Type1.png?raw=true)
+![](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type1.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type1.png?raw=true)
 
 Here is an example showing variety of non-default rules set by the agent types for 3 Controllers:
 
-![](../blob/master/docs/reports/Configuration/11.BackendDiscoveryRules.Type2.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/11.BackendDiscoveryRules.Type2.png?raw=true)
+![](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type2.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/26.APM.BackendDiscoveryRules.Type2.png?raw=true)
 
-## 12.Custom Exit Rules
+# 27.APM Custom Exit Rules
 This sheet provides Custom Exit rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -440,7 +798,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 12.Custom Exit Rules.Type
+# 27.APM Custom Exit Rules.Type
 This sheet uses data in 12.Custom Exit Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Custom Exit rules by Exit Type, groups them by their Agent Type and Tier Name.
@@ -457,84 +815,10 @@ Columns | Rows | Values | Filters
 
 Here is an example showing couple of custom POCO rules set in an Application:
 
-![](../blob/master/docs/reports/Configuration/12.CustomExitRules.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/12.CustomExitRules.Type.png?raw=true)
+![](../blob/master/docs/reports/Configuration/27.APM.CustomExitRules.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/27.APM.CustomExitRules.Type.png?raw=true)
 
-## 13.Health Rules
-This sheet provides Health Rule information in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Compared | Purpose
--- | -- | -- | -- 
-Controller | URL | | Controller that was queried
-ApplicationName | String | | Name of Application
-RuleName | String | | Name of the rule
-Description | String | Y | Description of the rule
-IsEnabled | Boolean | Y | Is the rule enabled
-IsDefault | Boolean | Y | Is the rule considered default
-IsAlwaysEnabled | Boolean | Y | Is the rule always enabled
-Schedule | String | Y | Schedule of the rule execution, if IsAlwaysEnabled is not true
-DurationOfEvalPeriod | Integer | Y | Duration of evaluation period
-WaitTimeAfterViolation | Integer | Y | How long to wait until reevaluation
-HRRuleType | String | Y | Type of the entity this rule targets
-AffectsEntityType | String | Y | Type of the entities this rule affects
-AffectsEntityMatchCriteria | String | Y | Entity match criteria for entities this rule affects
-AffectsEntityMatchType | String | Y | Entity match criteria evaluation operator
-AffectsEntityMatchPattern | String | Y | Entity match criteria evaluation pattern
-AffectsEntityMatchIsInverse | String | Y | Is Entity match criteria considered a NOT
-CriticalEntityConditionType | String | Y | Type of condition evaluation. Either AND or OR
-CriticalNumConditions | String | Y | Number of conditions 
-CriticalAggregateType | String | Y | Type of aggregation for the Entities
-WarningEntityConditionType | String | Y | Type of condition evaluation. Either AND or OR
-WarningNumConditions | String | Y | Number of conditions
-WarningAggregateType | String | Y | Type of aggregation for the Entities
-Crit1Name | String | Y | Name of the condition
-Crit1MetricFunction | String | Y | Type of the metric value (VALUE, COUNT, etc)
-Crit1MetricName | String | Y | Metric being evaluated
-Crit1Type | String | Y | Type of comparison
-Crit1Operator | String | Y | Operator of comparison
-Crit1Value | String | Y | Value of comparison
-Crit1Expression | String | Y | Expression used to compare, if used
-Crit1BaselineUsed | String | Y | Which baseline is used for comparison
-Crit1TriggerOnNoData | String | Y | Should this condition trigger on no data
-Crit1MetricExpressionConfig | String | Y | Raw value of this condition in XML
-AffectedEntitiesRawValue | String | Y | Raw value of the Affected entities of this health rule in XML
-CriticalConditionRawValue | String | Y | Raw value of the Critical Condition entities of this health rule in XML
-WarningConditionRawValue | String | Y | Raw value of the Warning Condition of this health rule in XML
-ApplicationID | Integer | | ID of Application in Controller
-ControllerLink | URL | | Link to Controller
-ApplicationLink | URL | | Link to Application in Controller
-
-The section for Crit1 is repeated 5 times for Critical and 5 times for Warning. 
-
-If your health rule has more than 5 criteria, they are going to be in the CriticalConditionRawValue and WarningConditionRawValue
-
-## 13.Health Rules.Type
-This sheet uses data in 13.Health Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides count of Health Rules, grouping them by their Rule Type and Rule Name.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | | | IsEnabled
- | | | | IsDefault
- | | | | IsAlwaysEnabled
- | RoleType | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | RuleName | | 
- | | | RuleName (Count) | 
-
-Here is an example showing non-default Health Rules in multiple Applications:
-
-![](../blob/master/docs/reports/Configuration/13.HealthRules.Type1.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/13.HealthRules.Type1.png?raw=true)
-
-Here is an example showing all non-default, enabled Health Rules in 3 Controllers:
-
-![](../blob/master/docs/reports/Configuration/13.HealthRules.Type2.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/13.HealthRules.Type2.png?raw=true)
-
-## 14.Tier Settings
+# 28.APM Tier Settings
 This sheet provides Tier Settings information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -554,7 +838,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 15.BT Settings
+# 29.APM BT Settings
 This sheet provides Business Transaction Settings information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -582,7 +866,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 16.Agent Properties
+# 30.Agent Properties
 This sheet provides Agent Property information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -610,7 +894,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 16.Agent Properties.Type
+# 30.APM Agent Properties.Type
 This sheet uses data in 16.Agent Properties sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides view into Agent Properties, grouping them by their Tier Name and Agent Type.
@@ -628,10 +912,10 @@ Columns | Rows | Values | Filters
 
 Here is an example showing non-default Agent Properties in multiple Applications and/or Tiers:
 
-![](../blob/master/docs/reports/Configuration/16.AgentProperties.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Configuration/16.AgentProperties.Type.png?raw=true)
+![](../blob/master/docs/reports/Configuration/30.AgentProperties.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Configuration/30.AgentProperties.Type.png?raw=true)
  
-## 17.Information Points
+# 31.APM Information Points
 This sheet provides Information Point rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -651,7 +935,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 18.MIDCs
+# 32.APM MIDCs
 This sheet provides Method Invocation Data Collector rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -679,7 +963,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 19.HTTP DCs
+# 33.APM HTTP DCs
 This sheet provides HTTP Data Collector rules information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -703,7 +987,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 20.Call Graph Settings
+# 34.APM Call Graph Settings
 This sheet provides Call Graph Settings information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -723,7 +1007,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 21.Service Endpoint Rules
+# 35.APM Service Endpoint Rules
 This sheet provides Service Endpoint information in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -744,7 +1028,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-## 22.Developer Mode Nodes
+# 36.APM Developer Mode Nodes
 This sheet provides list of Nodes places in Developer Mode in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -758,7 +1042,7 @@ NodeID | String | ID of Node
 BTName | String | Name of Business Transaction
 BTID | String | ID of Business Transaction
 
-## 30.Config Differences
+# 100.Config Differences
 This sheet shows differences between all configuration rules, including missing and extra values.
 
 Record with Difference=DIFFERENT means that the rule was present in both Applications being compared, and it's value in Property is different.
@@ -785,7 +1069,7 @@ Property | String | Name of the property that is different, missing or extra
 ReferenceValue | String | Value of property in reference Application that is being compared to
 DifferenceValue | String | Value of property in Application that is being compared
 
-## 30.Config Differences.Type
+# 100.Config Differences.Type
 This sheet uses data in 30.Config Differences sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Rules by Type summarized by difference type in all Controllers and Applications
