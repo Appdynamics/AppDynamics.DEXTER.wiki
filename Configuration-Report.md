@@ -69,14 +69,14 @@ WEB:
 # Report Contents
 Data | Pivot
 -- | -- 
-General | 
+General | ---
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Applications.All](#4applicationsall) | 
-Controller-Wide | 
+Controller-Wide | ---
 [5.Controller Settings](#5controller-settings) |
-Alerting | 
+Alerting | ---
 [6.Email Alert Templates](#6email-alert-templates) | 
 [7.HTTP Alert Templates](#7http-alert-templates) | 
 [8.Health Rules Summary](#8health-rules-summary) | 
@@ -84,7 +84,7 @@ Alerting |
 [10.Policies](#10policies) | [10.Policies.Type](#10policiestype)
 [11.Actions](#11actions) | [11.Actions.Type](#11actionstype)
 [12.Policy Actions](#12policy-actions) | 
-APM Applications| 
+APM Applications | ---
 [20.APM Application Config](#20apm-application-configuration) | 
 [21.APM BT Discovery Rules](#21apm-bt-discovery-rules) | 
 [22.APM BT Entry Rules](#22apm-bt-entry-rules) | [22.APM BT Entry Rules.Type](#22apm-bt-entry-rulestype), [22.APM BT Entry Rules.Location](#22apm-bt-entry-ruleslocation)
@@ -102,18 +102,18 @@ APM Applications|
 [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
 [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
 [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
-DB Applications | 
+DB Applications | ---
 [50.DB Application Config](#50db-application-config) | 
 [51.DB Collector Definitions](#51db-collector-definitions) | 
 [52.DB Custom Metrics](#52db-custom-metrics) | 
-WEB Applications | 
+WEB Applications | ---
 [60.WEB Application Config](#60web-application-config) | 
 [61.WEB Page Rules](#61web-page-rules) | 
 [62.WEB Synthetic Jobs](#62web-synthetic-jobs) | 
-MOBILE Applications | 
+MOBILE Applications | ---
 [70.MOBILE Application Config](#70mobile-application-config) | 
 [71.MOBILE Network Req Rules](#71mobile-network-req-rules) | 
-Differences | 
+Differences | ---
 [100.Config Differences](#100config-differences) | [100.Config Differences.Type](#100config-differencestype)
 
 # 1.Parameters
