@@ -10,9 +10,9 @@ Data | Notes
 [Queries](#queries) |
 
 # Collectors
-![Report Image](../blob/master/docs/powerbi/DBEntities/Collectors.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DBEntities/Collectors.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesDB/Collectors.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesDB/Collectors.png?raw=true)
 
 # Queries
-![Report Image](../blob/master/docs/powerbi/DBEntities/Queries.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DBEntities/Queries.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesDB/Queries.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesDB/Queries.png?raw=true)
