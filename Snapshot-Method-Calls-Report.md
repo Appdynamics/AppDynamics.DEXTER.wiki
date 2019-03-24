@@ -1,12 +1,20 @@
 # Overview
-Snapshot Method Calls report provides information about Call Graph data for all Snapshots.
+Snapshots report provides information about Call Graph data for all Snapshots in APM Applications.
+
+Snapshots report is produced when:
+* Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
+* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+* Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
+* Report is requested via [Output.Snapshots](Job-File#snapshots-boolean-1)=`true`
 
 # Report File Locations
-Snapshot report is produced when Input\Snapshots=True and Output.Snapshots=True. 
+Snapshots report report has the following file name:
 
-Snapshots report that includes Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data has the following file format: `Report\Snapshots.MethodCallLines.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`
+    Report\Snapshots.MethodCallLines.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
-For example, `Snapshots.MethodCallLines.demo1demo2.ECommerce.2017123001-2017123003.xlsx`
+For example:
+
+    Snapshots.demo1demo2.MethodCallLines.2017123001-2017123003.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
@@ -24,10 +32,10 @@ Data | Pivot
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
-[11.Method Calls](#11method-calls) | [11.Calls.Type](#11callstype) <br/> [11.Calls.Location](#11callslocation) <br/> [11.Calls.Timeline](#11callstimeline)
+[11.Method Calls](#11method-calls) | [11.Calls.Type](#11callstype), [11.Calls.Location](#11callslocation), [11.Calls.Timeline](#11callstimeline)
 [12.Call Occurrences](#12call-occurrences) | [12.Call Occurrences.Type](#12call-occurrencestype)
 
-## 1.Parameters
+# 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
 
 Column | Data Type | Purpose
@@ -36,9 +44,10 @@ Controller | URL | Controller that was queried
 UserName | String | User that was used to retrieve data from the Controller
 Application | String | Name of Application that was queried
 ApplicationID | Integer | ID of Application in Controller
+ApplicationType | String | Type of the Application
 
-## 2.Contents
-This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet’s tables.
+# 2.Contents
+This sheet provides quick access to the contents of this report and provides at-a-glance number of rows in each of the sheet's tables.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -46,18 +55,49 @@ Sheet Name | String | Name of the sheet in the report
 Num Entities | Integer | Number of Entities in that sheet
 Link | Hyperlink | Link to the sheet in the report
 
-## 3.Controllers
+# 3.Controllers
 This sheet provides information about Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
-UserName | String | User that was used to retrieve data from the Controller
 Version | String | Version of the Controller
-NumApps | Integer | Number of APM Applications registered in the Controller
+VersionDetail | String | Full version string of the Controller
+NumApps | Integer | Number of all APM Applications registered in the Controller
+NumAPMApps | Integer | Number of APM Applications registered in the Controller
+NumWEBApps | Integer | Number of WEB Applications registered in the Controller
+NumMOBILEApps | Integer | Number of MOBILE Applications registered in the Controller
+NumIOTApps | Integer | Number of IoT Applications registered in the Controller
+NumSIMApps | Integer | Number of SIM Applications registered in the Controller
+NumBIQApps | Integer | Number of BIQ Applications registered in the Controller
+NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
-## 11.Method Calls
+# 4.Applications
+This sheet provides Snapshot summary information about all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+NumSnapshots | Integer | Total number of Snapshots
+NumSnapshotsNormal | Integer | Total number of Snapshots with Normal user experience
+NumSnapshotsSlow | Integer | Total number of Snapshots with Slow user experience
+NumSnapshotsVerySlow | Integer | Total number of Snapshots with Very Slow user experience
+NumSnapshotsStall | Integer | Total number of Snapshots with Stall user experience
+NumSnapshotsError | Integer | Total number of Snapshots with Error user experience
+HasActivity | Boolean | Whether this Entity had any activity
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+DetailLink | Hyperlink | Link to the Entity Details report
+ControllerLink | URL | Link to Controller for this time range
+ApplicationLink | URL | Link to Application in Controller for this time range
+
+# 11.Method Calls
 This sheet provides information about every method in all Segments in all Snapshots that occurred in the specified time range in all Applications in all Controllers covered by this report. It is equivalent to the Call Graph view of the Snapshot/Segment in AppDynamics UI.
 
 Column | Data Type | Purpose
@@ -110,18 +150,13 @@ TierID | Integer | ID of Tier in Application
 NodeID | Integer | ID of Node in Application 
 BTID | Integer | ID of Business Transaction in Application
 
-## 11.Calls.Type
+# 11.Calls.Type
 This sheet uses data in 11.Method Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Method Call Lines by Type, groups them by their Business Transaction  and summarizes them by Type of call and Framework of call by Average Execution Duration. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | ElementType
- | | | | NumChildren
- | | | | NumExits
- | | | | Depth
- | | | | ExecRange
  | Type | | | 
  | Framework | | | 
  | | Controller | | 
@@ -130,6 +165,11 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | BTName | | 
  | | | Exec (Average) | 
+ | | | | ElementType
+ | | | | NumChildren
+ | | | | NumExits
+ | | | | Depth
+ | | | | ExecRange
 
 Here is an example showing all the method calls that have no exits, and fall into range of 2000-5000ms:
 
@@ -146,17 +186,13 @@ Here is another example of all method calls with 2 exits that fall into 10000 to
 ![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type3.png?raw=true)
 [Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Type3.png?raw=true)
 
-## 11.Calls.Location
+# 11.Calls.Location
 This sheet uses data in 11.Method Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides breakdown of Method Calls by Type and Framework (determined using lookup of Class name via MethodNamespaceTypeMapping.csv), groups them by their Business Transaction and summarizes Average Execution Time by the Execution Range.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | ElementType
- | | | | NumChildren
- | | | | NumExits
- | | | | Depth
  | ExecRange | | | 
  | | Type | | 
  | | Framework | | 
@@ -167,6 +203,10 @@ Columns | Rows | Values | Filters
  | | TierName | | 
  | | BTName | | 
  | | | Exec (Count) | 
+ | | | | ElementType
+ | | | | NumChildren
+ | | | | NumExits
+ | | | | Depth
 
 Here is an example showing breakdown of all the calls in Execution Duration buckets grouped by Type and Framework across 2 Applications across 2 Controllers:
 
@@ -183,13 +223,17 @@ The detail can be filtered further, here looking into bucket between 1000 and 20
 ![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location3.png?raw=true)
 [Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Location3.png?raw=true)
 
-## 11.Calls.Timeline
+# 11.Calls.Timeline
 This sheet uses data in 11.Method Calls sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides per-minute summary of Average Durations of specific method calls, by Type and Framework.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
+ | Type | | | 
+ | Framework | | | 
+ | | Occurred | | 
+ | | | Exec (Average) | 
  | | | | ElementType
  | | | | NumChildren
  | | | | NumExits
@@ -199,10 +243,6 @@ Columns | Rows | Values | Filters
  | | | | FullName
  | | | | BTName
  | | | | ExecRange
- | Type | | | 
- | Framework | | | 
- | | Occurred | | 
- | | | Exec (Average) | 
 
 Here is an example showing all types of method calls across 3 hours. JS is clearly the slowest:
 ![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline1.png?raw=true)
@@ -223,7 +263,7 @@ Filtering on Method Call elements with 1 child, but no exits, falling in the ran
 ![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline4.png?raw=true)
 [Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline4.png?raw=true)
 
-## 12.Call Occurrences
+# 12.Call Occurrences
 This sheet provides information about how many times every method was called across all Segments in all Snapshots the specified time range in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
@@ -264,22 +304,22 @@ TierID | Integer | ID of Tier in Application
 NodeID | Integer | ID of Node in Application 
 BTID | Integer | ID of Business Transaction in Application
 
-## 12.Call Occurrences.Type
+# 12.Call Occurrences.Type
 This sheet uses data in 12.Call Occurrences sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
 Default configuration provides information about number of times specific Method Call was invoked, summarized by Type of call and Framework. 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | | | NumChildren
- | | | | NumExits
- | | | | Depth
- | | | | ExecRange
  | Type | | | 
  | Framework | | | 
  | | NumCalls | | 
  | | FullName | | 
  | | | Exec (Average) | 
+ | | | | NumChildren
+ | | | | NumExits
+ | | | | Depth
+ | | | | ExecRange
 
 Here is an example showing count of all the method calls that fall into range of 5000-10000ms:
 ![](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type1.png?raw=true)
