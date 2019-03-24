@@ -21,53 +21,53 @@ Data | Notes
 [Node Environment Variables](#node-environment-variables) |
 
 # App, Tier, Node, BT and Backend Types
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/AppTierNodeBTBackendTypes.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/AppTierNodeBTBackendTypes.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/AppTierNodeBTBackendTypes.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/AppTierNodeBTBackendTypes.png?raw=true)
 
 # App, SEP, Error, Information Point Types
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/AppSEPErrorIPTypes.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/AppSEPErrorIPTypes.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/AppSEPErrorIPTypes.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/AppSEPErrorIPTypes.png?raw=true)
 
 # Tier Type
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/APMAgentListVersionMatrix.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/APMAgentListVersionMatrix.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/APMAgentListVersionMatrix.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/APMAgentListVersionMatrix.png?raw=true)
 
 # APM Agent List/Version
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/MachineAgentListVersionMatrix.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/MachineAgentListVersionMatrix.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/MachineAgentListVersionMatrix.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/MachineAgentListVersionMatrix.png?raw=true)
 
 # Machine Agent List/Version
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/TierType.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/TierType.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/TierType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/TierType.png?raw=true)
 
 # Backend Type
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/BackendType.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/BackendType.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/BackendType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/BackendType.png?raw=true)
 
 # Business Transaction Type
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/BusinessTransactionType.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/BusinessTransactionType.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/BusinessTransactionType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/BusinessTransactionType.png?raw=true)
 
 # Service Endpoint Type
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/ServiceEndpointType.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/ServiceEndpointType.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/ServiceEndpointType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/ServiceEndpointType.png?raw=true)
 
 # Error Type
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/ErrorType.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/ErrorType.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/ErrorType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/ErrorType.png?raw=true)
 
 # Information Point Type
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/InformationPointType.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/InformationPointType.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/InformationPointType.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/InformationPointType.png?raw=true)
 
 # Node Startup Options
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/NodeStartupOptions.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/NodeStartupOptions.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/NodeStartupOptions.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/NodeStartupOptions.png?raw=true)
 
 # Node Properties
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/NodeProperties.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/NodeProperties.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/NodeProperties.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/NodeProperties.png?raw=true)
 
 # Node Environment Variables
-![Report Image](../blob/master/docs/powerbi/DetectedEntities/NodeEnvironmentVariables.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/DetectedEntities/NodeEnvironmentVariables.png?raw=true)
+![Report Image](../blob/master/docs/powerbi/DetectedEntitiesAPM/NodeEnvironmentVariables.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/DetectedEntitiesAPM/NodeEnvironmentVariables.png?raw=true)
