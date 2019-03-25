@@ -20,9 +20,9 @@ The data for the report is in the following files:
 
 * Report\ENT\applications.csv
 * Report\ENT\controllers.csv
-* Report\Report\ENTMOBILE\applications.web.csv
-* Report\Report\ENTMOBILE\networkrequests.bts.csv
-* Report\Report\ENTMOBILE\networkrequests.csv
+* Report\ENTMOBILE\applications.web.csv
+* Report\ENTMOBILE\networkrequests.bts.csv
+* Report\ENTMOBILE\networkrequests.csv
 
 # Report Contents
 Data | Pivot
