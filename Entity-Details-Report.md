@@ -25,7 +25,7 @@ Entity Details report has the following file name:
 
 For example:
     
-    Report\demo2.appdynamics.com\ECommerce.41\APP\demo2Ecommerce.2017091914-2017091916.demo2.appdynamics.com.ECommerce.41.xlsx
+    demo2.appdynamics.com\ECommerce.41\APP\demo2Ecommerce.2017091914-2017091916.demo2.appdynamics.com.ECommerce.41.xlsx
 
 # Report Contents
 Data | Pivot
