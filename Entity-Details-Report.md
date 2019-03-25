@@ -19,7 +19,7 @@ Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
 * Report is requested via [Output.EntityDetails](Job-File#entitydetails-boolean)=`true`
 
 # Report File Locations
-Snapshots report report has the following file name:
+Entity Details report has the following file name:
 
     Report\<Controller>\<Application>\<APP|TIER|NODE|BT|BACK|ERR|SEP>\EntityDetails.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.xlsx`
 
