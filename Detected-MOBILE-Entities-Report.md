@@ -7,7 +7,7 @@ Detected MOBILE Entities report is produced when:
 * Report is requested via [Output.DetectedEntities](Job-File#detectedentities-boolean-1)=`true`
 
 # Report File Locations
-Detected WEB Entities report has the following file name:
+Detected MOBILE Entities report has the following file name:
 
     Report\Entities.MOBILE.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
