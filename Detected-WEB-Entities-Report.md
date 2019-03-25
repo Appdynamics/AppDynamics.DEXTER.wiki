@@ -173,8 +173,6 @@ Default configuration provides breakdown of Web Pages by Type and Segment Name, 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- AgentType | | | 
- AgentVersion | | | 
  | | Controller | | 
  | | ApplicationName | | 
  | | PageType | | 
@@ -227,8 +225,6 @@ Default configuration provides breakdown of Web Pages and their dependencies by 
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- AgentType | | | 
- AgentVersion | | | 
  | | Controller | | 
  | | ApplicationName | | 
  | | PageName | | 
@@ -282,8 +278,6 @@ Default configuration provides breakdown of Web Pages and their Business Transac
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- AgentType | | | 
- AgentVersion | | | 
  | | Controller | | 
  | | ApplicationName | | 
  | | PageName | | 
@@ -300,3 +294,65 @@ Example report showing EUM Application AJAX Requests to Google services:
 
 ![](../blob/master/docs/reports/DetectedEntitiesWEB/8.PageBTs.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesWEB/8.PageBTs.Type.png?raw=true)
+
+# 9.Geo Locations
+This sheet provides information about all Geo Locations detected by Web Pages, Virtual Pages, AJAX and IFrame Requests in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+LocationType | String | TODO
+LocationName | String | TODO
+Country | String | TODO
+Region | String | TODO
+City | String | TODO
+GeoCode | String | TODO
+Latitude | String | TODO
+Longitude | String | TODO
+ART | Integer | Average Response time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+DOMReady | Integer | time to DOM Ready for Entity
+FirstByte | Integer | time to First Byte for Entity
+ServerConnection | Integer | Server Connection time for Entity
+HTMLDownload | Integer | time to download HTML for Entity.
+DOMBuild | Integer | DOM Building time for Entity
+ResourceFetch | Integer | Resource Fetch time for Entity
+JSErrors | Integer | Number of JavaScript Errors for Entity
+JSEPM | Integer | JavaScript Errors per Minute for Entity
+AJAXEPM | Integer | AJAX Errors per Minute for Entity
+HasActivity | Boolean | Whether this Entity had any activity
+From | Datetime | Beginning of time range queried, local time
+To | Datetime | End of time range queried, local time
+FromUtc | Datetime | Beginning of time range queried, UTC time
+ToUtc | Datetime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+
+# 9.Geo Locations.Type
+This sheet uses data in 9.Geo Locations sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Geo Locations by Type and Child Page Name, with performance characteristics.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | LocationType | | 
+ | | Country | | 
+ | | Region | | 
+ | | LocationName | | 
+ | | | ART (Average) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | | HasActivity
+ | | | | ARTRange
+  
+Example report showing EUM Application AJAX Requests to Google services:
+
+![](../blob/master/docs/reports/DetectedEntitiesWEB/9.GeoLocations.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesWEB/9.GeoLocations.Type.png?raw=true)
