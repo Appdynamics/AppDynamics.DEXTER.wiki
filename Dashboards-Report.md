@@ -71,7 +71,7 @@ NumDBApps | Integer | Number of DB Applications registered in the Controller
 ControllerLink | URL | Link to Controller
 
 # 5.Dashboards
-This sheet provides information about all Dashboards all Controllers covered by this report.
+This sheet provides information about all Dashboards in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -144,7 +144,7 @@ Example report showing Controller with many types of Dashboards:
 [Full Size](../blob/master/docs/reports/Dashboards/5.Dashboards.Type.png?raw=true)
 
 # 6.Widgets
-This sheet provides information about all Dashboards all Controllers covered by this report.
+This sheet provides information about all Widgets in all Dashboards in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -221,23 +221,87 @@ Example report showing Controller with many types of Dashboards and their Widget
 [Full Size](../blob/master/docs/reports/Dashboards/6.Widgets.Type.png?raw=true)
 
 
+# 7.Data Series
+This sheet provides information about all Data Series in all Widgets in Dashboards in all Controllers covered by this report.
 
-# TODO 12.Errors.Location
-This sheet uses data in 12.Errors sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+DashboardName | String | Name of Application
+CanvasType | String | Type of Canvas (ABSOLUTE, GRID)
+WidgetType | String | Type of Widget (ImageWidget, GraphWidget, EventListWidget, TextWidget, HealthListWidget, MetricLabelWidget, AnalyticsWidget, GaugeWidget, PieWidget, IFrameWidget)
+Index | Integer | Index of the Widget in the Dashboard
+SeriesName | String | Name of Data Series to display
+SeriesType | String | Type of Data Series used
+MetricType | String | Type of metric displayed
+Colors | String | List of explicit colors (RGB) used by Data Series
+NumColors | String | Number of explicit colors used by Data Series
+Axis | String | Axis Type (LEFT, RIGHT)
+MetricExpressionType | String | Type of Metric Expression (Logical, Absolute, Boolean)
+MetricPath | String | Path to metric, relative or absolute
+MetricDisplayName | String | Metric display name
+FunctionType | String | Type of function to apply to metric values (VALUE, COUNT, MIN, MAX, SUM, CURRENT)
+ExpressionOperator | String | Operator for metric expression (MINUS, PLUS, DIVIDE, MULTIPLY
+Expression1 | Object | Left side of expression
+Expression2 | Object | Right side of expression
+MaxResults | String | Maximum number of Data Series to display
+ApplicationName | String | Application that is queried
+Expression | String | Custom expression
+EvalScopeType | String | Not sure what this is
+Baseline | String | Which baseline to display 
+DisplayStyle | String | Display type (CUSTOM, AUTO)
+DisplayFormat | String | Display format string
+IsRollup | Boolean | Not sure what this is
+UseActiveBaseline | Boolean | Should the Data Series use active default baseline
+SortDirection | String | Direction of sort (Ascending, Descending)
+EntityType | String | Type of entity that is queried
+EntitySelectionType | String | Type of entity selection
+AgentType | Array | Types of Agents selected
+SelectedEntities | String | Entities that are quieried
+NumSelectedEntities | Integer | Number of entities that are queried
+IsSummary | Boolean | Not sure what this is
+DashboardID | Integer| ID of Dashboard in Controller
 
-Default configuration provides breakdown of Business Transactions by location in all Controllers, Applications and Tiers. This is useful when finding Errors with same name registered in multiple places.
+# 7.Data Series.Type
+This sheet uses data in 7.Data Series sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of all Dashboard Widgets and their metrics by their Type in all Controllers.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | | ErrorType | | 
- | | ErrorName | | 
+ | SeriesType | | |
  | | Controller | | 
- | | ApplicationName | | 
- | | TierName | | 
- | | | ErrorName (Count) | 
- | | | | ErrorDepth
+ | | CanvasType | | 
+ | | DashboardName | | 
+ | | MetricType | | 
+ | | MetricPath | | 
+ | | | DashboardName (Count) | 
+ | | | | WidgetType
+ | | | | ApplicationName
 
-Example report showing interestingly unique Exception showing up across multiple Applications in multiple Controllers:
+Example report showing Controller with many types of Dashboards, their Widgets and Data Series:
 
-![](../blob/master/docs/reports/DetectedEntitiesAPM/12.Errors.Location.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/12.Errors.Location.png?raw=true)
+![](../blob/master/docs/reports/Dashboards/8.Data Series.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Dashboards/8.Data Series.Type.png?raw=true)
+
+# 7.Data Series.Location
+This sheet uses data in 7.Data Series sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of all Dashboard Widgets and their metrics by their Location in all Controllers.
+
+Columns | Rows | Values | Filters
+ | SeriesType | | |
+ | | WidgetType | | 
+ | | MetricType | | 
+ | | MetricPath | | 
+ | | Controller | | 
+ | | CanvasType | | 
+ | | DashboardName | | 
+ | | | DashboardName (Count) | 
+ | | | | ApplicationName
+ | | | | EntityType
+
+Example report shows Business Transaction ART metrics and all the Widgets and Dashboards it is used by:
+
+![](../blob/master/docs/reports/Dashboards/8.DataSeries.Location.png?raw=true)
+[Full Size](../blob/master/docs/reports/Dashboards/8.DataSeries.Location.png?raw=true)
