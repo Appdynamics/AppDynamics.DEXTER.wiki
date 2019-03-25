@@ -118,7 +118,7 @@ ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 # 6.Web Pages
-This sheet provides information about all Web Pages, Virtual Pages, AJAX and IFrame Requests all Applications in all Controllers covered by this report.
+This sheet provides information about all Web Pages, Virtual Pages, AJAX and IFrame Requests in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -169,7 +169,7 @@ MetricLink | URL | Link to Metric Browser for all Metrics in Page for this time 
 # 6.Web Pages.Type
 This sheet uses data in 6.Web Pages sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of APM Agents by AgentType and AgentVersion in all Controllers, Applications and Tiers.
+Default configuration provides breakdown of Web Pages by Type and Segment Name, with performance characteristics.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
@@ -194,3 +194,55 @@ Example report showing EUM Application AJAX Requests to Google services:
 ![](../blob/master/docs/reports/DetectedEntitiesWEB/6.WebPages.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesWEB/6.WebPages.Type.png?raw=true)
 
+# 7.Page Resources
+This sheet provides information about all resources requested by Web Pages, Virtual Pages, AJAX and IFrame Requests in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+PageType | String | Type of Page (AJAX_REQUEST, BASE_PAGE, IFRAME, VIRTUAL_PAGE)
+PageName | String | Name of Page
+ChildPageType | String | Type of Child Page (AJAX_REQUEST, BASE_PAGE, IFRAME, VIRTUAL_PAGE)
+ChildPageName | String | Name of Child Page
+ART | Integer | Average Response time (ms) for Entity
+ARTRange | String | String representing bucket into which ART fits
+TimeTotal | Integer | Total Response time for Entity
+Calls | Integer | Total Calls for Entity
+CPM | Integer | Calls per Minute for Entity
+HasActivity | Boolean | Whether this Entity had any activity
+From | Datetime | Beginning of time range queried, local time
+To | Datetime | End of time range queried, local time
+FromUtc | Datetime | Beginning of time range queried, UTC time
+ToUtc | Datetime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+ApplicationID | Integer | ID of Application in Controller
+PageID | Integer | ID of Page in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+
+# 7.Page Resources.Type
+This sheet uses data in 6.Web Pages sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Web Pages and their dependencies by Type and Child Page Name, with performance characteristics.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ AgentType | | | 
+ AgentVersion | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | PageName | | 
+ | | ChildPageType | | 
+ | | ChildPageName | | 
+ | | | ChildPageID (Count) | 
+ | | | ART (Average) | 
+ | | | Calls (Sum) | 
+ | | | CPM (Average) | 
+ | | | | HasActivity
+ | | | | ARTRange
+  
+Example report showing EUM Application AJAX Requests to Google services:
+
+![](../blob/master/docs/reports/DetectedEntitiesWEB/7.PageResources.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesWEB/7.PageResources.Type.png?raw=true)
