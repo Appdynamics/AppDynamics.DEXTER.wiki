@@ -4,7 +4,7 @@ Flame Graphs and Flame Chart reports are an ingenious and useful way to visualiz
 Configuration report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
-* Report is requested via [Output.FlameGraphs](Job-File#flamegraphs-boolean-1)=`true`
+* Report is requested via [Output.FlameGraphs](Job-File#flamegraphs-boolean)=`true`
 
 # Report File Locations
 Flame Graph report for Entities has the following file name: 
