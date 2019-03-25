@@ -1,24 +1,38 @@
 # Overview
 Flame Graphs and Flame Chart reports are an ingenious and useful way to visualize many call graphs in single screen.
 
+Configuration report is produced when:
+* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+* Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
+* Report is requested via [Output.FlameGraphs](Job-File#FlameGraphs-boolean-1)=`true`
+
 # Report File Locations
-Flame Graphs and Flame Chart reports are produced when Input\Snapshots=True and Output.FlameGraphs=True. 
+Flame Graph report for Entities has the following file name: 
 
-Flame Graph report for Entities has the following file format `Report\<Controller>\<Application>\<APP|TIER|NODE|BT>\Flame.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.svg`
+    Report\<Controller>\<Application>\<APP|TIER|NODE|BT>\Flame.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.svg
 
-For example, `Report\demo2.appdynamics.com\ECommerce.41\APP\Flame.Application.demo2.appdynamics.com.ECommerce.41.2017123001-2017123003.svg`
+For example: 
 
-Flame Graph report for Snapshots has the following file format `Report\<Controller>\<Application>\<SNAP>\<TierName>\<BTName>\Flame.Snapshot.<User Experience>.<Request ID>.<Start Date and Time>.svg`
+    Report\demo2.appdynamics.com\ECommerce.41\APP\Flame.Application.demo2.appdynamics.com.ECommerce.41.2017123001-2017123003.svg
 
 # What is Flame Graph
-
 A Flame Graph visualizes a collection of stack traces (aka call stacks), shown as an adjacency diagram with an inverted icicle layout. Flame Graphs are commonly used to visualize CPU profiler output, where stack traces are collected using sampling. 
-
-Brendan Gregg’s website http://www.brendangregg.com/flamegraphs.html and his talk https://queue.acm.org/detail.cfm?id=2927301 are excellent in helping understand the concepts behind Flame Graphs. Couple other essential reads on using Flame Graphs are https://medium.com/netflix-techblog/java-in-flames-e763b3d32166 and https://medium.com/netflix-techblog/node-js-in-flames-ddd073803aa4. 
 
 Flame Graphs and Flame Charts (a type of Flame Graph with time dimension on the X axis) provide an excellent tool to understand the frequent execution paths your application is taking, visualize dependencies between various frameworks and identify performance problems.
 
-For example, `Report\demo2.appdynamics.com\ECommerce.41\SNAP\ECommerce-Se.108\Confirm Orde.593\Flame.Snapshot.NORMAL.20171230010623.ba3c2d7e-e927-4116-8e71-4c09ef263926.svg`
+Brendan Gregg’s website http://www.brendangregg.com/flamegraphs.html and his talk https://queue.acm.org/detail.cfm?id=2927301 are excellent in helping understand the concepts behind Flame Graphs. Couple other essential reads on using Flame Graphs are https://medium.com/netflix-techblog/java-in-flames-e763b3d32166 and https://medium.com/netflix-techblog/node-js-in-flames-ddd073803aa4. 
+
+A Flame Graph has the following characteristics:
+* A stack trace is represented as a column of boxes, where each box represents a function (a stack frame).
+* The y-axis shows the stack depth, ordered from root at the bottom to leaf at the top. The function beneath a function is its parent.
+* The x-axis spans the stack trace collection. It does not show the passage of time, so the left-to-right ordering has no special meaning. The left-to-right ordering of stack traces is performed alphabetically on the function names, from the root to the leaf of each stack. This maximizes box merging: when identical function boxes are horizontally adjacent, they are merged.
+* The width of each function box shows the frequency at which that function was present in the stack traces, or part of a stack trace ancestry. Functions with wide boxes were more present in the stack traces than those with narrow boxes, in proportion to their widths.
+* If the width of the box is sufficient, it displays the full function name. If not, either a truncated function name with an ellipsis is shown, or nothing.
+* The background color for each box is mapped to the well known frameworks as defined in [Method Call Mapping](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/MethodNamespaceTypeMapping.csv).
+* The profile visualized may span a single thread, multiple threads, multiple applications, or multiple hosts. 
+
+A Flame Chart changes from Flame Graph in the following way:
+* The x-axis adds the passage of time with hour, 10 minute and 1 minute synthetic frames.
 
 # Accessing Flame Graph Reports
 Flame Graphs and Flame Charts reports for Application, Tiers, Nodes and Business Transactions are linked to from [Detected Entity](Detected-Entity-Report) and [Entity Metrics](Entity-Metrics-Report) reports from FlameGraphLink and FlameGraphChart columns.
