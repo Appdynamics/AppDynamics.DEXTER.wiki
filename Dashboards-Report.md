@@ -281,8 +281,8 @@ Columns | Rows | Values | Filters
 
 Example report showing Controller with many types of Dashboards, their Widgets and Data Series:
 
-![](../blob/master/docs/reports/Dashboards/8.Data Series.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/Dashboards/8.Data Series.Type.png?raw=true)
+![](../blob/master/docs/reports/Dashboards/8.DataSeries.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Dashboards/8.DataSeries.Type.png?raw=true)
 
 # 7.Data Series.Location
 This sheet uses data in 7.Data Series sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
