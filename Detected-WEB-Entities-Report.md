@@ -20,11 +20,11 @@ The data for the report is in the following files:
 
 * Report\ENT\applications.csv
 * Report\ENT\controllers.csv
-* Report\Report\ENTWEB\applications.web.csv
-* Report\Report\ENTWEB\geolocations.csv
-* Report\Report\ENTWEB\webpages.bts.csv
-* Report\Report\ENTWEB\webpages.csv
-* Report\Report\ENTWEB\webpages.resources.csv
+* Report\ENTWEB\applications.web.csv
+* Report\ENTWEB\geolocations.csv
+* Report\ENTWEB\webpages.bts.csv
+* Report\ENTWEB\webpages.csv
+* Report\ENTWEB\webpages.resources.csv
 
 # Report Contents
 Data | Pivot
