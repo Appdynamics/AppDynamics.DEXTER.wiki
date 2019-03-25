@@ -4,16 +4,18 @@ Flame Graphs and Flame Chart reports are an ingenious and useful way to visualiz
 Configuration report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
-* Report is requested via [Output.FlameGraphs](Job-File#FlameGraphs-boolean-1)=`true`
+* Report is requested via [Output.FlameGraphs](Job-File#flamegraphs-boolean-1)=`true`
 
 # Report File Locations
 Flame Graph report for Entities has the following file name: 
 
-    Report\<Controller>\<Application>\<APP|TIER|NODE|BT>\Flame.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.svg
+    Report\<Controller>\<Application>\<APP|TIER|NODE|BT>\FlameGraph.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.svg
+    Report\<Controller>\<Application>\<APP|TIER|NODE|BT>\FlameChart.<ControllerName>.<ApplicationName>.<EntityName>.<Start Date and Time>-<End Date and Time>.svg
 
 For example: 
 
-    Report\demo2.appdynamics.com\ECommerce.41\APP\Flame.Application.demo2.appdynamics.com.ECommerce.41.2017123001-2017123003.svg
+    Report\demo2.appdynamics.com\ECommerce.41\APP\FlameGraph.Application.demo2.appdynamics.com.ECommerce.41.2017123001-2017123003.svg
+    Report\demo2.appdynamics.com\ECommerce.41\APP\FlameChart.Application.demo2.appdynamics.com.ECommerce.41.2017123001-2017123003.svg
 
 # What is Flame Graph
 A Flame Graph visualizes a collection of stack traces (aka call stacks), shown as an adjacency diagram with an inverted icicle layout. Flame Graphs are commonly used to visualize CPU profiler output, where stack traces are collected using sampling. 
