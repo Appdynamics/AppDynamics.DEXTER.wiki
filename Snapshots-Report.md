@@ -8,7 +8,7 @@ Snapshots report is produced when:
 * Report is requested via [Output.Snapshots](Job-File#snapshots-boolean-1)=`true`
 
 # Report File Locations
-Snapshots report report has the following file name:
+Snapshots report has the following file name:
 
     Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
