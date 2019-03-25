@@ -52,7 +52,7 @@ Flame Graphs and Flame Chart reports are SVG files that are best viewed in your 
 # Interacting with Report
 The vertical arrangement shows depth of stack calls, starting at the bottom. The topmost stack is on CPU.
 
-Stack frame color-codes certain frameworks (Java, Sun, Oracle, Google, Amazon, Microsoft) with some colors, leaving default colors range from burnt orange at Stack depth 0 to yellow at maximum stack depth.
+Stack frame color-codes certain frameworks (Java, Sun, Oracle, Google, Amazon, Microsoft) with some colors, leaving default colors range from burnt orange at Stack depth 0 to yellow at maximum stack depth. Colors are defined in as defined in [Method Call Mapping](https://github.com/Appdynamics/AppDynamics.DEXTER/blob/master/MethodNamespaceTypeMapping.csv).
 
 The horizontal arrangement is alphabetical. 
 
