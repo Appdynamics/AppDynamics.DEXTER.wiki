@@ -1,20 +1,20 @@
 # Overview
-Snapshots report provides information about Call Graph data for all Snapshots in APM Applications.
+Snapshot Method Calls report provides information about Call Graph data for all Snapshots in APM Applications.
 
-Snapshots report is produced when:
+Snapshot Method Calls report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
 * Report is requested via [Output.Snapshots](Job-File#snapshots-boolean-1)=`true`
 
 # Report File Locations
-Snapshots report report has the following file name:
+Snapshot Method Calls report has the following file name:
 
     Report\Snapshots.MethodCallLines.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
 
 For example:
 
-    Snapshots.demo1demo2.MethodCallLines.2017123001-2017123003.xlsx
+    Snapshots.MethodCallLines.demo1demo2.2017123001-2017123003.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
