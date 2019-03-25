@@ -137,7 +137,7 @@ FromUtc | Datetime | Beginning of time range queried, UTC time
 ToUtc | Datetime | End of time range queried, UTC time
 Duration | Integer | Duration of time range queried, in minutes
 ApplicationID | Integer | ID of Application in Controller
-PageID | Integer | ID of Page in Controller
+RequestID | Integer | ID of Network Request in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 RequestLink | URL | Link to Network Request in Controller
@@ -174,45 +174,48 @@ Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
-PageType | String | Type of Page (AJAX_REQUEST, BASE_PAGE, IFRAME, VIRTUAL_PAGE)
-PageName | String | Name of Page
-ChildPageType | String | Type of Child Page (AJAX_REQUEST, BASE_PAGE, IFRAME, VIRTUAL_PAGE)
-ChildPageName | String | Name of Child Page
-ART | Integer | Average Response time (ms) for Resource
+RequestName | String | Name of Network Request
+RequestNameInternal | String | Name of Network Request (internal)
+TierName | String | Name of Tier
+BTName | String | Name of Business Transaction
+BTType | String | Type of Business Transaction
+ART | Integer | Average Response time (ms) for BT
 ARTRange | String | String representing bucket into which ART fits
-Calls | Integer | Total Calls for Resource
-CPM | Integer | Calls per Minute for Resource
-HasActivity | Boolean | Whether this Resource had any activity
+Calls | Integer | Total Calls for BT
+CPM | Integer | Calls per Minute for BT
+HasActivity | Boolean | Whether this BT had any activity
 From | Datetime | Beginning of time range queried, local time
 To | Datetime | End of time range queried, local time
 FromUtc | Datetime | Beginning of time range queried, UTC time
 ToUtc | Datetime | End of time range queried, UTC time
 Duration | Integer | Duration of time range queried, in minutes
 ApplicationID | Integer | ID of Application in Controller
-PageID | Integer | ID of Page in Controller
+RequestID | Integer | ID of Network Request in Controller
+TierID | Integer | ID of Tier in Application
+BTID | Integer | ID of Business Transaction in Application
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
 # 7.NR BTs.Type
 This sheet uses data in 7.NR BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Web Pages and their dependencies by Type and Child Page Name, with performance characteristics.
+Default configuration provides breakdown of Network Requests and their Business Transaction Dependencies by Type and Child Page Name, with performance characteristics.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | | Controller | | 
  | | ApplicationName | | 
- | | PageName | | 
- | | ChildPageType | | 
- | | ChildPageName | | 
- | | | ChildPageID (Count) | 
+ | | RequestName | | 
+ | | TierName | | 
+ | | BTName | | 
+ | | | BTID (Count) | 
  | | | ART (Average) | 
  | | | Calls (Sum) | 
  | | | CPM (Average) | 
  | | | | HasActivity
  | | | | ARTRange
   
-Example report showing EUM Application AJAX Requests to Google services:
+Example report showing all Business Transactions refererred to by Network Requests in 2 MOBILE applications:
 
-![](../blob/master/docs/reports/DetectedEntitiesWEB/7.PageResources.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesWEB/7.PageResources.Type.png?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesMOBILE/8.NRBTs.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesMOBILE/8.NRBTs.Type.png?raw=true)
