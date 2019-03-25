@@ -336,7 +336,7 @@ ApplicationLink | URL | Link to Application in Controller
 # 9.Geo Locations.Type
 This sheet uses data in 9.Geo Locations sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of Geo Locations by Type and Child Page Name, with performance characteristics.
+Default configuration provides breakdown of Geo Locations by Type and Location Name, with performance characteristics.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
