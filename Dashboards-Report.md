@@ -97,9 +97,9 @@ IsSharingRevoked | Boolean | Is Dashboard sharing revoked
 IsTemplate | Boolean | Not sure what this is
 Width | Integer| Dashboard width
 Height | Integer| Dashboard height
-BackgroundColor | String | Background Color (RGB)
-MinutesBefore | Integer| TODO
-RefreshInterval | Integer| TODO
+BackgroundColor | String | Background color (RGB)
+MinutesBefore | Integer| Time range for the Dashboard if relative to now
+RefreshInterval | Integer| Frequency of Dashboard refresh, minutes
 StartTime | String | Start time of Dashboard display range, local time
 StartTimeUtc | String | Start time of Dashboard display range, UTC time
 EndTime | String | End time of Dashboard display range, local time
@@ -142,6 +142,83 @@ Example report showing Controller with many types of Dashboards:
 
 ![](../blob/master/docs/reports/Dashboards/5.Dashboards.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Dashboards/5.Dashboards.Type.png?raw=true)
+
+# 6.Widgets
+This sheet provides information about all Dashboards all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+DashboardName | String | Name of Application
+CanvasType | String | Type of Canvas (ABSOLUTE, GRID)
+WidgetType | String | Type of Widget (ImageWidget, GraphWidget, EventListWidget, TextWidget, HealthListWidget, MetricLabelWidget, AnalyticsWidget, GaugeWidget, PieWidget, IFrameWidget)
+Index | Integer | Index of the Widget in the Dashboard
+ApplicationName | String | Application that is queried (when WidgetType=HealthListWidget)
+EntityType | String | Type of entity that is queried (when WidgetType=HealthListWidget)
+EntitySelectionType | String | Type of entity selection (when WidgetType=HealthListWidget)
+SelectedEntities | String | Entities that are quieried (when WidgetType=HealthListWidget)
+NumSelectedEntities | Integer | Number of entities that are queried (when WidgetType=HealthListWidget)
+Title | String | Title of the Widget
+Description | String | Description of the Widget
+Label | String | Label displayed by the Widget (when WidgetType=MetricLabelWidget)
+Text | String | Text displayed by the Widget (when WidgetType=TextWidget)
+TextAlign | String | Text alignment for text displayed by the Widget (when WidgetType=TextWidget)
+Width | Integer | Width of Widget
+Height | Integer | Height of Widget
+MinWidth | Integer | Minimum width of Widget
+MinHeight | Integer | Minimum height of Widget
+X | Integer | X location of Widget 
+Y | Integer | Y loction of Widget
+ForegroundColor | String | Foreground color (RGB)
+BackgroundColor | String | Background color (RGB)
+BackgroundAlpha | String | Background alpha channel color (RGB)
+BorderColor | String | Border color  (RGB)
+BorderSize | String | Width of border
+IsBorderEnabled | Boolean | Is border displayed
+Margin | Integer | Width of margin
+NumDataSeries | Integer | Number of data series displayed 
+FontSize | Integer | Font size
+MinutesBeforeAnchor | Integer | Time range for the Widget if relative to now
+VerticalAxisLabel | String | Label for vertical axis
+HorizontalAxisLabel | String | Label for horizontal axis
+AxisType | String | Type of Axis (LINEAR, LOGARITHMIC)
+IsMultipleYAxis | String | Is graph using multiple Y axis
+StackMode | String | Is stacking enabled
+AggregationType | String | Type of health rule status aggregation (when WidgetType=HealthListWidget)
+DrillDownURL | String | URL to link to
+IsDrillDownMetricBrowser | String | Is drill down effect taking us to Metric Browser
+IsShowEvents | String | Should events be shown
+EventFilter | Object | Filter for the events to be shown
+ImageURL | String | Link to the image to show
+EmbeddedImageSize | Integer | Size of the embedded base64-encoded image
+SourceURL | String | URL of page to display in IFrame (when WidgetType=IFrameWidget)
+IsSandbox | String | Not sure what this is (when WidgetType=IFrameWidget)
+AnalyticsQueries | String | Analytics queries that are used (when WidgetType=AnalyticsWidget)
+AnalyticsWidgetType | String | Type of Analytics widget (when WidgetType=AnalyticsWidget)
+AnalyticsSearchMode | String | Analytics search mode (when WidgetType=AnalyticsWidget)
+DashboardID | Integer| ID of Dashboard in Controller
+
+# 6.Widgets.Type
+This sheet uses data in 6.Widgets sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Dashboard and their Widgets in all Controllers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | WidgetType | | |
+ | | Controller | | 
+ | | CanvasType | | 
+ | | DashboardName | | 
+ | | | DashboardName (Count) | 
+ | | | | EntityType
+ | | | | EntitySelectionType
+ | | | | NumSelectedEntities
+ | | | | NumDataSeries
+
+Example report showing Controller with many types of Dashboards and their Widgets:
+
+![](../blob/master/docs/reports/Dashboards/6.Widgets.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Dashboards/6.Widgets.Type.png?raw=true)
 
 
 
