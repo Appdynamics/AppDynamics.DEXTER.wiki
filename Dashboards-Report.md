@@ -290,6 +290,7 @@ This sheet uses data in 7.Data Series sheet as source for pivot table to enable 
 Default configuration provides breakdown of all Dashboard Widgets and their metrics by their Location in all Controllers.
 
 Columns | Rows | Values | Filters
+-- | -- | -- | --
  | SeriesType | | |
  | | WidgetType | | 
  | | MetricType | | 
