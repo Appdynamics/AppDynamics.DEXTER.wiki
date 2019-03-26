@@ -172,7 +172,7 @@ Example report showing all Dashboards with word "Business" in BIQ Searches:
 [Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/6.Searches.Type.png?raw=true)
 
 # 7.Widgets
-This sheet provides information about all Searches in all Applications in all Controllers covered by this report.
+This sheet provides information about all Widgets in all Searches in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
@@ -234,8 +234,48 @@ Example report showing all Widgets and their types in specific BIQ Search:
 [Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/7.Widgets.Type.png?raw=true)
 
 # 8.Saved Metrics
+This sheet provides information about all Saved Searches that get turned into Metrics in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+MetricName | String | Name of Metric
+MetricDescription| String | Description of Metrics
+DataSource | String | Schema that was queried
+EventType| String | Type of the event in the schema. Maps to DataSource
+Query | String | Query invoked by Search
+IsEnabled | Boolean | Is this Metric enabled
+LastExecStatus | String | Status of last execution attempt
+LastExecDuration | Integer | Duration of last execution, in milliseconds (?)
+SuccessCount | Integer | Number of Successful executions of this Search to produce Metric
+FailureCount | Integer | Number of Failed executions of this Search to produce Metric
+CreatedBy | String | Who created this Metric
+CreatedOn | Datetime | When the Metric was created, local time
+CreatedOnUtc | Datetime | When the Metric was created, UTC time
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+MetricLink | URL | Link to Metric Browser for this Metric
 
 # 8.Saved Metrics.Type
+This sheet uses data in 8.Saved Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Saved BIQ Metric by last Execution Status.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | LastExecStatus | | | 
+ | | Controller | | 
+ | | DataSource | | 
+ | | MetricName | | 
+ | | | WidgetID (Count) | 
+ | | | | IsEnabled
+  
+Example report showing all Metrics broken down by DataSource and with their LastExecStatus:
+
+![](../blob/master/docs/reports/DetectedEntitiesBIQ/8.SavedMetrics.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/8.SavedMetrics.Type.png?raw=true)
 
 # 9.Business Journeys
 
