@@ -121,13 +121,13 @@ Client API tokens (https://docs.appdynamics.com/display/latest/API+Clients) are 
 
 You must issue a token first through either API or UI.
 
-To use token, use `BEARER` in UserName field.
+To use token, set UserName to value of `BEARER`.
 
 ### UserPassword (String)
 #### Local User
 Password of the user to connect to Controller
 
-Leave blank to be prompted for password when extraction begins
+Leave blank to be prompted for password when extraction begins.
 
 #### Client API Token
 Specify access token here.
