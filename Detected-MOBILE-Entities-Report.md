@@ -20,7 +20,7 @@ The data for the report is in the following files:
 
 * Report\ENT\applications.csv
 * Report\ENT\controllers.csv
-* Report\ENTMOBILE\applications.web.csv
+* Report\ENTMOBILE\applications.mobile.csv
 * Report\ENTMOBILE\networkrequests.bts.csv
 * Report\ENTMOBILE\networkrequests.csv
 
