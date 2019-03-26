@@ -122,132 +122,73 @@ ApplicationID | Integer | ID of Application in Controller
 ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
 
-
 # 6.Searches
+This sheet provides information about all Searches in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+SearchName | String | Name of Search
+Description | String | Description of Application
+InternalName | String | Internal name of Search (GUID)
+SearchType | String | Type of Search (MULTI, LEGACY42, SINGLE)
+SearchMode | String | Mode of Search (BASIC, ADVANCED)
+Visualization | String | Type of Visualization (AREA, CANVAS, LINE, NUMERIC, TABLE)
+ViewMode | String | View mode of Visualization (VISUALIZATION, DATA)
+DataSource | String | Schema that was queried
+NumWidgets | Integer | Number of Widgets in the Search
+Query | String | Name of Application
+CreatedBy | String | Username of the user who created this Search
+CreatedOn | DateTime | When was Search created, local time
+CreatedOnUtc | DateTime | When was Search created, UTC time
+UpdatedBy | String | Username of the User who updated this Search 
+UpdatedOn | DateTime | When was Search updated, local time
+UpdatedOnUtc | DateTime | When was Search updated, UTC time
+ApplicationID | Integer | ID of Application in Controller
+SearchID | Integer | ID of Search in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+SearchLink | URL | Link to Search in Controller
+
 # 6.Searches.Type
+This sheet uses data in 6.Searches sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of BIQ Searches by Mode and Type with counts of Widgets.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | SearchMode | | | 
+ | SearchType | | | 
+ | | Controller | | 
+ | | DataSource | | 
+ | | SearchName | | 
+ | | | NumWidgets (Sum) | 
+ | | | | ViewMode
+  
+Example report showing all Dashboards with word "Business" in BIQ Searches:
+
+![](../blob/master/docs/reports/DetectedEntitiesBIQ/6.Searches.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/6.Searches.Type.png?raw=true)
+
 # 7.Widgets
+
 # 7.Widgets.Type
+
 # 8.Saved Metrics
+
 # 8.Saved Metrics.Type
+
 # 9.Business Journeys
+
 # 9.Business Journeys.Type
+
 # 10.Experience Levels
+
 # 10.Experience Levels.Type
+
 # 11.Schemas
+
 # 12.Fields
+
 # 12.Fields.Type
-
-
-# 6.Network Requests
-This sheet provides information about all Web Pages, Virtual Pages, AJAX and IFrame Requests in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-RequestName | String | Name of Network Request
-RequestNameInternal | String | Name of Network Request (internal)
-UserExperience | String | User Experience level of Network Request
-Platform | String | Type of mobile device platform (Android, iOS)
-IsExcluded | Boolean | Is Network Request excluded
-IsCorrelated | Boolean | Is this Network Request correlated to APM Application Business Transaction
-NumBTs | Integer | Number of Correlated APM Business Transactions
-ART | Integer | Average Response time (ms) for Entity
-ARTRange | String | String representing bucket into which ART fits
-TimeTotal | Integer | Total Response time for Entity
-Calls | Integer | Total Calls for Entity
-CPM | Integer | Calls per Minute for Entity
-Server | Integer | Server time
-HttpErrors | Integer | Number of HTTP Errors
-HttpEPM | Integer | HTTP Errors per Minute
-NetworkErrors | Integer | Number of Network Errors
-NetworkEPM | Integer | Network Errors per Minute
-HasActivity | Boolean | Whether this Entity had any activity
-From | Datetime | Beginning of time range queried, local time
-To | Datetime | End of time range queried, local time
-FromUtc | Datetime | Beginning of time range queried, UTC time
-ToUtc | Datetime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
-ApplicationID | Integer | ID of Application in Controller
-RequestID | Integer | ID of Network Request in Controller
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-RequestLink | URL | Link to Network Request in Controller
-MetricLink | URL | Link to Metric Browser for all Metrics in Page for this time range
-
-# 6.Network Requests.Type
-This sheet uses data in 6.Network Requests sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Network Requests by Type, with performance characteristics.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | Controller | | 
- | | ApplicationName | | 
- | | RequestName | | 
- | | RequestNameInternal | | 
- | | | RequestID (Count) | 
- | | | ART (Average) | 
- | | | Time (Sum) | 
- | | | Calls (Sum) | 
- | | | CPM (Average) | 
- | | | | HasActivity
- | | | | ARTRange
-  
-Example report showing all Network Requests in 2 MOBILE applications:
-
-![](../blob/master/docs/reports/DetectedEntitiesMOBILE/6.NetworkRequests.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesMOBILE/6.NetworkRequests.Type.png?raw=true)
-
-# 7.NR BTs
-This sheet provides information about all resources requested by Web Pages, Virtual Pages, AJAX and IFrame Requests in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-RequestName | String | Name of Network Request
-RequestNameInternal | String | Name of Network Request (internal)
-TierName | String | Name of Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-ART | Integer | Average Response time (ms) for BT
-ARTRange | String | String representing bucket into which ART fits
-Calls | Integer | Total Calls for BT
-CPM | Integer | Calls per Minute for BT
-HasActivity | Boolean | Whether this BT had any activity
-From | Datetime | Beginning of time range queried, local time
-To | Datetime | End of time range queried, local time
-FromUtc | Datetime | Beginning of time range queried, UTC time
-ToUtc | Datetime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
-ApplicationID | Integer | ID of Application in Controller
-RequestID | Integer | ID of Network Request in Controller
-TierID | Integer | ID of Tier in Application
-BTID | Integer | ID of Business Transaction in Application
-ControllerLink | URL | Link to Controller
-ApplicationLink | URL | Link to Application in Controller
-
-# 7.NR BTs.Type
-This sheet uses data in 7.NR BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Network Requests and their Business Transaction Dependencies by Type and Child Page Name, with performance characteristics.
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | | Controller | | 
- | | ApplicationName | | 
- | | RequestName | | 
- | | TierName | | 
- | | BTName | | 
- | | | BTID (Count) | 
- | | | ART (Average) | 
- | | | Calls (Sum) | 
- | | | CPM (Average) | 
- | | | | HasActivity
- | | | | ARTRange
-  
-Example report showing all Business Transactions refererred to by Network Requests in 2 MOBILE applications:
-
-![](../blob/master/docs/reports/DetectedEntitiesMOBILE/8.NRBTs.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesMOBILE/8.NRBTs.Type.png?raw=true)
