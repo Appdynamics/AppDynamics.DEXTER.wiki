@@ -37,13 +37,13 @@ Data | Pivot
 [3.Controllers](#3controllers) | 
 [4.Applications.All](#4applicationsall) | 
 [5.Applications.BIQ](#5applicationsbiq) | 
-[6.Searches](#6searches) | [6.Searches.Type](#6searches-type)
-[7.Widgets](#7widgets) | [7.Widgets.Type](#7widgets-type)
-[8.Saved Metrics](#8saved-metrics) | [8.Saved Metrics.Type](#8saved-metrics-type)
-[9.Business Journeys](#9business-journeys) | [9.Business Journeys.Type](#9business-journeys-type)
+[6.Searches](#6searches) | [6.Searches.Type](#6searchestype)
+[7.Widgets](#7widgets) | [7.Widgets.Type](#7widgetstype)
+[8.Saved Metrics](#8saved-metrics) | [8.Saved Metrics.Type](#8saved-metricstype)
+[9.Business Journeys](#9business-journeys) | [9.Business Journeys.Type](#9business-journeystype)
 [10.Experience Levels](#10experience-levels) | [10.Experience Levels.Type](#10experience-levelstype)
-[11.Schemas](#11schemas) | [11.Schemas.Type](#11schemas-type)
-[12.Fields](#12fields) | [12.Fields.Type](#12fields-type)
+[11.Schemas](#11schemas) | [11.Schemas.Type](#11schemastype)
+[12.Fields](#12fields) | [12.Fields.Type](#12fieldstype)
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
@@ -138,7 +138,7 @@ Visualization | String | Type of Visualization (AREA, CANVAS, LINE, NUMERIC, TAB
 ViewMode | String | View mode of Visualization (VISUALIZATION, DATA)
 DataSource | String | Schema that was queried
 NumWidgets | Integer | Number of Widgets in the Search
-Query | String | Name of Application
+Query | String | Query invoked by Search
 CreatedBy | String | Username of the user who created this Search
 CreatedOn | DateTime | When was Search created, local time
 CreatedOnUtc | DateTime | When was Search created, UTC time
@@ -172,8 +172,66 @@ Example report showing all Dashboards with word "Business" in BIQ Searches:
 [Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/6.Searches.Type.png?raw=true)
 
 # 7.Widgets
+This sheet provides information about all Searches in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+SearchName | String | Name of Search
+SearchType | String | Type of Search (MULTI, LEGACY42, SINGLE)
+SearchMode | String | Mode of Search (BASIC, ADVANCED)
+WidgetName | String | Name of Widget
+InternalName | String | Internal name of Widget (GUID)
+WidgetType | String | Type of Widget (AREA, COLUMN, FUNNEL, HISTOGRAM, LINE, NUMERIC, PERCENTILE, PIE, TABLE, TREEMAP)
+LegendLayout | String | Legend layout (HORIZONTAL, VERTICAL)
+DataSource | String | Schema that was queried
+Query | String | Query invoked by Search
+Resolution | Integer | Not sure what this is
+Width | Integer | Width of Widget
+Height | Integer | Height of Widget
+MinWidth | Integer | Minimal width of Widget
+MinHeight | Integer | Minimal height of Widget
+Column | Integer | Column location of Widget in the grid
+Row | Integer | Row location of Widget in the grid
+IsStacking | Boolean | For Column type (WidgetType=COLUMN), whether columns are stacked
+IsDrilledDown | Boolean | Is the widget drilled down
+FontSize | Integer | Size of the Font
+Color | String | Color of the Font/text (RGB)
+BackgroundColor | String | Background color (RGB)
+TimeRangeType | String | Type of time range (BEFORE_NOW, BETWEEN_TIMES)
+TimeRangeDuration | Integer | Duration of the time (if TimeRangeType=BEFORE_NOW)
+StartTime | Datetime | Search start time, local time
+StartTimeUtc | Datetime | Search end time, UTC time
+EndTime | Datetime | Search end time, local time
+EndTimeUtc | Datetime | Search end time, UTC time
+ApplicationID | Integer | ID of Application in Controller
+SearchID | Integer | ID of Search in Controller
+WidgetID | Integer | ID of Widget in Search
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
+SearchLink | URL | Link to Search in Controller
 
 # 7.Widgets.Type
+This sheet uses data in 7.Widgets sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of BIQ Widgets in a BIQ Search by Type with counts of Widgets.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | WidgetType | | | 
+ | | Controller | | 
+ | | DataSource | | 
+ | | SearchName | | 
+ | | WidgetName | | 
+ | | | WidgetID (Count) | 
+ | | | | Resolution
+ | | | | IsStacking
+  
+Example report showing all Widgets and their types in specific BIQ Search:
+
+![](../blob/master/docs/reports/DetectedEntitiesBIQ/7.Widgets.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/7.Widgets.Type.png?raw=true)
 
 # 8.Saved Metrics
 
@@ -192,3 +250,31 @@ Example report showing all Dashboards with word "Business" in BIQ Searches:
 # 12.Fields
 
 # 12.Fields.Type
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
