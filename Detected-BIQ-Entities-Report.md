@@ -42,7 +42,7 @@ Data | Pivot
 [8.Saved Metrics](#8saved-metrics) | [8.Saved Metrics.Type](#8saved-metricstype)
 [9.Business Journeys](#9business-journeys) | [9.Business Journeys.Type](#9business-journeystype)
 [10.Experience Levels](#10experience-levels) | [10.Experience Levels.Type](#10experience-levelstype)
-[11.Schemas](#11schemas) | [11.Schemas.Type](#11schemastype)
+[11.Schemas](#11schemas) |
 [12.Fields](#12fields) | [12.Fields.Type](#12fieldstype)
 
 # 1.Parameters
