@@ -278,8 +278,48 @@ Example report showing all Metrics broken down by DataSource and with their Last
 [Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/8.SavedMetrics.Type.png?raw=true)
 
 # 9.Business Journeys
+This sheet provides information about all Saved Searches that get turned into Metrics in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+JourneyName | String | Name of Business Journey
+JourneyDescription | String | Description of Business Journey
+State | String | Name of Business Journey
+IsEnabled | Boolean | Is this Business Journey enabled
+KeyField | String | Name of Business Journey
+Stages | String | List of Business Journey Stages (Stage1->Stage2->Stage3)
+NumStages | Integer | Number of Stages in Business Journey
+CreatedBy | String | Username of the user who created this Business Journey
+CreatedOn | DateTime | When was  Business Journeycreated, local time
+CreatedOnUtc | DateTime | When was  Business Journeycreated, UTC time
+UpdatedBy | String | Username of the User who updated this  Business Journey 
+UpdatedOn | DateTime | When was Business Journey updated, local time
+UpdatedOnUtc | DateTime | When was  Business Journey updated, UTC time
+ApplicationID | Integer | ID of Application in Controller
+JourneyID | Integer | ID of Business Journey in Controller
+ApplicationLink | URL | Link to Application in Controller
+MetricLink | URL | Link to Metric Browser for this Metric
 
 # 9.Business Journeys.Type
+This sheet uses data in 9.Business Journeys sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Business Journeys by their Key Field.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | Controller | | 
+ | | DataSource | | 
+ | | JourneyName | | 
+ | | | WidgetID (Count) | 
+ | | | | NumStages
+ | | | | IsEnabled
+  
+Example report showing all Business Journeys with Number of Stages=4:
+
+![](../blob/master/docs/reports/DetectedEntitiesBIQ/9.BusinessJourneys.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/9.BusinessJourneys.Type.png?raw=true)
 
 # 10.Experience Levels
 
