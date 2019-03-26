@@ -109,16 +109,28 @@ URL of the controller, like https://yourcontroller.saas.appdynamics.com/.
 Do not put /controller after the host portion https://yourcontroller.saas.appdynamics.com ~~/controller~~
 
 ### UserName (String)
-Username of the user to use to connect to Controller in `<username>@<tenant>` format. Only AppDynamics authentication is supported, no LDAP or SAML.
+#### Local User
+Username of of the user to use to connect to Controller in `<username>@<tenant>` format. Only AppDynamics authentication is supported, no LDAP or SAML.
 
-appdexter@customer1 for user named appdexter and for single-tenant on-premises Controller
+appdexter@customer1 for user named `appdexter` and for single-tenant on-premises Controller
 
-appddexter@saastenant for user named appdexter in SaaS Controller
+appddexter@_saastenant_ for user named `appdexter` in SaaS Controller `saastenant.saas.appdynamics.com`
+
+#### Client API Token
+Client API tokens (https://docs.appdynamics.com/display/latest/API+Clients) are supported. 
+
+You must issue a token first through either API or UI.
+
+To use token, use `BEARER` in UserName field.
 
 ### UserPassword (String)
+#### Local User
 Password of the user to connect to Controller
 
 Leave blank to be prompted for password when extraction begins
+
+#### Client API Token
+Specify access token here.
 
 ### Application (String)
 Application or Applications to query in the Controller
