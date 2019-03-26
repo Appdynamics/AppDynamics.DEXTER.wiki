@@ -292,15 +292,15 @@ KeyField | String | Name of Business Journey
 Stages | String | List of Business Journey Stages (Stage1->Stage2->Stage3)
 NumStages | Integer | Number of Stages in Business Journey
 CreatedBy | String | Username of the user who created this Business Journey
-CreatedOn | DateTime | When was  Business Journeycreated, local time
-CreatedOnUtc | DateTime | When was  Business Journeycreated, UTC time
-UpdatedBy | String | Username of the User who updated this  Business Journey 
+CreatedOn | DateTime | When was Business Journey created, local time
+CreatedOnUtc | DateTime | When was Business Journey created, UTC time
+UpdatedBy | String | Username of the User who updated this Business Journey 
 UpdatedOn | DateTime | When was Business Journey updated, local time
-UpdatedOnUtc | DateTime | When was  Business Journey updated, UTC time
+UpdatedOnUtc | DateTime | When was Business Journey updated, UTC time
 ApplicationID | Integer | ID of Application in Controller
 JourneyID | Integer | ID of Business Journey in Controller
+ControllerLink | URL | Link to Controller
 ApplicationLink | URL | Link to Application in Controller
-MetricLink | URL | Link to Metric Browser for this Metric
 
 # 9.Business Journeys.Type
 This sheet uses data in 9.Business Journeys sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -322,39 +322,123 @@ Example report showing all Business Journeys with Number of Stages=4:
 [Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/9.BusinessJourneys.Type.png?raw=true)
 
 # 10.Experience Levels
+This sheet provides information about all Saved Searches that get turned into Metrics in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+ExperienceLevelName | String | Name of Experience Level
+DataSource | String | Schema that was queried
+EventField | String | Field in the schema that is considered
+Criteria | String | Criteria to evaluate
+ThresholdOperator | String | Operator to use in evaluating criteria
+ThresholdValue | Integer | Value that is threshold
+Period | String | Type of period of evaluation
+Timezone | String | Timezone to consider for the evaluation results conversion
+IsActive | Boolean | Is this Experience Level active
+IsIncludeErrors | Boolean | Should this Experience Level include errors
+NormalThreshold | Integer | Value for Normal level of Experience Level
+WarningThreshold | Integer | Value for Warning level of Experience Level
+NumExclusionPeriods | Integer | Number of exclusion periods
+ExclusionPeriodsRaw | List | List of exclusion periods
+StartOn | DateTime | When Experience Level starts, local time
+StartOnUtc | DateTime | When Experience Level starts, UTC time
+CreatedBy | String | Username of the user who created this Experience Level
+CreatedOn | DateTime | When was Experience Level created, local time
+CreatedOnUtc | DateTime | When was Experience Level created, UTC time
+UpdatedBy | String | Username of the User who updated this Experience Level
+UpdatedOn | DateTime | When was Experience Level updated, local time
+UpdatedOnUtc | DateTime | When was Experience Level updated, UTC time
+ApplicationID | Integer | ID of Application in Controller
+ExperienceLevelID | Integer | ID of Experience Level in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
 
 # 10.Experience Levels.Type
+This sheet uses data in 10.Experience Levels sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Experience Levels by their Period of evaluation.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | Period | | | 
+ | | Controller | | 
+ | | DataSource | | 
+ | | Criteria | | 
+ | | ExperienceLevelName | | 
+ | | | ExperienceLevelName (Count) | 
+ | | | | IsActive
+ | | | | EventField
+ | | | | ThresholdOperator
+ | | | | ThresholdValue
+  
+Example report showing Experience Level with specific Criteria:
+
+![](../blob/master/docs/reports/DetectedEntitiesBIQ/10.ExperienceLevels.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/10.ExperienceLevels.Type.png?raw=true)
 
 # 11.Schemas
+This sheet provides information about all BIQ Schemas in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+SchemaName | String | Name of Schema
+IsCustom | Boolean | Is this Schema custom or built-in
+NumFields | Integer | Number of Fields
+NumStringFields | Integer | Number of String Fields
+NumIntegerFields | Integer | Number of Integer Fields
+NumLongFields | Integer | Number of Long Fields
+NumFloatFields | Integer | Number of Float Fields
+NumDoubleFields | Integer | Number of Double Fields
+NumBooleanFields | Integer | Number of Boolean Fields
+NumDateFields | Integer | Number of Date Fields
+NumObjectFields | Integer | Number of Object Fields
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
 
 # 12.Fields
+This sheet provides information about all BIQ Schemas in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+SchemaName | String | Name of Schema
+FieldName | String | Name of Field
+FieldType | String | Data Type of the Field (BOOLEAN, DATE, DOUBLE, FLOAT, INTEGER, LONG, OBJECT, STRING)
+Category | String | Category of Field (APP, BREADCRUMB_RECORD, BROWSER_RECORD, BUSINESS, CRASH_RECORD, CUSTOM_METRIC_RECORD, CUSTOM_TIMER_RECORD, EXTRACTED_FIELD, HTTP, INFO_POINT_RECORD, IOT_CUSTOM_PROPERTIES, IOT_ERROR, IOT_NETWORK_REQUEST, IOT_RECORD, IOT_VERSION_INFO, LOG, LOG_DEFAULT, MOBILE_ANR_RECORD, MOBILE_CRASH_REPORT, MOBILE_ERROR_RECORD, MOBILE_NON_FATAL_ISSUE_RECORD, MOBILE_SESSION_RECORD, MOBILE_SNAPSHOT, MOBILE_UI_EVENT_RECORD, NETWORK_REQUEST_RECORD, SCRIPT_ERROR_DATA, SYNTH_MEASUREMENT_SPEC, SYNTH_SESSION_RECORD, USER_DATA_RECORD, WEB_SESSION_RECORD)
+Parents | String | Semicolon-delimited list of parent fields
+NumParents | Integer | Number of parent fields
+IsSortable | Boolean | Is this Field sortable
+IsAggregatable | Boolean | Does this Field support aggregation (in other words, is it numeric)
+IsHidden | Boolean | Is this Field hidden
+IsDeleted | Boolean | Is this Field deleted
+ApplicationID | Integer | ID of Application in Controller
+ControllerLink | URL | Link to Controller
+ApplicationLink | URL | Link to Application in Controller
 
 # 12.Fields.Type
+This sheet uses data in 12.Fields sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
+Default configuration provides breakdown of Field Types in Schema.
 
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | FieldType | | | 
+ | | Controller | | 
+ | | SchemaName | | 
+ | | FieldName | | 
+ | | | FieldName (Count) | 
+ | | | | Category
+ | | | | NumParents
+ | | | | IsHidden
+ | | | | IsDeleted
+  
+Example report showing all Schema and their Fields with counts by Field Type:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](../blob/master/docs/reports/DetectedEntitiesBIQ/12.Fields.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesBIQ/12.Fields.Type.png?raw=true)
