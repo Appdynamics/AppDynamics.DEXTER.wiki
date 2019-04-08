@@ -106,6 +106,8 @@ Here is an example extracting only DB Collector for "MyDatabaseCollector" collec
 ### Controller (String) 
 URL of the controller, like https://yourcontroller.saas.appdynamics.com/.
 
+If your controller is using port number, append it after `:` like that: http://yourcontroller.yourdomain.com:8090/.
+
 Do not put /controller after the host portion https://yourcontroller.saas.appdynamics.com ~~/controller~~
 
 ### UserName (String)
