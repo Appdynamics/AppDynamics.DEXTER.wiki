@@ -26,7 +26,7 @@ In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced report
 
 # Get Started
 ## Install Application
-Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases) section, (AppDynamics.DEXTER.#.#.#.#.zip)
+Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases/latest) section, (AppDynamics.DEXTER.#.#.#.#.zip)
 
 Unzip to some location, for example, `C:\AppDynamics\DEXTER` or `/home/yourusername/DEXTER`.
 
