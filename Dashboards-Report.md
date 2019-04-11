@@ -21,6 +21,10 @@ The data for the report is in the following files:
 * Report\DASH\dashboard.widgets.csv
 * Report\DASH\dashboard.dataseries.csv
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/Dashboards.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/Dashboards.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
