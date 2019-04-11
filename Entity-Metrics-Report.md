@@ -46,13 +46,8 @@ The data for the report is in the following files:
 * Report\FLOW\APP.activitygrids.perminute.full.csv
 
 # Data Schema
-Metrics
-![](../blob/master/docs/reports/Schema/EntityMetrics.png?raw=true)
-[Full Size](../blob/master/docs/reports/Schema/EntityMetrics.png?raw=true)
-
-Flowmaps
-![](../blob/master/docs/reports/Schema/EntityFlowmaps.png?raw=true)
-[Full Size](../blob/master/docs/reports/Schema/EntityFlowmaps.png?raw=true)
+![](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
 
 # Report Contents
 Data | Pivot
