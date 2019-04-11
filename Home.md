@@ -5,8 +5,8 @@ AppDynamics DEXTER (Data Extraction and Enhanced Reporting) can make this proces
 
 AppDynamics DEXTER produces this schema:
 
-![](../blob/master/docs/reports/schema/FullSchema.png?raw=true)
-[Full Size](../blob/master/docs/reports/schema/FullSchema.png?raw=true)
+![](../blob/master/docs/reports/Schema/FullSchema.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/FullSchema.png?raw=true)
 
 # Walkthrough 
 This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER.
