@@ -3,10 +3,12 @@ AppDynamics provides a rich source of information about your monitored applicati
 
 AppDynamics DEXTER (Data Extraction and Enhanced Reporting) can make this process even faster and simpler. DEXTER provides new ways to unlock the data stored in the AppDynamics platform. You can analyze this information in a number of data warehousing and visualization applications, and combine it with your own data to generate customized reports.
 
-AppDynamics DEXTER produces this schema (also available as Visio from Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases/latest):
+AppDynamics DEXTER produces this schema:
 
 ![](../blob/master/docs/reports/Schema/FullSchema.png?raw=true)
 [Full Size](../blob/master/docs/reports/Schema/FullSchema.png?raw=true)
+
+It is also available as Visio from Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases/latest).
 
 # Walkthrough 
 This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER.
