@@ -26,6 +26,10 @@ The data for the report is in the following files:
 * Report\RBAC\user.permissions.csv
 * Report\RBAC\users.csv
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/RBAC.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/RBAC.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
