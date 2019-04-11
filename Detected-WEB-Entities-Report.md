@@ -26,6 +26,10 @@ The data for the report is in the following files:
 * Report\ENTWEB\webpages.csv
 * Report\ENTWEB\webpages.resources.csv
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/DetectedEntitiesWEB.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DetectedEntitiesWEB.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
