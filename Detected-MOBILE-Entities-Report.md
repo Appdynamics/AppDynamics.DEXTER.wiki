@@ -24,6 +24,10 @@ The data for the report is in the following files:
 * Report\ENTMOBILE\networkrequests.bts.csv
 * Report\ENTMOBILE\networkrequests.csv
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/DetectedEntitiesMOBILE.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DetectedEntitiesMOBILE.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
