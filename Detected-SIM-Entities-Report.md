@@ -31,6 +31,10 @@ The data for the report is in the following files:
 * Report\ENTSIM\simnodes.csv
 * Report\ENTSIM\simtiers.csv
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/DetectedEntitiesSIM.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DetectedEntitiesSIM.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
