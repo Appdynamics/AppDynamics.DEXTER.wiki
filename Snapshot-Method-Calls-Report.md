@@ -23,8 +23,8 @@ The data for the report is in the following files:
 * Report\SNAP\snapshots.methodcalllinesoccurrences.csv
 
 # Data Schema
-![](../blob/master/docs/reports/Schema/Snapshots.png?raw=true)
-[Full Size](../blob/master/docs/reports/Schema/Snapshots.png?raw=true)
+![](../blob/master/docs/reports/Schema/APMSnapshots.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/APMSnapshots.png?raw=true)
 
 # Report Contents
 Data | Pivot
