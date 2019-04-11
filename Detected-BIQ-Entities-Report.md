@@ -29,6 +29,10 @@ The data for the report is in the following files:
 * Report\ENTBIQ\businessjourneys.csv
 * Report\ENTBIQ\experiencelevels.csv
 
+# Data Schema
+![](../blob/master/docs/reports/Schema/DetectedEntitiesBIQ.png?raw=true)
+[Full Size](../blob/master/docs/reports/Schema/DetectedEntitiesBIQ.png?raw=true)
+
 # Report Contents
 Data | Pivot
 -- | -- 
