@@ -86,11 +86,6 @@ This is Flame Graph for Business Transaction:
 ![](../blob/master/docs/reports/FlameGraphs/FlameGraphBusinessTransaction.png?raw=true)
 [Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphBusinessTransaction.png?raw=true)
 
-This is Flame Graph for single Snapshot:
-
-![](../blob/master/docs/reports/FlameGraphs/FlameGraphSnapshot.png?raw=true)
-[Full Size](../blob/master/docs/reports/FlameGraphs/FlameGraphSnapshot.png?raw=true)
-
 # Visualization of Duration of Calls
 The red border around the frame indicates ranges of the average duration of the call in milliseconds. It is calculated by dividing the total time by number of samples:
 
@@ -103,6 +98,9 @@ Duration From | Duration To | Line thickness
 1000 | 5000 | 4
 5000 | 10000 | 5
 10000 | Infinity | 6
+
+# Visualization of Exit Calls
+The dashed red or blue border around the frame indicates that the call contains an Exit to a database, queue or web destination. Mouse over the block to see the details of exit calls
 
 # Zooming 
 Clicking a single block trims the report to just that element:
