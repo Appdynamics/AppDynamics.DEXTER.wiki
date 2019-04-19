@@ -38,11 +38,11 @@ Download latest release from [Releases](https://github.com/Appdynamics/AppDynami
 Unzip to some location, for example, `C:\AppDynamics\DEXTER` or `/home/yourusername/DEXTER`.
 
 ## Credentials
-You will need AppDynamics Internal account (not SAML or LDAP) to use with DEXTER.
+You will need AppDynamics Internal or LDAP account (not SAML) to use with DEXTER.
 
 The account must have at least READ-level access to the APM Applications and other components that you need. 
 
-For Configuration, Controller Settings and User RBAC inventory, you will need higher-level permissions to retrieve that data and render the reports. 
+For Configuration, Controller Settings, User RBAC inventory and License reports, you will need Account Owner higher-level permissions to retrieve that data. 
 
 If the user you choose does not have required rights, AppDynamics DEXTER will simply not render those reports but should continue to run.
 
@@ -211,8 +211,8 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~All application type report on Policies, Alerts and Health Rules~~ - completed in 1.2.37.0
 * ~~HTTP and Email templates configuration Report~~ - completed in 1.2.37.0
 
-* Reports on Deployed Licenses and License Keys - Next milestone
-* License consumption report - Next milestone
+* Reports on Deployed Licenses and License Keys - Working on right now
+* License consumption report - Working on right now
 
 * Compare states report - comparing two exports of data and showing differences in Configuration and Performance 
 
