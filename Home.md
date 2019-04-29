@@ -217,3 +217,6 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * Compare states report - comparing two exports of data and showing differences in Configuration and Performance 
 
 * Tableau visual analytics reports, similar to those already available for PowerBI
+
+* Health check details report, including full assessment of entities, metrics and configuration in single document
+* Critical Maturity Assessment Scorecard (Critical MASS) report, including assessment of configuration state and suggestions to improve it
