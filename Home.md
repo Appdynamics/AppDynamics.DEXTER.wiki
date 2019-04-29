@@ -8,7 +8,7 @@ AppDynamics DEXTER produces this schema:
 ![](../blob/master/docs/reports/Schema/FullSchema.png?raw=true)
 [Full Size](../blob/master/docs/reports/Schema/FullSchema.png?raw=true)
 
-It is also available as Visio from Download latest release from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases/latest).
+It is also available as Visio from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases/latest).
 
 # Walkthrough 
 This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER.
