@@ -9,6 +9,7 @@ Entity Metric Graphs report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true`
+* Metrics are specified via [Input.MetricsSelectionCriteria](Job-File#metricsselectioncriteria-array-of-strings)
 * Report is requested via [Output.EntityMetricGraphs](Job-File#entitymetricgraphs-boolean)=`true`
 
 # Report File Locations
