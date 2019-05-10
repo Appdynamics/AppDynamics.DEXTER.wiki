@@ -151,6 +151,7 @@ Report | Image | Purpose
 [Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true) | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
 [Users and Permissions](Users-and-Permissions-Report) | ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/ReportThumbnail.png?raw=true) | Users, Groups, Roles and Permissions report shows information about each and every security entity (User, Group, Role and Permission) and their relationship in Controller
 [Dashboards](Dashboards-Report) | ![](../blob/master/docs/reports/Dashboards/ReportThumbnail.png?raw=true) | Dashboards report provides information about Dashboard, their Widgets and Time Series in Controller
+[Licenses](Licenses-Report) | ![](../blob/master/docs/reports/Licenses/ReportThumbnail.png?raw=true) | Licenses report provides information about global account and license rule configuration and consumption for Controller
 
 # Power BI Report Descriptions
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visual analytics tool that is free for local desktop use on Windows workstations.
