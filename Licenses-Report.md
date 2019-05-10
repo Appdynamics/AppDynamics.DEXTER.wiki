@@ -139,7 +139,23 @@ FromUtc | DateTime | Beginning of time range queried, UTC time
 ToUtc | DateTime | End of time range queried, UTC time
 Duration | Integer | Duration of time range queried, in minutes
 AccountID | Integer | ID of the Account
-LicenseLink | URL | Link to Controller License page for this time range
+
+# 5.License.Type
+TODO
+
+# 7.Licenses Usage
+This sheet lists usage for Global Licenses in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+AccountName | String | Name of Account, short version
+RuleName | String | Name of the Rule. Always "Account" in this case
+AgentType | String | Type of licensed Agent
+LicenseEventTime | DateTime | When was license consumed, local time
+LicenseEventTimeUtc | DateTime | When was license consumed, local time
+Value | Integer | Duration of time range queried, in minutes
+AccountID | Integer | Value of License consumption
 
 !!!!!!!!!!!!
 
