@@ -58,9 +58,9 @@ Data | Pivot
 [3.Controllers](#3controllers) | 
 [4.Applications](#4applications), [4.Applications.Hourly](#4applicationshourly) | [4.Applications.Pivot](#4applicationspivot)
 [4.Applications.Activity Flow](#4applicationsactivity-flow) | 
-[5.Tiers](#5tiers), [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot)
+[5.Tiers](#5tiers), [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot), [5.Tiers.Availability](#5tiersavailability)
 [5.Tiers.Activity Flow](#5tiersactivity-flow) | 
-[6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot)
+[6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot), [6.Nodes.License](#6nodeslicense)
 [6.Nodes.Activity Flow](#6nodesactivity-flow) | 
 [7.Backends](#7backends), [7.Backends.Hourly](#7backendshourly) | [7.Backends.Pivot](#7backendspivot)
 [7.Backends.Activity Flow](#7backendsactivity-flow) | 
@@ -275,6 +275,19 @@ Columns | Rows | Values | Filters
  | | | Errors % (Average) | 
  | | | | HasActivity
  | | | | From
+
+# 5.Tiers.Availability
+This sheet uses data in 5.Tiers.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | From | | | 
+ | | Controller | | 
+ | | Application | | 
+ | | TierName | | 
+ | | | AvailAgent (Average) | 
+ | | | | AvailAgent
+ | | | | AgentType
 
 # 5.Tiers.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Tiers in all APM Applications in all Controllers covered by this report.
