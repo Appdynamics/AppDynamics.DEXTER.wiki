@@ -405,10 +405,10 @@ This sheet uses data in 6.Nodes.Hourly sheet as source for pivot table to enable
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | From | | | 
- | | Controller | | 
- | | Application | | 
- | | TierName | | 
+ | Controller | | | 
+ | Application | | | 
+ | TierName | | | 
+ | | From | | 
  | | | NodeID (Count) | 
  | | | | IsLicenseAgentUsed
  | | | | IsLicenseMachineUsed
