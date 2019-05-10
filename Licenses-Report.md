@@ -157,7 +157,6 @@ Example report showing a 3 Controller license settings:
 ![](../blob/master/docs/reports/Licenses/6.Licenses.Type.png?raw=true)
 [Full Size](../blob/master/docs/reports/Licenses/6.Licenses.Type.png?raw=true)
 
-
 # 7.Licenses Usage
 This sheet lists usage for Global Licenses in all Controllers covered by this report.
 
@@ -173,7 +172,21 @@ Value | Integer | Duration of time range queried, in minutes
 AccountID | Integer | Value of License consumption
 
 # 7.Licenses Usage.Timeline
-TODO
+This sheet uses data in 7.Licenses Usage sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides per-hour summary of License consumption by Agent Type. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | Controller | | | 
+ | AgentType | | | 
+ | | LicenseEventTime | | 
+ | | | Value (Average) | 
+
+In this example, we are showing license consumption of .NET, Java and Node.JS licenses over 2 days in single Controller:
+ 
+![](../blob/master/docs/reports/Licenses/7.LicensesUsage.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Licenses/7.LicensesUsage.Timeline.png?raw=true)
 
 # 8.License Rules
 This sheet lists all Licenses Rules in all Controllers covered by this report.
@@ -198,7 +211,22 @@ AccountID | Integer | ID of the Account
 RuleID | String | ID of the Rule
 
 # 8.License Rules.Type
-TODO
+This sheet uses data in 8.License Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of License Rules by number of assigned Applications by type in the Controller. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | AgentType | | | 
+ | | Controller | | 
+ | | NumApplications | | 
+ | | RuleName | | 
+ | | | Licenses (Sum) | 
+
+Example report showing a License Rules per agent settings:
+
+![](../blob/master/docs/reports/Licenses/8.LicenseRules.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Licenses/8.LicenseRules.Type.png?raw=true)
 
 # 9.License Rules Usage
 This sheet lists usage for License Rules in all Controllers covered by this report.
@@ -215,7 +243,22 @@ Value | Integer | Duration of time range queried, in minutes
 AccountID | Integer | Value of License consumption
 
 # 9.License Rules Usage.Timeline
-TODO
+This sheet uses data in 9.License Rules Usage sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides per-hour summary of License consumption in License Rule by Agent Type. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | Controller | | | 
+ | RuleName | | | 
+ | AgentType | | | 
+ | | LicenseEventTime | | 
+ | | | Value (Average) | 
+
+In this example, we are showing license consumption of all licenses for single rule over 2 days in single Controller:
+ 
+![](../blob/master/docs/reports/Licenses/9.LicenseRulesUsage.Timeline.png?raw=true)
+[Full Size](../blob/master/docs/reports/Licenses/9.LicenseRulesUsage.Timeline.png?raw=true)
 
 # 10.License Rule Scopes
 This sheet lists selected Entities for all Licenses Rules in all Controllers covered by this report.
@@ -234,171 +277,20 @@ AccountID | Integer | ID of the Account
 RuleID | String | ID of the Rule
 
 # 10.License Rule Scopes.Type
-TODO
+This sheet uses data in 10.License Rule Scopes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-!!!!!!!!!!!!
-
-
-
-
-# 5.Events.Type
-This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Events by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
+Default configuration provides information about entities (Applications, Machines) assigned via rules to the License Rules.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | Severity | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | Type | | 
- | | SubType | | 
- | | TierName | | 
- | | BTName | | 
- | | NodeName | | 
- | | | EventID (Count) | 
-
-Example report showing a fairly busy Controller with lots of Event types happening:
-
-![](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Type.png?raw=true)
-
-# 5.Events.Timeline
-This sheet uses data in 5.Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides per-minute summary of events by Severity, Type and SubType. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | Severity | | | 
- | Type | | | 
- | Subtype | | | 
- | | Occurred | | 
- | | | EventID (Count) | 
- | | | | ApplicationName
- | | | | TierName
- | | | | BTName
- | | | | TriggeredEntityName
-
-In this example, we are showing comparisons between 6PM and 7PM for the events broken out by Severity:
- 
-![](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Timeline.png?raw=true)
-[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Timeline.png?raw=true)
-
-Filtering on Severity=WARN and Type=POLICY_OPEN_WARNING, we can see results per hour, seeing that 6PM has more BUSINESS_TRANSACTION events than 7PM:
-
-![](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Timeline.Filtered.png?raw=true)
-[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/5.Events.Timeline.Filtered.png?raw=true)
-
-# 6.HR Violations
-This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-EventID | Integer | ID of the Event
-Severity | String | Severity of the Event (INFO, WARN, ERROR)
-Status | String | Status of the Event
-Description | String | Summary of the Event
-From | DateTime | Beginning of Health Rule Violation, local time
-To | DateTime | Beginning of Health Rule Violation, local time
-FromUtc | DateTime | Beginning of Health Rule Violation, UTC time
-ToUtc | DateTime | Beginning of Health Rule Violation, UTC time
-HealthRuleName | String | Name of Health Rule that caused this Event
-EntityType | String | Type of Entity that this Health Rule is tied to
-EntityName | String | Name of Entity that this Health Rule is tied to
-EntityID | Integer | ID of Entity that this Health Rule is tied to
-ApplicationID | Integer | ID of Application in Controller
-HealthRuleID | String | ID of Health Rule that triggered this Health Rule Violation
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
-HealthRuleLink | URL | Link to Heath Rules in Controller for this Application
-EntityLink | URL | Link to Entity in Controller for this time range
-EventLink | URL | Link to Event in Controller
-
-# 6.HR Violations.Type
-This sheet uses data in 6.HR Violations sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Health Rule Violations by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | Severity | | | 
- | | Controller | | 
- | | ApplicationName | | 
- | | Status | | 
- | | HealthRuleName | | 
- | | EntityType | | 
- | | EntityName | | 
- | | | EventID (Count) | 
-
-Example report showing a fairly busy Controller with lots of Health Rule Violations happening:
-
-![](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.png?raw=true)
-
-Here is the drill down to one of the Health Rule Violations where we see it triggering in multiple Applications:
-
-![](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
-[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/6.HRViolations.Type.Drilldown.png?raw=true)
-
-# 7.Audit Events
-This sheet lists all Health Rule Violations that occurred in the specified time range in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-UserName | String | User name of the user being audited
-LoginType | String | Type of login (INTERNAL, SAML, LDAP)
-AccountName | String | Name of the account used by user
-Action | String | Action described by this audit event
-EntityName | String | Name of Entity associated with audit event
-EntityType | String | Type of Entity associated with audit event
-EntityID | Integer | ID of Entity associated with audit event
-Occurred | DateTime | Beginning of Health Rule Violation, local time
-OccurredUtc | DateTime | Beginning of Health Rule Violation, UTC time
-
-# 7.Audit Events.Type
-This sheet uses data in 7.Audit Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides breakdown of Health Rule Violations by Type, Subtype and summarized by Severity in all Controllers, Applications and Tiers. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | LoginType | | | 
- | UserName | | | 
- | | Controller | | 
- | | Action | | 
- | | EntityType | | 
- | | EntityName | | 
- | | | EntityID (Count) | 
-
-Example report showing list of all Audit events broken down by type of Entity and types of logins:
-
-![](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
-
-# 7.Audit Events.Timeline
-This sheet uses data in 7.Audit Events sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides per-minute summary of events by Severity, Type and SubType. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | Action | | | 
  | EntityType | | | 
- | EntityName | | | 
- | | Occurred | | 
- | | | EntityID (Count) | 
- | | | | UserName
+ | | Controller | | 
+ | | RuleName | | 
+ | | MatchType | | 
+ | | EntityName | | 
+ | | | RuleID (Count) | 
 
-In this example, we are showing comparisons between various times of the report, broken down by types of Audit Events:
- 
-![](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
-[Full Size](../blob/master/docs/reports/EventsAndHealthRuleViolations/7.AuditEvents.Type.png?raw=true)
+Example report showing the assignments for single rule:
 
-# 8.Notifications
-This sheet lists all Notifications that are currently displayed in upper-right hand corner of the Controller.
-
-The format of the table is the same as [5.Events](#5events).
+![](../blob/master/docs/reports/Licenses/10.LicenseRuleScopes.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Licenses/10.LicenseRuleScopes.Type.png?raw=true)
