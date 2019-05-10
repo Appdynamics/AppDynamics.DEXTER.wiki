@@ -37,7 +37,7 @@ Data | Pivot
 [4.Applications.All](#4applicationsall) | 
 [5.Accounts](#5accounts) | 
 [6.Licenses](#6licenses) | [6.Licenses.Type](#6licensestype)
-[7.Licenses Usage](#6licensesusage) | [7.Licenses Usage.Timeline](#7licenses-usagetimeline)
+[7.Licenses Usage](#7licenses-usage) | [7.Licenses Usage.Timeline](#7licenses-usagetimeline)
 [8.License Rules](#8license-rules) | [8.License Rules.Type](#8license-rulestype)
 [9.License Rules Usage](#9license-rules-usage) | [9.License Rules Usage.Timeline](#9license-rules-usagetimeline)
 [10.License Rule Scopes](#10license-rules-scopes) | [10.License Rule Scopes.Type](#10license-rules-scopestype)
@@ -140,7 +140,7 @@ ToUtc | DateTime | End of time range queried, UTC time
 Duration | Integer | Duration of time range queried, in minutes
 AccountID | Integer | ID of the Account
 
-# 5.License.Type
+# 6.License.Type
 TODO
 
 # 7.Licenses Usage
@@ -157,7 +157,36 @@ LicenseEventTimeUtc | DateTime | When was license consumed, local time
 Value | Integer | Duration of time range queried, in minutes
 AccountID | Integer | Value of License consumption
 
+# 7.Licenses Usage.Timeline
+TODO
+
+# 8.License Rules
+This sheet lists all Licenses Rules in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+AccountName | String | Name of Account, short version
+RuleName | String | Name of the Rule
+AgentType | String | Type of licensed Agent
+RuleLicenses | Integer | Number of Licenses in this entire Rule
+RulePeak | Integer | Maximum License consumption for this License Rule in this time range
+Licenses | Integer | Number of Licenses associated with this agent in this Rule
+NumApplications | Integer | Number of Application entities associated with this Rule
+NumServers | Integer | Number of Machine entities associated with this Rule
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+AccountID | Integer | ID of the Account
+RuleID | String | ID of the Rule
+
+# 8.License Rules.Type
+TODO
+
 !!!!!!!!!!!!
+
 
 
 
