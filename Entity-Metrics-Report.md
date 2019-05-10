@@ -400,6 +400,22 @@ Columns | Rows | Values | Filters
  | | | | HasActivity
  | | | | From
 
+# 6.Nodes.License
+This sheet uses data in 6.Nodes.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | From | | | 
+ | | Controller | | 
+ | | Application | | 
+ | | TierName | | 
+ | | | NodeID (Count) | 
+ | | | | IsLicenseAgentUsed
+ | | | | IsLicenseMachineUsed
+ | | | | AvailAgent
+ | | | | AvailMachine
+ | | | | AgentType
+
 # 6.Nodes.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all APM Applications in all Controllers covered by this report.
 
