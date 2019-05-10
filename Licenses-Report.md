@@ -40,7 +40,7 @@ Data | Pivot
 [7.Licenses Usage](#7licenses-usage) | [7.Licenses Usage.Timeline](#7licenses-usagetimeline)
 [8.License Rules](#8license-rules) | [8.License Rules.Type](#8license-rulestype)
 [9.License Rules Usage](#9license-rules-usage) | [9.License Rules Usage.Timeline](#9license-rules-usagetimeline)
-[10.License Rule Scopes](#10license-rules-scopes) | [10.License Rule Scopes.Type](#10license-rules-scopestype)
+[10.License Rule Scopes](#10license-rule-scopes) | [10.License Rule Scopes.Type](#10license-rule-scopestype)
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
