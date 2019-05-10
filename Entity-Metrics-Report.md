@@ -279,15 +279,22 @@ Columns | Rows | Values | Filters
 # 5.Tiers.Availability
 This sheet uses data in 5.Tiers.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
+Default configuration counts agent availabiliby in all Tiers in All Applications in this Controller.
+
 Columns | Rows | Values | Filters
 -- | -- | -- | --
- | Controller |  | | 
+ | Controller | | | 
  | Application | | | 
  | TierName | | | 
  | | From | | 
  | | | AvailAgent (Average) | 
  | | | | AvailAgent
  | | | | AgentType
+
+Example report showing numbers of agents of Java Type that reported into the Tier over period of couple of days:
+
+![](../blob/master/docs/reports/EntityMetrics/5.Tiers.Availability.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/5.Tiers.Availability.png?raw=true)
 
 # 5.Tiers.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Tiers in all APM Applications in all Controllers covered by this report.
@@ -403,6 +410,8 @@ Columns | Rows | Values | Filters
 # 6.Nodes.License
 This sheet uses data in 6.Nodes.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
+Default configuration counts agent availabiliby and thus license Consumption in all Nodes in All Applications in this Controller.
+
 Columns | Rows | Values | Filters
 -- | -- | -- | --
  | Controller | | | 
@@ -415,6 +424,11 @@ Columns | Rows | Values | Filters
  | | | | AvailAgent
  | | | | AvailMachine
  | | | | AgentType
+
+Example report showing numbers of agents that reported into the Tiers over period of couple of days:
+
+![](../blob/master/docs/reports/EntityMetrics/6.Nodes.License.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/6.Nodes.License.png?raw=true)
 
 # 6.Nodes.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all APM Applications in all Controllers covered by this report.
