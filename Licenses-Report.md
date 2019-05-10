@@ -202,6 +202,25 @@ AccountID | Integer | Value of License consumption
 # 9.License Rules Usage.Timeline
 TODO
 
+# 10.License Rule Scopes
+This sheet lists selected Entities for all Licenses Rules in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+AccountName | String | Name of Account, short version
+RuleName | String | Name of the Rule
+ScopeSelector | String | How is Entity Selected
+MatchType | String | How is Entity matched
+EntityName | String | Name of matched Entity
+EntityType | String | Type of matched Entity
+EntityID | Integer | ID of matched Entity
+AccountID | Integer | ID of the Account
+RuleID | String | ID of the Rule
+
+# 10.License Rule Scopes.Type
+TODO
+
 !!!!!!!!!!!!
 
 
