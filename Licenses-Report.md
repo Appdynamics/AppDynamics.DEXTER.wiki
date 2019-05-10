@@ -116,6 +116,31 @@ ExpirationDate | DateTime | Account expiration date
 AccountID | Integer | ID of the Account
 LicenseLink | URL | Link to Controller License page for this time range
 
+# 6.Licenses
+This sheet lists all global Licenses in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+AccountName | String | Name of Account, short version
+AgentType | String | Type of licensed Agent
+Edition | String | License edition
+Model | String | License model
+Licenses | Integer | Number of Licenses associated with this agent
+Units | Integer | Units of consumption associated with this License
+Min | Integer | Minimum License consumption for this License in this time range
+Peak | Integer | Maximum License consumption for this License in this time range
+Retention | Integer | Retention period, days
+StartDate | DateTime | License start date, UTC
+ExpirationDate | DateTime | License expiration date, UTC
+From | DateTime | Beginning of time range queried, local time
+To | DateTime | End of time range queried, local time
+FromUtc | DateTime | Beginning of time range queried, UTC time
+ToUtc | DateTime | End of time range queried, UTC time
+Duration | Integer | Duration of time range queried, in minutes
+AccountID | Integer | ID of the Account
+LicenseLink | URL | Link to Controller License page for this time range
+
 !!!!!!!!!!!!
 
 
