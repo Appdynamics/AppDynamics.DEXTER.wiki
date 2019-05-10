@@ -141,7 +141,22 @@ Duration | Integer | Duration of time range queried, in minutes
 AccountID | Integer | ID of the Account
 
 # 6.Licenses.Type
-TODO
+This sheet uses data in 6.Licenses sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Licenses by type in the Controller. 
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | AgentType | | | 
+ | | Controller | | 
+ | | | Licenses (Sum) | 
+ | | | | Licenses
+
+Example report showing a 3 Controller license settings:
+
+![](../blob/master/docs/reports/Licenses/6.Licenses.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/Licenses/6.Licenses.Type.png?raw=true)
+
 
 # 7.Licenses Usage
 This sheet lists usage for Global Licenses in all Controllers covered by this report.
