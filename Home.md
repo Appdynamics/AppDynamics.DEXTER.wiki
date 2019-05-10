@@ -212,12 +212,12 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~All application type report on Policies, Alerts and Health Rules~~ - completed in 1.2.37.0
 * ~~HTTP and Email templates configuration Report~~ - completed in 1.2.37.0
 
-* Reports on Deployed Licenses and License Keys - Working on right now
-* License consumption report - Working on right now
+* ~~Reports on Deployed Licenses and License Keys~~ - completed in 1.2.39.0
+* ~~License consumption report~~ - completed in 1.2.39.0
 
-* Compare states report - comparing two exports of data and showing differences in Configuration and Performance 
-
-* Tableau visual analytics reports, similar to those already available for PowerBI
+* Compare states report - comparing two exports of data and showing differences in Configuration and Performance - working on this now
 
 * Health check details report, including full assessment of entities, metrics and configuration in single document
 * Critical Maturity Assessment Scorecard (Critical MASS) report, including assessment of configuration state and suggestions to improve it
+
+* Tableau visual analytics reports, similar to those already available for PowerBI
