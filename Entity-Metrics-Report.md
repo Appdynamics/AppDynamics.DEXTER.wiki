@@ -226,6 +226,9 @@ EXCPM | Integer | Exceptions per Minute for Entity
 HTTPErrors | Integer | Total HTTP Errors for Entity
 HTTPEPM | Integer | HTTP Errors per Minute for Entity
 ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+NumNodes | integer | Number of APM Nodes that are in this Tier
+AvailAgent | Integer | Number of APM Agents that reported during this time
+AvailMachine | Integer | Number of Machine Agents that reported during this time
 HasActivity | Boolean | Whether this Entity had any activity
 From | DateTime | Beginning of time range queried, local time
 To | DateTime | End of time range queried, local time
@@ -330,7 +333,11 @@ EXCPM | Integer | Exceptions per Minute for Entity
 HTTPErrors | Integer | Total HTTP Errors for Entity
 HTTPEPM | Integer | HTTP Errors per Minute for Entity
 ErrorsPercentage | Double | Percentage of Error transactions against the total calls
+AvailAgent | Double | Percentage availability of APM Agents that reported during this time
+AvailMachine | Double | Percentage availability of Machine Agents that reported during this time
 HasActivity | Boolean | Whether this Entity had any activity
+IsLicenseAgentUsed | Boolean | Whether this Entity had APM Agent report during this time interval
+IsLicenseMachineUsed | Boolean | Whether this Entity had Machine Agent report during this time interval
 From | DateTime | Beginning of time range queried, local time
 To | DateTime | End of time range queried, local time
 FromUtc | DateTime | Beginning of time range queried, UTC time
