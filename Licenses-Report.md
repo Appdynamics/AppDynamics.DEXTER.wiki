@@ -140,7 +140,7 @@ ToUtc | DateTime | End of time range queried, UTC time
 Duration | Integer | Duration of time range queried, in minutes
 AccountID | Integer | ID of the Account
 
-# 6.License.Type
+# 6.Licenses.Type
 TODO
 
 # 7.Licenses Usage
@@ -183,6 +183,23 @@ AccountID | Integer | ID of the Account
 RuleID | String | ID of the Rule
 
 # 8.License Rules.Type
+TODO
+
+# 9.License Rules Usage
+This sheet lists usage for License Rules in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+AccountName | String | Name of Account, short version
+RuleName | String | Name of the Rule
+AgentType | String | Type of licensed Agent
+LicenseEventTime | DateTime | When was license consumed, local time
+LicenseEventTimeUtc | DateTime | When was license consumed, local time
+Value | Integer | Duration of time range queried, in minutes
+AccountID | Integer | Value of License consumption
+
+# 9.License Rules Usage.Timeline
 TODO
 
 !!!!!!!!!!!!
