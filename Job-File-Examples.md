@@ -8,7 +8,8 @@ Reference | Explanation
 [Example 5 - Filtering Which Snapshots to Get](#example-5---filtering-which-snapshots-to-get) | Shows how to use SnapshotSelectionCriteria
 [Example 6 - All Application Types](#example-6---all-application-types) | All Application types
 [Example 7 - Comparing 2 APM Applications](#example-7---comparing-2-apm-applications) | Comparing 2 APM Application Configurations
-[Example 8 - Getting License Information and Agent License Usage Usage](#example-7---comparing-2-apm-applications) | Getting License Information and Agent License Usage Usage
+[Example 8 - Getting License Information and Agent License Usage Usage](#example-8---getting-license-information-and-agent-license-usage-usage
+) | Getting License Information and Agent License Usage Usage
 
 # Example 1 - Single Application
 ECommerce APM Application from demo1 Controller, taking every type of data out and building every kind of report:
@@ -631,7 +632,7 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing full cont
             "From": "2017-12-29T18:00:00",
             "To": "2017-12-29T20:00:00"
         },
-        "UsersGroupsRolesPermissions": fa;se,
+        "UsersGroupsRolesPermissions": false,
         "Dashboards": true,
         "Licenses": true,
         "Events": false,
