@@ -5,6 +5,8 @@ Licenses report is produced when:
 * License information is extracted via [Input.Licenses](Job-File#licenses-boolean)=`true`
 * Report is requested via [Output.Licenses](Job-File#licenses-boolean-1)=`true`
 
+See [Example Job File](#Job-File-Examples#example-8---getting-license-information-and-agent-license-usage-usage).
+
 # Report File Locations
 Licenses report has the following file name:
 
