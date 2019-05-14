@@ -49,7 +49,7 @@ If the user you choose does not have required rights, AppDynamics DEXTER will si
 ## Job File
 Watch this training video:
 
-[![AppDynamics DEXTER - How to Create Job File](../blob/master/docs/reports/DetectedEntitiesAPM/ReportThumbnail.png?raw=true)](https://youtu.be/cCcpZzUZMns "AppDynamics DEXTER - How to Create Job File")
+[![AppDynamics DEXTER - How to Create Job File](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/cCcpZzUZMns "AppDynamics DEXTER - How to Create Job File")
 
 Specify data to operate on with [Job File](Job-File). Review some of the [Job File Examples](Job-File-Examples). 
 
