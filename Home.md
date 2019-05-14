@@ -67,7 +67,7 @@ When running on Windows, you can choose to run version built using either .NET F
 
 For .NET Full framework version (`full-win`) or .NET Core portable version (`core`), make sure those frameworks are installed on your OS.
 
-For .NET Core self-contained verion (`core-win`), no additional installations are necessary because .NET Core runtime is included with application.
+For .NET Core self-contained version (`core-win`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
@@ -78,9 +78,9 @@ Framework | Folder | Command
 ### Run on Mac OS
 When running on Mac, you can choose between version using already installed .NET Core framework or the self-contained option.
 
-For .NET Core portable version (`core`), make sure it is intalled on your OS.
+For .NET Core portable version (`core`), make sure .NET Core Framework is intalled on your OS.
 
-For .NET Core self-contained verion (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
+For .NET Core self-contained version (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
@@ -90,9 +90,9 @@ Framework | Folder | Command
 ### Run on Linux
 When running on Linux, you can choose between version using already installed .NET Core framework or the self-contained option.
 
-For .NET Core portable version (`core`), make sure it is intalled on your OS.
+For .NET Core portable version (`core`), make sure .NET Core Framework is intalled on your OS.
 
-For .NET Core self-contained verion (`core-linux`), no additional installations are necessary because .NET Core runtime is included with application.
+For .NET Core self-contained version (`core-linux`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
