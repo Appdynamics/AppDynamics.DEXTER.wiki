@@ -1,6 +1,10 @@
 # Overview
 Detected APM Entities report shows information about each and every detected Entity in APM applications (Applications, Tiers, Nodes, Business Transactions, Backends, Mapped Backends, Service Endpoints, Errors and Information Points).
 
+You can also watch this training video:
+
+[![AppDynamics DEXTER - Detected APM Entities](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/cCcpZzUZMns "AppDynamics DEXTER - Detected APM Entities")
+
 Detected APM Entities report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
