@@ -47,15 +47,15 @@ For Configuration, Controller Settings, User RBAC inventory and License reports,
 If the user you choose does not have required rights, AppDynamics DEXTER will simply not render those reports but should continue to run.
 
 ## Job File
-Watch this training video:
-
-[![AppDynamics DEXTER - How to Create Job File](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/cCcpZzUZMns "AppDynamics DEXTER - How to Create Job File")
-
 Specify data to operate on with [Job File](Job-File). Review some of the [Job File Examples](Job-File-Examples). 
 
 The template job file is called `DefaultJob.json`. Make a copy of it and modify according to your needs using your favorite text editor.
 
 Alternatively, create the Job File using [DEXTER-UI](https://appdynamics.github.io/dexter-ui) visual tool.
+
+You can also watch this training video:
+
+[![AppDynamics DEXTER - How to Create Job File](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/XL5ZC-Mpj28 "AppDynamics DEXTER - How to Create Job File")
  
 ## Run Application
 DEXTER can run on [Windows](#run-on-windows), [Mac](#run-on-mac-os) or [Linux](#run-on-linux). 
@@ -140,7 +140,8 @@ Google Sheets can handle these spreadsheets but not particularly well. You can e
 
 Report | Image | Purpose
 -- | -- | -- 
-[Detected APM Entities](Detected-APM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesAPM/ReportThumbnail.png?raw=true) | Detected APM Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM Applications
+[Detected APM Entities](Detected-APM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesAPM/ReportThumbnail.png?raw=true)<br\> Video [![AppDynamics DEXTER - Detected APM Entities](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/cCcpZzUZMns "AppDynamics DEXTER - Detected APM Entities")
+ | Detected APM Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM Applications
 [Detected SIM Entities](Detected-SIM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesSIM/ReportThumbnail.png?raw=true) | Detected SIM Entities report shows information about each and every detected Entity (Tier, Node, Machine, Network Adapter, CPU, Disk, Container and Process) in SIM Applications
 [Detected DB Entities](Detected-DB-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesDB/ReportThumbnail.png?raw=true) | Detected DB Entities report shows information about each and every detected Entity (Collector Definitions, Collectors, Queries, Users, Sessions, Blocking Sessions, Clients, Databases, Modules, Programs, Wait States and Related Business Transactions) in DB Collectors
 [Detected WEB Entities](Detected-WEB-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesWEB/ReportThumbnail.png?raw=true) | Detected WEB Entities report shows information about each and every detected Entity (Pages, AJAX Requests, Virtual Pages, Resources and Geolocations) in WEB Applications
