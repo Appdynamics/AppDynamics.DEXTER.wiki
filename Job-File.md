@@ -8,6 +8,10 @@ You can also use visual creator tool called [DEXTER-UI](https://appdynamics.gith
 
 Here are some [Job File Examples](Job-File-Examples) for reference.
 
+You can also watch this training video:
+
+[![AppDynamics DEXTER - How to Create Job File](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/XL5ZC-Mpj28 "AppDynamics DEXTER - How to Create Job File")
+
 # Job File Sections
 AppDynamics DEXTER job input file contains 3 sections:
 
