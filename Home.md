@@ -47,7 +47,11 @@ For Configuration, Controller Settings, User RBAC inventory and License reports,
 If the user you choose does not have required rights, AppDynamics DEXTER will simply not render those reports but should continue to run.
 
 ## Job File
-Specify data to operate on with [Job File](Job-File). Review some of the [Job File Examples](Job-File-Examples).
+Watch this training video:
+
+[![AppDynamics DEXTER - How to Create Job File](../blob/master/docs/reports/DetectedEntitiesAPM/ReportThumbnail.png?raw=true)](https://youtu.be/cCcpZzUZMns "AppDynamics DEXTER - How to Create Job File")
+
+Specify data to operate on with [Job File](Job-File). Review some of the [Job File Examples](Job-File-Examples). 
 
 The template job file is called `DefaultJob.json`. Make a copy of it and modify according to your needs using your favorite text editor.
 
