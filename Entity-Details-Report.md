@@ -6,6 +6,10 @@ Entity Details report is generated for Application and all of its Tiers, Nodes, 
 * Filterable list of Events and Health Rule Violations, arranged in the timeline of that hour, with details of the Event
 * Filterable list of Snapshots, broken by Business Transaction and User Experience, arranged in the timeline of that hour, and hotlinked to the specific Snapshot
 
+You can also watch this training video:
+
+[![AppDynamics DEXTER - Entity Details](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/gcIa9D55ZfM "AppDynamics DEXTER - Entity Details")
+
 Entity Details report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
