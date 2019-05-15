@@ -1,6 +1,10 @@
 # Overview
 Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots in APM Applications.
 
+You can also watch this training video:
+
+[![AppDynamics DEXTER - Snapshots](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/O6Uh6SKFZvY "AppDynamics DEXTER - Snapshots")
+
 Snapshots report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
