@@ -62,6 +62,8 @@ Stack frames with tiny width are filtered out.
 
 The timing data for each frame is included. Methods with execution time higher than 50ms are highlighted with Red border, growing in thickness as the duration increases.
 
+Colors are assigned to the types of framework. Legend in upper-right corner shows what they are. Click "Legend" on the top row to show/hide legend.
+
 Hovering mouse over any block gives you its contents as tooltip.
 
 The top line specifies which Entity you are looking at.
