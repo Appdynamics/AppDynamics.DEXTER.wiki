@@ -1,6 +1,10 @@
 # Overview
 Snapshot Method Calls report provides information about Call Graph data for all Snapshots in APM Applications.
 
+You can also watch this training video:
+
+[![AppDynamics DEXTER - Snapshot Method Calls](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/05gRnDrfxOg "AppDynamics DEXTER - Snapshot Method Calls")
+
 Snapshot Method Calls report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
