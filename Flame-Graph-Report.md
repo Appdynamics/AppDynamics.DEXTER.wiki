@@ -1,7 +1,11 @@
 # Overview
 Flame Graphs and Flame Chart reports are an ingenious and useful way to visualize many call graphs in single screen.
 
-Configuration report is produced when:
+You can also watch this training video:
+
+[![AppDynamics DEXTER - Snapshot Method Calls](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/otZWiO5d8Jo "AppDynamics DEXTER - Snapshot Method Calls")
+
+Flame Graphs report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Snapshots are extracted via [Input.Snapshots](Job-File#snapshots-boolean)=`true`
 * Report is requested via [Output.FlameGraphs](Job-File#flamegraphs-boolean)=`true`
