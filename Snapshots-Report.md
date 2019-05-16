@@ -729,7 +729,7 @@ How to read Call Chain:
 * Tiers are in parenthesis ()
   * (ECommerce-Services) is a Tier
 * Backends are in angle brackets <>
-  * <INVENTORY-MySQL DB-DB-5.7.13-0ubuntu0.16.04.2> is a Backend
+  * \<INVENTORY-MySQL DB-DB-5.7.13-0ubuntu0.16.04.2\> is a Backend
 * Applications are in curly brackets {}
   * {Ecommerce-Fulfillment} is an Application
 * Calls between are in square brackets []
