@@ -3,7 +3,7 @@ Flame Graphs and Flame Chart reports are an ingenious and useful way to visualiz
 
 You can also watch this training video:
 
-[![AppDynamics DEXTER - Snapshot Method Calls](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/otZWiO5d8Jo "AppDynamics DEXTER - Snapshot Method Calls")
+[![AppDynamics DEXTER - Flame Graphs](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/otZWiO5d8Jo "AppDynamics DEXTER - Flame Graphs")
 
 Flame Graphs report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
