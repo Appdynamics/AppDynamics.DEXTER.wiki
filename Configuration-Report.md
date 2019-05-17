@@ -3,6 +3,10 @@ Configuration report provides information about Controller Settings and Applicat
 
 It also shows differences between various configuration entities as compared against either an empty APM Application or one of the APM Applications in the Controller.
 
+You can also watch this training video:
+
+[![AppDynamics DEXTER - Configuration](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/U4C0o2dFDXo "AppDynamics DEXTER - Configuration")
+
 Configuration report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Configuration is extracted via [Input.Configuration](Job-File#configuration-boolean)=`true`
