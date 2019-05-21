@@ -515,7 +515,11 @@ Runs only if Input\Dashboards=true.
 Runs sequentially on 1 thread.
 
 ## IndexLicenses (54)
-Not implemented yet.
+Converts License and their usage for the Controller into CSV format.
+
+Runs only if Input\Licenses=true.
+
+Runs sequentially on 1 thread.
 
 ## IndexControllerAuditEventsAndNotifications (55)
 Converts Controller Audit Events and Notifications for the Controller into CSV format.
@@ -692,7 +696,11 @@ Runs only if Input\Dashboards=true and Output\Dashboards=true.
 Runs sequentially on 1 thread.
 
 ## ReportLicenses (103)
-Not implemented yet.
+Creates [Licenses](Licenses-Report) report for all Controllers.
+
+Runs only if Input\Licenses=true and Output\Licenses=true.
+
+Runs sequentially on 1 thread.
 
 ## ReportApplicationEventsAndHealthRuleViolations (104)
 Creates [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report for all Controllers.
