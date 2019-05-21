@@ -167,7 +167,25 @@ RESTUI API used:
     controller/CustomDashboardImportExportServlet?dashboardId={0}
 
 ## ExtractLicenses (5)
-Not implemented yet.
+Extracts Licenses, License Rules and their usage.
+
+Runs only if Input\Licenses=true.
+
+Runs sequential.
+
+RESTUI API used:
+
+    controller/restui/licenseRule/getAllApplications
+    controller/restui/licenseRule/getAllMachines
+    controller/restui/user/account
+    controller/restui/licenseRule/getAllLicenseModuleProperties
+    controller/restui/licenseRule/getAccountUsageSummary
+    controller/restui/licenseRule/getEumLicenseUsage
+    controller/restui/licenseRule/getUnifiedAccountUsageViewData
+    controller/restui/licenseRule/getAccountUsageGraphData/{0}
+    controller/restui/licenseRule/getAllRulesSummary
+    controller/restui/licenseRule/getRuleById/{0}
+    controller/restui/licenseRule/getApmLicenseRuleDetailViewData/{0}
 
 ## ExtractControllerAuditEventsAndNotifications (6)
 Extracts Controller Audit Events and Notifications for the Controller.
