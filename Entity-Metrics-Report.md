@@ -64,7 +64,7 @@ Data | Pivot
 [4.Applications.Activity Flow](#4applicationsactivity-flow) | 
 [5.Tiers](#5tiers), [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot), [5.Tiers.Availability](#5tiersavailability)
 [5.Tiers.Activity Flow](#5tiersactivity-flow) | 
-[6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot), [6.Nodes.License](#6nodeslicense)
+[6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot), [6.Nodes.Availability](#6nodesavailability)
 [6.Nodes.Activity Flow](#6nodesactivity-flow) | 
 [7.Backends](#7backends), [7.Backends.Hourly](#7backendshourly) | [7.Backends.Pivot](#7backendspivot)
 [7.Backends.Activity Flow](#7backendsactivity-flow) | 
@@ -411,10 +411,10 @@ Columns | Rows | Values | Filters
  | | | | HasActivity
  | | | | From
 
-# 6.Nodes.License
+# 6.Nodes.Availability
 This sheet uses data in 6.Nodes.Hourly sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration counts agent availabiliby and thus license Consumption in all Nodes in All Applications in this Controller.
+Default configuration counts agent availabiliby and all Nodes in All Applications in this Controller.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
@@ -431,8 +431,8 @@ Columns | Rows | Values | Filters
 
 Example report showing numbers of agents that reported into the Tiers over period of couple of days:
 
-![](../blob/master/docs/reports/EntityMetrics/6.Nodes.License.png?raw=true)
-[Full Size](../blob/master/docs/reports/EntityMetrics/6.Nodes.License.png?raw=true)
+![](../blob/master/docs/reports/EntityMetrics/6.Nodes.Availability.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityMetrics/6.Nodes.Availability.png?raw=true)
 
 # 6.Nodes.Activity Flow
 This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all APM Applications in all Controllers covered by this report.
