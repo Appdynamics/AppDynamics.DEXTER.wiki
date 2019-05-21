@@ -30,7 +30,6 @@
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report)
   * [Users and Permissions](Users-and-Permissions-Report)
   * [Dashboards Report](Dashboards-Report)
-  * [Licenses Report](Licenses-Report)
 * [PowerBI Reports](Home#power-bi-report-descriptions)
   * [Detected APM Entities](Detected-APM-Entities-Report-in-PowerBI)
   * [Entity Metrics](Entity-Metrics-Report-in-PowerBI)
