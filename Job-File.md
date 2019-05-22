@@ -226,9 +226,9 @@ The value must conform to any standard .NET DateTime string https://docs.microso
 
 Both local or GMT times are supported:
 
-2017-09-19T07:00:00 == September 19, 7:00 AM local time
-2017-09-19T07:00:00-04:00 == September 19, 7:00 AM Eastern Time (-4 hour offset)
-2017-09-19T14:00:00Z == September 19, 14:00 PM GMT (same as 7am Pacific)
+    2017-09-19T07:00:00 == September 19, 7:00 AM local time
+    2017-09-19T07:00:00-04:00 == September 19, 7:00 AM Eastern Time (-4 hour offset)
+    2017-09-19T14:00:00Z == September 19, 14:00 PM GMT (same as 7am Pacific)
 
 ### UsersGroupsRolesPermissions (Boolean)
 Specifies whether to extract and index Users, Groups, Roles and Permissions for the Controller.
