@@ -8,7 +8,6 @@ Reference | Explanation
 [Example 5 - Filtering Which Snapshots to Get](#example-5---filtering-which-snapshots-to-get) | Shows how to use SnapshotSelectionCriteria
 [Example 6 - All Application Types](#example-6---all-application-types) | All Application types
 [Example 7 - Comparing 2 APM Applications](#example-7---comparing-2-apm-applications) | Comparing 2 APM Application Configurations
-[Example 8 - Getting License Information and Agent License Usage Usage](#example-8---getting-license-information-and-agent-license-usage-usage) | Getting License Information and Agent License Usage Usage
 
 # Example 1 - Single Application
 ECommerce APM Application from demo1 Controller, taking every type of data out and building every kind of report:
@@ -22,7 +21,6 @@ ECommerce APM Application from demo1 Controller, taking every type of data out a
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -60,7 +58,6 @@ ECommerce APM Application from demo1 Controller, taking every type of data out a
     "Output": {
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "DetectedEntities": true,
@@ -96,7 +93,6 @@ ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taki
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -134,7 +130,6 @@ ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taki
     "Output": {
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "DetectedEntities": true,
@@ -178,7 +173,6 @@ All APM Applications from demo1 Controller, taking every type of data out and bu
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -216,7 +210,6 @@ All APM Applications from demo1 Controller, taking every type of data out and bu
     "Output": {
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "DetectedEntities": true,
@@ -252,7 +245,6 @@ All Applications from demo1 and demo2 Controllers, taking every type of data out
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -290,7 +282,6 @@ All Applications from demo1 and demo2 Controllers, taking every type of data out
     "Output": {
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "DetectedEntities": true,
@@ -341,7 +332,6 @@ Use the following example to retrieve only Snapshots that match the following cr
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -401,7 +391,6 @@ Use the following example to retrieve only Snapshots that match the following cr
     "Output": {
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "DetectedEntities": true,
@@ -437,7 +426,6 @@ Extracting all Application Types, not just APM:
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -475,7 +463,6 @@ Extracting all Application Types, not just APM:
     "Output": {
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "DetectedEntities": true,
@@ -551,7 +538,6 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing Configura
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "ConfigurationComparisonReferenceCriteria": {
@@ -589,7 +575,6 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing Configura
     "Output": {
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
-        "Licenses": true,
         "Events": true,
         "Configuration": true,
         "DetectedEntities": true,
@@ -621,84 +606,3 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing Configura
 }
 ```
 
-# Example 8 - Getting License Information and Agent License Usage Usage
-ECommerce APM Applications from demo1 and demo2 Controllers, producing full controller license consumption and per-APM agent breakdowns:
-
-```JSON
-{
-    "Input": {
-        "TimeRange": {
-            "From": "2017-12-29T18:00:00",
-            "To": "2017-12-29T20:00:00"
-        },
-        "UsersGroupsRolesPermissions": false,
-        "Dashboards": true,
-        "Licenses": true,
-        "Events": false,
-        "Configuration": false,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "http://demo1.appdynamics.com",
-            "Application": "ECommerce"
-        },
-        "DetectedEntities": true,
-        "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionTier", "TransactionNode", "AgentStats" ],
-        "Flowmaps": false,
-        "Snapshots": false,
-        "SnapshotSelectionCriteria": {
-            "Tiers": [],
-            "TierType": {
-                "All": true
-            },
-            "BusinessTransactions": [],
-            "BusinessTransactionType": {
-                "All": true
-            },
-            "UserExperience": {
-                "Normal": true,
-                "Slow": true,
-                "VerySlow": true,
-                "Stall": true,
-                "Error": true
-            },
-            "SnapshotType": {
-                "Full": true,
-                "Partial": true,
-                "None": true
-            }
-        }
-    },
-    "Output": {
-        "UsersGroupsRolesPermissions": false,
-        "Dashboards": false,
-        "Licenses": true,
-        "Events": false,
-        "Configuration": false,
-        "DetectedEntities": true,
-        "EntityMetrics": true,
-        "EntityMetricGraphs": false,
-        "EntityDetails": false,
-        "Snapshots": false,
-        "FlameGraphs": false
-    },
-    "Target":
-    [
-        {
-            "Controller": "http://demo1.appdynamics.com/",
-            "UserName": "username@customer1",
-            "UserPassword": "",
-            "Application": "ECommerce",
-            "NameRegex": false,
-            "Type": "APM"
-        },
-        {
-            "Controller": "http://demo2.appdynamics.com/",
-            "UserName": "username@customer1",
-            "UserPassword": "",
-            "Application": "ECommerce-Fulfillment",
-            "NameRegex": false,
-            "Type": "APM"
-        }
-    ]
-}
-```
