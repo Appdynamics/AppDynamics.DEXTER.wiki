@@ -360,8 +360,8 @@ ErrorsPercentage | Double | Percentage of Error transactions against the total c
 AvailAgent | Double | Percentage availability of APM Agents that reported during this time
 AvailMachine | Double | Percentage availability of Machine Agents that reported during this time
 HasActivity | Boolean | Whether this Entity had any activity
-IsLicenseAgentUsed | Boolean | Whether this Entity had APM Agent report during this time interval
-IsLicenseMachineUsed | Boolean | Whether this Entity had Machine Agent report during this time interval
+IsAPMAgentUsed | Boolean | Whether this Entity had APM Agent report during this time interval
+IsMachineAgentUsed | Boolean | Whether this Entity had Machine Agent report during this time interval
 From | DateTime | Beginning of time range queried, local time
 To | DateTime | End of time range queried, local time
 FromUtc | DateTime | Beginning of time range queried, UTC time
@@ -423,8 +423,8 @@ Columns | Rows | Values | Filters
  | TierName | | | 
  | | From | | 
  | | | NodeID (Count) | 
- | | | | IsLicenseAgentUsed
- | | | | IsLicenseMachineUsed
+ | | | | IsAPMAgentUsed
+ | | | | IsMachineAgentUsed
  | | | | AvailAgent
  | | | | AvailMachine
  | | | | AgentType
