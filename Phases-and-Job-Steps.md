@@ -175,6 +175,7 @@ REST API used:
     controller/ControllerAuditHistory
 
 RESTUI API used:
+
     controller/restui/notificationUiService/notifications
 
 ## ExtractApplicationEventsAndHealthRuleViolations (7)
