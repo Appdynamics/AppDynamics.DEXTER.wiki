@@ -228,6 +228,7 @@ REST API used:
     api/accounts/{0}/applications/{1}/sep
 
 RESTUI API used:
+
  controller/restui/applicationManagerUiBean/getDevModeConfig/{0}
 
 ## ExtractDBConfiguration (12)
