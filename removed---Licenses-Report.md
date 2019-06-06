@@ -128,12 +128,12 @@ AccountName | String | Name of Account, short version
 AgentType | String | Type of licensed Agent
 Edition | String | License edition
 Model | String | License model
-Licenses | Integer | Number of Licenses associated with this agent
-Units | Integer | Units of consumption associated with this License
+Provisioned | Integer | Number of Licenses associated with this agent
+MaximumAllowed | Integer | Number of Licenses associated with this agent, maximum
+Average | Integer | Units of consumption associated with this License in this time range
 Min | Integer | Minimum License consumption for this License in this time range
-Peak | Integer | Maximum License consumption for this License in this time range
+Max | Integer | Maximum License consumption for this License in this time range
 Retention | Integer | Retention period, days
-StartDate | DateTime | License start date, UTC
 ExpirationDate | DateTime | License expiration date, UTC
 From | DateTime | Beginning of time range queried, local time
 To | DateTime | End of time range queried, local time
@@ -152,7 +152,8 @@ Columns | Rows | Values | Filters
  | AgentType | | | 
  | | Controller | | 
  | | | Licenses (Sum) | 
- | | | | Licenses
+ | | | | Edition
+ | | | | Model
 
 Example report showing a 3 Controller license settings:
 
@@ -241,7 +242,11 @@ RuleName | String | Name of the Rule
 AgentType | String | Type of licensed Agent
 LicenseEventTime | DateTime | When was license consumed, local time
 LicenseEventTimeUtc | DateTime | When was license consumed, local time
-Value | Integer | Duration of time range queried, in minutes
+Average | Integer | Units of consumption associated with this License in this time range
+Min | Integer | Minimum License consumption for this License in this time range
+Max | Integer | Maximum License consumption for this License in this time range
+Total | Integer | Total License consumption for this License in this time range
+Samples | Integer | Number of license samples in this time range
 AccountID | Integer | Value of License consumption
 
 # 9.License Rules Usage.Timeline
@@ -255,7 +260,7 @@ Columns | Rows | Values | Filters
  | RuleName | | | 
  | AgentType | | | 
  | | LicenseEventTime | | 
- | | | Value (Average) | 
+ | | | Average (Average) | 
 
 In this example, we are showing license consumption of all licenses for single rule over 2 days in single Controller:
  
