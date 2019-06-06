@@ -31,10 +31,10 @@ Section | Element | Purpose
  | | [Licenses](#licenses-boolean) | 
  | | [Events](#events-boolean) | 
  | | [Configuration](#configuration-boolean) | 
- | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferencecriteriaapmcontroller-and-configurationcomparisonreferencecriteriaapmapplication-string) | 
- | | [ConfigurationComparisonReferenceWEB](#configurationcomparisonreferencecriteriawebcontroller-and-configurationcomparisonreferencecriteriawebapplication-string) | 
- | | [ConfigurationComparisonReferenceMOBILE](#configurationcomparisonreferencecriteriamobilecontroller-and-configurationcomparisonreferencecriteriamobileapplication-string) | 
- | | [ConfigurationComparisonReferenceDB](#configurationcomparisonreferencecriteriadbcontroller-and-configurationcomparisonreferencecriteriadbapplication-string) | 
+ | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferenceapmcontroller-and-configurationcomparisonreferenceapmapplication-string) | 
+ | | [ConfigurationComparisonReferenceWEB](#configurationcomparisonreferencewebcontroller-and-configurationcomparisonreferencewebapplication-string) | 
+ | | [ConfigurationComparisonReferenceMOBILE](#configurationcomparisonreferencemobilecontroller-and-configurationcomparisonreferencemobileapplication-string) | 
+ | | [ConfigurationComparisonReferenceDB](#configurationcomparisonreferencedbcontroller-and-configurationcomparisonreferencedbapplication-string) | 
  | | [DetectedEntities](#detectedentities-boolean) | 
  | | [Metrics](#metrics-boolean) | 
  | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) | 
