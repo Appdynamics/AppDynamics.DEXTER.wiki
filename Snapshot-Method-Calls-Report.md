@@ -18,7 +18,7 @@ Snapshot Method Calls report has the following file name:
 
 For example:
 
-    Snapshots.MethodCallLines.demo1demo2.2017123001-2017123003.xlsx
+    CallGraphs.demo1demo2.2017123001-2017123003.xlsx
 
 # Data File Locations
 The data for the report is in the following files:
