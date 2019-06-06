@@ -23,10 +23,10 @@ ECommerce APM Application from demo1 Controller, taking every type of data out a
         "Dashboards": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "https://reference.controller",
-            "Application": "ReferenceApp"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
@@ -95,10 +95,10 @@ ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taki
         "Dashboards": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "https://reference.controller",
-            "Application": "ReferenceApp"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
@@ -175,10 +175,10 @@ All APM Applications from demo1 Controller, taking every type of data out and bu
         "Dashboards": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "https://reference.controller",
-            "Application": "ReferenceApp"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
@@ -247,10 +247,10 @@ All Applications from demo1 and demo2 Controllers, taking every type of data out
         "Dashboards": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "https://reference.controller",
-            "Application": "ReferenceApp"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
@@ -334,10 +334,10 @@ Use the following example to retrieve only Snapshots that match the following cr
         "Dashboards": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "https://reference.controller",
-            "Application": "ReferenceApp"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
@@ -428,10 +428,10 @@ Extracting all Application Types, not just APM:
         "Dashboards": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "https://reference.controller",
-            "Application": "ReferenceApp"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
@@ -540,10 +540,10 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing Configura
         "Dashboards": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "http://demo1.appdynamics.com",
-            "Application": "ECommerce"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "http://demo1.appdynamics.com", "Application": "ECommerce" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
