@@ -31,7 +31,10 @@ Section | Element | Purpose
  | | [Licenses](#licenses-boolean) | 
  | | [Events](#events-boolean) | 
  | | [Configuration](#configuration-boolean) | 
- | | [ConfigurationComparisonReferenceCriteria](#configurationcomparisonreferencecriteriacontroller-and-configurationcomparisonreferencecriteriaapplication-string) | 
+ | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferencecriteriaapmcontroller-and-configurationcomparisonreferencecriteriaapmapplication-string) | 
+ | | [ConfigurationComparisonReferenceWEB](#configurationcomparisonreferencecriteriawebcontroller-and-configurationcomparisonreferencecriteriawebapplication-string) | 
+ | | [ConfigurationComparisonReferenceMOBILE](#configurationcomparisonreferencecriteriamobilecontroller-and-configurationcomparisonreferencecriteriamobileapplication-string) | 
+ | | [ConfigurationComparisonReferenceDB](#configurationcomparisonreferencecriteriadbcontroller-and-configurationcomparisonreferencecriteriadbapplication-string) | 
  | | [DetectedEntities](#detectedentities-boolean) | 
  | | [Metrics](#metrics-boolean) | 
  | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) | 
@@ -181,10 +184,10 @@ Input section is a JSON object specifying what to extract (logical model, Config
         "Licenses": true,
         "Events": true,
         "Configuration": true,
-        "ConfigurationComparisonReferenceCriteria": {
-            "Controller": "https://reference.controller",
-            "Application": "ReferenceApp"
-        },
+        "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceMOBILE": { "Controller": "", "Application": "" },
+        "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
@@ -245,10 +248,25 @@ Specifies whether to extract and index Events and Health Rule Violations for All
 ### Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
 
-### ConfigurationComparisonReferenceCriteria\Controller and ConfigurationComparisonReferenceCriteria\Application (String)
-Specifies which Application to use as reference during configuration comparison.
+### ConfigurationComparisonReferenceAPM\Controller and ConfigurationComparisonReferenceAPM\Application (String)
+Specifies which APM Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
 
-If Controller is `https://reference.controller` and Application is `ReferenceApp`, then configuration comparison is performed against a blank template application (TemplateApplicationConfiguration.xml)
+If Controller and Application are blank, then configuration comparison is performed against a blank template application.
+
+### ConfigurationComparisonReferenceWEB\Controller and ConfigurationComparisonReferenceWEB\Application (String)
+Specifies which WEB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
+
+If Controller and Application are blank, then configuration comparison is performed against a blank template application.
+
+### ConfigurationComparisonReferenceMOBILE\Controller and ConfigurationComparisonReferenceMOBILE\Application (String)
+Specifies which MOBILE Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
+
+If Controller and Application are blank, then configuration comparison is performed against a blank template application.
+
+### ConfigurationComparisonReferenceDB\Controller and ConfigurationComparisonReferenceDB\Application (String)
+Specifies which DB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
+
+If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
 ### DetectedEntities (Boolean)
 Specifies whether to extract and index list of detected entities (Business Transactions, Tiers, Nodes for APM, Web pages for EUM and so on).
