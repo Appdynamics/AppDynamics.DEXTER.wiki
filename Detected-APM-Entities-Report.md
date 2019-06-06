@@ -366,6 +366,8 @@ ApplicationName | String | Name of Application
 BackendName | String | Name of Backend
 BackendType | String | Type of Backend
 NumProps | Integer | Number of properties in Backend
+IsExplicitRule | Boolean | Whether Backend was registered by explicit Backend Detection rule
+RuleName | String | Name of the Backend Detection rule, if applicable
 Prop#Name (1-7) | String | Name of the N’th property
 Prop#Value (1-7) | String | Value of the N’th property
 DBMonCollectorName | String | Name of the Database Monitoring Collector that is mapped to this Backend
@@ -432,6 +434,8 @@ BTName | String | Name of Business Transaction
 BTNameOriginal | String | OriginalName of Business Transaction before it was renamed
 IsRenamed | Boolean | Whether Business Transaction was renamed
 BTType | String | Type of Business Transaction
+IsExplicitRule | Boolean | Whether Business Transaction was registered by explicit Business Transaction Detection rule
+RuleName | String | Name of the Business Transaction Detection rule, if applicable
 ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application
 BTID | Integer | ID of Business Transaction in Application
