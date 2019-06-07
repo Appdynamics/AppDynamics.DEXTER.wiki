@@ -1326,6 +1326,46 @@ Short rule representation in Application being compared to (ReferenceApp) is sho
 Record with Difference=`EXTRA` means that the rule was not present in Application being compared to (ReferenceApp) but was present in Application being compared (DifferenceApp).
 Short rule representation in Application being compared to (DifferenceApp) is shown in DifferenceValue.
 
+Following types of entities to compare are supported:
+
+APM:
+* APMApplicationConfiguration
+* APMBTDiscoveryRule
+* APMBTEntryRule
+* APMBTScope
+* APMBTEntryRule20
+* APMBTDiscoveryRule20
+* APMBackendRule
+* APMAgentProperty
+* APMBTConfiguration
+* APMTierConfiguration
+* APMMIDC
+* APMHTTPDC
+* APMCallGraphSetting
+* APMCustomExitRule
+* APMInformationPointRule
+* APMServiceEndpointEntryRule
+
+WEB EUM:
+* WEBApplicationConfiguration
+* WEBSyntheticJobDefinition
+* WEBPageDetectionRule
+
+MOBILE EUM:
+* MOBILEApplicationConfiguration
+
+DB:
+* DBCollectorDefinition
+
+Controller:
+* ControllerSetting
+
+APM, WEB, MOBILE and DB Applications:
+* AlertAndRespondConfiguration
+* HealthRule
+* Action
+* Policy
+
 Column | Data Type | Purpose
 -- | -- | -- 
 EntityName | String | Name of configuration rule being compared
