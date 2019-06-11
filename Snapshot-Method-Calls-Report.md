@@ -24,7 +24,6 @@ For example:
 The data for the report is in the following files:
 
 * Report\SNAP\snapshots.methodcalllines.csv
-* Report\SNAP\snapshots.methodcalllinesoccurrences.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/APMSnapshots.png?raw=true)
@@ -267,75 +266,3 @@ Filtering on Method Call elements with 1 child, but no exits, falling in the ran
 
 ![](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline4.png?raw=true)
 [Full Size](../blob/master/docs/reports/SnapshotMethodCalls/11.Calls.Timeline4.png?raw=true)
-
-# 12.Call Occurrences
-This sheet provides information about how many times every method was called across all Segments in all Snapshots the specified time range in all Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier where this Business Transaction started
-TierType | String | Type of Tier where this Business Transaction started
-NodeName | String | Name of Node where this Business Transaction started
-AgentType | String | Type of Agent reporting to this Tier
-BTName | String | Name of Business Transaction
-BTType | String | Type of Business Transaction
-SegmentUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Segment
-SnapshotUserExperience | String | User Experience (NORMAL, SLOW, VERY_SLOW, STALL, ERROR) of Snapshot
-RequestID | GUID | Unique ID of this Snapshot
-SegmentID | Integer | Unique ID of this Segment in this Snapshot
-Occurred | DateTime | When Method Call was made, local time
-OccurredUtc | DateTime | When Method Call was made, UTC time
-Type | String | Type of the method as determined by AppDynamics APM agent (POJO, POCO, SERVLET, SPRING_BEAN, JS, etc)
-Framework | String | Type of framework as determined by indexing process using mapping from MethodNamespaceTypeMapping.csv
-FullName | String | Full name of each call method
-PrettyName | String | More user-friendly name of the class/method combo that sometimes is displayed in the call graph, for things like Servlets and JMS
-Class | String | Class of the Class/Method combo
-Method | String | Method of the Class/Method combo
-LineNumber | Integer | Line number of the Class/Method combo, if it was available and captured
-NumCalls | Integer | Number of times this Class/method combo was called in this Segment
-Exec | Integer | Sum of Execution time of this method in this Segment 
-Wait | Integer | Sum of Wait time of this method in this Segment
-Block | Integer | Sum of Block time of this method in this Segment
-CPU | Integer | Sum of CPU time of this method in this Segment
-ExecRange | String | String representing bucket into which Exec fits
-NumExits | Integer | Sum of Number of Exit Calls made by this method in this Segment
-NumSEPs | Integer | Sum of Number of Service Endpoints that were applied to this method in this Segment
-NumMIDCs | Integer | Sum of Number of MIDCs configured on this method in this Segment
-NumChildren | Integer | Sum of Number of child method calls for this method in this Segment
-ApplicationID | Integer | ID of Application in Controller
-TierID | Integer | ID of Tier in Application 
-NodeID | Integer | ID of Node in Application 
-BTID | Integer | ID of Business Transaction in Application
-
-# 12.Call Occurrences.Type
-This sheet uses data in 12.Call Occurrences sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
-
-Default configuration provides information about number of times specific Method Call was invoked, summarized by Type of call and Framework. 
-
-Columns | Rows | Values | Filters
--- | -- | -- | --
- | Type | | | 
- | Framework | | | 
- | | NumCalls | | 
- | | FullName | | 
- | | | Exec (Average) | 
- | | | | NumChildren
- | | | | NumExits
- | | | | Depth
- | | | | ExecRange
-
-Here is an example showing count of all the method calls that fall into range of 5000-10000ms:
-![](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type1.png?raw=true)
-[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type1.png?raw=true)
-
-Filtering above report on Type=POJO and Framework=AppDynamics, we see that offending method was called 14 times total, each time only once per Snapshot:
-
-![](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type2.png?raw=true)
-[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type2.png?raw=true)
-
-Here we see all methods that were of Type=SPRING_BEAN and Framework=AppDynamics that were called 2 times per Snapshot, and how often:
-
-![](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type3.png?raw=true)
-[Full Size](../blob/master/docs/reports/SnapshotMethodCalls/12.CallOccurrences.Type3.png?raw=true)
