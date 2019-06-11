@@ -41,5 +41,11 @@ Specifies that some extraction and processing are to be done by single thread in
 
 If not specified, assumed false and execution will be parallel
 
+# -v / --skipversioncheck (Optional Boolean) 
+
+Specifies that that version check against GitHub releases area is to be skipped. 
+
+If not specified, assumed false and check will be performed
+
 # --help
 Displays help screen
