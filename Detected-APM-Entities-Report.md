@@ -62,7 +62,7 @@ Data | Pivot
 [12.Errors](#12errors) | [12.Errors.Type](#12errorstype), [12.Errors.Location](#12errorslocation)
 [13.Information Points](#13information-points) | [13.Information Points.Type](#13information-pointstype)
 [14.Mapped Backends](#14mapped-backends) | [14.Mapped Backends.Type](#14mapped-backendstype)
-[15.BTs](#15overflow-bts) | [15.Overflow.BTs.Type](#15btsoverflow)
+[15.BTs](#15overflow-bts) | [15.Overflow.BTs.Type](#15overflowbtstype)
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
