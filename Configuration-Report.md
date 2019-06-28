@@ -1038,6 +1038,8 @@ IsMonitoringEnabled | Bool | Y | Is transaction monitoring enabled
 DiscoveryType | String | Y | Type of discovery type
 IsDiscoveryEnabled | Bool | Y | Is automatic transaction naming enabled
 IsOverride | Bool | Y | Is override. Not sure what this is 
+NumDetectedSEPs | Integer | | Number of Service Endpoints detected by this rule
+DetectedSEPs | String | | List of Service Endpoints detected by this rule
 RuleRawValue | String | Y | Raw value of the rule in XML
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
