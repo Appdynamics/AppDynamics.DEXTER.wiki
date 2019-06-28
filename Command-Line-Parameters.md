@@ -1,23 +1,31 @@
-AppDynamics DEXTER is controlled via command-line parameters
+AppDynamics DEXTER is controlled via these command-line parameters.
 
-# -j / --jobfile (Mandatory File Path)
-Specifies job file to process. Can be relative or absolute
+# -j / --job-file (Mandatory File Path)
+Specifies job file to process. Can be relative or absolute.
+
+On Windows: 
 
 `-j .\JobFiles\demo1ECommerce.json`
 
+On Linux or Mac: 
+
+`-j ./JobFiles/demo1ECommerce.json`
+
 Specifies that demo1ECommerce.json job file should be loaded from JobFiles subdirectory relative to the current directory
 
-`-j "C:\appdynamics\AppDynamics.DEXTER\JobFiles\demo1ECommerce.json"`
+On Windows: 
 
-Specifies absolute path to the job file
+`--job-file "C:\appdynamics\AppDynamics.DEXTER\JobFiles\demo1ECommerce.json"`
 
-# -r / --restart (Optional Boolean) 
-Specifies that the job should be restarted from scratch
+Specifies absolute path to the job file using longform version of the switch.
 
-# -o / --outputfolder (Optional Folder Path) 
-Specifies where to store intermediate and final report files
+# -d / --delete-previous-job-output (Optional Boolean) 
+Specifies that the job should be restarted from scratch and any previous job results found in output folder be deleted.
 
-Set this to be at the root of the drive to avoid problems with path length
+# -o / --output-folder (Optional Folder Path) 
+Specifies where to store intermediate and final report files.
+
+On Windows, set this to be close to the root of the drive to avoid problems with path length.
 
 If not specified:
 * `"C:\AppD.Dexter.Out"` is assumed on Windows
@@ -31,21 +39,22 @@ Specifies that output should be directed to C:\out
 
 Specifies that output should be directed to the network share
 
-`--output out`
+`--output-folder out`
 
-Specifies that output should be directed to "out" folder in local directory. Not recommended
+Specifies that output should be directed to "out" folder in local directory using longform version of the switch
 
-# -s / --sequential (Optional Boolean) 
+# -s / --sequential-processing (Optional Boolean) 
+Specifies that some extraction and processing are to be done by single thread instead of multi-threaded. See [Phases-and-Job-Steps](Phases-and-Job-Steps) for which job steps this affects.
 
-Specifies that some extraction and processing are to be done by single thread instead of multi-threaded. See [Phases-and-Job-Steps](Phases-and-Job-Steps) for which job steps this affects
+If not specified, assumed false and execution will be parallel.
 
-If not specified, assumed false and execution will be parallel
-
-# -v / --skipversioncheck (Optional Boolean) 
-
+# -v / --skip-version-check (Optional Boolean) 
 Specifies that that version check against GitHub releases area is to be skipped. 
 
-If not specified, assumed false and check will be performed
+If not specified, assumed false and check will be performed.
 
 # --help
-Displays help screen
+Displays the help screen.
+
+# --version
+Displays version.
