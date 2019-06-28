@@ -57,11 +57,12 @@ Data | Pivot
 [8.Node VM Properties](#8node-vm-properties) | [8.Node VM Properties.Type](#8node-vm-propertiestype), [8.Node VM Properties.Location](#8node-vm-propertieslocation)
 [8.Node Env Variables](#8node-env-variables) | [8.Node Env Variables.Type](#8node-env-variablestype), [8.Node Env Variables.Location](#8node-env-variableslocation)
 [9.Backends](#9backends) | [9.Backends.Type](#9backendstype), [9.Backends.Location](#9backendslocation)
-[10.BTs](#10bts) | [10.BTs.Type](#10bts), [10.BTs.Location](#10bts)
+[10.BTs](#10bts) | [10.BTs.Type](#10btstype), [10.BTs.Location](#10btslocation)
 [11.SEPs](#11seps) | [11.SEPs.Type](#11sepstype), [11.SEPs.Location](#11sepslocation)
 [12.Errors](#12errors) | [12.Errors.Type](#12errorstype), [12.Errors.Location](#12errorslocation)
 [13.Information Points](#13information-points) | [13.Information Points.Type](#13information-pointstype)
 [14.Mapped Backends](#14mapped-backends) | [14.Mapped Backends.Type](#14mapped-backendstype)
+[15.BTs](#15overflow-bts) | [15.Overflow.BTs.Type](#15btsoverflow)
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
@@ -503,6 +504,8 @@ ApplicationName | String | Name of Application
 TierName | String | Name of Tier
 SEPName | String | Name of Service Endpoint
 SEPType | String | Type of Service Endpoint
+IsExplicitRule | Boolean | Whether Service Endpoint was registered by explicit Service Endpoint Detection rule
+RuleName | String | Name of the Service Endpoint Detection rule, if applicable
 ApplicationID | Integer | ID of Application in Controller
 TierID | Integer | ID of Tier in Application
 SEPID | Integer | ID of Service Endpoint in Application
@@ -687,3 +690,33 @@ Columns | Rows | Values | Filters
 Example report showing ECommerce application with what Backends were resolved to specific Tier:
 ![](../blob/master/docs/reports/DetectedEntitiesAPM/14.MappedBackends.Typepng?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/14.MappedBackends.Type.png?raw=true)
+
+# 15.Overflow BTs
+This sheet provides information about all Business Transactions that tried to registered, failed and are now in the All Other Traffic Business Transaction for the Tiers in all Applications in all Controllers covered by this report.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier
+BTName | String | Name of Business Transaction
+BTType | String | Type of Business Transaction
+Calls | Integer | Number of calls to this Business Transaction in the duration of the last hour of the report
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+ApplicationLink | URL | Link to Application in Controller
+TierLink | URL | Link to Tier in Controller
+
+# 15.Overflow.BTs.Type
+This sheet uses data in 15.BTs sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides sum of calls to the unregistered Business Transactions by Type in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ BTType | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | BTName | | 
+ | | | Calls (Sum) | 
