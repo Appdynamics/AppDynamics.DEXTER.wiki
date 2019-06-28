@@ -316,6 +316,7 @@ RESTUI API used:
     controller/restui/nodeUiService/appAgentByNodeId/{0}
     controller/restui/components/getNodeViewData/{0}/{1}
     controller/restui/backendUiService/resolvedBackendsForTier/{0}
+    controller/restui/overflowtraffic/event
 
 ## ExtractSIMEntities (21)
 Extracts detected Entities and their properties for Server Infrastructure Monitoring Applications.
