@@ -28,7 +28,6 @@ Section | Element | Purpose
  | | [TimeRange From and To](#timerangefrom-and-timerangeto-datetime) | 
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean) | 
  | | [Dashboards](#dashboards-boolean) | 
- | | [Licenses](#licenses-boolean) | 
  | | [Events](#events-boolean) | 
  | | [Configuration](#configuration-boolean) | 
  | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferenceapmcontroller-and-configurationcomparisonreferenceapmapplication-string) | 
