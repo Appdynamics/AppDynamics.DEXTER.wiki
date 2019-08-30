@@ -482,7 +482,7 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | -- 
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
-ApplicationDescription | StringDescription of Application
+ApplicationDescription | String | Y | Description of Application
 NumBTDiscoveryRules | Integer | Y | Number of BT Discovery Rules (6. BT Discovery Rules)
 NumBTEntryRules | Integer | Y | Number of BT Entry Rules (7. BT Entry Rules)
 NumBTExcludeRules | Integer | Y | Number of BT Entry Exclude Rules (7. BT Entry Rules)
@@ -490,7 +490,6 @@ NumBackendRules | Integer | Y | Number of Backend Discovery Rules (8.Backend Dis
 NumInfoPointRules | Integer | Y | Number of Information Point Rules (14.Information Points)
 NumAgentProps | Integer | Y | Number of Agent Properties (13.Agent Properties)
 NumHealthRules | Integer | Y | Number of Health Rules (10.Health Rules)
-NumErrorRules | Integer | Y | Number of Error Rules
 NumHTTPDCVariablesCollected | Integer | Y | Number of HTTP Data Collector variables collected (16.HTTP DCs)
 NumMIDCVariablesCollected | Integer | Y | Number of Method Invocation Data Collector variables collected (15.MIDCs)
 NumHTTPDCs | Integer | Y | Number of HTTP Data Collector settings (16.HTTP DCs)
@@ -504,6 +503,9 @@ IsMDSEnabled | Boolean | Y | Is MDS enabled at the application
 IsHREngineEnabled | Boolean | Y | Are health rules enabled in this application
 IsDeveloperModeEnabled | Boolean | Y | Is Developer mode on
 IsBTLockdownEnabled | Boolean | Y | Is BT Lockdown mode on
+IsBTCleanupEnabled | Boolean | Y | Is BT Cleanup mode on
+BTCleanupInterval | Boolean | Y | BT Cleanup duration setting
+BTCleanupCallCount | Boolean | Y | Number of Calls BT has to be less than to be BT Clean-ed up
 IsAsyncSupported | Boolean | Y | Not sure what this is
 SnapshotEvalInterval | Integer | Y | Not sure what this is
 SnapshotQuietTime | Integer | Y | Not sure what this is
@@ -520,7 +522,6 @@ WorkflowsConfig | String | Y | Workflows configuration. Not sure where it is def
 TasksConfig | String | Y | Tasks configuration. Not sure where it is defined
 BTGroupsConfig | String | Y | Business Transaction groups configuration
 MetricBaselinesConfig | String | Y | Metric baseline definitions
-ErrorAgentConfig | String | Y | Error configuration rules
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
