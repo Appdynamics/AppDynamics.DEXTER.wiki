@@ -306,14 +306,14 @@ Column | Data Type | Purpose
 -- | -- | -- 
 Controller | URL | Controller that was queried
 ApplicationName | String | Name of Application
-LocationType | String | TODO
-LocationName | String | TODO
-Country | String | TODO
-Region | String | TODO
-City | String | TODO
-GeoCode | String | TODO
-Latitude | String | TODO
-Longitude | String | TODO
+LocationType | String | Type of Location
+LocationName | String | Name of Location
+Country | String | Country
+Region | String | Region
+City | String | City
+GeoCode | String | Code for this Location
+Latitude | String | Latitude of the Location
+Longitude | String | Longitude of the Location
 ART | Integer | Average Response time (ms) for Entity
 ARTRange | String | String representing bucket into which ART fits
 Calls | Integer | Total Calls for Entity
