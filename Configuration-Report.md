@@ -106,6 +106,12 @@ APM Applications | ---
 [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
 [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
 [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
+[37.APM Error Detection Rules](#TODO) | 
+[38.APM Error Ignore Messages](#TODO) | 
+[39.APM Error Ignore Loggers](#TODO) | 
+[40.APM Error Loggers](#TODO) | 
+[41.APM Error HTTP Codes](#TODO) | 
+[42.APM Error Redired Pages](#TODO) | 
 DB Applications | ---
 [50.DB Application Config](#50db-application-config) | 
 [51.DB Collector Definitions](#51db-collector-definitions) | 
@@ -1059,6 +1065,101 @@ NodeName | String | | Name of Node
 NodeID | String | | ID of Node
 BTName | String | | Name of Business Transaction
 BTID | String | | ID of Business Transaction
+
+# 37.APM Error Detection Rules
+This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+RuleName | String | Y | Name of the rule
+RuleValue | String or Boolean | Y | Value of the rule setting
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 38.APM Error Ignore Messages
+This sheet provides Error Detection Messages or Exceptions to ignore information in all APM Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+ExceptionClass | String | Y | Class of the exception or the <Message #> with # in the list of the rules
+MatchType | String | Y | Type of match for the MessagePattern
+MessagePattern | String | Y | Pattern of the exception or error message to match
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 39.APM Error Ignore Loggers
+This sheet provides Error Detection Loggers to ignore information in all APM Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+LoggerName | String | Y | Name of the logger to ignore
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 40.APM Error Loggers
+This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+LoggerName | String | Y | Name of the logger configuration
+IsEnabled | Boolean| Y | Is this configuration enabled
+MatchClass | String | Y | Class to instrument
+MatchMethod | String | Y | Method to instrument
+MatchType | String | Y | Type of the instrumentation match. Appears to always be MATCHES_CLASS
+MatchParameters | String | Y | Parameters of the function signature to instrument
+ExceptionParam | Number | Y | Index of the function parameter that carries Exception
+MessageParam | Number | Y | Index of the function parameter that carries error message
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 41.APM Error HTTP Codes
+This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+RangeName | String | Y | Name of the HTTP code range
+IsEnabled | Boolean| Y | Is this configuration enabled
+CaptureURL | Boolean| Y | Should URL be captured. Appears to always be true
+CodeFrom | Number | Y | Lower bound of the HTTP error code to treat as error
+CodeTo | Number | Y | Upper bound of the HTTP error code to treat as error
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 42.APM Error Redired Pages
+This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+AgentType | String | | Type of APM agent
+PageName | String | Y | Name of the redirect page
+IsEnabled | Boolean| Y | Is this configuration enabled
+MatchType | String | Y | Type of the page name match
+MatchPattern | String | Y | Value or pattern to match
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
 
 # 50.DB Application Config
 This sheet provides Application Configuration information about all DB Applications in all Controllers covered by this report.
