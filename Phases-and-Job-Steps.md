@@ -230,6 +230,7 @@ REST API used:
 RESTUI API used:
 
     controller/restui/applicationManagerUiBean/getDevModeConfig/{0}
+    controller/restui/applicationManagerUiBean/applicationConfiguration/{0}
 
 ## ExtractDBConfiguration (12)
 Extracts configuration for Database Monitoring Applications.
