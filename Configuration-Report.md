@@ -106,12 +106,12 @@ APM Applications | ---
 [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
 [35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
 [36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
-[37.APM Error Detection Rules](#TODO) | 
-[38.APM Error Ignore Messages](#TODO) | 
-[39.APM Error Ignore Loggers](#TODO) | 
-[40.APM Error Loggers](#TODO) | 
-[41.APM Error HTTP Codes](#TODO) | 
-[42.APM Error Redired Pages](#TODO) | 
+[37.APM Error Detection Rules](#37apm-error-detection-rules) | 
+[38.APM Error Ignore Messages](#38apm-error-ignore-messages) | 
+[39.APM Error Ignore Loggers](#39apm-error-ignore-loggers) | 
+[40.APM Error Loggers](#40apm-error-loggers) | 
+[41.APM Error HTTP Codes](#41apm-error-http-codes) | 
+[42.APM Error Redired Pages](#42apm-error-redired-pages) | 
 DB Applications | ---
 [50.DB Application Config](#50db-application-config) | 
 [51.DB Collector Definitions](#51db-collector-definitions) | 
