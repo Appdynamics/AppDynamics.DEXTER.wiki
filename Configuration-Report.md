@@ -1449,6 +1449,12 @@ APM:
 * APMCustomExitRule
 * APMInformationPointRule
 * APMServiceEndpointEntryRule
+* APMErrorDetectionRule
+* APMErrorDetectionIgnoreMessage
+* APMErrorDetectionIgnoreLogger
+* APMErrorDetectionLogger
+* APMErrorDetectionHTTPCode
+* APMErrorDetectionRedirectPage
 
 WEB EUM:
 * WEBApplicationConfiguration
