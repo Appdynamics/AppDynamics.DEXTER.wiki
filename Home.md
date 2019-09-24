@@ -73,9 +73,9 @@ For .NET Core self-contained version (`core-win`), no additional installations a
 
 Framework | Folder | Command
 -- | -- | --
-.NET Full 4.7.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows) | full-win | `full-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
-.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x) | core | `dotnet core\AppDynamics.Dexter.dll --jobfile MyJob.json`
-.NET Core 2.2 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --jobfile MyJob.json`
+.NET Full 4.7.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows) | full-win | `full-win\AppDynamics.Dexter.exe --job-file MyJob.json`
+.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x) | core | `dotnet core\AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 2.2 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --job-file MyJob.json`
 
 ### Run on Mac OS
 When running on Mac, you can choose between version using already installed .NET Core framework or the self-contained option.
@@ -86,8 +86,8 @@ For .NET Core self-contained version (`core-osx`), no additional installations a
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
-.NET Core 2.2 self-contained | core-osx | `core-osx/AppDynamics.Dexter --jobfile MyJob.json`
+.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 2.2 self-contained | core-osx | `core-osx/AppDynamics.Dexter --job-file MyJob.json`
 
 ### Run on Linux
 When running on Linux, you can choose between version using already installed .NET Core framework or the self-contained option.
@@ -98,8 +98,8 @@ For .NET Core self-contained version (`core-linux`), no additional installations
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --jobfile MyJob.json`
-.NET Core 2.2 self-contained | core-linux | `core-linux/AppDynamics.Dexter --jobfile MyJob.json`
+.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 2.2 self-contained | core-linux | `core-linux/AppDynamics.Dexter --job-file MyJob.json`
 
 ### Proxy
 If you need to, configure [Proxy Settings](Proxy-Settings).
