@@ -117,7 +117,9 @@ Do not put /controller after the host portion https://yourcontroller.saas.appdyn
 
 ### UserName (String)
 #### Local User
-Username of of the user to use to connect to Controller in `<username>@<tenant>` format. Only AppDynamics authentication is supported, no LDAP or SAML.
+Username of of the user to use to connect to Controller in `<username>@<tenant>` format. 
+
+Only AppDynamics authentication is supported. LDAP or SAML credentials can not be used.
 
 appdexter@customer1 for user named `appdexter` and for single-tenant on-premises Controller
 
