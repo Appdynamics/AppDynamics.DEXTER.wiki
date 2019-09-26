@@ -40,7 +40,9 @@ Download latest release from [Releases](https://github.com/Appdynamics/AppDynami
 Unzip to some location, for example, `C:\AppDynamics\DEXTER` or `/home/yourusername/DEXTER`.
 
 ## Credentials
-You will need AppDynamics Internal or LDAP account (not SAML) to use with DEXTER.
+You will need AppDynamics Internal account to use with DEXTER.
+
+Only AppDynamics authentication is supported. LDAP or SAML credentials can not be used.
 
 The account must have at least READ-level access to the APM Applications and other components that you need. 
 
