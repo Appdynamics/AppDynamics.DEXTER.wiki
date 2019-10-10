@@ -1001,7 +1001,7 @@ IsUserPrincipalEnabled | Boolean | Y | Is user info gathered
 IsAssignedToNewBTs | Boolean | Y | Is this Data Collector assigned to newly registered Business Transactions
 IsAPM | Boolean | Y | Is this Data Collector used by APM Agents
 IsAnalytics | Boolean | Y | Is this Data Collector used by Analytics Agents
-IsAssignedToBTs | BooleanIs this Data Collector actually assigned to the Business Transactions
+IsAssignedToBTs | Boolean | | Is this Data Collector actually assigned to the Business Transactions
 NumAssignedBTs | Integer | | Number of assigned Business Transactions
 AssignedBTs | String | | List of of assigned Business Transactions
 RuleRawValue | String | | Raw rule configuration in XML
