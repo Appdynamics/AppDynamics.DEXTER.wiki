@@ -255,9 +255,9 @@ Column | Data Type | Compared | Purpose
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 Type | String | | Type of the Application
-NumHealthRules | Integer | | Number of Health rules in Application
-NumPolicies | Integer | | Number of Policies in Application
-NumActions | Integer | | Number of Actions in Application
+NumHealthRules | Integer | Y | Number of Health rules in Application
+NumPolicies | Integer | Y | Number of Policies in Application
+NumActions | Integer | Y | Number of Actions in Application
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller 
 ApplicationLink | Integer | | Link to Application in Controller
@@ -299,6 +299,18 @@ Crit1Expression | String | Y | Expression used to compare, if used
 Crit1BaselineUsed | String | Y | Which baseline is used for comparison
 Crit1TriggerOnNoData | String | Y | Should this condition trigger on no data
 Crit1MetricExpressionConfig | String | Y | Raw value of this condition in XML
+Crit Repeated 4 more times |  | Y | Repeated 4 more times
+Warn1Name | String | Y | Name of the condition
+Warn1MetricFunction | String | Y | Type of the metric value (VALUE, COUNT, etc)
+Warn1MetricName | String | Y | Metric being evaluated
+Warn1Type | String | Y | Type of comparison
+Warn1Operator | String | Y | Operator of comparison
+Warn1Value | String | Y | Value of comparison
+Warn1Expression | String | Y | Expression used to compare, if used
+Warn1BaselineUsed | String | Y | Which baseline is used for comparison
+Warn1TriggerOnNoData | String | Y | Should this condition trigger on no data
+Warn1MetricExpressionConfig | String | Y | Raw value of this condition in XML
+Warn Repeated 4 more times |  | Y | Repeated 4 more times
 AffectedEntitiesRawValue | String | Y | Raw value of the Affected entities of this health rule in XML
 CriticalConditionRawValue | String | Y | Raw value of the Critical Condition entities of this health rule in XML
 WarningConditionRawValue | String | Y | Raw value of the Warning Condition of this health rule in XML
@@ -346,19 +358,19 @@ Column | Data Type | Compared | Purpose
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 PolicyName | String | | Name of the Policy
-PolicyType | String | | Type of the Policy
-NumActions | Integer | | Number of Actions that use this Policy
-Actions | String | | List of Actions that use this policy, semicolon-delimited
-Duration | Integer | | Duration of Policy in minutes. Not exactly sure what that is
-IsEnabled | Boolean | | Is Policy enabled
-IsBatchActionsPerMinute | Boolean | | Should Policy-triggered Actions be executed in single batch per minute
-CreatedBy | String | | Who created this Policy
-ModifiedBy | String | | Who modified this Policy last
-RequestExperiences | Array | | List of User Experience levels this Policy applies to
-CustomEventFilters | Array | | List of Custom Events this Policy applies to
-MissingEntities | Array | | Not sure what this is
-FilterProperties | String | | Custom filter on the properties. Not sure what this is
-MaxRows | Integer | | Not sure what this is.
+PolicyType | String | Y | Type of the Policy
+NumActions | Integer | Y | Number of Actions that use this Policy
+Actions | String | Y | List of Actions that use this policy, semicolon-delimited
+Duration | Integer | Y | Duration of Policy in minutes. Not exactly sure what that is
+IsEnabled | Boolean | Y | Is Policy enabled
+IsBatchActionsPerMinute | Boolean | Y | Should Policy-triggered Actions be executed in single batch per minute
+CreatedBy | String | Y | Who created this Policy
+ModifiedBy | String | Y | Who modified this Policy last
+RequestExperiences | Array | Y | List of User Experience levels this Policy applies to
+CustomEventFilters | Array | Y | List of Custom Events this Policy applies to
+MissingEntities | Array | Y | Not sure what this is
+FilterProperties | String | Y | Custom filter on the properties. Not sure what this is
+MaxRows | Integer | Y | Not sure what this is
 ApplicationIDs | Array | | List of Applications that this Policy applies to
 BTIDs | Array | | List of Business Transactions that this Policy applies to
 TierIDs | Array | | List of Tiers that this Policy applies to 
@@ -366,24 +378,24 @@ NodeIDs | Array | | List of Nodes that this Policy applies to
 ErrorIDs | Array | | List of Errors that this Policy applies to
 NumHRs | Integer | | Number of Health Rules that this Policy applies to
 HRIDs | Array | | List of Health Rules that this Policy applies to
-HRNames | String | | List of Health Rules  that this Policy applies to, semicolon-delimited
-HRVStartedWarning | Boolean | | Is Health Rule Violation Started Warning checked
-HRVStartedCritical | Boolean | |  Is Health Rule Violation Started Critical checked
-HRVWarningToCritical | Boolean | |  Is Health Rule Violation Warning to Critical checked
-HRVCriticalToWarning | Boolean | |  Is Health Rule Violation Critical to Warning checked
-HRVContinuesCritical | Boolean | |  Is Health Rule Violation Continues Critical checked
-HRVContinuesWarning | Boolean | |  Is Health Rule Violation Continues Warning checked
-HRVEndedCritical | Boolean | |  Is Health Rule Violation Ended Critical checked
-HRVEndedWarning | Boolean | |  Is Health Rule Violation Ended Warning checked
-HRVCanceledCritical | Boolean | |  Is Health Rule Violation Cancelled Critical checked
-HRVCanceledWarning | Boolean | |  Is Health Rule Violation Cancelled Warning checked
-RequestSlow | Boolean | | Is Slow Requests Slow checked
-RequestVerySlow | Boolean | | Is Slow Requests Very Slow checked
-RequestStall | Boolean | | Is Slow Requests Stall checked
-AllError | Boolean | | Is Errors checked
-AppCrash | Boolean | | Is Server Crashes JVM Crash checked
-AppCrashCLR | Boolean | | Is Server Crashes CLR Crash checked
-AppRestart | Boolean | | Is Application Changes App Server Restart checked
+HRNames | String | Y | List of Health Rules  that this Policy applies to, semicolon-delimited
+HRVStartedWarning | Boolean | Y | Is Health Rule Violation Started Warning checked
+HRVStartedCritical | Boolean | Y | Is Health Rule Violation Started Critical checked
+HRVWarningToCritical | Boolean | Y | Is Health Rule Violation Warning to Critical checked
+HRVCriticalToWarning | Boolean | Y | Is Health Rule Violation Critical to Warning checked
+HRVContinuesCritical | Boolean | Y | Is Health Rule Violation Continues Critical checked
+HRVContinuesWarning | Boolean | Y | Is Health Rule Violation Continues Warning checked
+HRVEndedCritical | Boolean | Y | Is Health Rule Violation Ended Critical checked
+HRVEndedWarning | Boolean | Y | Is Health Rule Violation Ended Warning checked
+HRVCanceledCritical | Boolean | Y | Is Health Rule Violation Cancelled Critical checked
+HRVCanceledWarning | Boolean | Y |  Is Health Rule Violation Cancelled Warning checked
+RequestSlow | Boolean | Y | Is Slow Requests Slow checked
+RequestVerySlow | Boolean | Y | Is Slow Requests Very Slow checked
+RequestStall | Boolean | Y | Is Slow Requests Stall checked
+AllError | Boolean | Y | Is Errors checked
+AppCrash | Boolean | Y | Is Server Crashes JVM Crash checked
+AppCrashCLR | Boolean | Y | Is Server Crashes CLR Crash checked
+AppRestart | Boolean | Y | Is Application Changes App Server Restart checked
 EventFilterRawValue | String | | Raw value of the Event Filter object
 EntityFiltersRawValue | String | | Raw value of Entity Filter object
 ApplicationID | Integer | | ID of Application in Controller
@@ -422,26 +434,26 @@ Column | Data Type | Compared | Purpose
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 ActionName | String | | Name of the Action
-ActionType | String | | Type of the Action (SCRIPT_ACTION, CUSTOM_ACTION, SMS_ACTION, EMAIL_ACTION, HTTP_REQUEST_ACTION, CUSTOM_EMAIL_ACTION, THREAD_DUMP_ACTION)
-Description | String | | Description of the Action
-Priority | Integer | | Priority of the Action
-IsAdjudicate | Boolean | | Is approval of this action required
-AdjudicatorEmail | String | | Email of the person who should approve this action
-ScriptPath | String | | Path to script to execute if ActionType=SCRIPT_ACTION
-LogPaths | String | | Path to log for script output if ActionType=SCRIPT_ACTION
-ScriptOutputPaths | String | | Path to script output if ActionType=SCRIPT_ACTION
-CollectScriptOutputs | Boolean | | Should script outputs be collected
-TimeoutMinutes | Number | | Timeout for script running
-To | String | | Email To
-CC | String | | Email CC
-BCC | String | | Email BCC
-Subject | String | | Email Subject
-CustomProperties | String | | Custom properties to pass into custom action
-ActionTemplate | String | | Chosen HTTP or EMAIL action template 
+ActionType | String | Y | Type of the Action (SCRIPT_ACTION, CUSTOM_ACTION, SMS_ACTION, EMAIL_ACTION, HTTP_REQUEST_ACTION, CUSTOM_EMAIL_ACTION, THREAD_DUMP_ACTION)
+Description | String | Y | Description of the Action
+Priority | Integer | Y | Priority of the Action
+IsAdjudicate | Boolean | Y | Is approval of this action required
+AdjudicatorEmail | String | Y | Email of the person who should approve this action
+ScriptPath | String | Y | Path to script to execute if ActionType=SCRIPT_ACTION
+LogPaths | String | Y | Path to log for script output if ActionType=SCRIPT_ACTION
+ScriptOutputPaths | String | Y | Path to script output if ActionType=SCRIPT_ACTION
+CollectScriptOutputs | Boolean | Y | Should script outputs be collected
+TimeoutMinutes | Number | Y | Timeout for script running
+To | String | Y | Email To
+CC | String | Y | Email CC
+BCC | String | Y | Email BCC
+Subject | String | Y | Email Subject
+CustomProperties | String | Y | Custom properties to pass into custom action
+ActionTemplate | String | Y | Chosen HTTP or EMAIL action template 
 TemplateID | Integer | | HTTP or Email Action Template ID 
-CustomType | String | | Type of the Custom Action if ActionType=CUSTOM_ACTION
-NumSamples | Integer | | Number of thread samples if ActionType=THREAD_DUMP_ACTION
-SampleInterval | Integer | | Sample interval if ActionType=THREAD_DUMP_ACTION
+CustomType | String | Y | Type of the Custom Action if ActionType=CUSTOM_ACTION
+NumSamples | Integer | Y | Number of thread samples if ActionType=THREAD_DUMP_ACTION
+SampleInterval | Integer | Y | Sample interval if ActionType=THREAD_DUMP_ACTION
 ApplicationID | Integer | | ID of Application in Controller
 ActionID | String | | ID of Action in Controller
 ControllerLink | URL | | Link to Controller 
@@ -1168,8 +1180,8 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
-NumCollectorDefinitions | Integer | | Number of DB Collector Definitions in Controller
-NumCustomMetrics | String | | Number of DB Custom Metrics in Controller
+NumCollectorDefinitions | Integer | Y | Number of DB Collector Definitions in Controller
+NumCustomMetrics | String | Y | Number of DB Custom Metrics in Controller
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
@@ -1183,32 +1195,32 @@ Controller | URL | | Controller that was queried
 CollectorName | String | | Name of Collector
 CollectorType | String | | Type of Collector
 CollectorStatus | String | | Status of Collector
-AgentName | String | | Name of Database Agent that is assigned to serve this Collector
-Host | String | | Hostname of the database server
-Port | Integer | | Port of the database server
-UserName | String | | User name of the user used to access the database server
-IsEnabled | Boolean | | Is this Collector enabled
-IsLoggingEnabled | Boolean | | Is logging enabled on this Collector
-DatabaseName | String | | Not sure what this is for
-FailoverPartner | String | | Not sure what this is for
-SID | String | | SID or Service Name to use to connect
-CustomConnectionString | String | | Custom database connection string specified for Collector
-UseWindowsAuth | Boolean | | Use Windows Authentication to connect to database. SQL Server only
-ConnectAsSysDBA | Boolean | | Connect as SysDBA user. Oracle only
-UseServiceName | Boolean | | Use Service Name to connect. Oracle only (?)
-UseSSL | Boolean | | Use SSL connectivity to OS (?)
-IsEnterpriseDB | Boolean | | Not sure what this means
-IsOSMonitoringEnabled | Boolean | | Is OS  Monitoring enabled
+AgentName | String | Y | Name of Database Agent that is assigned to serve this Collector
+Host | String | Y | Hostname of the database server
+Port | Integer | Y | Port of the database server
+UserName | String | Y | User name of the user used to access the database server
+IsEnabled | Boolean | Y | Is this Collector enabled
+IsLoggingEnabled | Boolean | Y | Is logging enabled on this Collector
+DatabaseName | String | Y | Not sure what this is for
+FailoverPartner | String | Y | Not sure what this is for
+SID | String | Y | SID or Service Name to use to connect
+CustomConnectionString | String | Y | Custom database connection string specified for Collector
+UseWindowsAuth | Boolean | Y | Use Windows Authentication to connect to database. SQL Server only
+ConnectAsSysDBA | Boolean | Y | Connect as SysDBA user. Oracle only
+UseServiceName | Boolean | Y | Use Service Name to connect. Oracle only (?)
+UseSSL | Boolean | Y | Use SSL connectivity to OS (?)
+IsEnterpriseDB | Boolean | Y | Not sure what this means
+IsOSMonitoringEnabled | Boolean | Y | Is OS  Monitoring enabled
 UseLocalWMI | Boolean | | Use Local WMI to collect OS hardware information. Windows only
-HostOS | String | | Host Operating System
-HostDomain | String | | Host Domain
-HostUserName | String | | Username for Host OS monitoring
-UseCertificateAuth | Boolean | | Use certificate authentication for OS harware monitoring
-SSHPort | Integer | | Port for SSH login for OS monitoring
-DBInstanceID | Integer | | Not sure what this is for
-Region | String | | Not sure what this is
-RemoveLiterals | Boolean | | Not sure what this is
-IsLDAPEnabled | Boolean | | Not sure what this is
+HostOS | String | Y | Host Operating System
+HostDomain | String | Y | Host Domain
+HostUserName | String | Y | Username for Host OS monitoring
+UseCertificateAuth | Boolean | Y | Use certificate authentication for OS harware monitoring
+SSHPort | Integer | Y | Port for SSH login for OS monitoring
+DBInstanceID | Integer | Y | Not sure what this is for
+Region | String | Y | Not sure what this is
+RemoveLiterals | Boolean | Y | Not sure what this is
+IsLDAPEnabled | Boolean | Y | Not sure what this is
 CreatedBy | String | | Who created this Collector
 CreatedOn | DateTime | | When was this Collector created
 ModifiedBy | String | | Who last modified this Collector
@@ -1224,18 +1236,18 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
 CollectorName | String | | Name of Collector
-CollectorType | String | | Type of Collector
+CollectorType | String | Y | Type of Collector
 MetricName | String | | Name of Custom Metric
-Frequency | Integer | | Frequency of execution of the query for this Custom Metric
-Query | String | | SQL query to execute to produce this Custom Metric
-SQLClauseType | String | | Type of SQL clause DML: SELECT, INSERT, UPDATE, DELETE, TRUNCATE; DDL: CREATE, ALTER, DROP; Security: GRANT, REVOKE; Stored Procedures: PROCCALL
-SQLJoinType | String | | Join types: INNER, LEFT, RIGHT, FULL, SELF, CROSS
-SQLGroupBy | Boolean | | Whether GROUP BY clause is present
-SQLHaving | Boolean | | Whether HAVING clause is present
-SQLOrderBy | Boolean | | Whether ORDER BY clause is present
-SQLUnion | Boolean | | Whether UNION clause is present
-SQLWhere | Boolean | | Whether WHERE clause is present
-IsEvent | Boolean | | Not sure what this is
+Frequency | Integer | Y | Frequency of execution of the query for this Custom Metric
+Query | String | Y | SQL query to execute to produce this Custom Metric
+SQLClauseType | String | Y | Type of SQL clause DML: SELECT, INSERT, UPDATE, DELETE, TRUNCATE; DDL: CREATE, ALTER, DROP; Security: GRANT, REVOKE; Stored Procedures: PROCCALL
+SQLJoinType | String | Y | Join types: INNER, LEFT, RIGHT, FULL, SELF, CROSS
+SQLGroupBy | Boolean | Y | Whether GROUP BY clause is present
+SQLHaving | Boolean | Y | Whether HAVING clause is present
+SQLOrderBy | Boolean | Y | Whether ORDER BY clause is present
+SQLUnion | Boolean | Y | Whether UNION clause is present
+SQLWhere | Boolean | Y | Whether WHERE clause is present
+IsEvent | Boolean | Y | Not sure what this is
 ConfigID | Integer | | ID of Collector Definition
 MetricID | String | | ID of this Custom Metric
 ControllerLink | URL | | Link to Controller
@@ -1248,42 +1260,42 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
-ApplicationDescription | String | | Description of Application
+ApplicationDescription | String | Y | Description of Application
 ApplicationKey | String | | Application Key
-NumPageRulesInclude | Integer | | Number of Include Page Rules
-NumPageRulesExclude | Integer | | Number of Exclude Page Rules
-NumVirtPageRulesInclude | Integer | | Number of Include Virtual Page Rules
-NumVirtPageRulesExclude | Integer | | Number of Exclude Virtual Page Rules
-NumAJAXRulesInclude | Integer | | Number of Include AJAX Rules
-NumAJAXRulesExclude | Integer | | Number of Exclude AJAX Rules
-NumSyntheticJobs | Integer | | Number of Synthetic Jobs
-AgentHTTP | String | | Where to load agent from, HTTP
-AgentHTTPS | String | | Where to load agent from, HTTPS
-GeoHTTP | String | | Custom geo server, HTTP
-GeoHTTPS | String | | Custom geo server, HTTPS
-BeaconHTTP | String | | Where to send EUM beacons, HTTP
-BeaconHTTPS | String | | Where to send EUM beacons, HTTPS
-IsEnabled | Boolean | | Is this EUM Application enabled
-IsXsccEnabled | Boolean | | Is Cross-site scripting enabled
-HostOption | String | | Is the agent hosted by AppDynamics or elsewhere
-AgentCode | String | | Code for adding agent to the web pages
-IsJSErrorEnabled | Boolean | | Is JavaScript error reporting enabled
-IsAJAXErrorEnabled | Boolean | | Is AJAX call error reporting enabled
-IgnoreJSErrors | Array | | List of JavaScript errors to be ignored
-IgnorePageNames | Array | | List of Page Names to be ignored
-IgnoreURLs | Array | | List of URLs to be ignored
-SlowThresholdType | String | | Type of Slow Page Threshold
-SlowThreshold | Integer | | What is considered Slow
-VerySlowThresholdType | String | | Type of Very Slow Page Threshold
-VerySlowThreshold | String | | What is considered Very Slow
-StallThresholdType | String | | Type of Stall Page Threshold
-StallThreshold | String | | What is considered Stall
-Percentiles | String | | List of enabled percentiles for page performance
-SessionTimeout | Integer | | Session timeout setting
-IsIPDisplayed | Boolean | | Is IP Address captured and displayed
-EnableSlowSnapshots | Boolean | | Should Slow Snapshots be enabled
-EnablePeriodicSnapshots | Boolean | | Should Periodic Snapshots be enabled
-EnableErrorSnapshots | Boolean | | Should Error Snapshots be enabled
+NumPageRulesInclude | Integer | Y | Number of Include Page Rules
+NumPageRulesExclude | Integer | Y | Number of Exclude Page Rules
+NumVirtPageRulesInclude | Integer | Y | Number of Include Virtual Page Rules
+NumVirtPageRulesExclude | Integer | Y | Number of Exclude Virtual Page Rules
+NumAJAXRulesInclude | Integer | Y | Number of Include AJAX Rules
+NumAJAXRulesExclude | Integer | Y | Number of Exclude AJAX Rules
+NumSyntheticJobs | Integer | Y | Number of Synthetic Jobs
+AgentHTTP | String | Y | Where to load agent from, HTTP
+AgentHTTPS | String | Y | Where to load agent from, HTTPS
+GeoHTTP | String | Y | Custom geo server, HTTP
+GeoHTTPS | String | Y | Custom geo server, HTTPS
+BeaconHTTP | String | Y | Where to send EUM beacons, HTTP
+BeaconHTTPS | String | Y | Where to send EUM beacons, HTTPS
+IsEnabled | Boolean | Y | Is this EUM Application enabled
+IsXsccEnabled | Boolean | Y | Is Cross-site scripting enabled
+HostOption | String | Y | Is the agent hosted by AppDynamics or elsewhere
+AgentCode | String | Y | Code for adding agent to the web pages
+IsJSErrorEnabled | Boolean | Y | Is JavaScript error reporting enabled
+IsAJAXErrorEnabled | Boolean | Y | Is AJAX call error reporting enabled
+IgnoreJSErrors | Array | Y | List of JavaScript errors to be ignored
+IgnorePageNames | Array | Y | List of Page Names to be ignored
+IgnoreURLs | Array | Y | List of URLs to be ignored
+SlowThresholdType | String | Y | Type of Slow Page Threshold
+SlowThreshold | Integer | Y | What is considered Slow
+VerySlowThresholdType | String | Y | Type of Very Slow Page Threshold
+VerySlowThreshold | String | Y | What is considered Very Slow
+StallThresholdType | String | Y | Type of Stall Page Threshold
+StallThreshold | String | Y | What is considered Stall
+Percentiles | String | Y | List of enabled percentiles for page performance
+SessionTimeout | Integer | Y | Session timeout setting
+IsIPDisplayed | Boolean | Y | Is IP Address captured and displayed
+EnableSlowSnapshots | Boolean | Y | Should Slow Snapshots be enabled
+EnablePeriodicSnapshots | Boolean | Y | Should Periodic Snapshots be enabled
+EnableErrorSnapshots | Boolean | Y | Should Error Snapshots be enabled
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
@@ -1298,26 +1310,26 @@ ApplicationName | String | | Name of Application
 RuleName | String | | Name of the Rule
 DetectionType | String | | Type of the rule (INCLUDE, EXCLUDE)
 EntityCategory | String | | Type of entity targeted by rule (Ajax, AjaxEventsSvc, Pages&IFrames, VirtualPage)
-IsEnabled | Boolean | | Is rule enabled
-IsDefault | Boolean | | Is rule default
-Priority | Integer | | Rule priority
-MatchURL | String | | URL match
-MatchIPAddress | String | | IP address match
-MatchMobileApp | String | | Mobile Application name match. Not sure how it works
-MatchUserAgent | String | | User Agent string match
-MatchUserAgentType | String | | User Agent Type match
-NamingType | String | | Type of naming option chosen
-AnchorType | String | | Type of anchor naming option chosen
-UrlSegments | Object | | URL segments to use in naming
-AnchorSegments | Object | | Anchor segments to use in naming
-RegexGroups | String | | Regex groups to use in naming
-QueryStrings | String | | Querystrings to use in naming
-DomainNameType | String | | Type of the Domain name to use in naming
-UseProtocol | Boolean | | Use Protocol in naming
-UseDomain | Boolean | | Use Domain in naming
-UseURL | Boolean | | Use URL in naming
-UseHTTP | Boolean | | Use scheme in naming
-UseRegex | Boolean | | Use Regular Expression in naming
+IsEnabled | Boolean | Y | Is rule enabled
+IsDefault | Boolean | Y | Is rule default
+Priority | Integer | Y | Rule priority
+MatchURL | String | Y | URL match
+MatchIPAddress | String | Y | IP address match
+MatchMobileApp | String | Y | Mobile Application name match. Not sure how it works
+MatchUserAgent | String | Y | User Agent string match
+MatchUserAgentType | String | Y | User Agent Type match
+NamingType | String | Y | Type of naming option chosen
+AnchorType | String | Y | Type of anchor naming option chosen
+UrlSegments | Object | Y | URL segments to use in naming
+AnchorSegments | Object | Y | Anchor segments to use in naming
+RegexGroups | String | Y | Regex groups to use in naming
+QueryStrings | String | Y | Querystrings to use in naming
+DomainNameType | String | Y | Type of the Domain name to use in naming
+UseProtocol | Boolean | Y | Use Protocol in naming
+UseDomain | Boolean | Y | Use Domain in naming
+UseURL | Boolean | Y | Use URL in naming
+UseHTTP | Boolean | Y | Use scheme in naming
+UseRegex | Boolean | Y | Use Regular Expression in naming
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
@@ -1331,22 +1343,22 @@ Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 JobName | String | | Name of the Synthetic Job
 JobType | String | | Type of the Synthetic Job
-IsUserEnabled | Boolean | | Is User mode enabled
-IsSystemEnabled | Boolean | | Is System mode enabled. Not sure what this is
-FailOnError | Boolean | | Should this job fail on error
-IsPrivateAgent | Boolean | | Is Privately hosted agent used
-Rate | Integer | | Frequency of execution
-RateUnit | String | | Unit of frequency of execution
-Days | Array | | List of days to execute Synthetic Job
-Browsers | Array | | List of browsers to use to execute Synthetic Job
-Locations | Array | | List of locations to use to execute Synthetic Job
-NumLocations | Integer | | Number of Locations to execute Synthetic Job
-ScheduleMode | String | | Type of schedule (NONE, ROUND_ROBIN_LOCATIONS)
-URL | String | | URL to call, if job type is NONE
-Script | String | | Script to execute, if job type is not NONE
-Network | Object | | Settings for network speed for Synthetic Job
-Config | Object | | Additional settings for Synthetic Job
-PerfCriteria | Object | | Performance criteria evaluation for Synthetic Job
+IsUserEnabled | Boolean | Y | Is User mode enabled
+IsSystemEnabled | Boolean | Y | Is System mode enabled. Not sure what this is
+FailOnError | Boolean | Y | Should this job fail on error
+IsPrivateAgent | Boolean | Y | Is Privately hosted agent used
+Rate | Integer | Y | Frequency of execution
+RateUnit | String | Y | Unit of frequency of execution
+Days | Array | Y | List of days to execute Synthetic Job
+Browsers | Array | Y | List of browsers to use to execute Synthetic Job
+Locations | Array | Y | List of locations to use to execute Synthetic Job
+NumLocations | Integer | Y | Number of Locations to execute Synthetic Job
+ScheduleMode | String | Y | Type of schedule (NONE, ROUND_ROBIN_LOCATIONS)
+URL | String | Y | URL to call, if job type is NONE
+Script | String | Y | Script to execute, if job type is not NONE
+Network | Object | Y | Settings for network speed for Synthetic Job
+Config | Object | Y | Additional settings for Synthetic Job
+PerfCriteria | Object | Y | Performance criteria evaluation for Synthetic Job
 CreatedOn | String | | When was Synthetic Job Created, Local
 CreatedOnUtc | String | | When was Synthetic Job Updated, Local
 UpdatedOn | String | | When was Synthetic Job Updated, Local
@@ -1363,24 +1375,24 @@ Column | Data Type | Compared | Purpose
 -- | -- | -- | --
 Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
-ApplicationDescription | String | | Description of Application
-ApplicationKey | String | | Application Key
-NumNetworkRulesInclude | Integer | | Number of Network Request Include rules
-NumNetworkRulesExclude | Integer | | Number of Network Request Exclude rules
-IsEnabled | Boolean | | Is this EUM Application enabled
-SlowThresholdType | String | | Type of Slow Page Threshold
-SlowThreshold | Integer | | What is considered Slow
-VerySlowThresholdType | String | | Type of Very Slow Page Threshold
-VerySlowThreshold | String | | What is considered Very Slow
-StallThresholdType | String | | Type of Stall Page Threshold
-StallThreshold | String | | What is considered Stall
-Percentiles | String | | List of enabled percentiles for page performance
-SessionTimeout | Integer | | Session timeout setting
-CrashThreshold | Integer | | Number of crashes to serve as some sort of thresholds
-IsIPDisplayed | Boolean | | Is IP Address captured and displayed
-EnableScreenshot | Boolean | | Enable taking of screenshots
-AutoScreenshot | Boolean | | Enable taking of screenshots. Not sure what this means
-UseCellular | Boolean | | Should cellular data be used for reporting
+ApplicationDescription | String | Y | Description of Application
+ApplicationKey | String | Y | Application Key
+NumNetworkRulesInclude | Integer | Y | Number of Network Request Include rules
+NumNetworkRulesExclude | Integer | Y | Number of Network Request Exclude rules
+IsEnabled | Boolean | Y | Is this EUM Application enabled
+SlowThresholdType | String | Y | Type of Slow Page Threshold
+SlowThreshold | Integer | Y | What is considered Slow
+VerySlowThresholdType | String | Y | Type of Very Slow Page Threshold
+VerySlowThreshold | String | Y | What is considered Very Slow
+StallThresholdType | String | Y | Type of Stall Page Threshold
+StallThreshold | String | Y | What is considered Stall
+Percentiles | String | Y | List of enabled percentiles for page performance
+SessionTimeout | Integer | Y | Session timeout setting
+CrashThreshold | Integer | Y | Number of crashes to serve as some sort of thresholds
+IsIPDisplayed | Boolean | Y | Is IP Address captured and displayed
+EnableScreenshot | Boolean | Y | Enable taking of screenshots
+AutoScreenshot | Boolean | Y | Enable taking of screenshots. Not sure what this means
+UseCellular | Boolean | Y | Should cellular data be used for reporting
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
@@ -1394,26 +1406,26 @@ Controller | URL | | Controller that was queried
 ApplicationName | String | | Name of Application
 RuleName | String | | Name of the Rule
 DetectionType | String | | Type of the rule (INCLUDE, EXCLUDE)
-IsEnabled | Boolean | | Is rule enabled
-IsDefault | Boolean | | Is rule default
-Priority | Integer | | Rule priority
-MatchURL | String | | URL match
-MatchIPAddress | String | | IP address match
-MatchMobileApp | String | | Mobile Application name match. Not sure how it works
-MatchUserAgent | String | | User Agent string match
-MatchUserAgentType | String | | User Agent Type match
-NamingType | String | | Type of naming option chosen
-AnchorType | String | | Type of anchor naming option chosen
-UrlSegments | Object | | URL segments to use in naming
-AnchorSegments | Object | | Anchor segments to use in naming
-RegexGroups | String | | Regex groups to use in naming
-QueryStrings | String | | Querystrings to use in naming
-DomainNameType | String | | Type of the Domain name to use in naming
-UseProtocol | Boolean | | Use Protocol in naming
-UseDomain | Boolean | | Use Domain in naming
-UseURL | Boolean | | Use URL in naming
-UseHTTP | Boolean | | Use scheme in naming
-UseRegex | Boolean | | Use Regular Expression in naming
+IsEnabled | Boolean | Y | Is rule enabled
+IsDefault | Boolean | Y | Is rule default
+Priority | Integer | Y | Rule priority
+MatchURL | String | Y | URL match
+MatchIPAddress | String | Y | IP address match
+MatchMobileApp | String | Y | Mobile Application name match. Not sure how it works
+MatchUserAgent | String | Y | User Agent string match
+MatchUserAgentType | String | Y | User Agent Type match
+NamingType | String | Y | Type of naming option chosen
+AnchorType | String | Y | Type of anchor naming option chosen
+UrlSegments | Object | Y | URL segments to use in naming
+AnchorSegments | Object | Y | Anchor segments to use in naming
+RegexGroups | String | Y | Regex groups to use in naming
+QueryStrings | String | Y | Querystrings to use in naming
+DomainNameType | String | Y | Type of the Domain name to use in naming
+UseProtocol | Boolean | Y | Use Protocol in naming
+UseDomain | Boolean | Y | Use Domain in naming
+UseURL | Boolean | Y | Use URL in naming
+UseHTTP | Boolean | Y | Use scheme in naming
+UseRegex | Boolean | Y | Use Regular Expression in naming
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
