@@ -1,7 +1,7 @@
 # Overview
 Configuration report provides information about Controller Settings and Application configuration for all Application types.
 
-It also shows differences between various configuration entities as compared against either an empty APM Application or one of the APM Applications in the Controller.
+It also shows differences between various configuration entities as compared against either an empty APM, WEB, MOBILE or DB Application or one of the APM, WEB, MOBILE or DB Applications in the Controller.
 
 You can also watch this training video:
 
