@@ -104,7 +104,7 @@ Framework | Folder | Command
 .NET Core 3.0 self-contained | core-linux | `core-linux/AppDynamics.Dexter --job-file MyJob.json`
 
 ### Proxy
-If you need to, configure [Proxy Settings](Proxy-Settings).
+If you are behind corporate proxy, configure [Proxy Settings](Proxy-Settings).
 
 ### Advanced Configuration
 Understand which metrics are extracted by default and add your own [Metric Sets](Metric-Sets) to extract more.
