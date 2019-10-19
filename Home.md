@@ -46,7 +46,7 @@ Only AppDynamics authentication is supported. LDAP or SAML credentials can not b
 
 The account must have at least READ-level access to the APM Applications and other components that you need. 
 
-For Configuration, Controller Settings, User RBAC inventory and License reports, you will need Account Owner higher-level permissions to retrieve that data. 
+For Configuration, Controller Settings and User RBAC inventory reports, you will need Account Owner higher-level permissions to retrieve that data. 
 
 If the user you choose does not have required rights, AppDynamics DEXTER will simply not render those reports but should continue to run.
 
@@ -76,32 +76,32 @@ For .NET Core self-contained version (`core-win`), no additional installations a
 Framework | Folder | Command
 -- | -- | --
 .NET Full 4.7.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows) | full-win | `full-win\AppDynamics.Dexter.exe --job-file MyJob.json`
-.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore2x) | core | `dotnet core\AppDynamics.Dexter.dll --job-file MyJob.json`
-.NET Core 2.2 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --job-file MyJob.json`
+.NET Core 3.0 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore30) | core | `dotnet core\AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.0 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --job-file MyJob.json`
 
 ### Run on Mac OS
 When running on Mac, you can choose between version using already installed .NET Core framework or the self-contained option.
 
-For .NET Core portable version (`core`), make sure .NET Core Framework is intalled on your OS.
+For .NET Core portable version (`core`), make sure .NET Core Framework is installed on your OS.
 
 For .NET Core self-contained version (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
-.NET Core 2.2 self-contained | core-osx | `core-osx/AppDynamics.Dexter --job-file MyJob.json`
+.NET Core 3.0 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.0 self-contained | core-osx | `core-osx/AppDynamics.Dexter --job-file MyJob.json`
 
 ### Run on Linux
 When running on Linux, you can choose between version using already installed .NET Core framework or the self-contained option.
 
-For .NET Core portable version (`core`), make sure .NET Core Framework is intalled on your OS.
+For .NET Core portable version (`core`), make sure .NET Core Framework is installed on your OS.
 
 For .NET Core self-contained version (`core-linux`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 2.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore2x) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
-.NET Core 2.2 self-contained | core-linux | `core-linux/AppDynamics.Dexter --job-file MyJob.json`
+.NET Core 3.0 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.0 self-contained | core-linux | `core-linux/AppDynamics.Dexter --job-file MyJob.json`
 
 ### Proxy
 If you need to, configure [Proxy Settings](Proxy-Settings).
