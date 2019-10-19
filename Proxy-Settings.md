@@ -55,6 +55,6 @@ If you want to run DEXTER through proxy configured by configuration script, use 
     </system.net>
 ```
 # .NET Core Framework on Mac or Linux
-Regretfully, "Use system proxy configuration on macOS" https://github.com/dotnet/corefx/issues/26593 is not fixed as of ~~8/31/2018~~ 03/18/2019. This means that you can not set system proxy and have dotnet runtime respect it.
+Regretfully, "Use system proxy configuration on macOS" https://github.com/dotnet/corefx/issues/26593 is not fixed as of ~~8/31/2018~~ ~~03/18/2019~~ 10/19/2019. This means that you can not set system proxy and have dotnet runtime respect it.
 
 Meanwhile, the workaround is to do this https://stackoverflow.com/questions/49653986/dotnet-core-httpclient-doesnt-respect-proxy-settings-on-mac (links to https://docs.cloudfoundry.org/cf-cli/http-proxy.html) - essentially set "http_proxy" and "https_proxy" environment variables before application startup.
