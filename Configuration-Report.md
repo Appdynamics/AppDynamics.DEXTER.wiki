@@ -579,6 +579,7 @@ IsEnabled | Boolean | Y | Is the rule enabled
 IsBackground | Boolean | Y | Is transaction considered background task
 IsExcluded | Boolean | Y | Is the rule excluded. Not clear when this is ever set
 IsExclusion | Boolean | Y | Is the rule considered an exclusion rule
+IsBuiltIn | Boolean | Y | Is the rule part of default built-in rule set
 MatchClass | String | Y | Class to match and rules to match it with
 MatchMethod | String | Y | Method to match and rules to match it with
 MatchURI | String | Y | URI to match and rules to match it with
@@ -700,6 +701,7 @@ Priority | Integer | Y | Priority of this BT Rule
 IsEnabled | Boolean | Y | Is the rule enabled
 IsBackground | Boolean | Y | Is transaction considered background task
 IsExclusion | Boolean | Y | Is the rule considered an exclusion rule
+IsBuiltIn | Boolean | Y | Is the rule part of default built-in rule set
 MatchConditions | String | Y | Match conditions in JSON format
 Actions | String | Y | Actions in JSON format
 Properties | String | Y | Properties in JSON format
