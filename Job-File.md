@@ -39,7 +39,7 @@ Section | Element | Purpose
  | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) | 
  | | [Flowmaps](#flowmaps-boolean) | 
  | | [EntityDashboards](#entitydashboards-boolean) | 
- | | [EntityDashboardSelectionCriteria](#entitydashboardsselectioncriteriatiers-array-of-strings) | 
+ | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteriatiers-array-of-strings) | 
  | | [Snapshots](#snapshots-boolean) | 
  | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers-array-of-strings) | 
 [Output](#output-section) | | What reports to produce using input data
