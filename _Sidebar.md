@@ -40,4 +40,4 @@
   * [Detected DB Entities](Detected-DB-Entities-Report-in-PowerBI)
 * [Other Reports](Home#other-report-descriptions)
   * [Flame Graph and Chart](Flame-Graph-Report)
-  * [Entities Dashboards](APM-Entities-Dashboards-Report)
+  * [Entity Dashboards](APM-Entity-Dashboards-Report)
