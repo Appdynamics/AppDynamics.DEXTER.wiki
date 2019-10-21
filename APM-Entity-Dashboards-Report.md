@@ -6,3 +6,12 @@ Detected APM Entities report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Screenshots are extracted via [Input.EntityDashboards](Job-File#entitydashboards-boolean)=`true`
 * Report is requested via [Output.EntityDashboards](Job-File#entitydashboards-boolean-1)=`true`
+
+# Report File Locations
+Detected APM Entities report has the following file name:
+
+    Report\ApplicationsDashboards.<Job File Name>.<Start Date and Time>-<End Date and Time>.html
+
+For example:
+    
+    ApplicationsDashboards.APM.demo2Ecommerce.2017091914-2017091916.html
