@@ -193,6 +193,106 @@ Input section is a JSON object specifying what to extract (logical model, Config
         "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
         "Flowmaps": true,
         "Snapshots": true,
+        "EntityDashboards": true,
+        "EntityDashboardSelectionCriteria": {
+            "Tiers": [],
+            "TierType": {
+                "All": true,
+                "APP_AGENT": false,
+                "DOT_NET_APP_AGENT": false,
+                "NATIVE_APP_AGENT": false,
+                "NATIVE_DYNAMIC": false,
+                "NATIVE_SDK": false,
+                "NATIVE_WEB_SERVER": false,
+                "NODEJS_APP_AGENT": false,
+                "PHP_APP_AGENT": false,
+                "PYTHON_APP_AGENT": false,
+                "RUBY_APP_AGENT": false
+            },
+            "BusinessTransactions": [],
+            "BusinessTransactionType": {
+                "All": true,
+                "SERVLET": false,
+                "HTTP": false,
+                "WEB_SERVICE": false,
+                "POJO": false,
+                "JMS": false,
+                "EJB": false,
+                "SPRING_BEAN": false,
+                "STRUTS_ACTION": false,
+                "ASP_DOTNET": false,
+                "ASP_DOTNET_WEB_SERVICE": false,
+                "DOTNET_REMOTING": false,
+                "WCF": false,
+                "DOTNET_JMS": false,
+                "POCO": false,
+                "PHP_WEB": false,
+                "PHP_MVC": false,
+                "PHP_DRUPAL": false,
+                "PHP_WORDPRESS": false,
+                "PHP_CLI": false,
+                "PHP_WEB_SERVICE": false,
+                "NODEJS_WEB": false,
+                "NATIVE": false,
+                "WEB": false,
+                "PYTHON_WEB": false,
+                "RUBY_WEB": false,
+                "RUBY_RAILS": false,
+                "BINARY_REMOTING": false
+            },
+            "Nodes": [],
+            "NodeType": {
+                "All": true,
+                "APP_AGENT": false,
+                "DOT_NET_APP_AGENT": false,
+                "NATIVE_APP_AGENT": false,
+                "NATIVE_DYNAMIC": false,
+                "NATIVE_SDK": false,
+                "NATIVE_WEB_SERVER": false,
+                "NODEJS_APP_AGENT": false,
+                "PHP_APP_AGENT": false,
+                "PYTHON_APP_AGENT": false,
+                "RUBY_APP_AGENT": false
+            },
+            "Backends": [],
+            "BackendType": {
+                "All": true,
+                "SOCKET": false,
+                "HTTP": false,
+                "CUSTOM": false,
+                "CUSTOM_ASYNC": false,
+                "FILE_SERVER": false,
+                "MAIL_SERVER": false,
+                "WEB_SERVICE": false,
+                "ERP": false,
+                "CACHE": false,
+                "WEBSPHERE_MQ": false,
+                "MAINFRAME": false,
+                "TIBCO_ASYNC": false,
+                "TIBCO": false,
+                "ESB": false,
+                "SAP": false,
+                "AVRO": false,
+                "THRIFT": false,
+                "CASSANDRA": false,
+                "MQ": false,
+                "JMS": false,
+                "WEBSOCKET": false,
+                "JDBC": false,
+                "RMI": false,
+                "LDAP": false,
+                "CORBA": false,
+                "RABBITMQ": false,
+                "ADODOTNET": false,
+                "DOTNETDirectoryServices": false,
+                "DOTNETRemoting": false,
+                "DOTNETMessaging": false,
+                "WCF": false,
+                "MSMQ": false,
+                "DB": false,
+                "NETWORK": false
+            }
+        },
         "SnapshotSelectionCriteria": {
             "Tiers": [],
             "TierType": {
@@ -246,22 +346,22 @@ Specifies whether to extract and index Events and Health Rule Violations for All
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
 
 ### ConfigurationComparisonReferenceAPM\Controller and ConfigurationComparisonReferenceAPM\Application (String)
-Specifies which APM Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
+Specifies which APM Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
 ### ConfigurationComparisonReferenceWEB\Controller and ConfigurationComparisonReferenceWEB\Application (String)
-Specifies which WEB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
+Specifies which WEB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
 ### ConfigurationComparisonReferenceMOBILE\Controller and ConfigurationComparisonReferenceMOBILE\Application (String)
-Specifies which MOBILE Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
+Specifies which MOBILE Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
 ### ConfigurationComparisonReferenceDB\Controller and ConfigurationComparisonReferenceDB\Application (String)
-Specifies which DB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria
+Specifies which DB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
@@ -281,7 +381,96 @@ Empty array `[]` means no metrics will be extracted.
 Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Sets](Metric-Sets) for details on how to add your own metrics and customize graphs.
 
 ### Flowmaps (Boolean)
-Specifies whether to extract and index flow maps for APM Entities (Application, Tier, Node, Business Transaction and Backend) 
+Specifies whether to extract and index flow maps for APM Entities (Application, Tier, Node, Business Transaction and Backend).
+
+### EntityDashboards (Boolean)
+Specifies whether to take screenshots of the main screen for APM Entities (Application, Tier, Node, Business Transaction and Backend).
+
+### EntityDashboardSelectionCriteria\Tiers (Array of Strings)
+Filters screenshot taking to only ones these Tiers.
+
+Regular expressions are supported.
+
+### EntityDashboardSelectionCriteria\TierType\[Setting] (Boolean)
+Contains settings for filtering by Tier Type. Each of the settings specifies the type of Tier which will be included. 
+
+If `All` is set to `true`,  all the other settings are ignored. 
+If `All` is set to `false`, other settings for specific Tier Types are checked.
+
+### EntityDashboardSelectionCriteria\BusinessTransactions (Array of Strings)
+Filters screenshot taking to only ones these Business Transactions.
+
+Regular expressions are supported.
+
+* `[]` - Empty array means all Business Transactions will be matched
+* `["Web-Main"]` - specifies that only "Web-Main" Business Transaction will match
+* `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
+* `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
+
+### EntityDashboardSelectionCriteria\BusinessTransactionType\[Setting] (Boolean)
+Contains settings for filtering by Business Transaction Type. Each of the settings specifies the type of Business Transaction which will be included. 
+
+If `All` is set to "true",  all the other settings are ignored. 
+If `All` is set to "false", other settings for specific Tier Types are checked.
+
+### EntityDashboardSelectionCriteria\Nodes (Array of Strings)
+Filters screenshot taking to only ones these Nodes.
+
+Regular expressions are supported.
+
+### EntityDashboardSelectionCriteria\NodeType\[Setting] (Boolean)
+Contains settings for filtering by Node Type. Each of the settings specifies the type of Node which will be included. 
+
+If `All` is set to `true`,  all the other settings are ignored. 
+If `All` is set to `false`, other settings for specific Tier Types are checked.
+
+### EntityDashboardSelectionCriteria\Backends (Array of Strings)
+Filters screenshot taking to only ones these Backends.
+
+Regular expressions are supported.
+
+### EntityDashboardSelectionCriteria\BackendType\[Setting] (Boolean)
+Contains settings for filtering by Backend Type. Each of the settings specifies the type of Backend which will be included. 
+
+If `All` is set to `true`,  all the other settings are ignored. 
+If `All` is set to `false`, other settings for specific Tier Types are checked.
+
+Values:
+* All
+* SOCKET
+* HTTP
+* CUSTOM
+* CUSTOM_ASYNC
+* FILE_SERVER
+* MAIL_SERVER
+* WEB_SERVICE
+* ERP
+* CACHE
+* WEBSPHERE_MQ
+* MAINFRAME
+* TIBCO_ASYNC
+* TIBCO
+* ESB
+* SAP
+* AVRO
+* THRIFT
+* CASSANDRA
+* MQ
+* JMS
+* WEBSOCKET
+* JDBC
+* RMI
+* LDAP
+* CORBA
+* RABBITMQ
+* ADODOTNET
+* DOTNETDirectoryServices
+* DOTNETRemoting
+* DOTNETMessaging
+* WCF
+* MSMQ
+* DB
+* NETWORK
 
 ### Snapshots (Boolean)
 Specifies whether to retrieve Snapshots for APM aplications.
@@ -291,7 +480,7 @@ Used in conjunction with all settings in SnapshotSelectionCriteria.
 ### SnapshotSelectionCriteria\Tiers (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Tiers.
 
-Regular expressions are supported>
+Regular expressions are supported.
 
 * `[]` - Empty array means all Tiers will be matched
 * `["ECommerce"]` - specifies that ECommerce Tier will match
@@ -392,6 +581,7 @@ Output section is a JSON object specifying what reports to render (logical model
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
+        "EntityDashboards": true,
         "EntityDetails": true,
         "Snapshots": true,
         "FlameGraphs": true
@@ -425,6 +615,9 @@ Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
 
 ### EntityMetricGraphs (Boolean)
 Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
+
+### EntityDashboards (Boolean)
+Specifies whether to render [TODO](TODO-Report) report.
 
 ### EntityDetails (Boolean)
 Specifies whether to render [Entity Details](Entity-Details-Report) report for Entities that have some metric or snapshot activity.
