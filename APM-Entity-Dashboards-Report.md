@@ -19,8 +19,8 @@ For example:
 # Report Contents
 Data | Pivot
 -- | -- 
-[List of Applications](#1parameters) | 
-[Application Entities](#2contents) | 
+[List of Applications](#list-of-applications) | 
+[Application Entities](#application-entities) | 
 
 # List of Applications
 This page shows all APM applications with links to the detail page with screenshots
@@ -28,7 +28,7 @@ This page shows all APM applications with links to the detail page with screensh
 ![](../blob/master/docs/reports/EntityDashboards/ReportThumbnail.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityDashboards/ReportThumbnail.png?raw=true)
 
-# List of Applications
+# Application Entities
 This page shows all APM application entities with links to the full size screenshots
 
 ![](../blob/master/docs/reports/EntityDashboards/ApplicationDashboards.png?raw=true)
