@@ -620,7 +620,7 @@ Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
 Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
 
 ### EntityDashboards (Boolean)
-Specifies whether to render [TODO](TODO-Report) report.
+Specifies whether to render [Entities Dashboards](APM-Entities-Dashboards-Report) report.
 
 ### EntityDetails (Boolean)
 Specifies whether to render [Entity Details](Entity-Details-Report) report for Entities that have some metric or snapshot activity.
