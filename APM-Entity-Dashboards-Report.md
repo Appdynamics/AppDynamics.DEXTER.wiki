@@ -15,3 +15,21 @@ Detected APM Entities report has the following file name:
 For example:
     
     ApplicationsDashboards.APM.demo2Ecommerce.2017091914-2017091916.html
+
+# Report Contents
+Data | Pivot
+-- | -- 
+[List of Applications](#1parameters) | 
+[Application Entities](#2contents) | 
+
+# List of Applications
+This page shows all APM applications with links to the detail page with screenshots
+
+![](../blob/master/docs/reports/EntityDashboards/ReportThumbnail.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityDashboards/ReportThumbnail.png?raw=true)
+
+# List of Applications
+This page shows all APM application entities with links to the full size screenshots
+
+![](../blob/master/docs/reports/EntityDashboards/ApplicationDashboards.png?raw=true)
+[Full Size](../blob/master/docs/reports/EntityDashboards/ApplicationDashboards.png?raw=true)
