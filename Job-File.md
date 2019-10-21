@@ -38,6 +38,8 @@ Section | Element | Purpose
  | | [Metrics](#metrics-boolean) | 
  | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) | 
  | | [Flowmaps](#flowmaps-boolean) | 
+ | | [EntityDashboards](#entitydashboards-boolean) | 
+ | | [EntityDashboardSelectionCriteria](#entitydashboardsselectioncriteriatiers-array-of-strings) | 
  | | [Snapshots](#snapshots-boolean) | 
  | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers-array-of-strings) | 
 [Output](#output-section) | | What reports to produce using input data
@@ -48,6 +50,7 @@ Section | Element | Purpose
  | | [DetectedEntities](#detectedentities-boolean-1) | 
  | | [EntityMetrics](#entitymetrics-boolean) | 
  | | [EntityMetricGraphs](#entitymetricgraphs-boolean) | 
+ | | [EntityDashboards](#entitydashboards-boolean-1) | 
  | | [EntityDetails](#entitydetails-boolean) | 
  | | [Snapshots](#snapshots-boolean-1) | 
  | | [FlameGraphs](#flamegraphs-boolean) | 
