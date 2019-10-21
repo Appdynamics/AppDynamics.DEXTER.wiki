@@ -1,5 +1,5 @@
 # Overview
-Flame Graphs and Flame Chart reports are an ingenious and useful way to visualize many call graphs in single screen.
+Flame Graphs and Flame Chart reports visualizes a collection of stack traces (aka call stacks) in an adjacency diagram with an inverted icicle layout. They are a useful way to visualize many call graphs in single screen.
 
 You can also watch this training video:
 
