@@ -197,11 +197,13 @@ Report | Image | Purpose
 [Entity Dashboards](APM-Entity-Dashboards-Report) | ![](../blob/master/docs/reports/EntityDashboards/ReportThumbnail.png?raw=true) | Entity Dashboards report shows screenshots of the Flowmaps of the APM Entities
 
 # Getting Support
-Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
+You can create a new support issue by:
 
-Please provide your job file and include your [Log Files](Log-Files).
+* Create a new Issue in [Issues](https://github.com/Appdynamics/AppDynamics.DEXTER/issues) area
+* File support issue at [Help@AppDynamics](https://help.appdynamics.com)
+* Contact me at "daniel.odievich at appdynamics.com"
 
-You can also create a bug report in [Issues](https://github.com/Appdynamics/AppDynamics.DEXTER/issues) area.
+Always provide your job file the [Log Files](Log-Files) when requesting support.
 
 # Future Roadmap
 Here are the things I am planning on adding to future versions of AppDynamics DEXTER:
