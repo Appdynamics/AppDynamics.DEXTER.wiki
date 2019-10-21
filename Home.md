@@ -194,6 +194,8 @@ Report | Image | Purpose
 Report | Image | Purpose
 -- | -- | -- 
 [Flame Graph and Chart](Flame-Graph-Report) | ![](../blob/master/docs/reports/FlameGraphs/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Flame Graphs](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/otZWiO5d8Jo "AppDynamics DEXTER - Flame Graphs") | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
+[Entities Dashboards](APM-Entities-Dashboards-Report) | ![](../blob/master/docs/reports/EntityDashboards/ReportThumbnail.png?raw=true)
+| Entity Dashboards report shows screenshots of the Flowmaps of the APM Entities
 
 # Getting Support
 Support is provided by the author. Contact me via GitHub or at "daniel.odievich at appdynamics.com"
