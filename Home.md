@@ -86,6 +86,10 @@ For .NET Core portable version (`core`), make sure .NET Core Framework is instal
 
 For .NET Core self-contained version (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
 
+NOTE: If you are running on Mac Catalina, the Gatekeeper application may start complaining about that DLLs come from untrusted source. To counteract it, remove "com.apple.quarantine" attribute from the release before extracting by running the following command:
+
+`xattr -d com.apple.quarantine AppDynamics.DEXTER.*.zip`
+
 Framework | Folder | Command
 -- | -- | --
 .NET Core 3.0 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
