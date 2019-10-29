@@ -3,6 +3,7 @@ If your Controller is behind some sort of proxy, you may need to configure those
 # .NET Full Framework on Windows
 Proxy settings are stored in `net472\AppDynamics.Dexter.exe.config`.
 
+## Use Default Proxy
 Default setting is to use Windows system defaults (Internet Explorer\Settings\Connections):
 
 ```XML
@@ -16,6 +17,7 @@ Default setting is to use Windows system defaults (Internet Explorer\Settings\Co
     </system.net>  
 ```
 
+## Use Fiddler Proxy
 If you want to run DEXTER through Fiddler locally, you can uncomment this:
 
 ```XML
@@ -29,6 +31,7 @@ If you want to run DEXTER through Fiddler locally, you can uncomment this:
     </system.net>
 ```
 
+## Use Proxy with Address
 If you want to run DEXTER through real proxy you can uncomment this and edit your proxy settings:
 
 ```XML
@@ -41,6 +44,7 @@ If you want to run DEXTER through real proxy you can uncomment this and edit you
         </defaultProxy>
     </system.net>
 ```
+## Use Proxy with Configuration Script
 If you want to run DEXTER through proxy configured by configuration script, use this:
 
 ```XML
