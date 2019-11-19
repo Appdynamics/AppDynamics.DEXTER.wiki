@@ -276,10 +276,12 @@ Specifies whether to extract and index Dashboards, Widgets and Time Series used 
 ### Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations for All Applications, Controller Notifications and Controller Audit Events.
 
-### MetricsSelectionCriteria (Array of Strings)
-Selects which event types.
+### EventsSelectionCriteria (Array of Strings)
+Selects which event types to extract.
 
 Empty array `[]` means no events will be extracted.
+
+Value of `[ "all" ]` in this setting means all known event types will be extracted. 
 
 Health Rule violations will always be extracted.
 
