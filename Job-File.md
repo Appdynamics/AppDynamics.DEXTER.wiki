@@ -281,7 +281,7 @@ Selects which event types to extract.
 
 Empty array `[]` means no events will be extracted.
 
-Value of `[ "all" ]` means all known event types will be extracted. All other members of array will be ignored.
+Value of `[ "All" ]` means all known event types will be extracted. All other members of array will be ignored.
 
 Event Types are defined in [EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs#L36-L165)
 
