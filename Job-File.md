@@ -285,7 +285,18 @@ Value of `[ "all" ]` in this setting means all known event types will be extract
 
 Health Rule violations will always be extracted.
 
-Event Types are defined in [This Enum](../blob/master/ProcessingSteps/JobStepBase.cs#L36-L165)
+Event Types are defined in [EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs#L36-L165)
+
+For example, to extract just a few values, specify this array:
+
+```
+    "EventsSelectionCriteria": [
+      "APPLICATION_CONFIG_CHANGE",
+      "APPLICATION_ERROR",
+      "APP_SERVER_RESTART",
+      "POLICY_OPEN_WARNING"
+    ]
+```
 
 ### Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
