@@ -29,6 +29,7 @@ Section | Element | Purpose
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean) | 
  | | [Dashboards](#dashboards-boolean) | 
  | | [Events](#events-boolean) | 
+ | | [EventSelectionCriteria](#TODOTODO) | 
  | | [Configuration](#configuration-boolean) | 
  | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferenceapmcontroller-and-configurationcomparisonreferenceapmapplication-string) | 
  | | [ConfigurationComparisonReferenceWEB](#configurationcomparisonreferencewebcontroller-and-configurationcomparisonreferencewebapplication-string) | 
@@ -186,6 +187,7 @@ Input section is a JSON object specifying what to extract (logical model, Config
         "Dashboards": true,
         "Licenses": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -201,99 +203,28 @@ Input section is a JSON object specifying what to extract (logical model, Config
             "Tiers": [],
             "TierType": {
                 "All": true,
-                "APP_AGENT": false,
-                "DOT_NET_APP_AGENT": false,
-                "NATIVE_APP_AGENT": false,
-                "NATIVE_DYNAMIC": false,
-                "NATIVE_SDK": false,
-                "NATIVE_WEB_SERVER": false,
-                "NODEJS_APP_AGENT": false,
-                "PHP_APP_AGENT": false,
-                "PYTHON_APP_AGENT": false,
-                "RUBY_APP_AGENT": false
+                "APP_AGENT": false, "DOT_NET_APP_AGENT": false, "NATIVE_APP_AGENT": false, "NATIVE_DYNAMIC": false, "NATIVE_SDK": false,
+                "NATIVE_WEB_SERVER": false, "NODEJS_APP_AGENT": false, "PHP_APP_AGENT": false, "PYTHON_APP_AGENT": false, "RUBY_APP_AGENT": false
             },
             "BusinessTransactions": [],
             "BusinessTransactionType": {
                 "All": true,
-                "SERVLET": false,
-                "HTTP": false,
-                "WEB_SERVICE": false,
-                "POJO": false,
-                "JMS": false,
-                "EJB": false,
-                "SPRING_BEAN": false,
-                "STRUTS_ACTION": false,
-                "ASP_DOTNET": false,
-                "ASP_DOTNET_WEB_SERVICE": false,
-                "DOTNET_REMOTING": false,
-                "WCF": false,
-                "DOTNET_JMS": false,
-                "POCO": false,
-                "PHP_WEB": false,
-                "PHP_MVC": false,
-                "PHP_DRUPAL": false,
-                "PHP_WORDPRESS": false,
-                "PHP_CLI": false,
-                "PHP_WEB_SERVICE": false,
-                "NODEJS_WEB": false,
-                "NATIVE": false,
-                "WEB": false,
-                "PYTHON_WEB": false,
-                "RUBY_WEB": false,
-                "RUBY_RAILS": false,
-                "BINARY_REMOTING": false
+                "SERVLET": false, "HTTP": false, "WEB_SERVICE": false, "POJO": false, "JMS": false, "EJB": false, "SPRING_BEAN": false, "STRUTS_ACTION": false, "ASP_DOTNET": false, "ASP_DOTNET_WEB_SERVICE": false, "DOTNET_REMOTING": false, "WCF": false, "DOTNET_JMS": false, "POCO": false,
+                "PHP_WEB": false, "PHP_MVC": false, "PHP_DRUPAL": false, "PHP_WORDPRESS": false, "PHP_CLI": false, "PHP_WEB_SERVICE": false, "NODEJS_WEB": false, "NATIVE": false, "WEB": false, "PYTHON_WEB": false, "RUBY_WEB": false, "RUBY_RAILS": false, "BINARY_REMOTING": false
             },
             "Nodes": [],
             "NodeType": {
                 "All": true,
-                "APP_AGENT": false,
-                "DOT_NET_APP_AGENT": false,
-                "NATIVE_APP_AGENT": false,
-                "NATIVE_DYNAMIC": false,
-                "NATIVE_SDK": false,
-                "NATIVE_WEB_SERVER": false,
-                "NODEJS_APP_AGENT": false,
-                "PHP_APP_AGENT": false,
-                "PYTHON_APP_AGENT": false,
-                "RUBY_APP_AGENT": false
+                "APP_AGENT": false, "DOT_NET_APP_AGENT": false, "NATIVE_APP_AGENT": false, "NATIVE_DYNAMIC": false, "NATIVE_SDK": false,
+                "NATIVE_WEB_SERVER": false, "NODEJS_APP_AGENT": false, "PHP_APP_AGENT": false, "PYTHON_APP_AGENT": false, "RUBY_APP_AGENT": false
             },
             "Backends": [],
             "BackendType": {
                 "All": true,
-                "SOCKET": false,
-                "HTTP": false,
-                "CUSTOM": false,
-                "CUSTOM_ASYNC": false,
-                "FILE_SERVER": false,
-                "MAIL_SERVER": false,
-                "WEB_SERVICE": false,
-                "ERP": false,
-                "CACHE": false,
-                "WEBSPHERE_MQ": false,
-                "MAINFRAME": false,
-                "TIBCO_ASYNC": false,
-                "TIBCO": false,
-                "ESB": false,
-                "SAP": false,
-                "AVRO": false,
-                "THRIFT": false,
-                "CASSANDRA": false,
-                "MQ": false,
-                "JMS": false,
-                "WEBSOCKET": false,
-                "JDBC": false,
-                "RMI": false,
-                "LDAP": false,
-                "CORBA": false,
-                "RABBITMQ": false,
-                "ADODOTNET": false,
-                "DOTNETDirectoryServices": false,
-                "DOTNETRemoting": false,
-                "DOTNETMessaging": false,
-                "WCF": false,
-                "MSMQ": false,
-                "DB": false,
-                "NETWORK": false
+                "SOCKET": false, "HTTP": false, "CUSTOM": false, "CUSTOM_ASYNC": false, "FILE_SERVER": false, "MAIL_SERVER": false, "WEB_SERVICE": false, "ERP": false, 
+                "CACHE": false,"WEBSPHERE_MQ": false, "MAINFRAME": false, "TIBCO_ASYNC": false, "TIBCO": false, "ESB": false, "SAP": false, "AVRO": false, "THRIFT": false, 
+                "CASSANDRA": false, "MQ": false,"JMS": false, "WEBSOCKET": false, "JDBC": false, "RMI": false, "LDAP": false, "CORBA": false, "RABBITMQ": false, "ADODOTNET": false, 
+                "DOTNETDirectoryServices": false, "DOTNETRemoting": false, "DOTNETMessaging": false, "WCF": false, "MSMQ": false, "DB": false, "NETWORK": false
             }
         },
         "SnapshotSelectionCriteria": {
@@ -344,6 +275,15 @@ Specifies whether to extract and index Dashboards, Widgets and Time Series used 
 
 ### Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations for All Applications, Controller Notifications and Controller Audit Events.
+
+### MetricsSelectionCriteria (Array of Strings)
+Selects which event types.
+
+Empty array `[]` means no events will be extracted.
+
+Health Rule violations will always be extracted.
+
+Event Types are defined in [This Enum](../blob/master/ProcessingSteps/JobStepBase.cs#L36-L165)
 
 ### Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
