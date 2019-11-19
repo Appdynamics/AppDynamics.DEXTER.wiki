@@ -37,7 +37,7 @@ Data | Pivot
 [3.Controllers](#3controllers) | 
 [4.Appplications](#4applications) | 
 [5.Events](#5events) | [5.Events.Type](#5eventstype), [5.Events.Timeline](#5eventstimeline)
-[6.Events Type](#6event-type) | [6.Event Details.Type](#6event-detailsstype)
+[6.Event Details](#6event-details) | [6.Event Details.Type](#6event-detailstype)
 [7.HR Violations](#7hr-violations) | [7.HR Violations.Type](#7hr-violationstype)
 [8.Audit Events](#7audit-events) | [8.Audit Events.Type](#7audit-eventstype), [8.Audit Events.Timeline](#7audit-eventstimeline)
 [9.Notifications](#8notifications) | 
