@@ -281,13 +281,11 @@ Selects which event types to extract.
 
 Empty array `[]` means no events will be extracted.
 
-Value of `[ "all" ]` in this setting means all known event types will be extracted. 
-
-Health Rule violations will always be extracted.
+Value of `[ "all" ]` means all known event types will be extracted. All other members of array will be ignored.
 
 Event Types are defined in [EVENT_TYPES](../blob/master/ProcessingSteps/JobStepBase.cs#L36-L165)
 
-For example, to extract just a few values, specify this array:
+For example, to extract just a few event types, specify this array:
 
 ```
     "EventsSelectionCriteria": [
@@ -297,6 +295,8 @@ For example, to extract just a few values, specify this array:
       "POLICY_OPEN_WARNING"
     ]
 ```
+
+Health Rule violations, Controller Audit and Controller Notifications events are always be extracted.
 
 ### Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
