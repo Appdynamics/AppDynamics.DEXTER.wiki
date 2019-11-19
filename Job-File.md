@@ -29,7 +29,7 @@ Section | Element | Purpose
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean) | 
  | | [Dashboards](#dashboards-boolean) | 
  | | [Events](#events-boolean) | 
- | | [EventSelectionCriteria](#TODOTODO) | 
+ | | [EventSelectionCriteria](#eventsselectioncriteria-array-of-strings) | 
  | | [Configuration](#configuration-boolean) | 
  | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferenceapmcontroller-and-configurationcomparisonreferenceapmapplication-string) | 
  | | [ConfigurationComparisonReferenceWEB](#configurationcomparisonreferencewebcontroller-and-configurationcomparisonreferencewebapplication-string) | 
