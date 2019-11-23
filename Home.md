@@ -13,6 +13,8 @@ AppDynamics DEXTER produces this schema:
 The schema picture is also available as Visio from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases/latest).
 
 # Walkthrough 
+I recently wrote an article on LinkedIn about this. Read it at https://www.linkedin.com/pulse/slow-app-root-cause-analysis-visual-analytics-tools-daniel-odievich/
+
 This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER.
 
 ## Part 1 - Entities, Metrics and Snapshots Visualizations
