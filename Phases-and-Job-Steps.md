@@ -32,7 +32,8 @@ Phase | Step | Purpose
  | | [ExtractBIQEntities (25)](#extractbiqentities-25) | 
  | | [ExtractAPMMetrics (30)](#extractapmmetrics-30) | 
  | | [ExtractAPMFlowmaps (31)](#extractapmflowmaps-31) | 
- | | [ExtractAPMSnapshots (32)](#extractapmsnapshots-32) | 
+ | | [ExtractAPMEntityDashboardScreenshots (32)](#extractapmentitydashboardscreenshots-32) | 
+ | | [ExtractAPMSnapshots (33)](#extractapmsnapshots-33) | 
 [Index](#index-phase) | | Data is converted into data warehouse format (CSV files)
  | | [IndexControllerVersionAndApplications (50)](#indexcontrollerversionandapplications-50) | 
  | | [IndexControllerConfiguration (51)](#indexcontrollerconfiguration-51) | 
@@ -73,6 +74,7 @@ Phase | Step | Purpose
  | | [ReportAPMSnapshotsMethodCallLines (131)](#reportapmsnapshotsmethodcalllines-131) | 
  | | [ReportAPMFlameGraphs (132)](#reportapmflamegraphs-132) | 
  | | [ReportAPMEntityDetails (133)](#reportapmentitydetails-133) | 
+ | | [ReportAPMEntityDashboardScreenshots (150)](#reportapmentitydashboardscreenshots-150) |
 [End](#end-phase) | | End phase
  | | [Done](#done-500) | Successful completion
  | | [Error](#error--1) | Error completion
@@ -445,7 +447,12 @@ RESTUI API used:
     controller/restui/btFlowMapUiService/businessTransaction/{0}
     controller/restui/backendFlowMapUiService/backend/{0}
 
-## ExtractAPMSnapshots (32)
+## ExtractAPMEntityDashboardScreenshots (32)
+Extracts all screenshots of entities in APM Applications.
+
+Runs only if Input\EntityDashboards=true.
+
+## ExtractAPMSnapshots (33)
 Extracts all Snapshots in each APM Application.
 
 Runs only if Input\Snapshots=true.
@@ -758,6 +765,13 @@ Creates [Entity Details](Entity-Details-Report) Report for each Entity in each A
 Runs only if (Input\Flowmaps=true or Input\Metrics=true or Input\Snapshots or Input\Events=true) and Output\EntityDetails=true.
 
 Runs parallel with 1 thread per entity type, 7 threads total.
+
+## ReportAPMEntityDashboardScreenshots (150)
+Creates [Entity Dashboards](APM-Entity-Dashboards-Report)
+
+Runs only if Input\EntityDashboards=true and Output\EntityDashboards=true
+
+Runs sequentially on 1 thread.
 
 # End Phase
 ## Done (500)
