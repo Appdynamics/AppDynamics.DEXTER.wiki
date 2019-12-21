@@ -52,7 +52,8 @@ APM:
 * Report\CFGAPM\datacollectors.midc.csv
 * Report\CFGAPM\devmode.nodes.csv
 * Report\CFGAPM\infopoints.csv
-* Report\CFGAPM\sep.rules.csv
+* Report\CFGAPM\sep.discovery.csv
+* Report\CFGAPM\sep.entry.csv
 * Report\CFGAPM\tiers.configuration.csv
 * Report\CMPR\configuration.differences.csv
 
@@ -105,7 +106,7 @@ APM Applications | ---
 [33.APM HTTP DCs](#33apm-http-dcs) | 
 [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
 [35.APM SEP Discovery Rules](#35apm-sep-discovery-rules) | 
-[36.APM SEP Entry Rules](#35apm-sep-entry-rules) | [36.APM SEP Entry Rules.Type](#35apm-sep-entry-rulestype)
+[36.APM SEP Entry Rules](#36apm-sep-entry-rules) | [36.APM SEP Entry Rules.Type](#36apm-sep-entry-rulestype)
 [37.APM Developer Mode Nodes](#37apm-developer-mode-nodes) | 
 [38.APM Error Detection Rules](#38apm-error-detection-rules) | 
 [39.APM Error Ignore Messages](#39apm-error-ignore-messages) | 
