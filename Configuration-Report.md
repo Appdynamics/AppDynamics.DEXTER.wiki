@@ -8,9 +8,11 @@ You can also watch this training video:
 [![AppDynamics DEXTER - Configuration](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/U4C0o2dFDXo "AppDynamics DEXTER - Configuration")
 
 Configuration report is produced when:
-* Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
+
 * Configuration is extracted via [Input.Configuration](Job-File#configuration-boolean)=`true`
 * Report is requested via [Output.Configuration](Job-File#configuration-boolean-1)=`true`
+
+Additionally, if Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`, report is enhanced in areas of detected Business Transactions, Backends and SEPs.
 
 # Report File Locations
 Configuration report has the following file name:
