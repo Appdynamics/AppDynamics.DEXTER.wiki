@@ -1500,6 +1500,7 @@ APM:
 * APMCallGraphSetting
 * APMCustomExitRule
 * APMInformationPointRule
+* APMServiceEndpointDiscoveryRule
 * APMServiceEndpointEntryRule
 * APMErrorDetectionRule
 * APMErrorDetectionIgnoreMessage
