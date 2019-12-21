@@ -104,14 +104,15 @@ APM Applications | ---
 [32.APM MIDCs](#32apm-midcs) | 
 [33.APM HTTP DCs](#33apm-http-dcs) | 
 [34.APM Call Graph Settings](#34apm-call-graph-settings) | 
-[35.APM Service Endpoint Rules](#35apm-service-endpoint-rules) | 
-[36.APM Developer Mode Nodes](#36apm-developer-mode-nodes) | 
-[37.APM Error Detection Rules](#37apm-error-detection-rules) | 
-[38.APM Error Ignore Messages](#38apm-error-ignore-messages) | 
-[39.APM Error Ignore Loggers](#39apm-error-ignore-loggers) | 
-[40.APM Error Loggers](#40apm-error-loggers) | 
-[41.APM Error HTTP Codes](#41apm-error-http-codes) | 
-[42.APM Error Redired Pages](#42apm-error-redired-pages) | 
+[35.APM SEP Discovery Rules](#35apm-sep-discovery-rules) | 
+[36.APM SEP Entry Rules](#35apm-sep-entry-rules) | [36.APM SEP Entry Rules.Type](#35apm-sep-entry-rulestype)
+[37.APM Developer Mode Nodes](#37apm-developer-mode-nodes) | 
+[38.APM Error Detection Rules](#38apm-error-detection-rules) | 
+[39.APM Error Ignore Messages](#39apm-error-ignore-messages) | 
+[40.APM Error Ignore Loggers](#40apm-error-ignore-loggers) | 
+[41.APM Error Loggers](#41apm-error-loggers) | 
+[42.APM Error HTTP Codes](#42apm-error-http-codes) | 
+[43.APM Error Redired Pages](#43apm-error-redired-pages) | 
 DB Applications | ---
 [50.DB Application Config](#50db-application-config) | 
 [51.DB Collector Definitions](#51db-collector-definitions) | 
@@ -1043,7 +1044,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 35.APM Service Endpoint Rules
+# 35.APM SEP Discovery Rules
 This sheet provides Service Endpoint information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -1055,18 +1056,54 @@ AgentType | String | | Type of APM agent
 RuleName | String | Y | Name of the rule
 EntryPointType | String | Y | Type of entry point
 NamingConfigType | String | Y | Configuration naming strategy
-IsMonitoringEnabled | Bool | Y | Is transaction monitoring enabled
+Version | Integer | Y | Version of the rule
+IsEnabled | Bool | Y | Is transaction monitoring enabled
 DiscoveryType | String | Y | Type of discovery type
-IsDiscoveryEnabled | Bool | Y | Is automatic transaction naming enabled
-IsOverride | Bool | Y | Is override. Not sure what this is 
-NumDetectedSEPs | Integer | | Number of Service Endpoints detected by this rule
-DetectedSEPs | String | | List of Service Endpoints detected by this rule
-RuleRawValue | String | Y | Raw value of the rule in XML
 ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 36.APM Developer Mode Nodes
+# 36.APM SEP Entry Rules
+This sheet provides Service Endpoint information in all APM Applications in all Controllers covered by this report.
+
+Column | Data Type | Compared | Purpose
+-- | -- | -- | -- 
+Controller | URL | | Controller that was queried
+ApplicationName | String | | Name of Application
+TierName | String | | Name of Tier, if overridden
+AgentType | String | | Type of APM agent
+RuleName | String | Y | Name of the rule
+EntryPointType | String | Y | Type of entry point
+Version | Integer | Y | Version of the rule
+IsEnabled | Bool | Y | Is rule enabled
+IsExclusion | Bool | Y | Is rule disable
+Priority | Integer | Y | Priority of the rule
+MatchConditions | String | Y | Match conditions in JSON format
+Actions | String | Y | Actions in JSON format
+NumDetectedSEPs | Integer | | Number of Service Endpoints detected by this rule
+DetectedSEPs | String | | List of Service Endpoints detected by this rule
+ApplicationID | Integer | | ID of Application in Controller
+ControllerLink | URL | | Link to Controller
+ApplicationLink | URL | | Link to Application in Controller
+
+# 36.APM SEP Entry Rules.Type
+This sheet uses data in 36.APM SEP Entry Rules sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides view into SEP Rules, grouped rule names and categorized by rule type.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | EntryPointType | | |
+ | | Controller | |
+ | | ApplicationName | |
+ | | AgentType | |
+ | | TierName | |
+ | | RuleName | |
+ | | | RuleName (Count) | 
+ | | | | IsExclusion
+ | | | | IsEnabled
+
+# 37.APM Developer Mode Nodes
 This sheet provides list of Nodes that are in Developer Mode in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -1080,7 +1117,7 @@ NodeID | String | | ID of Node
 BTName | String | | Name of Business Transaction
 BTID | String | | ID of Business Transaction
 
-# 37.APM Error Detection Rules
+# 38.APM Error Detection Rules
 This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -1094,7 +1131,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 38.APM Error Ignore Messages
+# 39.APM Error Ignore Messages
 This sheet provides Error Detection Messages or Exceptions to ignore information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -1109,7 +1146,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 39.APM Error Ignore Loggers
+# 40.APM Error Ignore Loggers
 This sheet provides Error Detection Loggers to ignore information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -1122,7 +1159,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 40.APM Error Loggers
+# 41.APM Error Loggers
 This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -1142,7 +1179,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 41.APM Error HTTP Codes
+# 42.APM Error HTTP Codes
 This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
@@ -1159,7 +1196,7 @@ ApplicationID | Integer | | ID of Application in Controller
 ControllerLink | URL | | Link to Controller
 ApplicationLink | URL | | Link to Application in Controller
 
-# 42.APM Error Redired Pages
+# 43.APM Error Redired Pages
 This sheet provides Error Detection Rule information in all APM Applications in all Controllers covered by this report.
 
 Column | Data Type | Compared | Purpose
