@@ -55,6 +55,8 @@ Section | Element | Purpose
  | | [EntityDetails](#entitydetails-boolean) | 
  | | [Snapshots](#snapshots-boolean-1) | 
  | | [FlameGraphs](#flamegraphs-boolean) | 
+ | | [HealthCheck](#healthcheck-boolean) | 
+ | | [ApplicationSummary](#applicationsummary-boolean) | 
 
 ## Target Section
 Target parameter is a JSON array of custom JSON object pointing at Controller and specifying types and names of Applications to process.
