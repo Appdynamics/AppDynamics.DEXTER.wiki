@@ -7,6 +7,9 @@ I recently wrote an article on LinkedIn on Root Cause Analysis with Visual Tools
 
 You can see the reports from our demo environments for yourself from [here](https://appdynamics.egnyte.com/fl/ZggXNULEz7).
 
+If you use DEXTER and want to provide feedback, please complete this [questionnaire](https://forms.gle/WCS4QiyYNfBCWKQ67)
+
+# Schema
 AppDynamics DEXTER produces this schema:
 
 ![](../blob/master/docs/reports/Schema/FullSchema.png?raw=true)
