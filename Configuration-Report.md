@@ -508,17 +508,20 @@ ApplicationDescription | String | Y | Description of Application
 NumBTDiscoveryRules | Integer | Y | Number of BT Discovery Rules (6. BT Discovery Rules)
 NumBTEntryRules | Integer | Y | Number of BT Entry Rules (7. BT Entry Rules)
 NumBTExcludeRules | Integer | Y | Number of BT Entry Exclude Rules (7. BT Entry Rules)
+NumBT20Scopes | Integer | Y | Number of BT Scopes
+NumBT20DiscoveryRules | Integer | Y | Number of BT Discovery Rules (2.0)
+NumBT20EntryRules | Integer | Y | Number of BT Entry Rules (2.0)
+NumBT20ExcludeRules | Integer | Y | Number of BT Entry Exclude Rules (2.0)
+NumSEPRules | Integer | Y | Number of Service Endpoint Rules
 NumBackendRules | Integer | Y | Number of Backend Discovery Rules (8.Backend Discovery Rules)
 NumInfoPointRules | Integer | Y | Number of Information Point Rules (14.Information Points)
 NumAgentProps | Integer | Y | Number of Agent Properties (13.Agent Properties)
 NumHealthRules | Integer | Y | Number of Health Rules (10.Health Rules)
 NumHTTPDCVariablesCollected | Integer | Y | Number of HTTP Data Collector variables collected (16.HTTP DCs)
-NumMIDCVariablesCollected | Integer | Y | Number of Method Invocation Data Collector variables collected (15.MIDCs)
 NumHTTPDCs | Integer | Y | Number of HTTP Data Collector settings (16.HTTP DCs)
+NumMIDCVariablesCollected | Integer | Y | Number of Method Invocation Data Collector variables collected (15.MIDCs)
 NumMIDCs | Integer | Y | Number of Method Invocation Data Collector settings (15.MIDCs)
 NumBaselines | Integer | Y | Number of Baselines
-NumMDSScopes | Integer | Y | Number of MDS scopes (not implemented yet)
-NumMDSRules | Integer | Y | Number of MDS rules (not implemented yet)
 NumTiers | Integer | Y | Number of detected Tiers with configuration settings (11.Tier Settings)
 NumBTs | Integer | Y | Number of detected Business Transactions with configuration settings (12.BT Settings)
 IsMDSEnabled | Boolean | Y | Is MDS enabled at the application
@@ -537,6 +540,7 @@ BTRequestThresholdConfig | String | Y | Slow transaction thresholds for user BTs
 BTBackgroundSnapshotCollectionConfig | String | Y | Diagnostic session settings for background BTs
 BTBackgroundRequestThresholdConfig | String | Y | Slow transaction thresholds for background BTs
 EUMConfigExclude | String | Y | EUM excludes
+EUMConfigPage | String | Y | EUM pages
 EUMConfigMobilePage | String | Y | EUM mobile page rules
 EUMConfigMobileAgent | String | Y | EUM mobile agent rules
 AnalyticsConfig | String | Y | Analytics configuration. Not sure where it is defined
