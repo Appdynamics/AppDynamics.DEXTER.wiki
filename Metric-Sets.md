@@ -1,4 +1,6 @@
-Metrics that are extracted by AppDynamics DEXTER from Controller are selected by specifying the name of the Metric Set in the [Job File](Job-File). 
+Metrics that are extracted by AppDynamics DEXTER from Controller for APM applications only. 
+
+They are selected by specifying the name of the Metric Set in the [Job File](Job-File). 
 
 Metric Sets are defined in [EntityMetricsExtractMapping.csv](../blob/master/EntityMetricsExtractMapping.csv) mapping file.
 
