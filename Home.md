@@ -91,6 +91,7 @@ For .NET Core portable version (`core`), make sure .NET Core Framework is instal
 
 For .NET Core self-contained version (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
 
+#### Remove quarantine attribute
 NOTE: If you are running on Mac Catalina, the Gatekeeper application may start complaining about that DEXTER DLLs come from untrusted source while executing the application. To counteract it, remove "com.apple.quarantine" attribute from the downloaded ZIP file before extracting it by running the following command:
 
 `xattr -d com.apple.quarantine AppDynamics.DEXTER.*.zip`
