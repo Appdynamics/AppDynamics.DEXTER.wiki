@@ -81,8 +81,8 @@ For .NET Core self-contained version (`core-win`), no additional installations a
 Framework | Folder | Command
 -- | -- | --
 .NET Full 4.7.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows) | full-win | `full-win\AppDynamics.Dexter.exe --job-file MyJob.json`
-.NET Core 3.0 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore30) | core | `dotnet core\AppDynamics.Dexter.dll --job-file MyJob.json`
-.NET Core 3.0 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --job-file MyJob.json`
+.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore30) | core | `dotnet core\AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.1 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --job-file MyJob.json`
 
 ### Run on Mac OS
 When running on Mac, you can choose between version using already installed .NET Core framework or the self-contained option.
@@ -93,8 +93,8 @@ For .NET Core self-contained version (`core-osx`), no additional installations a
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 3.0 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
-.NET Core 3.0 self-contained | core-osx | `core-osx/AppDynamics.Dexter --job-file MyJob.json`
+.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.1 self-contained | core-osx | `core-osx/AppDynamics.Dexter --job-file MyJob.json`
 
 #### Remove quarantine attribute
 NOTE: If you are running on Mac Catalina, the Gatekeeper application may start complaining about that DEXTER DLLs come from untrusted source while executing the application. To counteract it, remove "com.apple.quarantine" attribute from the downloaded ZIP file before extracting it by running the following command:
@@ -110,8 +110,8 @@ For .NET Core self-contained version (`core-linux`), no additional installations
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 3.0 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
-.NET Core 3.0 self-contained | core-linux | `core-linux/AppDynamics.Dexter --job-file MyJob.json`
+.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.1 self-contained | core-linux | `core-linux/AppDynamics.Dexter --job-file MyJob.json`
 
 ### Proxy
 If you are behind corporate proxy, configure [Proxy Settings](Proxy-Settings).
