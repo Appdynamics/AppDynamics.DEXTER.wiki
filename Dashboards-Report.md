@@ -1,7 +1,7 @@
 # Overview
 Dashboards report shows information about Dashboard, their Widgets and Time Series referenced by then in Controller
 
-Detected APM Entities report is produced when:
+Dashboards report is produced when:
 * Dashboards are extracted via [Input.Dashboards](Job-File#dashboards-boolean)=`true`
 * Report is requested via [Output.Dashboards](Job-File#dashboards-boolean-1)=`true`
 
