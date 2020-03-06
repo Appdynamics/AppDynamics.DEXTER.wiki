@@ -33,8 +33,8 @@ Data | Pivot
 [3.Controllers](#3controllers) | 
 [4.Applications.All](#4applicationsall) | 
 [5.Health Check Results](#5health-check-results) | [5.Health Check Results.Desc](#5health-check-resultsdesc)
-[5.Health Check Results.Display] (#5health-check-resultsdisplay)| 
-[6. --The Rest--] | 
+[5.Health Check Results.Display](#5health-check-resultsdisplay) | 
+[6. --The Rest--](#6---the-rest--) | 
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
