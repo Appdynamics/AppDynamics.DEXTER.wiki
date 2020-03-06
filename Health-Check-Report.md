@@ -9,3 +9,18 @@ Health Check report is produced when:
 * Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true` OR Flowmaps are extracted via [Input.Flowmaps](Job-File#flowmaps-boolean)=`true`
 * Metrics are specified via [Input.MetricsSelectionCriteria](Job-File#metricsselectioncriteria-array-of-strings)
 * Report is requested via [Output.HealthCheck](Job-File#healthcheck-boolean)=`true`
+
+# Report File Locations
+Entity Metrics report has the following file name:
+
+    Report\HealthCheck.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+
+For example: 
+
+    HealthCheck.demodev.all.201910232300-201910240000.xlsx
+
+# Data File Locations
+The data for the report is in the following files:
+
+* Report\HEALTH\healthcheck.PLAT.results.csv
+* Report\HEALTHAPM\healthcheck.APM.results.csv
