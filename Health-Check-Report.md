@@ -31,9 +31,8 @@ Data | Pivot
 [1.Parameters](#1parameters) | 
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
-[4.Applications](#4applications), [4.Applications.Hourly](#4applicationshourly) | [4.Applications.Pivot](#4applicationspivot)
-[4.Applications.Activity Flow](#4applicationsactivity-flow) | 
-[5.Tiers](#5tiers), [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot), [5.Tiers.Availability](#5tiersavailability)
+[4.Applications.All](#4applicationsall) | 
+[5.Health Check Results](#5applicationsapm) | 
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
