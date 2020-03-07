@@ -799,7 +799,7 @@ Runs only if Output\ApplicationSummary=true.
 Runs sequentially on 1 thread.
 
 ## ReportAPMEntityDashboardScreenshots (150)
-Creates [Entity Dashboards](APM-Entity-Dashboards-Report)
+Creates [Entity Dashboards](APM-Entity-Dashboards-Report) Report.
 
 Runs only if Input\EntityDashboards=true and Output\EntityDashboards=true
 
