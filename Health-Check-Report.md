@@ -1,4 +1,4 @@
-# Overviewwww
+# Overview
 
 The Health Check report provides a health grade of key application configurations within AppDynamics. It describes well a particular application’s monitoring is configured and identifies configuration gaps, which could prevent customers from getting maximum value from AppDynamics.
 
