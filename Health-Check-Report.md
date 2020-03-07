@@ -34,7 +34,7 @@ Data | Pivot
 [4.Applications.All](#4applicationsall) | 
 [5.Health Check Results](#5health-check-results) | [5.Health Check Results.Desc](#5health-check-resultsdesc)
 [5.Health Check Results.Display](#5health-check-resultsdisplay) | 
-[6. [Category] Detail Sheet](#6---the-rest--) | 
+[6. [Category] Detail Sheet](#6-category-detail-sheet) | 
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
