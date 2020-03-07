@@ -116,7 +116,7 @@ RuleLink | URL | Link to the Application Summary report section for this rule
 # 5.Health Check Results.Desc
 This sheet uses data in 5.Health Check Results sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
+Default configuration provides list of health rule evaluations by the Category, EntityType and Rule Name.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
@@ -130,7 +130,15 @@ Columns | Rows | Values | Filters
  | | | Name (Count) | 
 
 # 5.Health Check Results.Display
-TODO
+This table summarizes health rule evaluation ratings by the Category.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+Application | String | Name of Application
+ApplicationID | Integer | ID of Application in Controller
+\[Category Name 1\] | Integer | Average rating for this Category
+\[Category Name 2\] | Integer | Average rating for this Category
 
 # 6. --The Rest--
 TODO
