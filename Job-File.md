@@ -590,4 +590,5 @@ Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) 
 Specifies whether to render [Health Check](Health-Check-Report) reports for APM Applications.
 
 ### ApplicationSummary (Boolean)
-TODO will document when it is released
+Specifies whether to render [Application Summary](APM-Application-Summary-Report) report for APM Applications.
+
