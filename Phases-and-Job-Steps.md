@@ -663,7 +663,7 @@ Runs only if Input\DetectedEntities=true, Input\Configuration=true and and Outpu
 
 Runs sequentially on 1 thread.
 
-## IndexAPMHealthCheck (92)
+## IndexAPMHealthCheck (91)
 Runs Health Check rules for Controller platform.
 
 Runs only if Input\DetectedEntities=true, Input\Metrics=true, Input\Configuration=true and Output\HealthCheck=true.
