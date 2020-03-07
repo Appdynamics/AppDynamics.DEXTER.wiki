@@ -129,6 +129,12 @@ Columns | Rows | Values | Filters
  | | Description | | 
  | | | Name (Count) | 
 
+
+Example report showing some Rules
+
+![](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png)
+[Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png)
+
 # 5.Health Check Results.Display
 This table summarizes health rule evaluation ratings by the Category.
 
@@ -139,6 +145,13 @@ Application | String | Name of Application
 ApplicationID | Integer | ID of Application in Controller
 \[Category Name 1\] | Integer | Average rating for this Category
 \[Category Name 2\] | Integer | Average rating for this Category
+
+Each Category has a "See Details" link which takes you to the sheet that shows the results of the health check
+
+Example report showing several categories:
+
+![](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Display.png)
+[Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Display.png)
 
 # 6. --The Rest--
 TODO
