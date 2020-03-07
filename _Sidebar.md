@@ -3,7 +3,7 @@
   * [Part 1 - Entities and Metrics](Walkthrough-Part-1)
   * [Part 2 - Data Mining](Walkthrough-Part-2)
   * [Part 3 - Snapshot and Exit Call](Walkthrough-Part-3) 
-* [Run](Home#extract-data-and-create-a-report)
+* [Run](Home#run-application)
   * [Job File](Job-File)
   * [Job File Examples](Job-File-Examples)
   * [Metric Sets](Metric-Sets)
