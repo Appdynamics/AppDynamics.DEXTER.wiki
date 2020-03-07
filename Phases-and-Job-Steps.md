@@ -57,6 +57,8 @@ Phase | Step | Purpose
  | | [IndexAPMMetrics (80)](#indexapmmetrics-80) | 
  | | [IndexAPMFlowmaps (81)](#indexapmflowmaps-81) | 
  | | [IndexAPMSnapshots (82)](#indexapmsnapshots-82) | 
+ | | [IndexControllerHealthCheck (90)](#indexcontrollerhealthcheck-90) | 
+ | | [IndexAPMHealthCheck (91)](#indexapmhealthcheck-91) | 
 [Report](#report-phase) | | Excel and Flame Graph are generated using CSV files
  | | [ReportControllerAndApplicationConfiguration (100)](#reportcontrollerandapplicationconfiguration-100) | 
  | | [ReportControllerUsersGroupsRolesAndPermissions (101)](#reportcontrollerusersgroupsrolesandpermissions-101) | 
@@ -74,6 +76,8 @@ Phase | Step | Purpose
  | | [ReportAPMSnapshotsMethodCallLines (131)](#reportapmsnapshotsmethodcalllines-131) | 
  | | [ReportAPMFlameGraphs (132)](#reportapmflamegraphs-132) | 
  | | [ReportAPMEntityDetails (133)](#reportapmentitydetails-133) | 
+ | | [ReportHealthCheck (140)](#reporthealthcheck-140) | 
+ | | [ReportAPMApplicationSummary (141)](#reportapmapplicationsummary-141) | 
  | | [ReportAPMEntityDashboardScreenshots (150)](#reportapmentitydashboardscreenshots-150) |
 [End](#end-phase) | | End phase
  | | [Done](#done-500) | Successful completion
@@ -652,6 +656,20 @@ Runs sequentially for each Business Transaction in Application.
 Then either runs sequentially if number of Snapshots<100, or breaks list of Snapshots into chunks of 100 for parallel processing. 
 This can be overridden with --sequential command line switch.
 
+## IndexControllerHealthCheck (90)
+Runs Health Check rules for Controller platform.
+
+Runs only if Input\DetectedEntities=true, Input\Configuration=true and and Output\HealthCheck=true.
+
+Runs sequentially on 1 thread.
+
+## IndexAPMHealthCheck (92)
+Runs Health Check rules for Controller platform.
+
+Runs only if Input\DetectedEntities=true, Input\Metrics=true, Input\Configuration=true and Output\HealthCheck=true.
+
+Runs sequentially on 1 thread.
+
 # Report Phase
 
 ## ReportControllerAndApplicationConfiguration (100)
@@ -765,6 +783,20 @@ Creates [Entity Details](Entity-Details-Report) Report for each Entity in each A
 Runs only if (Input\Flowmaps=true or Input\Metrics=true or Input\Snapshots or Input\Events=true) and Output\EntityDetails=true.
 
 Runs parallel with 1 thread per entity type, 7 threads total.
+
+## ReportHealthCheck (140)
+Creates [Health Check](Health-Check-Report) Report.
+
+Runs only if Output\HealthCheck=true.
+
+Runs sequentially on 1 thread.
+
+## ReportAPMApplicationSummary (141)
+Creates [Application Summary](APM-Application-Summary-Report) Report.
+
+Runs only if Output\ApplicationSummary=true.
+
+Runs sequentially on 1 thread.
 
 ## ReportAPMEntityDashboardScreenshots (150)
 Creates [Entity Dashboards](APM-Entity-Dashboards-Report)
