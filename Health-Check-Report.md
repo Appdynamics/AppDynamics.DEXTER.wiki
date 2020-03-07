@@ -114,7 +114,20 @@ EntityID | Integer | ID of Entity evaluated
 RuleLink | URL | Link to the Application Summary report section for this rule
 
 # 5.Health Check Results.Desc
-TODO
+This sheet uses data in 5.Health Check Results sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ Grade | | | 
+ | | Controller | | 
+ | | Application | | 
+ | | Category | | 
+ | | EntityType | | 
+ | | Name | | 
+ | | Description | | 
+ | | | Name (Count) | 
 
 # 5.Health Check Results.Display
 TODO
