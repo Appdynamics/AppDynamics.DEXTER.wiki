@@ -785,6 +785,7 @@ Priority | Integer | Y | Priority of the rule
 IsCorrelationSupported | Boolean | Y | Is correlation supported for this exit
 IsCorrelationEnabled | Boolean | Y | Is correlation enabled for this exit
 IsEnabled | Boolean | Y | Is the rule enabled
+IsBuiltIsBuiltIn | Boolean | Y | Is the rule part of default built-in rule set
 IdentityOptions | String | Y | Identity options for finding backends
 DiscoveryConditions | String | Y | Discovery conditions for matching backends
 RuleRawValue | String | | Raw value of rule in XML
@@ -1541,6 +1542,7 @@ EntityName | String | Name of configuration rule being compared
 RuleType | String | Type of configuration rule
 RuleSubType | String | Subtype of configuration rule
 TierName | String | Name of Tier that this rule applies to, if present
+EntityIdentifier | String | Unique Entity Identifier
 ReferenceConroller | URL | Name of Controller in which the reference Application is in
 ReferenceApp | String | Name of reference Application that is being compared to
 DifferenceController | Integer | Name of Controller in which the Application that is being compared is in
