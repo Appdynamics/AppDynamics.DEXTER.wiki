@@ -16,7 +16,7 @@ Brendan Gregg’s website http://www.brendangregg.com/flamegraphs.html and his t
 Flame Graphs and Flame Charts (a type of Flame Graph with time dimension on the X axis) provide an excellent tool to understand the frequent execution paths your application is taking, visualize dependencies between various frameworks and identify performance problems.
 
 ## Flame Graph visualizations of many Call Stacks
-AppDynamics DEXTER tool generates [Flame Graphs and Flame Chart](Flame-Graph-Report) reports for Application, Tiers, Nodes, Business Transactions and Flame Graphs for all individual Snapshots. The reports are linked to from the Detected Entity, Entity Metrics and Snapshots report. They are SVG files that are best viewed in your favorite internet browser. 
+AppDynamics DEXTER tool generates [Flame Graphs and Flame Chart](Flame-Graph-Report) reports for Application, Tiers, Nodes, Business Transactions The reports are linked to from the Detected Entity, Entity Metrics and Snapshots report. They are SVG files that are best viewed in your favorite internet browser. 
 
 Let’s review Flame Graph for entire ECommerce Application. It shows us distribution of frameworks (_color coded – Bright Green=Java, Green=Spring, Lilac=Apache, Purple=AppDynamics, Orange-ish=everything else_) and frequency of calls to them (width of the call graph element box). In Flame Graph, there is no concept of time, all call graphs in time region are represented together on one screen. The height of the call stack is not particularly important. But the thickness of the red border around the call graph element is. The thicker the red band, the slower the call:
 
