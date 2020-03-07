@@ -9,6 +9,14 @@ You can see the reports from our demo environments for yourself from [here](http
 
 If you use DEXTER and want to provide feedback, please complete this [questionnaire](https://forms.gle/WCS4QiyYNfBCWKQ67).
 
+# Table of Contents
+# Report Contents
+Data | Pivot
+-- | -- 
+[Schema](#schema) | Data Warehouse Schema
+[Walkthrough](#walkthrough) | [Part 1 - Visualizations](#part-1---entities-metrics-and-snapshots-visualizations)<br/>[Part 2 - Data Mining Snapshots](#part-2---data-mining-snapshots)<br/>[Part 3 - Snapshot and Exit Calls](#part-3---advanced-snapshot-and-exit-call-exploration)
+[3.Controllers](#3controllers) | 
+
 # Schema
 AppDynamics DEXTER produces this schema:
 
