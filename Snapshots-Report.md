@@ -373,9 +373,6 @@ SQLWhere | Boolean | Whether WHERE clause is present
 SQLTable | String | Name of the SQL Table affected by this query
 SQLTables | String| List of the SQL Tables affected by this query if there were more than one
 NumSQLTables | Integer | Number of the SQL Tables affected by this query if there were more than one
-SQLTable | String | Name of the SQL Table affected by this query
-SQLTables | String| List of the SQL Tables affected by this query if there were more than one
-NumSQLTables | Integer | Number of the SQL Tables affected by this query if there were more than one
 URLCleaned | String | For Type=URL, WEB_SERVICE and WCF, Cleaned up version of URL with any GUIDs removed
 URLScheme | String | URL scheme
 URLHost | String | URL host
