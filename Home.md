@@ -15,7 +15,11 @@ Link | More Links
 -- | -- 
 [Schema](#schema) | Data Warehouse Schema
 [Walkthrough](#walkthrough) | Concepts behind this tool<br/>[Part 1 - Visualizations](#part-1---entities-metrics-and-snapshots-visualizations)<br/>[Part 2 - Data Mining Snapshots](#part-2---data-mining-snapshots)<br/>[Part 3 - Snapshot and Exit Calls](#part-3---advanced-snapshot-and-exit-call-exploration)
-[Get Started](#get-started) | [Install Application](#install-application)<br/>[Credentials](#credentials)<br/>[Job File](#job-file)<br/>[Run Application](#run-application) ([Windows](#run-on-windows), [Mac](#run-on-mac-os), [Linux](#run-on-linux))<br/>[Proxy](#proxy)<br/>
+[Get Started](#get-started) | [Install Application](#install-application)<br/>[Credentials](#credentials)<br/>[Job File](#job-file)<br/>[Run Application](#run-application) ([Windows](#run-on-windows), [Mac](#run-on-mac-os), [Linux](#run-on-linux))<br/>[Proxy](#proxy)<br/>[Advanced] (#advanced-configuration)
+[Output Folder Structure](#output-folder-structure) | Understand where the results are
+[Excel Reports](#excel-report-descriptions) | Excel Reports
+[PowerBI Reports](#power-bi-report-descriptions) | Excel Reports
+[Other Reports](#other-report-descriptions) | Flame Graph and Entity Dashboards Reports
 
 # Schema
 AppDynamics DEXTER produces this schema:
