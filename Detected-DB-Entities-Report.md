@@ -212,6 +212,9 @@ SQLHaving | Boolean | Whether HAVING clause is present
 SQLOrderBy | Boolean | Whether ORDER BY clause is present
 SQLUnion | Boolean | Whether UNION clause is present
 SQLWhere | Boolean | Whether WHERE clause is present
+SQLTable | String | Name of the SQL Table affected by this query
+SQLTables | String| List of the SQL Tables affected by this query if there were more than one
+NumSQLTables | Integer | Number of the SQL Tables affected by this query if there were more than one
 Name | String | Name of the query. Mostly appears to be blank
 Namespace | String | Namespace of the query. Mostly appears to be blank
 Client | String | Not sure what that is
