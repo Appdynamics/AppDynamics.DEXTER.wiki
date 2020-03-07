@@ -661,7 +661,7 @@ ScopeName | String | | Name of Scope
 ScopeType | String | | Type of Scope (All or some Tiers)
 Description | String | Y | Description of Scope
 Version | Integer | Y | Version of Scope
-IncludedTiers | Integer | Y | List of Tiers that this Scope targets
+AffectedTiers | Integer | Y | List of Tiers that this Scope targets or excludes
 NumTiers | Integer | Y | Number of Tiers that this Scope targets
 IncludedRules | String | Y | List of BT Rules that this Scope is assigned to
 NumRules | Integer | Y | Number of BT Rules that this Scope is assigned to
