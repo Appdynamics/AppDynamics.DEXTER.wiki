@@ -94,7 +94,24 @@ ApplicationID | Integer | ID of Application in Controller
 ParentApplicationID | Integer | ID of Parent Application. Used by MOBILE Applications
 
 # 5.Health Check Results
-TODO
+Contain results of evaluation of health rules.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+Application | String | Name of Application
+EntityType | String | Type of evaluated Entity
+EntityName | String | Name of evaluated Entity
+Category | String | Category of the health rule
+Code | String | Health rule code
+Name | String | Name of the health rule
+Grade | Integer | Grade (1-5), with 1 lowest and 5 highest
+Description | String | Description of health rule evaluation
+EvaluationTime | DateTime | When the 
+Version | String | Description of Application, if set
+ApplicationID | Integer | ID of Application in Controller
+EntityID | Integer | ID of Entity evaluated
+RuleLink | URL | Link to the Application Summary report section for this rule
 
 # 5.Health Check Results.Desc
 TODO
