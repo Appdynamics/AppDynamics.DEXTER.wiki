@@ -129,8 +129,7 @@ Columns | Rows | Values | Filters
  | | Description | | 
  | | | Name (Count) | 
 
-
-Example report showing some Rules
+Example report showing some Rules:
 
 ![](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png)
 [Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png)
@@ -154,4 +153,21 @@ Example report showing several categories:
 [Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Display.png)
 
 # 6. --The Rest--
-TODO
+Each of the Categories in the health check produces a separate sheet with tables.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+Application | String | Name of Application
+ApplicationID | Integer | ID of Application in Controller
+EntityType | String | Type of evaluated Entity
+EntityName | String | Name of evaluated Entity
+\[Rule Name 1\] | Integer | Average rating for this Rule
+\[Rule Name 2\] | Integer | Average rating for this Rule
+
+Mouse over the average value to see the rule description.
+
+Example report showing several categories:
+
+![](../blob/master/docs/reports/HealthCheck/6.Category.Example1.png)
+[Full Size](../blob/master/docs/reports/HealthCheck/6.Category.Example1.png)
