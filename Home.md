@@ -10,7 +10,6 @@ You can see the reports from our demo environments for yourself from [here](http
 If you use DEXTER and want to provide feedback, please complete this [questionnaire](https://forms.gle/WCS4QiyYNfBCWKQ67).
 
 # Table of Contents
-# Report Contents
 Link | More Links
 -- | -- 
 [Schema](#schema) | Data Warehouse Schema
