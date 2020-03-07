@@ -11,11 +11,11 @@ If you use DEXTER and want to provide feedback, please complete this [questionna
 
 # Table of Contents
 # Report Contents
-Data | Pivot
+Link | More Links
 -- | -- 
 [Schema](#schema) | Data Warehouse Schema
-[Walkthrough](#walkthrough) | [Part 1 - Visualizations](#part-1---entities-metrics-and-snapshots-visualizations)<br/>[Part 2 - Data Mining Snapshots](#part-2---data-mining-snapshots)<br/>[Part 3 - Snapshot and Exit Calls](#part-3---advanced-snapshot-and-exit-call-exploration)
-[3.Controllers](#3controllers) | 
+[Walkthrough](#walkthrough) | Concepts behind this tool<br/>[Part 1 - Visualizations](#part-1---entities-metrics-and-snapshots-visualizations)<br/>[Part 2 - Data Mining Snapshots](#part-2---data-mining-snapshots)<br/>[Part 3 - Snapshot and Exit Calls](#part-3---advanced-snapshot-and-exit-call-exploration)
+[Get Started](#get-started) | [Install Application](#install-application)<br/>[Credentials](#credentials)<br/>[Job File](#job-file)<br/>[Run Application](#run-application) ([Windows](#run-on-windows), [Mac](#run-on-mac-os), [Linux](#run-on-linux))<br/>[Proxy](#proxy)<br/>
 
 # Schema
 AppDynamics DEXTER produces this schema:
