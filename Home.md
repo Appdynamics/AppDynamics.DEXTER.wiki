@@ -169,6 +169,7 @@ Report | Image | Purpose
 [Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Configuration](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/U4C0o2dFDXo "AppDynamics DEXTER - Configuration")  | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
 [Users and Permissions](Users-and-Permissions-Report) | ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/ReportThumbnail.png?raw=true) | Users, Groups, Roles and Permissions report shows information about each and every security entity (User, Group, Role and Permission) and their relationship in Controller
 [Dashboards](Dashboards-Report) | ![](../blob/master/docs/reports/Dashboards/ReportThumbnail.png?raw=true) | Dashboards report provides information about Dashboard, their Widgets and Time Series in Controller
+[Health Check](Health-Check-Report) | ![](../blob/master/docs/reports/HealthCheck/ReportThumbnail.png?raw=true) | The Health Check report provides a health grade of key application configurations
 
 # Power BI Report Descriptions
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visual analytics tool that is free for local desktop use on Windows workstations.
@@ -225,19 +226,15 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Controller Audit log and correlation with other events~~ - completed in 1.0.0.36
 * ~~List of agents enabled for Dev Mode~~ - completed in 1.0.0.36
 * ~~Report on RBAC (User, Group and Role) configuration~~ - completed in 1.0.0.36
-
 * ~~Extraction and reports on Web and Mobile End User Monitoring metadata and metrics~~ - completed in 1.2.37.0
 * ~~Extraction and reports on Analytics metadata and metrics~~ - completed in 1.2.37.0
 * ~~Reports on Dashboards~~ - completed in 1.2.37.0
 * ~~All application type report on Policies, Alerts and Health Rules~~ - completed in 1.2.37.0
 * ~~HTTP and Email templates configuration Report~~ - completed in 1.2.37.0
-
 * ~~Reports on Deployed Licenses and License Keys~~ - completed in 1.2.39.0, removed in 1.2.41.x 
 * ~~Agent availability report~~ - completed in 1.2.39.0
+* ~~Health check details report, including assessment of entities, metrics and configuration in single document ~~ - completed in 1.2.47.0
 
 * Compare states report - comparing two exports of data and showing differences in Configuration and Performance - working on this now
-
-* Health check details report, including full assessment of entities, metrics and configuration in single document
-* Critical Maturity Assessment Scorecard (Critical MASS) report, including assessment of configuration state and suggestions to improve it
 
 * Tableau visual analytics reports, similar to those already available for PowerBI
