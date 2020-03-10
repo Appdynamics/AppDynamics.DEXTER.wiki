@@ -6,7 +6,7 @@ Health Check report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Configuration is extracted via [Input.Configuration](Job-File#configuration-boolean)=`true`
-* Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true` OR Flowmaps are extracted via [Input.Flowmaps](Job-File#flowmaps-boolean)=`true`
+* Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true`
 * Metrics are specified via [Input.MetricsSelectionCriteria](Job-File#metricsselectioncriteria-array-of-strings)
 * Report is requested via [Output.HealthCheck](Job-File#healthcheck-boolean)=`true`
 
