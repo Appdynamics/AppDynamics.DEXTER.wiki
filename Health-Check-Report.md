@@ -131,8 +131,8 @@ Columns | Rows | Values | Filters
 
 Example report showing some Rules:
 
-![](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png)
-[Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png)
+![](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png?raw=true)
+[Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Desc.png?raw=true)
 
 # 5.Health Check Results.Display
 This table summarizes health rule evaluation ratings by the Category.
@@ -149,8 +149,8 @@ Each Category has a "See Details" link which takes you to the sheet that shows t
 
 Example report showing several categories:
 
-![](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Display.png)
-[Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Display.png)
+![](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Display.png?raw=true)
+[Full Size](../blob/master/docs/reports/HealthCheck/5.HealthCheckResults.Display.png?raw=true)
 
 # 6. [Category] Detail Sheet
 Each of the Categories in the health check produces a separate sheet with tables.
@@ -169,5 +169,5 @@ Mouse over the average value to see the rule description.
 
 Example report showing several categories:
 
-![](../blob/master/docs/reports/HealthCheck/6.Category.Example1.png)
-[Full Size](../blob/master/docs/reports/HealthCheck/6.Category.Example1.png)
+![](../blob/master/docs/reports/HealthCheck/6.Category.Example1.png?raw=true)
+[Full Size](../blob/master/docs/reports/HealthCheck/6.Category.Example1.png?raw=true)
