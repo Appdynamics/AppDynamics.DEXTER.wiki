@@ -1,3 +1,3 @@
-# License Check
+# License Validation
 
-TODO
+AppDynamics DEXTER includes a license file called `LicensedFeatures.json` validates
