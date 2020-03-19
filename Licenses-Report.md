@@ -151,7 +151,7 @@ Columns | Rows | Values | Filters
 -- | -- | -- | --
  | AgentType | | | 
  | | Controller | | 
- | | | Licenses (Sum) | 
+ | | | Average (Sum) | 
  | | | | Edition
  | | | | Model
 
@@ -170,9 +170,13 @@ AccountName | String | Name of Account, short version
 RuleName | String | Name of the Rule. Always "Account" in this case
 AgentType | String | Type of licensed Agent
 LicenseEventTime | DateTime | When was license consumed, local time
-LicenseEventTimeUtc | DateTime | When was license consumed, local time
-Value | Integer | Duration of time range queried, in minutes
-AccountID | Integer | Value of License consumption
+LicenseEventTimeUtc | DateTime | When was license consumed, UTC time
+Average | Integer | Average value of consumption
+Min | Integer | Min value of consumption in time period
+Max | Integer | Max value of consumption in time period
+Total | Integer | Total value of consumption in time period
+Samples | Integer | Number of 5 minute samples in the time range
+AccountID | Integer | ID of the Account
 
 # 7.Licenses Usage.Timeline
 This sheet uses data in 7.Licenses Usage sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -184,7 +188,7 @@ Columns | Rows | Values | Filters
  | Controller | | | 
  | AgentType | | | 
  | | LicenseEventTime | | 
- | | | Value (Average) | 
+ | | | Average (Average) | 
 
 In this example, we are showing license consumption of .NET, Java and Node.JS licenses over 2 days in single Controller:
  
@@ -210,6 +214,7 @@ To | DateTime | End of time range queried, local time
 FromUtc | DateTime | Beginning of time range queried, UTC time
 ToUtc | DateTime | End of time range queried, UTC time
 Duration | Integer | Duration of time range queried, in minutes
+AccessKey | String | Access key used by the account
 AccountID | Integer | ID of the Account
 RuleID | String | ID of the Rule
 
@@ -241,13 +246,9 @@ AccountName | String | Name of Account, short version
 RuleName | String | Name of the Rule
 AgentType | String | Type of licensed Agent
 LicenseEventTime | DateTime | When was license consumed, local time
-LicenseEventTimeUtc | DateTime | When was license consumed, local time
+LicenseEventTimeUtc | DateTime | When was license consumed, UTC time
 Average | Integer | Units of consumption associated with this License in this time range
-Min | Integer | Minimum License consumption for this License in this time range
-Max | Integer | Maximum License consumption for this License in this time range
-Total | Integer | Total License consumption for this License in this time range
-Samples | Integer | Number of license samples in this time range
-AccountID | Integer | Value of License consumption
+AccountID | Integer | ID of the Account
 
 # 9.License Rules Usage.Timeline
 This sheet uses data in 9.License Rules Usage sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
