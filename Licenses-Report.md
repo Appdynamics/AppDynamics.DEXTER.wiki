@@ -4,6 +4,7 @@ Licenses report provides information about global account and license rule confi
 Licenses report is produced when:
 * License information is extracted via [Input.Licenses](Job-File#licenses-boolean)=`true`
 * Report is requested via [Output.Licenses](Job-File#licenses-boolean-1)=`true`
+* Application is [Licensed](License-Validation) for the Health Check report
 
 See [Example Job File](Job-File-Examples#example-8---getting-license-information-and-agent-license-usage-usage).
 
