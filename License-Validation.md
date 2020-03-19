@@ -24,3 +24,9 @@ AppDynamics DEXTER includes a license file called `LicensedFeatures.json`. It lo
   }
 }
 ```
+
+The entitlement parameters map to the contents of Output section in [Job File](Job-File).
+
+The file also contains the expiration date. 
+
+To get the license for things like [Health Check](Health-Check-Report) and [Licenses](Licenses-Report), contact AppDynamics Professional Services via [Getting Support](Home#getting-support)
