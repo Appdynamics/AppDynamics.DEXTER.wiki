@@ -107,6 +107,11 @@ Framework | Folder | Command
 .NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
 .NET Core 3.1 self-contained | core-osx | `core-osx/AppDynamics.Dexter --job-file MyJob.json`
 
+#### Make executable runnable
+Make the executable runnable
+
+`chmod 755 AppDynamics.Dexter`
+
 #### Remove quarantine attribute
 NOTE: If you are running on Mac Catalina, the Gatekeeper application may start complaining about that DEXTER DLLs come from untrusted source while executing the application. To counteract it, remove "com.apple.quarantine" attribute from the downloaded ZIP file **before extracting it** by running the following command:
 
