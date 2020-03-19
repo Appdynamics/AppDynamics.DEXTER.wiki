@@ -9,6 +9,7 @@ Health Check report is produced when:
 * Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true`
 * Metrics are specified via [Input.MetricsSelectionCriteria](Job-File#metricsselectioncriteria-array-of-strings)
 * Report is requested via [Output.HealthCheck](Job-File#healthcheck-boolean)=`true`
+* Application is licensed for the Health Check report
 
 # Report File Locations
 Entity Metrics report has the following file name:
