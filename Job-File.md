@@ -587,7 +587,7 @@ Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method 
 Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for APM Applications, Tiers, Nodes and Business Transactions.
 
 ### HealthCheck (Boolean)
-Specifies whether to render [Health Check](Health-Check-Report) reports for APM Applications.
+Specifies whether to render [Health Check](Health-Check-Report) reports for Platform health and APM Applications.
 
 ### ApplicationSummary (Boolean)
 Specifies whether to render [Application Summary](APM-Application-Summary-Report) report for APM Applications.
