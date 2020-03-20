@@ -80,7 +80,7 @@ You can also watch this training video:
 ## Run Application
 DEXTER can run on [Windows](#run-on-windows), [Mac](#run-on-mac-os) or [Linux](#run-on-linux). 
 
-It uses .NET Framework and can run with either .NET Full Framework 4.7.2 or .NET Core Framework 2.2.
+It uses .NET Framework and can run using either .NET Full Framework 4.7.2 or .NET Core Framework 3.1.
 
 ### Run on Windows
 When running on Windows, you can choose to run version built using either .NET Full or .NET Core. 
