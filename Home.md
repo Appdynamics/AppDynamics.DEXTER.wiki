@@ -83,54 +83,56 @@ DEXTER can run on [Windows](#run-on-windows), [Mac](#run-on-mac-os) or [Linux](#
 It uses .NET Framework and can run using either .NET Full Framework 4.7.2 or .NET Core Framework 3.1.
 
 ### Run on Windows
-When running on Windows, you can choose to run version built using either .NET Full or .NET Core. 
+When running on Windows, you can choose to run version built using either .NET Full or .NET Core frameworks.
 
-For .NET Full framework version (`full-win`) or .NET Core portable version (`core`), make sure those frameworks are installed on your OS.
+For .NET Full framework version (`full-win`) or .NET Core portable version (`core-win-portable`), make sure those frameworks are installed on your OS.
 
 For .NET Core self-contained version (`core-win`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
 .NET Full 4.7.2 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows) | full-win | `full-win\AppDynamics.Dexter.exe --job-file MyJob.json`
-.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore30) | core | `dotnet core\AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=windows), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/windows-prerequisites?tabs=netcore30) | core | `dotnet core-win-portable\AppDynamics.Dexter.dll --job-file MyJob.json`
 .NET Core 3.1 self-contained | core-win | `core-win\AppDynamics.Dexter.exe --job-file MyJob.json`
 
 ### Run on Mac OS
 When running on Mac, you can choose between version using already installed .NET Core framework or the self-contained option.
 
-For .NET Core portable version (`core`), make sure .NET Core Framework is installed on your OS.
+For .NET Core portable version (`core-osx-portable`), make sure .NET Core Framework is installed on your OS.
 
 For .NET Core self-contained version (`core-osx`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=macos), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/macos-prerequisites?tabs=netcore30) | core | `dotnet core-osx-portable/AppDynamics.Dexter.dll --job-file MyJob.json`
 .NET Core 3.1 self-contained | core-osx | `core-osx/AppDynamics.Dexter --job-file MyJob.json`
 
 #### Remove quarantine attribute
-NOTE: If you are running on Mac Catalina, the Gatekeeper application may start complaining about that DEXTER DLLs come from untrusted source while executing the application. To counteract it, remove "com.apple.quarantine" attribute from the downloaded ZIP file **before extracting it** by running the following command:
+NOTE: If you are running on Mac Catalina, the Gatekeeper application will complain that DEXTER DLLs come from untrusted source while executing the application. 
+
+To counteract it, remove "com.apple.quarantine" attribute from the downloaded ZIP file **before extracting it** by running the following command:
 
 `xattr -d com.apple.quarantine AppDynamics.DEXTER.*.zip`
 
 ### Set Execute Permissions on Mac
-After extracting the binaries, you must mark `AppDynamics.DEXTER` as executable:
+After extracting the binaries, you must mark `AppDynamics.Dexter` as executable by running the following command:
 
 `chmod 755 AppDynamics.Dexter`
 
 ### Run on Linux
 When running on Linux, you can choose between version using already installed .NET Core framework or the self-contained option.
 
-For .NET Core portable version (`core`), make sure .NET Core Framework is installed on your OS.
+For .NET Core portable version (`core-linux-portable`), make sure .NET Core Framework is installed on your OS.
 
 For .NET Core self-contained version (`core-linux`), no additional installations are necessary because .NET Core runtime is included with application.
 
 Framework | Folder | Command
 -- | -- | --
-.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore30) | core | `dotnet core/AppDynamics.Dexter.dll --job-file MyJob.json`
+.NET Core 3.1 <br/>[Install](https://dotnet.microsoft.com/download?initial-os=linux), [Prerequisites](https://docs.microsoft.com/en-us/dotnet/core/linux-prerequisites?tabs=netcore30) | core | `dotnet core-linux-portable/AppDynamics.Dexter.dll --job-file MyJob.json`
 .NET Core 3.1 self-contained | core-linux | `core-linux/AppDynamics.Dexter --job-file MyJob.json`
 
 ### Set Execute Permissions on Linux
-After extracting the binaries, you must mark `AppDynamics.DEXTER` as executable:
+After extracting the binaries, you must mark `AppDynamics.Dexter` as executable:
 
 `chmod 755 AppDynamics.Dexter`
 
@@ -144,7 +146,7 @@ Review all available [Command Line Parameters](Command-Line-Parameters).
 
 Understand execution sequence in [Phases and Job Steps](Phases-and-Job-Steps). 
 
-Stop and restart the job at any time and any step using [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
+Stop and restart the job at any time and at any step using [Restart Job From Specific Step](Restart-Job-From-Specific-Step).
 
 Understand [Durations of Job Steps](Durations-of-Job-Steps).
 
@@ -155,23 +157,25 @@ AppDynamics DEXTER outputs data into Output folder specified in `-o`/`--outputfo
 * `"C:\AppD.Dexter.Out"` is assumed on Windows
 * `"%HOME%\AppD.Dexter.Out"` is assumed on Mac and Linux
 
-For example, if you specified `myextract.json`, the Output folder is `C:\AppD.Dexter.Out\myextract`.
+For example, if you specified `myextract.json`, the Output folder is `C:\AppD.Dexter.Out\myextract` on Windows or `/user/home/AppD.Dexter.Out/myextract` on Mac/Linux.
 
-Data from Controller that is extracted during [Extract](Phases-and-Job-Steps#extract-phase) phase is saved to `[Output]\Data` folder.
+Data from Controller that is extracted during [Extract](Phases-and-Job-Steps#extract-phase) phase is saved to `[Output Folder]\Data` folder.
 
-Converted data that is produced during [Index](Phases-and-Job-Steps#index-phase) phase is saved to `[Output]\Index` folder.
+Converted data that is produced during [Index](Phases-and-Job-Steps#index-phase) phase is saved to `[Output Folder]\Index` folder.
 
-Final CSV files and Excel reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output]\Report` folder 
+Final CSV files and Excel reports that are produced during [Report](Phases-and-Job-Steps#report-phase) are saved to `[Output Folder]\Report` folder 
 
 ![Report Folder Contents](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 [Full Size](../blob/master/docs/walkthrough/part1/ReportFolderContents.png?raw=true)
 
-There is a lot of file I/O happening in the Output folder. Remove the Output folder from any Antivirus monitoring, otherwise the Extraction and Indexing is going to be slower.
+There is a lot of file I/O happening in the Output folder. Remove the Output folder from any Antivirus monitoring, otherwise Extraction and Indexing is going to take a lot longer.
 
 # Excel Report Descriptions
-Use Office 2013/2016/2019/365 or Office Online to open the Excel reports. You will be presented with various tables and Pivot Tables.
+All Microsoft Office products (2013/2016/2019/365/Office Online) can handle these Excel reports. Same goes for Google Sheets.
 
-Google Sheets can handle these spreadsheets but not particularly well. You can easily load CSV files instead.
+If you use Libre Office, know that struggles with rendering of some tabbles but it gets full grades for trying.  You can easily load CSV files instead.
+
+You will be presented with various tables and Pivot Tables as described in following table:
 
 Report | Image | Purpose
 -- | -- | -- 
@@ -209,7 +213,7 @@ You can then save resulting the resulting report as *.pbix file.
 
 PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
 This can cause errors during load of data as the date parsing gets confused. 
-If you encounter this, accept the errors, go to File\Options and Settings\Options\Current File\Regional Settings and set the drop-down to you locale. 
+If you encounter this, accept the errors, go to `File\Options` and `Settings\Options\Current File\Regional Settings` and set the drop-down to you locale. 
 Then rerun all the queries (Refresh all data sources) and the errors should go away.
 
 Report | Image | Purpose
@@ -255,7 +259,5 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Reports on Deployed Licenses and License Keys~~ - completed in 1.2.39.0, removed in 1.2.41.x 
 * ~~Agent availability report~~ - completed in 1.2.39.0
 * ~~Health check details report including assessment of entities metrics and configuration in single document~~ - completed in 1.2.47.0
-
-* Compare states report - comparing two exports of data and showing differences in Configuration and Performance - working on this now
-
+* Compare states report - comparing two exports of data and showing differences in Configuration and Performance
 * Tableau visual analytics reports, similar to those already available for PowerBI

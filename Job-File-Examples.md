@@ -22,6 +22,7 @@ ECommerce APM Application from demo1 Controller, taking every type of data out a
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -94,6 +95,7 @@ ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taki
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -174,6 +176,7 @@ All APM Applications from demo1 Controller, taking every type of data out and bu
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -246,6 +249,7 @@ All Applications from demo1 and demo2 Controllers, taking every type of data out
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -333,6 +337,7 @@ Use the following example to retrieve only Snapshots that match the following cr
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -427,6 +432,7 @@ Extracting all Application Types, not just APM:
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "", "Application": "" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -539,6 +545,7 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing Configura
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
         "Events": true,
+        "EventsSelectionCriteria": [ "All" ],
         "Configuration": true,
         "ConfigurationComparisonReferenceAPM": { "Controller": "http://demo1.appdynamics.com", "Application": "ECommerce" },
         "ConfigurationComparisonReferenceWEB": { "Controller": "", "Application": "" },
@@ -605,4 +612,3 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing Configura
     ]
 }
 ```
-

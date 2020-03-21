@@ -177,7 +177,7 @@ If empty, "APM" is assumed.
 If type is "SIM" or "BIQ", value in ApplicationName and NameRegex are ignored.
 
 ## Input Section
-Input section is a JSON object specifying what to extract (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
+Input section is a JSON object specifying what to extract (Logical Model - Entities, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
 
 ```JSON
     "Input": {
@@ -477,8 +477,8 @@ Regular expressions are supported.
 ### SnapshotSelectionCriteria\BusinessTransactionType\[Setting] (Boolean)
 Contains settings for filtering by Business Transaction Type. Each of the settings specifies the type of Business Transaction which will be included. 
 
-If `All` is set to "true",  all the other settings are ignored. 
-If `All` is set to "false", other settings for specific Tier Types are checked.
+If `All` is set to `true`,  all the other settings are ignored. 
+If `All` is set to `false`, other settings for specific Tier Types are checked.
 
 Values:
 * All
@@ -591,4 +591,3 @@ Specifies whether to render [Health Check](Health-Check-Report) reports for Plat
 
 ### ApplicationSummary (Boolean)
 Specifies whether to render [Application Summary](APM-Application-Summary-Report) report for APM Applications.
-
