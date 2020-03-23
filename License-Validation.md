@@ -27,8 +27,10 @@ AppDynamics DEXTER includes a license file called `LicensedFeatures.json`. It lo
 
 The entitlement parameters map to the contents of Output section in [Job File](Job-File).
 
-The file also contains the expiration date. Default expiration is end of 2030.
+The file contains the expiration date. Default expiration is set at the end of 2030.
+
+License file is signed with a private key and the signature checked with the public key in the `AppDynamics.DEXTER.public.cer` file. 
 
 The default entitlements give access to all the reports except for Health Check and Licenses.
 
-To get the license for things like [Health Check](Health-Check-Report) and [Licenses](Licenses-Report), contact AppDynamics Professional Services via [Getting Support](Home#getting-support)
+To get the license for things like [Health Check](Health-Check-Report) and [Licenses](Licenses-Report), contact AppDynamics Professional Services via [Getting Support](Home#getting-support) who will issue the right `LicensedFeatures.json` to you.
