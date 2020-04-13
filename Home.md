@@ -4,7 +4,8 @@ AppDynamics provides a rich source of information about your monitored applicati
 AppDynamics DEXTER (Data Extraction and Enhanced Reporting) can make this process even faster and simpler. DEXTER provides new ways to unlock the data stored in the AppDynamics platform. You can analyze this information in a number of data warehousing and visualization applications, and combine it with your own data to generate customized reports.
 
 ## Articles
-* Root Cause Analysis with Visual Tools that uses DEXTER-extracted data https://www.linkedin.com/pulse/slow-app-root-cause-analysis-visual-analytics-tools-daniel-odievich/
+* Root Cause Analysis with Visual Tools that uses DEXTER-extracted data 
+https://www.linkedin.com/pulse/slow-app-root-cause-analysis-visual-analytics-tools-daniel-odievich/
 * Too Much Telemetry? Analyzing Large Volume of Application Performance Data with Snowflake and Tableau https://www.linkedin.com/pulse/too-much-telemetry-analyzing-large-volume-application-daniel-odievich/
 
 ## Sample Reports
