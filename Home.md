@@ -34,6 +34,13 @@ AppDynamics DEXTER produces this schema:
 
 The schema picture is also available as Visio from [Releases](https://github.com/Appdynamics/AppDynamics.DEXTER/releases/latest).
 
+# W
+Report | Image | Purpose
+-- | -- | -- 
+[Walkthrough Part 1](Walkthrough-Part-1) | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)| In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
+[Walkthrough Part 1](Walkthrough-Part-1) | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)| In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
+[Walkthrough Part 1](Walkthrough-Part-1) | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)| In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
+
 # Walkthrough 
 This 3 part walkthrough provides introduction into features and capabilities of AppDynamics DEXTER.
 
