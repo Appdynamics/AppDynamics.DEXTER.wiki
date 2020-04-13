@@ -6,7 +6,8 @@ AppDynamics DEXTER (Data Extraction and Enhanced Reporting) can make this proces
 ## Articles
 * Root Cause Analysis with Visual Tools that uses DEXTER-extracted data 
 https://www.linkedin.com/pulse/slow-app-root-cause-analysis-visual-analytics-tools-daniel-odievich/
-* Too Much Telemetry? Analyzing Large Volume of Application Performance Data with Snowflake and Tableau https://www.linkedin.com/pulse/too-much-telemetry-analyzing-large-volume-application-daniel-odievich/
+* Too Much Telemetry? Analyzing Large Volume of Application Performance Data with Snowflake and Tableau
+https://www.linkedin.com/pulse/too-much-telemetry-analyzing-large-volume-application-daniel-odievich/
 
 ## Sample Reports
 You can see the reports from our demo environments for yourself from [here](https://appdynamics.egnyte.com/fl/ZggXNULEz7).
