@@ -39,9 +39,9 @@ This 3 part walkthrough provides introduction into features and capabilities of 
 
 Report | Image | Purpose
 -- | -- | -- 
-Entities, Metrics and Snapshots Visualizations | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true) | In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
-Data Mining Snapshots | ![](../blob/master/docs/walkthrough/part2/PowerBISnapshotMethodCallsScatter.png?raw=true) | In [Walkthrough Part 2](Walkthrough-Part-2), we dig deep into application performance analysis with Snapshot data using data mining and visual data analysis tools.
-Advanced Snapshot and Exit Call Exploration | ![](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true) | In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced reports that allow you to focus on your application performance and application configuration utilizing Flame Graphs, Sankey flow diagrams and visual data analysis tools
+[Entities, Metrics and Snapshots Visualizations](Walkthrough-Part-1) | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true) | In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
+[Data Mining Snapshots](Walkthrough-Part-2) | ![](../blob/master/docs/walkthrough/part2/PowerBISnapshotMethodCallsScatter.png?raw=true) | In [Walkthrough Part 2](Walkthrough-Part-2), we dig deep into application performance analysis with Snapshot data using data mining and visual data analysis tools.
+[Advanced Snapshot and Exit Call Exploration](Walkthrough-Part-3) | ![](../blob/master/docs/walkthrough/part3/FlowmapActivityGrid.png?raw=true) | In [Walkthrough Part 3](Walkthrough-Part-3), we look at the more advanced reports that allow you to focus on your application performance and application configuration utilizing Flame Graphs, Sankey flow diagrams and visual data analysis tools
 
 # Get Started
 ## Install Application
