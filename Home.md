@@ -37,7 +37,7 @@ The schema picture is also available as Visio from [Releases](https://github.com
 # W
 Report | Image | Purpose
 -- | -- | -- 
-## Part 1 - Entities, Metrics and Snapshots Visualizations | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)| In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
+Part 1 - Entities, Metrics and Snapshots Visualizations | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)| In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
 [Walkthrough Part 1](Walkthrough-Part-1) | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)| In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
 [Walkthrough Part 1](Walkthrough-Part-1) | ![](../blob/master/docs/walkthrough/part1/EntityDetailsTimelineAll.png?raw=true)| In [Walkthrough Part 1](Walkthrough-Part-1), we discover how Metrics, Events and Snapshots extracted from the AppDynamics Platform become available for offline data mining and archival use
 
