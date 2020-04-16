@@ -40,6 +40,7 @@ Phase | Step | Purpose
  | | [IndexControllerConfiguration (51)](#indexcontrollerconfiguration-51) | 
  | | [IndexControllerUsersGroupsRolesAndPermissions (52)](#indexcontrollerusersgroupsrolesandpermissions-52) | 
  | | [IndexDashboards (53)](#indexdashboards-53) | 
+ | | [IndexLicenses (54)](#indexlicenses-54) | 
  | | [IndexControllerAuditEventsAndNotifications (55)](#indexcontrollerauditeventsandnotifications-55) | 
  | | [IndexApplicationEventsAndHealthRuleViolations (56)](#indexapplicationeventsandhealthruleviolations-56) | 
  | | [IndexAPMEntities (60)](#indexapmentities-60) | 
@@ -64,6 +65,7 @@ Phase | Step | Purpose
  | | [ReportControllerAndApplicationConfiguration (100)](#reportcontrollerandapplicationconfiguration-100) | 
  | | [ReportControllerUsersGroupsRolesAndPermissions (101)](#reportcontrollerusersgroupsrolesandpermissions-101) | 
  | | [ReportDashboards (102)](#reportdashboards-102) | 
+ | | [ReportLicenses (103)](#reportlicenses-103) | 
  | | [ReportApplicationEventsAndHealthRuleViolations (104)](#reportapplicationeventsandhealthruleviolations-104) | 
  | | [ReportAPMEntities (110)](#reportapmentities-110) | 
  | | [ReportSIMEntities (111)](#reportsimentities-111) | 
@@ -187,6 +189,7 @@ REST API used:
     mds/v1/license/rules/{0}
 
 RESTUI API used:
+
     controller/restui/licenseRule/getApmLicenseRuleDetailViewData/{0}
     controller/restui/licenseRule/getAllApplications
     controller/restui/licenseRule/getAllMachines
@@ -528,6 +531,13 @@ Runs only if Input\Dashboards=true.
 
 Runs sequentially on 1 thread.
 
+## IndexLicenses (54)
+Converts License and their usage for the Controller into CSV format.
+
+Runs only if Input\Licenses=true.
+
+Runs sequentially on 1 thread.
+
 ## IndexControllerAuditEventsAndNotifications (55)
 Converts Controller Audit Events and Notifications for the Controller into CSV format.
 
@@ -713,6 +723,13 @@ Runs sequentially on 1 thread.
 Creates [Dashboards](Dashboards-Report) report for all Controllers.
 
 Runs only if Input\Dashboards=true and Output\Dashboards=true.
+
+Runs sequentially on 1 thread.
+
+## ReportLicenses (103)
+Creates [Licenses](Licenses-Report) report for all Controllers.
+
+Runs only if Input\Licenses=true and Output\Licenses=true.
 
 Runs sequentially on 1 thread.
 
