@@ -614,7 +614,7 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing Configura
 }
 ```
 
-xample 8 - Getting License Information and Agent License Usage Usage
+# Example 8 - Getting License Information and Agent License Usage Usage
 ECommerce APM Applications from demo1 and demo2 Controllers, producing full controller license consumption and per-APM agent breakdowns:
 
 ```JSON
