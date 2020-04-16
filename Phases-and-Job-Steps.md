@@ -16,6 +16,7 @@ Phase | Step | Purpose
  | | [ExtractControllerConfiguration (2)](#extractcontrollerconfiguration-2) | 
  | | [ExtractControllerUsersGroupsRolesAndPermissions (3)](#extractcontrollerusersgroupsrolesandpermissions-3) | 
  | | [ExtractDashboards (4)](#ExtractDashboards-4) | 
+ | | [ExtractLicenses (5)](#ExtractLicenses-5) | 
  | | [ExtractControllerAuditEventsAndNotifications (6)](#ExtractControllerAuditEventsAndNotifications-6) | 
  | | [ExtractApplicationEventsAndHealthRuleViolations (7)](#ExtractApplicationEventsAndHealthRuleViolations-7) | 
  | | [ExtractApplicationHealthRulesAlertsPolicies (10)](#ExtractApplicationHealthRulesAlertsPolicies-10) | 
@@ -168,6 +169,28 @@ RESTUI API used:
 
     controller/restui/dashboards/getAllDashboardsByType/false
     controller/CustomDashboardImportExportServlet?dashboardId={0}
+
+## ExtractLicenses (5)
+Extracts Licenses, License Rules and their usage.
+
+Runs only if Input\Licenses=true.
+
+Runs sequential.
+
+REST API used:
+
+    api/accounts/myaccount
+    api/accounts/{0}/licensemodules
+    api/accounts/{0}/licensemodules/{1}/properties
+    api/accounts/{0}/licensemodules/{1}/usages?startdate={2:yyyy-MM-ddTHH:mm:ssK}&enddate={3:yyyy-MM-ddTHH:mm:ssK}&showfiveminutesresolution=false
+    mds/v1/license/rules
+    mds/v1/license/rules/{0}
+
+RESTUI API used:
+    controller/restui/licenseRule/getApmLicenseRuleDetailViewData/{0}
+    controller/restui/licenseRule/getAllApplications
+    controller/restui/licenseRule/getAllMachines
+    controller/restui/user/account
 
 ## ExtractControllerAuditEventsAndNotifications (6)
 Extracts Controller Audit Events and Notifications for the Controller.
