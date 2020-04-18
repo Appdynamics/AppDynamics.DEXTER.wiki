@@ -10,7 +10,7 @@ https://www.linkedin.com/pulse/slow-app-root-cause-analysis-visual-analytics-too
 https://www.linkedin.com/pulse/too-much-telemetry-analyzing-large-volume-application-daniel-odievich/
 
 ## Sample Reports
-You can see the reports from our demo environments for yourself from [here](https://appdynamics.egnyte.com/fl/ZggXNULEz7).
+You can see the reports from our demo environments [here](https://appdynamics.egnyte.com/fl/ZggXNULEz7).
 
 ## Provide Feedback
 If you use DEXTER and want to provide feedback, please complete this [questionnaire](https://forms.gle/WCS4QiyYNfBCWKQ67).
