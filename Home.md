@@ -233,7 +233,7 @@ You can create a new support issue by:
 * File support issue at [Help@AppDynamics](https://help.appdynamics.com)
 * Contact me at "daniel[dot]odievich[at]appdynamics.com" (replace [dot] with . and [at] with @)
 
-Always provide your job file the [Log Files](Log-Files) when requesting support.
+Please provide your job file and the [Log Files](Log-Files) when requesting support.
 
 # Future Roadmap
 Here are the things I am planning on adding to future versions of AppDynamics DEXTER:
