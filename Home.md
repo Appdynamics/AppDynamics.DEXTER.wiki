@@ -203,7 +203,7 @@ To create a PowerBI report with the data, open PowerBI report template (*.pbit f
 ![Specify Path to Report Data](../blob/master/docs/powerbi/SpecifyPathToReportFolderInTemplate.png?raw=true)
 [Full Size](../blob/master/docs/reports/SpecifyPathToReportFolderInTemplate.png?raw=true)
 
-You can then save resulting the resulting report as *.pbix file.
+You can then save the results as *.pbix report file. These can be uploaded into PowerBI online for displaying in the browser.
 
 PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
 This can cause errors during load of data as the date parsing gets confused. 
