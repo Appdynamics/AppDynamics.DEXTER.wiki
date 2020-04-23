@@ -7,7 +7,7 @@ Health Check report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Configuration is extracted via [Input.Configuration](Job-File#configuration-boolean)=`true`
 * Metrics are extracted via [Input.Metrics](Job-File#metrics-boolean)=`true`
-* Metrics are specified via [Input.MetricsSelectionCriteria](Job-File#metricsselectioncriteria-array-of-strings)
+* Metrics are specified via [Input.MetricsSelectionCriteria](Job-File#metricsselectioncriteria-array-of-strings), specifically Transaction*** CPM/ART/EPM metrics
 * Report is requested via [Output.HealthCheck](Job-File#healthcheck-boolean)=`true`
 * Application is [Licensed](License-Validation) for the Health Check report
 
