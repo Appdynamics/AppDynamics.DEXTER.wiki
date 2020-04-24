@@ -23,6 +23,7 @@
   * [Detected BIQ Entities](Detected-BIQ-Entities-Report)
   * [Entity Metrics](Entity-Metrics-Report)
   * [Entity Metric Graphs](Entity-Metric-Graphs-Report)
+  * [Entity Flowmaps](Entity-Flowmaps-Report)
   * [Configuration](Configuration-Report) 
   * [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report)
   * [Entity Details](Entity-Details-Report) 
