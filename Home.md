@@ -224,7 +224,7 @@ Report | Image | Purpose
 # Tableau Report Descriptions
 AppDynamics DEXTER includes templates for [Tableau](https://www.tableau.com/), which is a really powerful visual analytics tool.
 
-PowerBI report templates are provided with AppDynamics DEXTER in `TableauTemplates` folder.
+Tableau report templates are provided with AppDynamics DEXTER in `TableauTemplates` folder.
 
 ![Available Tableau Templates](../blob/master/docs/tableau/ListOfAvailableTempates.png?raw=true)
 [Full Size](../blob/master/docs/tableau/ListOfAvailableTempates.png?raw=true)
@@ -235,11 +235,6 @@ To create a Tableau report with the data, copy report template (*.twb file) to t
 [Full Size](../blob/master/docs/tableau/SpecifyToRegenerateExtract.png?raw=true)
 
 After report renders, save it. The resulting file can be uploaded into Tableau Server or Tableau Online for displaying in the browser.
-
-PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
-This can cause errors during load of data as the date parsing gets confused. 
-If you encounter this, accept the errors, go to `File\Options` and `Settings\Options\Current File\Regional Settings` and set the drop-down to you locale. 
-Then rerun all the queries (Refresh all data sources) and the errors should go away.
 
 Report | Image | Purpose
 -- | -- | -- 
