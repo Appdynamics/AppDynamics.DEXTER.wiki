@@ -43,6 +43,6 @@
 * [Tableau Reports](Home#tableau-report-descriptions)
   * [Snapshots](Snapshots-Report-in-Tableau)
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-Tableau)
-* [Other Reports](Home#other-report-descriptions)
+* [Browser Reports](Home#browser-report-descriptions)
   * [Flame Graph and Chart](Flame-Graph-Report)
   * [Entity Dashboards](APM-Entity-Dashboards-Report)
