@@ -24,7 +24,8 @@ Link | More Links
 [Output Folder Structure](#output-folder-structure) | Understand where the results are
 [Excel Reports](#excel-report-descriptions) | Excel and CSV Reports
 [PowerBI Reports](#power-bi-report-descriptions) | Visualizations in PowerBI
-[Other Reports](#other-report-descriptions) | Flame Graph and Entity Dashboards Reports
+[Tableau Reports](#tableau-report-descriptions) | Visualizations in Tableau
+[Browser Reports](#browser-report-descriptions) | Flame Graph and Entity Dashboards Reports
 
 # Schema
 AppDynamics DEXTER produces this schema:
@@ -201,9 +202,9 @@ PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplat
 To create a PowerBI report with the data, open PowerBI report template (*.pbit file) and provide path to the `[Output]\Report` folder when prompted. 
 
 ![Specify Path to Report Data](../blob/master/docs/powerbi/SpecifyPathToReportFolderInTemplate.png?raw=true)
-[Full Size](../blob/master/docs/reports/SpecifyPathToReportFolderInTemplate.png?raw=true)
+[Full Size](../blob/master/docs/powerbi/SpecifyPathToReportFolderInTemplate.png?raw=true)
 
-You can then save the results as *.pbix report file. These can be uploaded into PowerBI online for displaying in the browser.
+You can then save the results as *.pbix report file. These can be uploaded into PowerBI Server or PowerBI Online for displaying in the browser.
 
 PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
 This can cause errors during load of data as the date parsing gets confused. 
@@ -220,7 +221,32 @@ Report | Image | Purpose
 [Snapshots](Snapshots-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 
-# Other Report Descriptions
+# Tableau Report Descriptions
+AppDynamics DEXTER includes templates for [Tableau](https://www.tableau.com/), which is a really powerful visual analytics tool.
+
+PowerBI report templates are provided with AppDynamics DEXTER in `TableauTemplates` folder.
+
+![Available Tableau Templates](../blob/master/docs/tableau/ListOfAvailableTempates.png?raw=true)
+[Full Size](../blob/master/docs/tableau/ListOfAvailableTempates.png?raw=true)
+
+To create a Tableau report with the data, copy report template (*.twb file) to the `[Output]\Report` folder and open the report from that location. When prompted to, choose the `Regenerate the extract` option, click OK, and locate the folder where to store `Snapshots.hyper` Hyper database file. We recommend you store it in the `[Output]\Report` folder.
+
+![Specify Path to Report Data](../blob/master/docs/tableau/SpecifyToRegenerateExtract.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SpecifyToRegenerateExtract.png?raw=true)
+
+After report renders, save it. The resulting file can be uploaded into Tableau Server or Tableau Online for displaying in the browser.
+
+PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
+This can cause errors during load of data as the date parsing gets confused. 
+If you encounter this, accept the errors, go to `File\Options` and `Settings\Options\Current File\Regional Settings` and set the drop-down to you locale. 
+Then rerun all the queries (Refresh all data sources) and the errors should go away.
+
+Report | Image | Purpose
+-- | -- | -- 
+[Snapshots](Snapshots-Report-in-Tableau) | ![](../blob/master/docs/tableau/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
+[Snapshot Method Calls](Snapshot-Method-Calls-Report-in-Tableau) | ![](../blob/master/docs/tableau/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
+
+# Browser Report Descriptions
 Report | Image | Purpose
 -- | -- | -- 
 [Flame Graph and Chart](Flame-Graph-Report) | ![](../blob/master/docs/reports/FlameGraphs/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Flame Graphs](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/otZWiO5d8Jo "AppDynamics DEXTER - Flame Graphs") | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
@@ -253,5 +279,5 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Reports on Deployed Licenses and License Keys~~ - completed in 1.2.39.0, removed in 1.2.41.x 
 * ~~Agent availability report~~ - completed in 1.2.39.0
 * ~~Health check details report including assessment of entities metrics and configuration in single document~~ - completed in 1.2.47.0
+* Tableau visual analytics reports, similar to those already available for PowerBI - working on that right now
 * Compare states report - comparing two exports of data and showing differences in Configuration and Performance
-* Tableau visual analytics reports, similar to those already available for PowerBI
