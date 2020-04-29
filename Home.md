@@ -229,9 +229,9 @@ PowerBI report templates are provided with AppDynamics DEXTER in `TableauTemplat
 ![Available Tableau Templates](../blob/master/docs/tableau/ListOfAvailableTempates.png?raw=true)
 [Full Size](../blob/master/docs/tableau/ListOfAvailableTempates.png?raw=true)
 
-To create a Tableau report with the data, copy report template (*.twb file) to the `[Output]\Report` folder and open the report from that location. When prompted to, choose the `Regenerate the extract` option, click OK, and locate the folder where to store `Snapshots.hyper` Hyper database file. We recommend you store it in the `[Output]\Report` folder.
+To create a Tableau report with the data, copy report template (*.twb file) to the `[Output]\Report` folder and open it from that location. When prompted to, choose the `Regenerate the extract` option, click OK, and locate the folder where to store `Snapshots.hyper` Hyper database file. We recommend you store it in the `[Output]\Report` folder.
 
-![Specify Path to Report Data](../blob/master/docs/tableau/SpecifyToRegenerateExtract.png?raw=true)
+![Regenerate Extract](../blob/master/docs/tableau/SpecifyToRegenerateExtract.png?raw=true)
 [Full Size](../blob/master/docs/tableau/SpecifyToRegenerateExtract.png?raw=true)
 
 After report renders, save it. The resulting file can be uploaded into Tableau Server or Tableau Online for displaying in the browser.
