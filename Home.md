@@ -175,7 +175,7 @@ Google Sheets can handle these Excel Reports although some displays in Pivots is
 
 Libre Office struggles with rendering of some tables but it gets full grades for trying. You can easily load CSV files instead.
 
-# Excel Reports Descriptions
+# Excel Report Descriptions
 
 Report | Image | Purpose
 -- | -- | -- 
