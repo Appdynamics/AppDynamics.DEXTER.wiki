@@ -166,11 +166,16 @@ Final CSV files and Excel reports that are produced during [Report](Phases-and-J
 There is a lot of file I/O happening in the Output folder. Remove the Output folder from any Antivirus monitoring, otherwise Extraction and Indexing is going to take a lot longer.
 
 # Excel Reports
-All Microsoft Office products (2013/2016/2019/365/Office Online) can handle these Excel reports. Same goes for Google Sheets.
+AppDynamics DEXTER builds Excel documents from the CSV files.
 
-If you use Libre Office, know that struggles with rendering of some tables but it gets full grades for trying.  You can easily load CSV files instead.
+## Opening Excel Reports
+All Microsoft Office products (2013/2016/2019/365/Office Online) can handle these Excel reports. Occasionally, older versions (2013, 2016) may complain about workbooks being corrupt, but it is mostly due to harmless conditional formatting forumulas.
 
-You will be presented with various tables and Pivot Tables as described in following table:
+Google Sheets can handle these Excel Reports although some displays in Pivots is a bit off.
+
+Libre Office struggles with rendering of some tables but it gets full grades for trying. You can easily load CSV files instead.
+
+# Excel Reports Descriptions
 
 Report | Image | Purpose
 -- | -- | -- 
