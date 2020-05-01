@@ -22,10 +22,10 @@ Link | More Links
 [Walkthrough](#walkthrough) | Concepts behind this tool
 [Get Started](#get-started) | [Install Application](#install-application)<br/>[Credentials](#credentials)<br/>[Job File](#job-file)<br/>[Run Application](#run-application) ([Windows](#run-on-windows), [Mac](#run-on-mac-os), [Linux](#run-on-linux))<br/>[Proxy](#proxy)<br/>[Advanced](#advanced-configuration)
 [Output Folder Structure](#output-folder-structure) | Understand where the results are
-[Excel Reports](#excel-report-descriptions) | Excel and CSV Reports
-[PowerBI Reports](#power-bi-report-descriptions) | Visualizations in PowerBI
-[Tableau Reports](#tableau-report-descriptions) | Visualizations in Tableau
-[Browser Reports](#browser-report-descriptions) | Flame Graph and Entity Dashboards Reports
+[Excel Reports](#excel-reports) | Excel and CSV Reports
+[PowerBI Reports](#power-bi-reports) | Visualizations in PowerBI
+[Tableau Reports](#tableau-reports) | Visualizations in Tableau
+[Browser Reports](#browser-reports) | Flame Graph and Entity Dashboards Reports
 
 # Schema
 AppDynamics DEXTER produces this schema:
@@ -165,10 +165,10 @@ Final CSV files and Excel reports that are produced during [Report](Phases-and-J
 
 There is a lot of file I/O happening in the Output folder. Remove the Output folder from any Antivirus monitoring, otherwise Extraction and Indexing is going to take a lot longer.
 
-# Excel Report Descriptions
+# Excel Reports
 All Microsoft Office products (2013/2016/2019/365/Office Online) can handle these Excel reports. Same goes for Google Sheets.
 
-If you use Libre Office, know that struggles with rendering of some tabbles but it gets full grades for trying.  You can easily load CSV files instead.
+If you use Libre Office, know that struggles with rendering of some tables but it gets full grades for trying.  You can easily load CSV files instead.
 
 You will be presented with various tables and Pivot Tables as described in following table:
 
@@ -191,9 +191,10 @@ Report | Image | Purpose
 [Dashboards](Dashboards-Report) | ![](../blob/master/docs/reports/Dashboards/ReportThumbnail.png?raw=true) | Dashboards report provides information about Dashboard, their Widgets and Time Series in Controller
 [Health Check](Health-Check-Report) | ![](../blob/master/docs/reports/HealthCheck/ReportThumbnail.png?raw=true) | The Health Check report provides a health grade of key application configurations
 
-# Power BI Report Descriptions
+# Power BI Reports
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visual analytics tool that is free for local desktop use on Windows workstations.
 
+## Using Power BI Templates to Create Report
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
 
 ![Available PowerBI Templates](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
@@ -206,11 +207,13 @@ To create a PowerBI report with the data, open PowerBI report template (*.pbit f
 
 You can then save the results as *.pbix report file. These can be uploaded into PowerBI Server or PowerBI Online for displaying in the browser.
 
+## Using Power BI Templates in Your Locale
 PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
 This can cause errors during load of data as the date parsing gets confused. 
 If you encounter this, accept the errors, go to `File\Options` and `Settings\Options\Current File\Regional Settings` and set the drop-down to you locale. 
 Then rerun all the queries (Refresh all data sources) and the errors should go away.
 
+## Power BI Reports
 Report | Image | Purpose
 -- | -- | -- 
 [Detected APM Entities](Detected-APM-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntitiesAPM/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
@@ -241,7 +244,7 @@ Report | Image | Purpose
 [Snapshots](Snapshots-Report-in-Tableau) | ![](../blob/master/docs/tableau/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-Tableau) | ![](../blob/master/docs/tableau/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 
-# Browser Report Descriptions
+# Browser Reports
 Report | Image | Purpose
 -- | -- | -- 
 [Flame Graph and Chart](Flame-Graph-Report) | ![](../blob/master/docs/reports/FlameGraphs/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Flame Graphs](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/otZWiO5d8Jo "AppDynamics DEXTER - Flame Graphs") | Flame Graph and Flame Chart report provides single-pane visualization of all Call Graphs in all Snapshots
