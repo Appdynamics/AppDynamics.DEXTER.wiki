@@ -239,7 +239,7 @@ Report | Image | Purpose
 # Tableau Reports
 AppDynamics DEXTER includes templates for [Tableau](https://www.tableau.com/), which is a really powerful visual analytics tool.
 
-## Using Tableau Templates to Create Report
+## Using Tableau Templates to Create Reports
 
 Tableau report templates are provided with AppDynamics DEXTER in `TableauTemplates` folder.
 
