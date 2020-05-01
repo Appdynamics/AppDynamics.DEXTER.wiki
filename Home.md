@@ -22,8 +22,8 @@ Link | More Links
 [Walkthrough](#walkthrough) | Concepts behind this tool
 [Get Started](#get-started) | [Install Application](#install-application)<br/>[Credentials](#credentials)<br/>[Job File](#job-file)<br/>[Run Application](#run-application) ([Windows](#run-on-windows), [Mac](#run-on-mac-os), [Linux](#run-on-linux))<br/>[Proxy](#proxy)<br/>[Advanced](#advanced-configuration)
 [Output Folder Structure](#output-folder-structure) | Understand where the results are
-[Excel Reports](#excel-reports) | Excel and CSV Reports
-[PowerBI Reports](#power-bi-reports) | [Apply Templates](#using-power-bi-templates-to-create-reports)<br/>[Adjust Locale](#adjust-power-bi-reports-to-your-locale)
+[Excel Reports](#excel-reports) | [Full List](#excel-report-descriptions)
+[PowerBI Reports](#power-bi-reports) | [Apply Templates](#using-power-bi-templates-to-create-reports)<br/>[Adjust Locale](#adjust-power-bi-reports-to-your-locale)<br/>[Full List](#power-bi-report-descriptions)
 [Tableau Reports](#tableau-reports) | Visualizations in Tableau
 [Browser Reports](#browser-reports) | Flame Graph and Entity Dashboards Reports
 
