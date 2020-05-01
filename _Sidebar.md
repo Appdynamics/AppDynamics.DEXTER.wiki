@@ -14,7 +14,7 @@
   * [Controller Impact](Controller-Impact)
   * [Log Files](Log-Files)
   * [Proxy Settings](Proxy-Settings)
-* [Excel Reports](Home#excel-report-descriptions)
+* [Excel Reports](Home#excel-reports)
   * [Detected APM Entities](Detected-APM-Entities-Report)
   * [Detected SIM Entities](Detected-SIM-Entities-Report)
   * [Detected DB Entities](Detected-DB-Entities-Report)
