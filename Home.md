@@ -194,7 +194,7 @@ Report | Image | Purpose
 # Power BI Reports
 AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visual analytics tool that is free for local desktop use on Windows workstations.
 
-## Using Power BI Templates to Create Report
+## Using Power BI Templates to Create Reports
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
 
 ![Available PowerBI Templates](../blob/master/docs/powerbi/ListOfAvailableTempates.png?raw=true)
@@ -207,8 +207,8 @@ To create a PowerBI report with the data, open PowerBI report template (*.pbit f
 
 You can then save the results as *.pbix report file. These can be uploaded into PowerBI Server or PowerBI Online for displaying in the browser.
 
-## Using Power BI Templates in Your Locale
-PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
+## Adjust Power BI Reports to Your Locale
+PowerBI templates are built with `en-US` locale and templates do not automatically adjust to your machine’s locale. 
 This can cause errors during load of data as the date parsing gets confused. 
 
 Perform these steps to correct these load errors:
@@ -219,7 +219,8 @@ Perform these steps to correct these load errors:
 * Set the Locale drop-down to locale of the system on which the report was produced
 * Re-run all the queries using `Refresh all data sources` command
 
-## Power BI Reports
+## Power BI Report Descriptions
+
 Report | Image | Purpose
 -- | -- | -- 
 [Detected APM Entities](Detected-APM-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntitiesAPM/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
@@ -230,8 +231,10 @@ Report | Image | Purpose
 [Snapshots](Snapshots-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 
-# Tableau Report Descriptions
+# Tableau Reports
 AppDynamics DEXTER includes templates for [Tableau](https://www.tableau.com/), which is a really powerful visual analytics tool.
+
+## Using Tableau Templates to Create Report
 
 Tableau report templates are provided with AppDynamics DEXTER in `TableauTemplates` folder.
 
@@ -244,6 +247,24 @@ To create a Tableau report with the data, copy report template (*.twb file) to t
 [Full Size](../blob/master/docs/tableau/SpecifyToRegenerateExtract.png?raw=true)
 
 After report renders, save it. The resulting file can be uploaded into Tableau Server or Tableau Online for displaying in the browser.
+
+## Adjust Tableau Reports to Your Locale
+Tableau templates are built with `en-US` locale and templates do not automatically adjust to your machine’s locale. 
+This can cause errors during load of data as the date parsing gets confused. 
+
+Perform these steps to correct these load errors:
+
+* Accept the errors encountered during the load process
+* Click `Data Source` tab or click `Data\<datasource>.csv\Edit Data Source` menu
+* `Data Source` tab will open
+* Click on drop-down menu of the the `<datasource>.csv` in the Data Source pane
+* Click `Text File Properties`
+* Set the Locale drop-down to locale of the system on which the report was produced
+* Click `Data\Refresh Data Source` command
+* Switch to any of the sheets
+* Click `Data\Refresh All Extracts` command
+
+## Tableau Report Descriptions
 
 Report | Image | Purpose
 -- | -- | -- 
