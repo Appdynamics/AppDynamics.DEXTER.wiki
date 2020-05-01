@@ -210,8 +210,14 @@ You can then save the results as *.pbix report file. These can be uploaded into 
 ## Using Power BI Templates in Your Locale
 PowerBI templates are built with en-US locale and templates do not automatically adjust to your machine’s locale. 
 This can cause errors during load of data as the date parsing gets confused. 
-If you encounter this, accept the errors, go to `File\Options` and `Settings\Options\Current File\Regional Settings` and set the drop-down to you locale. 
-Then rerun all the queries (Refresh all data sources) and the errors should go away.
+
+Perform these steps to correct these load errors:
+
+* Accept the errors encountered during the load process
+* Click `File\Options` menu
+* Navigate to `Settings\Options\Current File\Regional Settings`
+* Set the Locale drop-down to locale of the system on which the report was produced
+* Re-run all the queries using `Refresh all data sources` command
 
 ## Power BI Reports
 Report | Image | Purpose
