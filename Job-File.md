@@ -25,22 +25,23 @@ Section | Element | Purpose
  | | [NameRegex](#nameregex-boolean) | 
  | | [Type](#type-string) | 
 [Input](#input-section) | | What to get, including time range and what to select, and what to convert to data warehouse CSVs
- | | [TimeRange From and To](#timerangefrom-and-timerangeto-datetime) | 
+ | | [TimeFrame](#timeframe) | MarkDate, MarkTime and Duration to specify explicit or relative range of time
+ | | [TimeRange](#timerange) | From and To to specify explicit range of time
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean) | 
  | | [Dashboards](#dashboards-boolean) | 
  | | [Events](#events-boolean) | 
- | | [EventSelectionCriteria](#eventsselectioncriteria-array-of-strings) | 
+ | | [EventSelectionCriteria](#eventsselectioncriteria-array-of-strings) | Works with Events
  | | [Configuration](#configuration-boolean) | 
- | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferenceapmcontroller-and-configurationcomparisonreferenceapmapplication-string) | 
- | | [ConfigurationComparisonReferenceWEB](#configurationcomparisonreferencewebcontroller-and-configurationcomparisonreferencewebapplication-string) | 
- | | [ConfigurationComparisonReferenceMOBILE](#configurationcomparisonreferencemobilecontroller-and-configurationcomparisonreferencemobileapplication-string) | 
- | | [ConfigurationComparisonReferenceDB](#configurationcomparisonreferencedbcontroller-and-configurationcomparisonreferencedbapplication-string) | 
+ | | [ConfigurationComparisonReferenceAPM](#configurationcomparisonreferenceapmcontroller-and-configurationcomparisonreferenceapmapplication-string) | Works with Configuration
+ | | [ConfigurationComparisonReferenceWEB](#configurationcomparisonreferencewebcontroller-and-configurationcomparisonreferencewebapplication-string) | Works with Configuration
+ | | [ConfigurationComparisonReferenceMOBILE](#configurationcomparisonreferencemobilecontroller-and-configurationcomparisonreferencemobileapplication-string) | Works with Configuration
+ | | [ConfigurationComparisonReferenceDB](#configurationcomparisonreferencedbcontroller-and-configurationcomparisonreferencedbapplication-string) | Works with Configuration
  | | [DetectedEntities](#detectedentities-boolean) | 
  | | [Metrics](#metrics-boolean) | 
- | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) | 
+ | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) |  Works with Metrics
  | | [Flowmaps](#flowmaps-boolean) | 
  | | [EntityDashboards](#entitydashboards-boolean) | 
- | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteriatiers-array-of-strings) | 
+ | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#TODO) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#TODO) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Type](#TODO) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Type](#TODO)
  | | [Snapshots](#snapshots-boolean) | 
  | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers-array-of-strings) | 
 [Output](#output-section) | | What reports to produce using input data
@@ -58,7 +59,7 @@ Section | Element | Purpose
  | | [HealthCheck](#healthcheck-boolean) | 
  | | [ApplicationSummary](#applicationsummary-boolean) | 
 
-## Target Section
+# Target Section
 Target parameter is a JSON array of custom JSON object pointing at Controller and specifying types and names of Applications to process.
 
 Here is an example pointing at 2 Controllers to extract all APM Applications:
@@ -66,7 +67,7 @@ Here is an example pointing at 2 Controllers to extract all APM Applications:
 ```JSON
     "Target": [
         {
-            "Controller": "http://demo1.appdynamics.com/",
+            "Controller": "http://demo1.appdynamics.com",
             "UserName": "username@customer1",
             "UserPassword": "",
             "Application": ".*",
@@ -74,7 +75,7 @@ Here is an example pointing at 2 Controllers to extract all APM Applications:
             "Type": "APM"
         },
         {
-            "Controller": "http://demo2.appdynamics.com/",
+            "Controller": "http://demo2.appdynamics.com",
             "UserName": "username@customer1",
             "UserPassword": "",
             "Application": ".*",
@@ -89,7 +90,7 @@ Here is an example extracting only SIM Application information:
 ```JSON
     "Target": [
         {
-            "Controller": "http://demo1.appdynamics.com/",
+            "Controller": "http://demo1.appdynamics.com",
             "UserName": "username@customer1",
             "UserPassword": "",
             "Application": "DOES NOT MATTER",
@@ -104,7 +105,7 @@ Here is an example extracting only DB Collector for "MyDatabaseCollector" collec
 ```JSON
     "Target": [
         {
-            "Controller": "http://demo1.appdynamics.com/",
+            "Controller": "http://demo1.appdynamics.com",
             "UserName": "username@customer1",
             "UserPassword": "",
             "Application": "MyDatabaseCollector",
@@ -114,56 +115,59 @@ Here is an example extracting only DB Collector for "MyDatabaseCollector" collec
     ]
 ```
 
-### Controller (String) 
-URL of the controller, like https://yourcontroller.saas.appdynamics.com/.
+## Controller (String) 
+URL of the controller, like `https://yourcontroller.saas.appdynamics.com`.
 
-If your controller is using port number, append it after `:` like that: http://yourcontroller.yourdomain.com:8090/.
+If your controller is using port number, append it after `:` like that: `http://yourcontroller.yourdomain.com:8090`.
 
-Do not put /controller after the host portion https://yourcontroller.saas.appdynamics.com ~~/controller~~
+Do not put /controller after the host portion `https://yourcontroller.saas.appdynamics.com ~~/controller~~`.
 
-### UserName (String)
+## UserName (String)
 #### Local User
-Username of of the user to use to connect to Controller in `<username>@<tenant>` format. 
+Username of of the user to use to connect to Controller in `<username>@<tenant>` format.
 
 Only AppDynamics authentication is supported. LDAP or SAML credentials can not be used.
 
-appdexter@customer1 for user named `appdexter` and for single-tenant on-premises Controller
+appddexter@customer1 for user named `appddexter` and for single-tenant on-premises Controller.
 
-appddexter@_saastenant_ for user named `appdexter` in SaaS Controller `saastenant.saas.appdynamics.com`
+appddexter@_saastenant_ for user named `appddexter` in SaaS Controller `saastenant.saas.appdynamics.com`.
 
-#### Client API Token
-Client API tokens (https://docs.appdynamics.com/display/latest/API+Clients) are supported. 
+### Client API Token
+Client API tokens (https://docs.appdynamics.comdisplay/latest/API+Clients) are supported. 
 
 You must issue a token first through either API or UI.
 
-To use token, set UserName to value of `BEARER`.
+To use token, set UserName to `BEARER` value (all UPPERCASE).
 
-### UserPassword (String)
-#### Local User
+## UserPassword (String)
+
+### Local User
 Password of the user to connect to Controller
 
 Leave blank to be prompted for password when extraction begins.
 
-#### Client API Token
+### Client API Token
 Specify access token here.
 
-### Application (String)
+## Application (String)
 Application or Applications to query in the Controller
 
-If NameRegex is "false", interpreted as text.
+If NameRegex is `false`, interpreted as text.
 
-If NameRegex is "true", interpreted as Regular Expression.
+If NameRegex is `true`, interpreted as Regular Expression.
 
-* `MyAwesomeProduction` == Matches just that Application
+* `MyAwesomeProduction` == Matches just that MyAwesomeProduction application
 * `ECommerce|Movie.*` == Matches ECommerce, ECommerce-Fulfillment and Movie Tickets Online Applications
 * `SOMETHING-NAM-S(G|B)69*|SOMETHING-NAM-SW` == Matches SOMETHING-NAM-SW, SOMETHING-NAM-SB690 and SOMETHING-NAM-SG690 Applications
 * `.*` or `*` == Matches all applications in Controller
 
-### NameRegex (Boolean)
-Specifies whether Application is interpreted as Regular Expression or not.
+## NameRegex (Boolean)
+If `true`, the value in Application should be interpreted as Regular Expression.
 
-### Type (String)
-Specifies type of Application. Can be:
+If `false`, the value in Application is treated as literal string.
+
+## Type (String)
+Specifies type of Application. Can be one of these:
 
 * APM
 * SIM
@@ -174,16 +178,17 @@ Specifies type of Application. Can be:
 
 If empty, "APM" is assumed.
 
-If type is "SIM" or "BIQ", value in ApplicationName and NameRegex are ignored.
+If type is "SIM" or "BIQ", values in ApplicationName and NameRegex are ignored.
 
-## Input Section
-Input section is a JSON object specifying what to extract (Logical Model - Entities, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on. Here is an example that specifies 2 hour time range and extracts everything:
+# Input Section
+Input section is a JSON object specifying what to extract (Logical Model - Entities, Configuration rules, Metrics, Events, Snapshots, Flame Graphs) and what time range to operate on:
 
 ```JSON
     "Input": {
-        "TimeRange": {
-            "From": "2018-01-31T19:00:00",
-            "To": "2018-01-31T21:00:00"
+        "TimeFrame": {
+            "MarkDate": "TODAY",
+            "MarkTime": "PREVIOUS_HOUR",
+            "Duration": "1:00:00"
         },
         "UsersGroupsRolesPermissions": true,
         "Dashboards": true,
@@ -203,45 +208,19 @@ Input section is a JSON object specifying what to extract (Logical Model - Entit
         "EntityDashboards": true,
         "EntityDashboardSelectionCriteria": {
             "Tiers": [],
-            "TierType": {
-                "All": true,
-                "APP_AGENT": false, "DOT_NET_APP_AGENT": false, "NATIVE_APP_AGENT": false, "NATIVE_DYNAMIC": false, "NATIVE_SDK": false,
-                "NATIVE_WEB_SERVER": false, "NODEJS_APP_AGENT": false, "PHP_APP_AGENT": false, "PYTHON_APP_AGENT": false, "RUBY_APP_AGENT": false
-            },
+            "TierType": [ " All" ],
             "BusinessTransactions": [],
-            "BusinessTransactionType": {
-                "All": true,
-                "SERVLET": false, "HTTP": false, "WEB_SERVICE": false, "POJO": false, "JMS": false, "EJB": false, "SPRING_BEAN": false, "STRUTS_ACTION": false, "ASP_DOTNET": false, "ASP_DOTNET_WEB_SERVICE": false, "DOTNET_REMOTING": false, "WCF": false, "DOTNET_JMS": false, "POCO": false,
-                "PHP_WEB": false, "PHP_MVC": false, "PHP_DRUPAL": false, "PHP_WORDPRESS": false, "PHP_CLI": false, "PHP_WEB_SERVICE": false, "NODEJS_WEB": false, "NATIVE": false, "WEB": false, "PYTHON_WEB": false, "RUBY_WEB": false, "RUBY_RAILS": false, "BINARY_REMOTING": false
-            },
+            "BusinessTransactionType": [ " All" ],
             "Nodes": [],
-            "NodeType": {
-                "All": true,
-                "APP_AGENT": false, "DOT_NET_APP_AGENT": false, "NATIVE_APP_AGENT": false, "NATIVE_DYNAMIC": false, "NATIVE_SDK": false,
-                "NATIVE_WEB_SERVER": false, "NODEJS_APP_AGENT": false, "PHP_APP_AGENT": false, "PYTHON_APP_AGENT": false, "RUBY_APP_AGENT": false
-            },
+            "NodeType": [ " All" ],
             "Backends": [],
-            "BackendType": {
-                "All": true,
-                "SOCKET": false, "HTTP": false, "CUSTOM": false, "CUSTOM_ASYNC": false, "FILE_SERVER": false, "MAIL_SERVER": false, "WEB_SERVICE": false, "ERP": false, 
-                "CACHE": false,"WEBSPHERE_MQ": false, "MAINFRAME": false, "TIBCO_ASYNC": false, "TIBCO": false, "ESB": false, "SAP": false, "AVRO": false, "THRIFT": false, 
-                "CASSANDRA": false, "MQ": false,"JMS": false, "WEBSOCKET": false, "JDBC": false, "RMI": false, "LDAP": false, "CORBA": false, "RABBITMQ": false, "ADODOTNET": false, 
-                "DOTNETDirectoryServices": false, "DOTNETRemoting": false, "DOTNETMessaging": false, "WCF": false, "MSMQ": false, "DB": false, "NETWORK": false
-            }
+            "BackendType": [ " All" ]
         },
         "SnapshotSelectionCriteria": {
             "Tiers": [],
-            "TierType": {
-                "All": true, 
-                "APP_AGENT": false, "DOT_NET_APP_AGENT": false, "NATIVE_APP_AGENT": false, "NATIVE_DYNAMIC": false, "NATIVE_SDK": false,
-                "NATIVE_WEB_SERVER": false, "NODEJS_APP_AGENT": false, "PHP_APP_AGENT": false, "PYTHON_APP_AGENT": false, "RUBY_APP_AGENT": false
-            },
+            "TierType": [ " All" ],
             "BusinessTransactions": [],
-            "BusinessTransactionType": {
-                "All": true,
-                "SERVLET": false, "HTTP": false, "WEB_SERVICE": false, "POJO": false, "JMS": false, "EJB": false, "SPRING_BEAN": false, "STRUTS_ACTION": false, "ASP_DOTNET": false, "ASP_DOTNET_WEB_SERVICE": false, "DOTNET_REMOTING": false, "WCF": false, "DOTNET_JMS": false, "POCO": false,
-                "PHP_WEB": false, "PHP_MVC": false, "PHP_DRUPAL": false, "PHP_WORDPRESS": false, "PHP_CLI": false, "PHP_WEB_SERVICE": false, "NODEJS_WEB": false, "NATIVE": false, "WEB": false, "PYTHON_WEB": false, "RUBY_WEB": false, "RUBY_RAILS": false, "BINARY_REMOTING": false
-            },
+            "BusinessTransactionType": [ " All" ],
             "UserExperience": {
                 "Normal": true, 
                 "Slow": true, 
@@ -258,27 +237,53 @@ Input section is a JSON object specifying what to extract (Logical Model - Entit
     }
 ```
 
-### TimeRange\From and TimeRange\To (DateTime) 
+## TimeFrame
+TODO
+
+## TimeRange
+**This is deprecated in favor of using TimeFrame specifier. If TimeFrame is not provided, this setting is used as fallback.**
+
+From and To are DateTime values
+
 Specifies beginning and end of the time range to retrieve data from.
 
-The value must conform to any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
+The values must conform to any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
 
 Both local or GMT times are supported:
 
     2017-09-19T07:00:00 == September 19, 7:00 AM local time
     2017-09-19T07:00:00-04:00 == September 19, 7:00 AM Eastern Time (-4 hour offset)
     2017-09-19T14:00:00Z == September 19, 14:00 PM GMT (same as 7am Pacific)
+    
+For example, using local time:
 
-### UsersGroupsRolesPermissions (Boolean)
+```JSON
+        "TimeRange": {
+            "From": "2020-04-22T16:00:00",
+            "To": "2020-04-22T17:00:00"
+        },
+```
+
+or here using UTC time:
+
+```JSON
+        "TimeRange": {
+            "From": "2020-04-22T16:00:00Z",
+            "To": "2020-04-22T17:00:00Z"
+        },
+```
+
+
+## UsersGroupsRolesPermissions (Boolean)
 Specifies whether to extract and index Users, Groups, Roles and Permissions for the Controller.
 
-### Dashboards (Boolean)
+## Dashboards (Boolean)
 Specifies whether to extract and index Dashboards, Widgets and Time Series used by Widgets for the Controller.
 
-### Events (Boolean)
+## Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations for All Applications, Controller Notifications and Controller Audit Events.
 
-### EventsSelectionCriteria (Array of Strings)
+## EventsSelectionCriteria (Array of Strings)
 Selects which event types to extract.
 
 Empty array `[]` means no events will be extracted.
@@ -300,62 +305,88 @@ For example, to extract just a few event types, specify this array:
 
 Health Rule violations, Controller Audit and Controller Notifications events are always be extracted.
 
-### Configuration (Boolean)
+## Configuration (Boolean)
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
 
-### ConfigurationComparisonReferenceAPM\Controller and ConfigurationComparisonReferenceAPM\Application (String)
+## ConfigurationComparisonReferenceAPM\Controller and ConfigurationComparisonReferenceAPM\Application (String)
 Specifies which APM Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
-### ConfigurationComparisonReferenceWEB\Controller and ConfigurationComparisonReferenceWEB\Application (String)
+## ConfigurationComparisonReferenceWEB\Controller and ConfigurationComparisonReferenceWEB\Application (String)
 Specifies which WEB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
-### ConfigurationComparisonReferenceMOBILE\Controller and ConfigurationComparisonReferenceMOBILE\Application (String)
+## ConfigurationComparisonReferenceMOBILE\Controller and ConfigurationComparisonReferenceMOBILE\Application (String)
 Specifies which MOBILE Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
-### ConfigurationComparisonReferenceDB\Controller and ConfigurationComparisonReferenceDB\Application (String)
+## ConfigurationComparisonReferenceDB\Controller and ConfigurationComparisonReferenceDB\Application (String)
 Specifies which DB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
-### DetectedEntities (Boolean)
+## DetectedEntities (Boolean)
 Specifies whether to extract and index list of detected entities (Business Transactions, Tiers, Nodes for APM, Web pages for EUM and so on).
 
-### Metrics (Boolean)
+## Metrics (Boolean)
 Specified whether to extract and index summary and detail metrics for all APM Entities, which are used in Entity Metrics, Entity Metric Graphs and Entity Details report
 
 Used in conjunction with MetricsSelectionCriteria.
 
-### MetricsSelectionCriteria (Array of Strings)
+## MetricsSelectionCriteria (Array of Strings)
 Selects which sets of metrics export for APM Entities.
 
 Empty array `[]` means no metrics will be extracted.
 
 Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Sets](Metric-Sets) for details on how to add your own metrics and customize graphs.
 
-### Flowmaps (Boolean)
+## Flowmaps (Boolean)
 Specifies whether to extract and index flow maps for APM Entities (Application, Tier, Node, Business Transaction and Backend).
 
-### EntityDashboards (Boolean)
+## EntityDashboards (Boolean)
 Specifies whether to take screenshots of the main screen for APM Entities (Application, Tier, Node, Business Transaction and Backend).
 
-### EntityDashboardSelectionCriteria\Tiers (Array of Strings)
+## EntityDashboardSelectionCriteria
+Provides filtering abilities for the taking screenshots of dashboards.
+
+## EntityDashboardSelectionCriteria\Tiers (Array of Strings)
 Filters screenshot taking to only ones these Tiers.
 
 Regular expressions are supported.
 
-### EntityDashboardSelectionCriteria\TierType\[Setting] (Boolean)
-Contains settings for filtering by Tier Type. Each of the settings specifies the type of Tier which will be included. 
+## EntityDashboardSelectionCriteria\TierType (Array of Strings)
+Selects which Tier types to include for screnshots.
 
-If `All` is set to `true`,  all the other settings are ignored. 
-If `All` is set to `false`, other settings for specific Tier Types are checked.
+Empty array `[]` means no Tiers will be processed.
 
-### EntityDashboardSelectionCriteria\BusinessTransactions (Array of Strings)
+Value of `[ "All" ]` means all types of Tiers will be processed. All other members of array will be ignored.
+
+Valid values:
+* All
+* APP_AGENT
+* DOT_NET_APP_AGENT
+* NATIVE_APP_AGENT
+* NATIVE_DYNAMIC
+* NATIVE_SDK
+* NATIVE_WEB_SERVER
+* NODEJS_APP_AGENT
+* PHP_APP_AGENT
+* PYTHON_APP_AGENT
+* RUBY_APP_AGENT
+
+For example, to extract just a few types of Tiers, specify this array:
+
+```
+    "TierType": [
+      "APP_AGENT",
+      "NODEJS_APP_AGENT"
+    ]
+```
+
+## EntityDashboardSelectionCriteria\BusinessTransactions (Array of Strings)
 Filters screenshot taking to only ones these Business Transactions.
 
 Regular expressions are supported.
@@ -365,35 +396,99 @@ Regular expressions are supported.
 * `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
 * `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
 
-### EntityDashboardSelectionCriteria\BusinessTransactionType\[Setting] (Boolean)
-Contains settings for filtering by Business Transaction Type. Each of the settings specifies the type of Business Transaction which will be included. 
+## EntityDashboardSelectionCriteria\BusinessTransactionType (Array of Strings)
+Selects which Business Transaction types to include for screnshots.
 
-If `All` is set to "true",  all the other settings are ignored. 
-If `All` is set to "false", other settings for specific Tier Types are checked.
+Empty array `[]` means no Business Transactions will be processed.
 
-### EntityDashboardSelectionCriteria\Nodes (Array of Strings)
+Value of `[ "All" ]` means all types of Business Transactions will be processed. All other members of array will be ignored.
+
+Valid values:
+* All
+* SERVLET
+* HTTP
+* WEB_SERVICE
+* POJO
+* JMS
+* EJB
+* SPRING_BEAN 
+* STRUTS_ACTION
+* ASP_DOTNET 
+* ASP_DOTNET_WEB_SERVICE 
+* DOTNET_REMOTING 
+* WCF 
+* DOTNET_JMS 
+* POCO
+* PHP_WEB
+* PHP_MVC
+* PHP_DRUPAL
+* PHP_WORDPRESS
+* PHP_CLI
+* PHP_WEB_SERVICE
+* NODEJS_WEB
+* NATIVE
+* WEB
+* PYTHON_WEB
+* RUBY_WEB
+* RUBY_RAILS
+* BINARY_REMOTING
+
+For example, to extract just a few types of Business Transactions, specify this array:
+
+```
+    "BusinessTransactionType": [
+      "SERVLET",
+      "ASP_DOTNET"
+    ]
+```
+
+## EntityDashboardSelectionCriteria\Nodes (Array of Strings)
 Filters screenshot taking to only ones these Nodes.
 
 Regular expressions are supported.
 
-### EntityDashboardSelectionCriteria\NodeType\[Setting] (Boolean)
-Contains settings for filtering by Node Type. Each of the settings specifies the type of Node which will be included. 
+## EntityDashboardSelectionCriteria\NodeType (Array of Strings)
+Selects which Node types to include for screnshots.
 
-If `All` is set to `true`,  all the other settings are ignored. 
-If `All` is set to `false`, other settings for specific Tier Types are checked.
+Empty array `[]` means no Nodes will be processed.
 
-### EntityDashboardSelectionCriteria\Backends (Array of Strings)
+Value of `[ "All" ]` means all types of Nodes will be processed. All other members of array will be ignored.
+
+Valid values:
+* All
+* APP_AGENT
+* DOT_NET_APP_AGENT
+* NATIVE_APP_AGENT
+* NATIVE_DYNAMIC
+* NATIVE_SDK
+* NATIVE_WEB_SERVER
+* NODEJS_APP_AGENT
+* PHP_APP_AGENT
+* PYTHON_APP_AGENT
+* RUBY_APP_AGENT
+
+For example, to extract just a few types of Nodes, specify this array:
+
+```
+    "NodeType": [
+      "APP_AGENT",
+      "NODEJS_APP_AGENT"
+    ]
+```
+
+## EntityDashboardSelectionCriteria\Backends (Array of Strings)
 Filters screenshot taking to only ones these Backends.
 
 Regular expressions are supported.
 
-### EntityDashboardSelectionCriteria\BackendType\[Setting] (Boolean)
-Contains settings for filtering by Backend Type. Each of the settings specifies the type of Backend which will be included. 
+## EntityDashboardSelectionCriteria\BackendType (Array of Strings)
+Selects which Backend types to include for screnshots.
 
-If `All` is set to `true`,  all the other settings are ignored. 
-If `All` is set to `false`, other settings for specific Tier Types are checked.
+Empty array `[]` means no Backends will be processed.
 
-Values:
+Value of `[ "All" ]` means all types of Backends will be processed. All other members of array will be ignored.
+
+Valid values:
 * All
 * SOCKET
 * HTTP
@@ -430,12 +525,24 @@ Values:
 * DB
 * NETWORK
 
-### Snapshots (Boolean)
+For example, to extract just a few types of Backends, specify this array:
+
+```
+    "BackendType": [
+      "HTTP",
+      "WEB_SERVICE"
+    ]
+```
+
+## Snapshots (Boolean)
 Specifies whether to retrieve Snapshots for APM aplications.
 
 Used in conjunction with all settings in SnapshotSelectionCriteria.
 
-### SnapshotSelectionCriteria\Tiers (Array of Strings)
+## SnapshotSelectionCriteria
+Provides filtering abilities for the snapshot extraction.
+
+## SnapshotSelectionCriteria\Tiers (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Tiers.
 
 Regular expressions are supported.
@@ -445,13 +552,14 @@ Regular expressions are supported.
 * `["ECommerce.*"]` - specifies that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
 * `["Web", "App", "Middle.*"]` – array of settings mixing exact match and Regex match, such as Web, App and Middleware
 
-### SnapshotSelectionCriteria\TierType\[Setting] (Boolean)
-Contains settings for filtering by Tier Type. Each of the settings specifies the type of Tier which will be included. 
+## SnapshotSelectionCriteria\TierType (Array of Strings)
+Selects which Tier types to include for snapshot extraction.
 
-If `All` is set to `true`,  all the other settings are ignored. 
-If `All` is set to `false`, other settings for specific Tier Types are checked.
+Empty array `[]` means no Tiers will be processed.
 
-Values:
+Value of `[ "All" ]` means all types of Tiers will be processed. All other members of array will be ignored.
+
+Valid values:
 * All
 * APP_AGENT
 * DOT_NET_APP_AGENT
@@ -464,7 +572,16 @@ Values:
 * PYTHON_APP_AGENT
 * RUBY_APP_AGENT
 
-### SnapshotSelectionCriteria\BusinessTransactions (Array of Strings)
+For example, to extract just a few types of Tiers, specify this array:
+
+```
+    "TierType": [
+      "APP_AGENT",
+      "NODEJS_APP_AGENT"
+    ]
+```
+
+## SnapshotSelectionCriteria\BusinessTransactions (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Business Transactions.
 
 Regular expressions are supported.
@@ -474,13 +591,14 @@ Regular expressions are supported.
 * `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
 * `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
 
-### SnapshotSelectionCriteria\BusinessTransactionType\[Setting] (Boolean)
-Contains settings for filtering by Business Transaction Type. Each of the settings specifies the type of Business Transaction which will be included. 
+## SnapshotSelectionCriteria\BusinessTransactionType (Array of Strings)
+Selects which Business Transaction types to include for snapshot extraction.
 
-If `All` is set to `true`,  all the other settings are ignored. 
-If `All` is set to `false`, other settings for specific Tier Types are checked.
+Empty array `[]` means no Business Transactions will be processed.
 
-Values:
+Value of `[ "All" ]` means all types of Business Transactions will be processed. All other members of array will be ignored.
+
+Valid values:
 * All
 * SERVLET
 * HTTP
@@ -510,7 +628,16 @@ Values:
 * RUBY_RAILS
 * BINARY_REMOTING
 
-### SnapshotSelectionCriteria\UserExperience\[Setting] (Boolean)
+For example, to extract just a few types of Business Transactions, specify this array:
+
+```
+    "BusinessTransactionType": [
+      "SERVLET",
+      "ASP_DOTNET"
+    ]
+```
+
+## SnapshotSelectionCriteria\UserExperience\[Setting] (Boolean)
 Contains settings for filtering by Snapshot User Experience:
 
 * Normal
@@ -519,14 +646,14 @@ Contains settings for filtering by Snapshot User Experience:
 * Stall
 * Error
 
-### SnapshotSelectionCriteria\SnapshotType\[Setting] (Boolean)
+## SnapshotSelectionCriteria\SnapshotType\[Setting] (Boolean)
 Contains settings for filtering by Snapshot Type:
 
 * Full
 * Partial
 * None
 
-## Output Section
+# Output Section
 Output section is a JSON object specifying what reports to render (logical model, Configuration rules, Metrics, Events, Snapshots, Flame Graphs).
 
 ```JSON
@@ -539,26 +666,29 @@ Output section is a JSON object specifying what reports to render (logical model
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
+        "Flowmaps": true,
         "EntityDashboards": true,
         "EntityDetails": true,
         "Snapshots": true,
-        "FlameGraphs": true
+        "FlameGraphs": true,
+        "HealthCheck": false,
+        "ApplicationSummary": false
     }
 ```
 
-### UsersGroupsRolesPermissions (Boolean)
+## UsersGroupsRolesPermissions (Boolean)
 Specifies whether to render [Users and Permissions](Users-and-Permissions-Report) report for Users, Groups, Roles and Permissions in Controller
 
-### Dashboards (Boolean)
+## Dashboards (Boolean)
 Specifies whether to render [Dashboards Report](Dashboards-Report) report for Controller Dashboards, Widgets and Time Series used by Widgets.
 
-### Events (Boolean)
+## Events (Boolean)
 Specifies whether to render [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report.
 
-### Configuration (Boolean)
+## Configuration (Boolean)
 Specifies whether to render [Configuration](Configuration-Report) report.
 
-### DetectedEntities (Boolean)
+## DetectedEntities (Boolean)
 Specifies whether to render:
 
 * [Detected APM Entities](Detected-APM-Entities-Report) report for APM applications
@@ -568,26 +698,26 @@ Specifies whether to render:
 * [Detected MOBILE Entities](Detected-MOBILE-Entities-Report) report for MOBILE applications
 * [Detected BIQ Entities](Detected-BIQ-Entities-Report) report for BIQ applications
 
-### EntityMetrics (Boolean)
+## EntityMetrics (Boolean)
 Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
 
-### EntityMetricGraphs (Boolean)
+## EntityMetricGraphs (Boolean)
 Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
 
-### EntityDashboards (Boolean)
+## EntityDashboards (Boolean)
 Specifies whether to render [Entity Dashboards](APM-Entity-Dashboards-Report) report.
 
-### EntityDetails (Boolean)
+## EntityDetails (Boolean)
 Specifies whether to render [Entity Details](Entity-Details-Report) report for Entities that have some metric or snapshot activity.
 
-### Snapshots (Boolean)
+## Snapshots (Boolean)
 Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method Calls](Snapshot-Method-Calls-Report) reports.
 
-### FlameGraphs (Boolean)
+## FlameGraphs (Boolean)
 Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for APM Applications, Tiers, Nodes and Business Transactions.
 
-### HealthCheck (Boolean)
+## HealthCheck (Boolean)
 Specifies whether to render [Health Check](Health-Check-Report) reports for Platform health and APM Applications.
 
-### ApplicationSummary (Boolean)
+## ApplicationSummary (Boolean)
 Specifies whether to render [Application Summary](APM-Application-Summary-Report) report for APM Applications.
