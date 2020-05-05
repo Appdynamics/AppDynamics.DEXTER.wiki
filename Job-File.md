@@ -19,8 +19,8 @@ Section | Element | Purpose
 -- | -- | --
 [Target](#target-section) | | What Controller(s) and Applications(s) to query
  | | [Controller](#controller-string) | 
- | | [UserName](#username-string) | 
- | | [UserPassword](#userpassword-string) | 
+ | | [UserName](#username-string) | [Local](#local-user) or [Token](#client-api-token)
+ | | [UserPassword](#userpassword-string) | [Local](#local-user1) or [Token](#client-api-token1)
  | | [Application](#application-string) | 
  | | [NameRegex](#nameregex-boolean) | 
  | | [Type](#type-string) | 
@@ -41,9 +41,9 @@ Section | Element | Purpose
  | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) |  Works with Metrics
  | | [Flowmaps](#flowmaps-boolean) | 
  | | [EntityDashboards](#entitydashboards-boolean) | 
- | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#TODO) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#TODO) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Type](#TODO) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Type](#TODO)
+ | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#entitydashboardselectioncriteriatiertype-array-of-strings) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#entitydashboardselectioncriteriabusinesstransactiontype-array-of-strings) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Type](#entitydashboardselectioncriterianodetype-array-of-strings) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Type](#entitydashboardselectioncriteriabackendtype-array-of-strings)
  | | [Snapshots](#snapshots-boolean) | 
- | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers-array-of-strings) | 
+ | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers) | Works with Snapshots <br/>[Tiers](#snapshotselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#snapshotselectioncriteriatiertype-array-of-strings) <br/>[Business Transactions](#snapshotselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#snapshotselectioncriteriabusinesstransactiontype-array-of-strings) <br/>[User Experience](#snapshotselectioncriteriauserexperiencesetting-boolean) <br/>[Snapshot Type](#snapshotselectioncriteriasnapshottypesetting-boolean)
 [Output](#output-section) | | What reports to produce using input data
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean-1) | 
  | | [Dashboards](#dashboards-boolean-1) | 
@@ -123,7 +123,8 @@ If your controller is using port number, append it after `:` like that: `http://
 Do not put /controller after the host portion `https://yourcontroller.saas.appdynamics.com ~~/controller~~`.
 
 ## UserName (String)
-#### Local User
+
+### Local User
 Username of of the user to use to connect to Controller in `<username>@<tenant>` format.
 
 Only AppDynamics authentication is supported. LDAP or SAML credentials can not be used.
