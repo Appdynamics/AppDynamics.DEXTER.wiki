@@ -25,7 +25,7 @@ Section | Element | Purpose
  | | [NameRegex](#nameregex-boolean) | 
  | | [Type](#type-string) | 
 [Input](#input-section) | | What to get, including time range and what to select, and what to convert to data warehouse CSVs
- | | [TimeFrame](#timeframe) | MarkDate, MarkTime and Duration to specify explicit or relative range of time
+ | | [TimeFrame](#timeframe) | [MarkDate](#markdate), [MarkTime](#marktime) and [Duration](#duration) to specify explicit or relative range of time
  | | [TimeRange](#timerange) | From and To to specify explicit range of time
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean) | 
  | | [Dashboards](#dashboards-boolean) | 
@@ -272,7 +272,7 @@ Specifies the Time component of DateTime indicating from which point to begin me
 
 Supports any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings for date format as well as some relative tokens:
 
-Date Value | Meaning of Setting
+Time Value | Meaning of Setting
 --|--
 14:00:00 | 2PM, local time
 14:00:00Z | 2PM, GMT
@@ -294,7 +294,7 @@ Can be positive or negative and can be specified in either .NET TimeSpan or ISO 
 Value of Duration must be at least 60 seconds long.
 
 #### Duration in .NET TimeSpan Form
-standard .NET TimeSpan specifier https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-timespan-format-strings?view=netcore-3.1#the-constant-c-format-specifier
+Duration supports standard .NET TimeSpan specifier https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-timespan-format-strings?view=netcore-3.1#the-constant-c-format-specifier:
 
 `[-][d.]hh:mm:ss[.fffffff]`
 
@@ -302,11 +302,20 @@ Elements in square brackets ([ and ]) are optional. The period (.) and colon (:)
 
 Element | Description
 -- | --
-- | An optional negative sign, which indicates a negative time interval.
-d | The optional number of days, with no leading zeros.
-hh | The number of hours, which ranges from "00" to "23".
-mm | The number of minutes, which ranges from "00" to "59".
-ss | The number of seconds, which ranges from "0" to "59".
+`-` | An optional negative sign, which indicates a negative time interval.
+`d` | The optional number of days, with no leading zeros.
+`hh` | The number of hours, which ranges from "00" to "23".
+`mm` | The number of minutes, which ranges from "00" to "59".
+`ss` | The number of seconds, which ranges from "0" to "59".
+
+Duration Value | Meaning of Setting
+--|--
+0:15 or 0:15:00 | 15 minutes
+-0:15 or -0:15:00 | Negative 15 minutes
+1:00 or 1:00:00 | 1 hour
+1:15 or 1:15:00 | 1 hour 15 minutes
+1.01:15 or 1.01:15:00 | 1 day, 1 hour 15 minutes
+1.01:15:15 | 1 day, 1 hour, 15 minutes and 15 seconds
 
 #### Duration in ISO 8601 Duration
 Supports positive or negative standard ISO 8601 Duration specifiers https://en.wikipedia.org/wiki/ISO_8601:
@@ -323,15 +332,127 @@ Supports positive or negative standard ISO 8601 Duration specifiers https://en.w
 * M is the minute designator that follows the value for the number of minutes.
 * S is the second designator that follows the value for the number of seconds.
 
+Duration Value | Meaning of Setting
+--|--
+PT15M | 15 minutes
+-PT15M | Negative 15 minutes
+PT1H or PT60M | 1 hour
+PT1H15M or PT75M | 1 hour 15 minutes
+P1DT1H15M or PT1515M | 1 day, 1 hour 15 minutes
+P1DT1H15M15S | 1 day, 1 hour, 15 minutes and 15 seconds
 
 ### TimeFrame Examples
 
+#### Explicit Time Range - 1 Hour
+1 hour time range starting at specified time.
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "2020-05-05",
+            "MarkTime": "14:00:00",
+            "Duration": "1:00:00"
+        },
+```
+
+This is equivalent to:
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "2020-05-05",
+            "MarkTime": "14:00:00",
+            "Duration": "PT1H"
+        },
+```
+
+#### Explicit Time Range - 24 hours
+1 hour time range ending at specified time.
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "2020-05-05",
+            "MarkTime": "00:00:00",
+            "Duration": "-1.00:00:00"
+        },
+```
+
+This is equivalent to:
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "2020-05-05",
+            "MarkTime": "00:00:00",
+            "Duration": "-P1D"
+        },
+```
+
+#### Explicit Time Range - 1 Hour, GMT
+1 hour time range starting at specified time in GMT.
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "2020-05-05Z",
+            "MarkTime": "14:00:00Z",
+            "Duration": "1:00:00"
+        },
+```
+
+#### Last 1 Full Hour Today
+Last 15 minutes.
+
+If NOW is 15:32, the time range that will be extracted is 15:17-15:32.
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "TODAY",
+            "MarkTime": "NOW",
+            "Duration": "-0:15:00"
+        },
+```
+
+#### Last 1 Full Hour Today
+Last full hour.
+
+If NOW is 15:32, the time range that will be extracted is 14:00-15:00.
+
+```JSON
         "TimeFrame": {
             "MarkDate": "TODAY",
             "MarkTime": "PREVIOUS_HOUR",
             "Duration": "1:00:00"
         },
+```
 
+This can also be specified this way:
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "TODAY",
+            "MarkTime": "CURRENT_HOUR",
+            "Duration": "-1:00:00"
+        },
+```
+
+#### Last Monday, Business Hours, Local Time
+Go to the last Monday and pull 9-5 duration:
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "MONDAY",
+            "MarkTime": "09:00:00",
+            "Duration": "8:00:00"
+        },
+```
+
+#### Last Monday, Business Hours, GMT
+Go to the last Monday and pull 9-5 duration:
+
+```JSON
+        "TimeFrame": {
+            "MarkDate": "MONDAY_Z",
+            "MarkTime": "09:00:00Z",
+            "Duration": "8:00:00"
+        },
+```
 
 ## TimeRange
 ** Usage of TimeRange specifier is discouraged in favor of using TimeFrame specifier.**
