@@ -455,7 +455,7 @@ Go to the last Monday and pull 9-5 duration:
 ```
 
 ## TimeRange
-** Usage of TimeRange specifier is discouraged in favor of using TimeFrame specifier.**
+*Usage of TimeRange specifier is discouraged in favor of using TimeFrame specifier.*
 
 If TimeFrame is not provided, this setting is used as fallback.
 
