@@ -20,7 +20,7 @@ Section | Element | Purpose
 [Target](#target-section) | | What Controller(s) and Applications(s) to query
  | | [Controller](#controller-string) | 
  | | [UserName](#username-string) | [Local](#local-user) or [Token](#client-api-token)
- | | [UserPassword](#userpassword-string) | [Local](#local-user1) or [Token](#client-api-token1)
+ | | [UserPassword](#userpassword-string) | [Local](#local-user-1) or [Token](#client-api-token-1)
  | | [Application](#application-string) | 
  | | [NameRegex](#nameregex-boolean) | 
  | | [Type](#type-string) | 
@@ -239,24 +239,120 @@ Input section is a JSON object specifying what to extract (Logical Model - Entit
 ```
 
 ## TimeFrame
-TODO
+This is a new time range specifier supporting explicit and relative ranges.
+
+When combined, MarkDate and MarkTime provide a point in time from which to count, and use Duration to specify the length of time period. 
+
+Duration can be either positive (start at the specified time and go forward) or negative (start at the specified time and count backwards).
+
+MarkDate and MarkTime can be local or GMT, and support relative offset tokens, allowing queries like "Last 1 hour", "15 minutes in Previous hour" or "1 hour last Monday".
+
+### MarkDate
+Specifies the Date component of DateTime indicating from which point to begin measuring.
+
+Supports any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings for date format as well as some relative tokens:
+
+Date Value | Meaning of Setting
+--|--
+2020-05-05 | May 5, local time
+2020-05-05Z | May 5, GMT
+TODAY | The current day, local time
+TODAY_Z | The current day, GMT
+YESTERDAY | Day before current day (today - 1 days)
+YESTERDAY_Z | Day before current day, GMT
+DAY_BEFORE_YESTERDAY | Day before yesterday (today - 2 days)
+DAY_BEFORE_YESTERDAY_Z | Day before yesterday, GMT
+SAME_DAY_LAST_WEEK | Week ago
+SAME_DAY_LAST_WEEK_Z | Week ago, GMT
+MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY | Specific day of the week, going back from today.<br/>If today is Wednesday, MONDAY will be this week's Monday (today - 2 days).<br/> If today is Wednesday, THURSDAY will be last week's Thursday  (today - 6 days)
+MONDAY_Z, TUESDAY_Z, WEDNESDAY_Z, THURSDAY_Z, FRIDAY_Z, SATURDAY_Z, SUNDAY_Z | Same as above, GMT
+
+### MarkTime
+Specifies the Time component of DateTime indicating from which point to begin measuring.
+
+Supports any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings for date format as well as some relative tokens:
+
+Date Value | Meaning of Setting
+--|--
+14:00:00 | 2PM, local time
+14:00:00Z | 2PM, GMT
+00:00:00 | Start of the day midnight, local time
+00:00:00Z | Start of the day midnight, local time
+07:15:00-04:00 | 7:15 AM Eastern Time (-4 hour offset)
+NOW | Current time, rounded to the current minute, local time.<br/> If NOW is 15:32:35, NOW is 15:32:00
+NOW_Z | Current time, rounded to the current minute, GMT
+CURRENT_HOUR | Beginning of the current hour, local time.<br/> If NOW is 15:32:00, CURRENT_HOUR is 15:00:00
+CURRENT_HOUR_Z | Beginning of the current hour, GMT
+PREVIOUS_HOUR | Beginning of the previous hour, GMT.<br/> If NOW is 15:32:00, CURRENT_HOUR is 14:00:00
+PREVIOUS_HOUR_Z | Beginning of the previous hour, GMT
+
+### Duration
+Specifies the Duration of time period before or after the DateTime indicating from which point to begin measuring.
+
+Can be positive or negative and can be specified in either .NET TimeSpan or ISO 8601 Duration form.
+
+Value of Duration must be at least 60 seconds long.
+
+#### Duration in .NET TimeSpan Form
+standard .NET TimeSpan specifier https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-timespan-format-strings?view=netcore-3.1#the-constant-c-format-specifier
+
+`[-][d.]hh:mm:ss[.fffffff]`
+
+Elements in square brackets ([ and ]) are optional. The period (.) and colon (:) are literal symbols. The following table describes the remaining elements.
+
+Element | Description
+-- | --
+- | An optional negative sign, which indicates a negative time interval.
+d | The optional number of days, with no leading zeros.
+hh | The number of hours, which ranges from "00" to "23".
+mm | The number of minutes, which ranges from "00" to "59".
+ss | The number of seconds, which ranges from "0" to "59".
+
+#### Duration in ISO 8601 Duration
+Supports positive or negative standard ISO 8601 Duration specifiers https://en.wikipedia.org/wiki/ISO_8601:
+
+`P[n]Y[n]M[n]DT[n]H[n]M[n]S`
+
+* P is the duration designator (for period) placed at the start of the duration representation.
+* Y is the year designator that follows the value for the number of years.
+* M is the month designator that follows the value for the number of months.
+* W is the week designator that follows the value for the number of weeks.
+* D is the day designator that follows the value for the number of days.
+* T is the time designator that precedes the time components of the representation.
+* H is the hour designator that follows the value for the number of hours.
+* M is the minute designator that follows the value for the number of minutes.
+* S is the second designator that follows the value for the number of seconds.
+
+
+### TimeFrame Examples
+
+        "TimeFrame": {
+            "MarkDate": "TODAY",
+            "MarkTime": "PREVIOUS_HOUR",
+            "Duration": "1:00:00"
+        },
+
 
 ## TimeRange
-**This is deprecated in favor of using TimeFrame specifier. If TimeFrame is not provided, this setting is used as fallback.**
+** Usage of TimeRange specifier is discouraged in favor of using TimeFrame specifier.**
 
-From and To are DateTime values
+If TimeFrame is not provided, this setting is used as fallback.
 
-Specifies beginning and end of the time range to retrieve data from.
+### From and To
+Specifies beginning and end of the time range to retrieve data for.
 
-The values must conform to any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
+The values in From and To must conform to any standard .NET DateTime string https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
 
-Both local or GMT times are supported:
+Both local or GMT times are supported. For example:
 
-    2017-09-19T07:00:00 == September 19, 7:00 AM local time
-    2017-09-19T07:00:00-04:00 == September 19, 7:00 AM Eastern Time (-4 hour offset)
-    2017-09-19T14:00:00Z == September 19, 14:00 PM GMT (same as 7am Pacific)
-    
-For example, using local time:
+DateTime Value | Meaning of Setting
+--|--
+2020-09-19T07:00:00 | September 19, 7:00 AM local time
+2020-09-19T07:00:00-04:00 | September 19, 7:00 AM Eastern Time (-4 hour offset)
+2020-09-19T14:00:00Z | September 19, 14:00 PM GMT (same as 7am Pacific)
+
+### TimeRange Examples
+Using local time:
 
 ```JSON
         "TimeRange": {
@@ -265,7 +361,7 @@ For example, using local time:
         },
 ```
 
-or here using UTC time:
+Using UTC time:
 
 ```JSON
         "TimeRange": {
