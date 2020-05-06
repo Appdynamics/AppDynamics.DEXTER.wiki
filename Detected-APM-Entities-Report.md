@@ -692,7 +692,7 @@ Example report showing ECommerce application with what Backends were resolved to
 [Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/14.MappedBackends.Type.png?raw=true)
 
 # 15.Overflow BTs
-This sheet provides information about all Business Transactions that tried to registered, failed and are now in the All Other Traffic Business Transaction for the Tiers in all Applications in all Controllers covered by this report.
+This sheet provides information about all Business Transactions that tried to registere, failed and are now in the All Other Traffic Business Transaction for the Tiers in all Applications in all Controllers covered by this report.
 
 Column | Data Type | Purpose
 -- | -- | -- 
