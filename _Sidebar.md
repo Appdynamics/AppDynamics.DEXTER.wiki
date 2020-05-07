@@ -42,6 +42,7 @@
   * [Detected DB Entities](Detected-DB-Entities-Report-in-PowerBI)
 * [Tableau Reports](Home#tableau-reports)
   * [Snapshots](Snapshots-Report-in-Tableau)
+  * [Snapshot Exits](Snapshot-Exits-Report-in-Tableau)
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-Tableau)
 * [Browser Reports](Home#browser-reports)
   * [Flame Graph and Chart](Flame-Graph-Report)
