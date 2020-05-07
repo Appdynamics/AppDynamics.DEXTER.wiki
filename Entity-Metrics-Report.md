@@ -43,12 +43,6 @@ The data for the report is in the following files:
 * Report\METR\SEP.entities.hour.csv
 * Report\METR\TIER.entities.full.csv
 * Report\METR\TIER.entities.hour.csv
-* Report\FLOW\BACK.activitygrids.full.csv
-* Report\FLOW\BT.activitygrids.full.csv
-* Report\FLOW\NODE.activitygrids.full.csv
-* Report\FLOW\TIER.activitygrids.full.csv
-* Report\FLOW\APP.activitygrids.full.csv
-* Report\FLOW\APP.activitygrids.perminute.full.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
@@ -61,15 +55,11 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Applications](#4applications), [4.Applications.Hourly](#4applicationshourly) | [4.Applications.Pivot](#4applicationspivot)
-[4.Applications.Activity Flow](#4applicationsactivity-flow) | 
 [5.Tiers](#5tiers), [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot), [5.Tiers.Availability](#5tiersavailability)
-[5.Tiers.Activity Flow](#5tiersactivity-flow) | 
 [6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot), [6.Nodes.Availability](#6nodesavailability)
 [6.Nodes.Activity Flow](#6nodesactivity-flow) | 
 [7.Backends](#7backends), [7.Backends.Hourly](#7backendshourly) | [7.Backends.Pivot](#7backendspivot)
-[7.Backends.Activity Flow](#7backendsactivity-flow) | 
 [8.BTs](#8bts), [8.BTs.Hourly](#8btshourly) | [8.BTs.Pivot](#8btspivot)
-[8.BTs.Activity Flow](#8btsactivity-flow) | 
 [9.SEPs](#9seps), [9.SEPs.Hourly](#9sepshourly) | [9.SEPs.Pivot](#9sepspivot)
 [10.Errors](#10errors), [10.Errors.Hourly](#10errorshourly) | [10.Errors.Pivot](#10errorspivot)
 [11.Information Points](#11information-points), [11.Information Points.Hourly](#11information-pointshourly) | [11.Information Points.Pivot](#11information-pointspivot)
@@ -300,41 +290,6 @@ Example report showing numbers of agents of Java Type that reported into the Tie
 ![](../blob/master/docs/reports/EntityMetrics/5.Tiers.Availability.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/5.Tiers.Availability.png?raw=true)
 
-# 5.Tiers.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Tiers in all APM Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
-FromName | String | Name of the Entity making the call
-FromType | String | Type of the Entity making the call
-FromEntityID | Integer | ID of the Entity making the call
-ToName | String | Name of the Entity being called
-ToType | String | Type of the Entity being called
-ToEntityID | Integer | ID of the Entity being called
-ART | Integer | Average Response Time (ms) for this call
-Calls | Integer | Total Calls for this call
-CPM | Integer | Calls per Minute for Entity
-Errors | Integer | Total Errors for Entity 
-EPM | Integer | Errors per Minute for Entity
-ErrorsPercentage | Double | Percentage of Error transactions against the total calls
-From | DateTime | Beginning of time range queried, local time
-To | DateTime | End of time range queried, local time
-FromUtc | DateTime | Beginning of time range queried, UTC time
-ToUtc | DateTime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
-ApplicationID | Integer | ID of the Application
-TierID | Integer | ID of the Tier
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
-FromLink | URL | Link to the Entity making the call for this time range
-ToLink | URL | Link to the Entity being called for this time range
-MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
-
 # 6.Nodes
 This sheet provides Metric information about all Nodes in all Tiers in all APM Applications in all Controllers covered by this report.
 
@@ -434,43 +389,6 @@ Example report showing numbers of agents that reported into the Tiers over perio
 ![](../blob/master/docs/reports/EntityMetrics/6.Nodes.Availability.png?raw=true)
 [Full Size](../blob/master/docs/reports/EntityMetrics/6.Nodes.Availability.png?raw=true)
 
-# 6.Nodes.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Nodes in all Tiers in all APM Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-NodeName | String | Name of Node
-CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
-FromName | String | Name of the Entity making the call
-FromType | String | Type of the Entity making the call
-FromEntityID | Integer | ID of the Entity making the call
-ToName | String | Name of the Entity being called
-ToType | String | Type of the Entity being called
-ToEntityID | Integer | ID of the Entity being called
-ART | Integer | Average Response Time (ms) for this call
-Calls | Integer | Total Calls for this call
-CPM | Integer | Calls per Minute for Entity
-Errors | Integer | Total Errors for Entity 
-EPM | Integer | Errors per Minute for Entity
-ErrorsPercentage | Double | Percentage of Error transactions against the total calls
-From | DateTime | Beginning of time range queried, local time
-To | DateTime | End of time range queried, local time
-FromUtc | DateTime | Beginning of time range queried, UTC time
-ToUtc | DateTime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
-ApplicationID | Integer | ID of the Application
-TierID | Integer | ID of the Tier
-NodeID | Integer | ID of the Node
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
-FromLink | URL | Link to the Entity making the call for this time range
-ToLink | URL | Link to the Entity being called for this time range
-MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
-
 # 7.Backends
 This sheet provides Metric information about all Backends in all APM Applications in all Controllers covered by this report.
 
@@ -532,41 +450,6 @@ Columns | Rows | Values | Filters
  | | | Errors % (Average) | 
  | | | | HasActivity
  | | | | From
-
-# 7.Backends.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Backends in all APM Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-BackendName | String | Name of Backend
-CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
-FromName | String | Name of the Entity making the call
-FromType | String | Type of the Entity making the call
-FromEntityID | Integer | ID of the Entity making the call
-ToName | String | Name of the Entity being called
-ToType | String | Type of the Entity being called
-ToEntityID | Integer | ID of the Entity being called
-ART | Integer | Average Response Time (ms) for this call
-Calls | Integer | Total Calls for this call
-CPM | Integer | Calls per Minute for Entity
-Errors | Integer | Total Errors for Entity 
-EPM | Integer | Errors per Minute for Entity
-ErrorsPercentage | Double | Percentage of Error transactions against the total calls
-From | DateTime | Beginning of time range queried, local time
-To | DateTime | End of time range queried, local time
-FromUtc | DateTime | Beginning of time range queried, UTC time
-ToUtc | DateTime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
-ApplicationID | Integer | ID of the Application
-BackendID | Integer | ID of the Backend
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
-FromLink | URL | Link to the Entity making the call for this time range
-ToLink | URL | Link to the Entity being called for this time range
-MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
 
 # 8.BTs
 This sheet provides Metric information about all Business Transactions in all Tiers in all APM Applications in all Controllers covered by this report.
@@ -631,43 +514,6 @@ Columns | Rows | Values | Filters
  | | | Errors % (Average) | 
  | | | | HasActivity
  | | | | From
-
-# 8.BTs.Activity Flow
-This sheet represents the Grid View of the Flow Map in the Controller for all Business Transactions in all Tiers in all APM Applications in all Controllers covered by this report.
-
-Column | Data Type | Purpose
--- | -- | -- 
-Controller | URL | Controller that was queried
-ApplicationName | String | Name of Application
-TierName | String | Name of Tier
-BTName | String | Name of Business Transaction
-CallType | String | Type of the call between Entities
-CallDirection | String | Direction of the call. Exit – this row represents calls from one Entity to another, Total – this row represents total calls for Entity
-FromName | String | Name of the Entity making the call
-FromType | String | Type of the Entity making the call
-FromEntityID | Integer | ID of the Entity making the call
-ToName | String | Name of the Entity being called
-ToType | String | Type of the Entity being called
-ToEntityID | Integer | ID of the Entity being called
-ART | Integer | Average Response Time (ms) for this call
-Calls | Integer | Total Calls for this call
-CPM | Integer | Calls per Minute for Entity
-Errors | Integer | Total Errors for Entity 
-EPM | Integer | Errors per Minute for Entity
-ErrorsPercentage | Double | Percentage of Error transactions against the total calls
-From | DateTime | Beginning of time range queried, local time
-To | DateTime | End of time range queried, local time
-FromUtc | DateTime | Beginning of time range queried, UTC time
-ToUtc | DateTime | End of time range queried, UTC time
-Duration | Integer | Duration of time range queried, in minutes
-ApplicationID | Integer | ID of the Application
-TierID | Integer | ID of the Tier
-BTID | Integer | ID of the Business Transaction
-ControllerLink | URL | Link to Controller for this time range
-ApplicationLink | URL | Link to Application in Controller for this time range
-FromLink | URL | Link to the Entity making the call for this time range
-ToLink | URL | Link to the Entity being called for this time range
-MetricLink | URL | Link to Metric Browser for all Metrics for this call for this time range
 
 # 9.SEPs
 This sheet provides Metric information about all Service Endpoints in all Tiers in all APM Applications in all Controllers covered by this report.

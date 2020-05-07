@@ -52,6 +52,7 @@ Section | Element | Purpose
  | | [DetectedEntities](#detectedentities-boolean-1) | 
  | | [EntityMetrics](#entitymetrics-boolean) | 
  | | [EntityMetricGraphs](#entitymetricgraphs-boolean) | 
+ | | [Flowmaps](#flowmaps-boolean-1) | 
  | | [EntityDashboards](#entitydashboards-boolean-1) | 
  | | [EntityDetails](#entitydetails-boolean) | 
  | | [Snapshots](#snapshots-boolean-1) | 
@@ -923,6 +924,9 @@ Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
 
 ## EntityMetricGraphs (Boolean)
 Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
+
+## Flowmaps (Boolean)
+Specifies whether to render [Flowmaps](Flowmaps-Report) report.
 
 ## EntityDashboards (Boolean)
 Specifies whether to render [Entity Dashboards](APM-Entity-Dashboards-Report) report.
