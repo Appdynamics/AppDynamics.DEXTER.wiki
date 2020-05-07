@@ -274,6 +274,7 @@ Perform these steps to correct these load errors:
 Report | Image | Purpose
 -- | -- | -- 
 [Snapshots](Snapshots-Report-in-Tableau) | ![](../blob/master/docs/tableau/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
+[Snapshot Exits](Snapshot-Exits-Report-in-Tableau) | ![](../blob/master/docs/tableau/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-Tableau) | ![](../blob/master/docs/tableau/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 
 # Browser Reports
@@ -309,5 +310,5 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Reports on Deployed Licenses and License Keys~~ - completed in 1.2.39.0, removed in 1.2.41.x 
 * ~~Agent availability report~~ - completed in 1.2.39.0
 * ~~Health check details report including assessment of entities metrics and configuration in single document~~ - completed in 1.2.47.0
-* Tableau visual analytics reports, similar to those already available for PowerBI - working on that right now
+* Tableau visual analytics reports, similar to those already available for PowerBI - released some in 20.5.0.0
 * Compare states report - comparing two exports of data and showing differences in Configuration and Performance
