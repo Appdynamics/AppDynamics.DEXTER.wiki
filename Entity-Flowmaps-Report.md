@@ -30,10 +30,6 @@ The data for the report is in the following files:
 ![](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
 [Full Size](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
 
-# Data Schema
-![](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
-[Full Size](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
-
 # Report Contents
 Data | Pivot
 -- | -- 
