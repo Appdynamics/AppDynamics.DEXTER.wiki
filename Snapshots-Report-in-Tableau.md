@@ -4,9 +4,8 @@ Snapshots report (Snapshots.twb) provides information about Snapshots for all Sn
 This Tableau report provides visual exploration tools for navigating the same data as [Snapshots](Snapshots-Report) report.
 
 # Report Contents
-Data(#TODO) | Pivot
---(#TODO) | -- 
-[TODO](#snapshots) |
+Data | Pivot
+-- | -- 
 [Dash 1 - Totals and Frequency](#TODO)(#TODO) | 
 [Snaps 1 - Counts Matrix 1](#TODO) | 
 [Snaps 2 - Counts Matrix 2](#TODO) | 
