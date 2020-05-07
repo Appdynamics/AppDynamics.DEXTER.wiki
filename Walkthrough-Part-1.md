@@ -100,7 +100,7 @@ After DEXTER runs, the reports are available in the user-selected Reports subfol
 
 # Examine What is Detected with the Detected Entities Report
 
-The [Detected Entities](Detected-Entities-Report) report (`Report\DetectedEntities.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) lets you rapidly review the logical model of as many AppDynamics Applications as you want. It helps identify areas to improve involving agent versions, Business Transaction management with rules, and Backend detection.
+The [Detected Entities](Detected-Entities-Report) report (`Report\DetectedEntities.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx`) lets you rapidly review the logical model of as many AppDynamics Applications as you want. It helps identify areas to improve involving agent versions, Business Transaction management with rules, and Backend detection.
 Opening up the Detected Entities report, we are presented with series of sheets, each linked to the _2.Contents_ sheet. The report (below) shows the full logical model of AppDynamics’ APM model: Applications that contain Tiers, Nodes that report to Tiers, detected Backends, Business Transactions (both automatically detected and configured explicitly), detected errors, and so on.
 
 ![Detected Entities TOC](../blob/master/docs/walkthrough/part1/DetectedEntitiesTOC.png?raw=true)
@@ -126,7 +126,7 @@ Now that we’ve identified configuration differences, we can decide if the diff
 # Reviewing Performance Data with Entity Metrics and Entity Metrics Graph Report
 
 Let’s take a look at the core performance data that DEXTER has on the Applications’ logical entities. 
-The [Entity Metrics](Entity-Metrics-Report) report (`Report\EntityMetrics.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) provides a linked table of contents for fast access to all components of the AppDynamics APM logical model. When generating this report, we requested two hours’ worth of data. For each of the entities - Application, Tier, Node, Business Transactions, and so on - the Entity Metrics report provides:
+The [Entity Metrics](Entity-Metrics-Report) report (`Report\EntityMetrics.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx`) provides a linked table of contents for fast access to all components of the AppDynamics APM logical model. When generating this report, we requested two hours’ worth of data. For each of the entities - Application, Tier, Node, Business Transactions, and so on - the Entity Metrics report provides:
 * Average Response Time (ART), Calls per Minute (CPM) and Errors per Minute (EPM) for the entire time range.
 * ART, CPM and EPM for each hour in the time range (here we have two hours).
 * A flow map of the time range.

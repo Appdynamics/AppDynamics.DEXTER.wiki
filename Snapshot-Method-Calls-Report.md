@@ -14,7 +14,7 @@ Snapshot Method Calls report is produced when:
 # Report File Locations
 Snapshot Method Calls report has the following file name:
 
-    Report\CallGraphs.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\CallGraphs.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example:
 

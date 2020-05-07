@@ -9,7 +9,7 @@ Detected SIM Entities report is produced when:
 # Report File Locations
 Detected SIM Entities report has the following file name:
 
-    Report\Entities.SIM.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Entities.SIM.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example:
 

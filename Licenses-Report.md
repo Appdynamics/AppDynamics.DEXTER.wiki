@@ -9,11 +9,11 @@ Licenses report is produced when:
 # Report File Locations
 Licenses report has the following file name:
 
-    Report\Licenses.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Licenses.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example:
 
-    Licenses.demo2Ecommerce.2017091914-2017091916.xlsx
+    Licenses.demo2Ecommerce.2017091914.2.xlsx
 
 # Data File Locations
 The data for the report is in the following files:

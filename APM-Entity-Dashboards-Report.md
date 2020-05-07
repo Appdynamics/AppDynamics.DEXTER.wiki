@@ -10,11 +10,11 @@ APM Entity Dashboards report is produced when:
 # Report File Locations
 Detected APM Entities report has the following file name:
 
-    Report\ApplicationsDashboards.<Job File Name>.<Start Date and Time>-<End Date and Time>.html
+    Report\ApplicationsDashboards.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.html
 
 For example:
     
-    ApplicationsDashboards.APM.demo2Ecommerce.2017091914-2017091916.html
+    ApplicationsDashboards.APM.demo2Ecommerce.2017091914.2.html
 
 # Report Contents
 Data | Pivot

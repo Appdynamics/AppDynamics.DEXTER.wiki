@@ -9,11 +9,11 @@ Detected BIQ Entities report is produced when:
 # Report File Locations
 Detected BIQ Entities report has the following file name:
 
-    Report\Entities.BIQ.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Entities.BIQ.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example:
     
-    Entities.BIQ.demo2Ecommerce.2017091914-2017091916.xlsx
+    Entities.BIQ.demo2Ecommerce.2017091914.2.xlsx
 
 # Data File Locations
 The data for the report is in the following files:

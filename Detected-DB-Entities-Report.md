@@ -9,11 +9,11 @@ Detected DB Entities report is produced when:
 # Report File Locations
 Detected DB Entities report has the following file name:
 
-    Report\Entities.DB.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Entities.DB.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example: 
 
-    Entities.DB.demo1demo2.withSIM.201807202100-201807202110.xlsx
+    Entities.DB.demo2Ecommerce.2017091914.2.xlsx
 
 # Data File Locations
 The data for the report is in the following files:

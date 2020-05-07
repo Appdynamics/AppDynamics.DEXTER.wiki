@@ -7,7 +7,7 @@ In this article, we’ll dig deep into application performance analysis with Sna
 # Investigating Performance Details of Calls with Snapshots Report
 In the Entity Details report (reviewed in Part One), we saw Oracle database slowdowns in the ECommerce application. Let’s learn more about those slowdowns. 
 
-The [Snapshots](Snapshots-Report) report (`Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`) contains information about all Snapshots in a given time range, including:
+The [Snapshots](Snapshots-Report) report (`Report\Snapshots.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx`) contains information about all Snapshots in a given time range, including:
 * Snapshot summary 
 * Segments that Snapshots consist of, representing separate threads and/or executables
 * Exit Calls in all Segments, such as database queries and HTTP calls
@@ -72,7 +72,7 @@ With just a few clicks, here is the same visualization in Tableau:
 
 In AppDynamics APM monitoring, Call Graphs are often the most valuable component of Snapshots. Their detailed method call information is very beneficial for analyzing the performance of application code not directly related to database queries and HTTP calls. 
 
-AppDynamics DEXTER provides a [Snapshot Method Calls](Snapshot-Method-Calls-Report) report (`Report\Snapshots.MethodCallLines<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx`), allowing for aggregate call graph analysis. This added capability is beneficial, as the AppDynamics UI currently focuses on digging into individual snapshots.
+AppDynamics DEXTER provides a [Snapshot Method Calls](Snapshot-Method-Calls-Report) report (`Report\Snapshots.MethodCallLines<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx`), allowing for aggregate call graph analysis. This added capability is beneficial, as the AppDynamics UI currently focuses on digging into individual snapshots.
 
 Our data extraction resulted in a Method Calls report containing 760K call graph elements from 73K snapshots:
 

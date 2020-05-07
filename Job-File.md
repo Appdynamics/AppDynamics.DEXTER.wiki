@@ -285,6 +285,8 @@ CURRENT_HOUR | Beginning of the current hour, local time.<br/> If NOW is 15:32:0
 CURRENT_HOUR_Z | Beginning of the current hour, GMT
 PREVIOUS_HOUR | Beginning of the previous hour, GMT.<br/> If NOW is 15:32:00, CURRENT_HOUR is 14:00:00
 PREVIOUS_HOUR_Z | Beginning of the previous hour, GMT
+DAY_OF_MONTH_# | Specific day of month. # is between 1 and 31. If month has less days, high number means the actual day
+DAY_OF_MONTH_#_Z | Specific day of month, GMT
 
 ### Duration
 Specifies the Duration of time period before or after the DateTime indicating from which point to begin measuring.

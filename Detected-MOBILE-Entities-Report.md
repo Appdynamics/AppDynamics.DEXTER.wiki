@@ -9,11 +9,11 @@ Detected MOBILE Entities report is produced when:
 # Report File Locations
 Detected MOBILE Entities report has the following file name:
 
-    Report\Entities.MOBILE.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Entities.MOBILE.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example:
     
-    Entities.MOBILE.demo2Ecommerce.2017091914-2017091916.xlsx
+    Entities.MOBILE.demo2Ecommerce.2017091914.2.xlsx
 
 # Data File Locations
 The data for the report is in the following files:

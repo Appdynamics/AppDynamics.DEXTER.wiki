@@ -17,11 +17,11 @@ Additionally, if Metadata is extracted via [Input.DetectedEntities](Job-File#det
 # Report File Locations
 Configuration report has the following file name:
 
-    Report\Configuration.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Configuration.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example:
 
-    Configuration.demo2Ecommerce.2017091914-2017091916.xlsx
+    Configuration.demo2Ecommerce.2017091914.2.xlsx
 
 # Data File Locations
 The data for the report is in the following files:

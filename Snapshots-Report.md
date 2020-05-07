@@ -14,7 +14,7 @@ Snapshots report is produced when:
 # Report File Locations
 Snapshots report has the following file name:
 
-    Report\Snapshots.<Job File Name>.<Start Date and Time>-<End Date and Time>.xlsx
+    Report\Snapshots.<Job File Name>.<Start Date and Time in yyyyMMddHHmm>.<Number Of Hours Spanned By Report>.xlsx
 
 For example:
 
