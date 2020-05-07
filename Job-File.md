@@ -926,7 +926,7 @@ Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
 Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
 
 ## Flowmaps (Boolean)
-Specifies whether to render [Flowmaps](Flowmaps-Report) report.
+Specifies whether to render [Entity Flowmaps](Entity Flowmaps-Report) report.
 
 ## EntityDashboards (Boolean)
 Specifies whether to render [Entity Dashboards](APM-Entity-Dashboards-Report) report.
