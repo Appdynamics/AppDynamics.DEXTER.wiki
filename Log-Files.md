@@ -1,6 +1,6 @@
-DEXTER generates bunch of logs in the `\logs` subfolder to the executable
+DEXTER generates bunch of logs in the `\logs` subfolder from where you downloaded and ran your executable from. For example `core-win\logs` or `core-osx-portable\logs`:
 
-There are 3 log files:
+These log files are generated:
 
 Log file | Purpose
 -- | -- 
