@@ -6,6 +6,8 @@ Licenses report is produced when:
 * Report is requested via [Output.Licenses](Job-File#licenses-boolean-1)=`true`
 * Application is [Licensed](License-Validation) for the Health Check report
 
+Example [Job File](Job-File-Examples#example-8---getting-license-information-and-agent-license-usage-usage).
+
 # Report File Locations
 Licenses report has the following file name:
 

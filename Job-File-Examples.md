@@ -7,9 +7,9 @@ Reference | Explanation
 [Example 4 - Multiple Application, Multiple Controllers](#example-4---multiple-application-multiple-controllers) | All APM Applications with regex, multiple Controllers
 [Example 5 - Filtering Which Snapshots to Get](#example-5---filtering-which-snapshots-to-get) | Shows how to use SnapshotSelectionCriteria
 [Example 6 - All Application Types](#example-6---all-application-types) | All Application types
-[Example 7 - Comparing 2 APM Applications](#example-7---comparing-2-apm-applications) | Comparing 2 APM Application Configurations
+[Example 7 - Comparing 2 APM Applications](#example-7---comparing-2-apm-and-2-web-applications) | Comparing 2 APM Application Configurations
 [Example 8 - Getting License Information and Agent License Usage Usage](#example-8---getting-license-information-and-agent-license-usage-usage) | Getting License Information and Agent License Usage Usage
-[Example 9 - Minimum Necessary for Health Check](#example-9-TODO) | Performing Health Check
+[Example 9 - Minimum Necessary for Health Check](#example-9---minimum-necessary-for-health-check) | Performing Health Check
 
 # Example 1 - Single Application
 ECommerce APM Application from demo1 Controller, taking every type of data for 1 hour starting at beginning of past hour and building every kind of report:

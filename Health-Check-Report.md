@@ -11,6 +11,8 @@ Health Check report is produced when:
 * Report is requested via [Output.HealthCheck](Job-File#healthcheck-boolean)=`true`
 * Application is [Licensed](License-Validation) for the Health Check report
 
+Example [Job File](Job-File-Examples#example-9---minimum-necessary-for-health-check).
+
 # Report File Locations
 Entity Metrics report has the following file name:
 
