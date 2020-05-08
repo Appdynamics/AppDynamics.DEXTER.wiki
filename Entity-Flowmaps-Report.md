@@ -95,6 +95,7 @@ FromEntityID | Integer | ID of the Entity making the call
 ToName | String | Name of the Entity being called
 ToType | String | Type of the Entity being called
 ToEntityID | Integer | ID of the Entity being called
+IsCrossApplication | Boolean | Is this call reaching to another Application
 ART | Integer | Average Response Time (ms) for this call
 Calls | Integer | Total Calls for this call
 CPM | Integer | Calls per Minute for Entity
@@ -129,6 +130,7 @@ FromEntityID | Integer | ID of the Entity making the call
 ToName | String | Name of the Entity being called
 ToType | String | Type of the Entity being called
 ToEntityID | Integer | ID of the Entity being called
+IsCrossApplication | Boolean | Is this call reaching to another Application
 ART | Integer | Average Response Time (ms) for this call
 Calls | Integer | Total Calls for this call
 CPM | Integer | Calls per Minute for Entity
@@ -165,6 +167,7 @@ FromEntityID | Integer | ID of the Entity making the call
 ToName | String | Name of the Entity being called
 ToType | String | Type of the Entity being called
 ToEntityID | Integer | ID of the Entity being called
+IsCrossApplication | Boolean | Is this call reaching to another Application
 ART | Integer | Average Response Time (ms) for this call
 Calls | Integer | Total Calls for this call
 CPM | Integer | Calls per Minute for Entity
@@ -201,6 +204,7 @@ FromEntityID | Integer | ID of the Entity making the call
 ToName | String | Name of the Entity being called
 ToType | String | Type of the Entity being called
 ToEntityID | Integer | ID of the Entity being called
+IsCrossApplication | Boolean | Is this call reaching to another Application
 ART | Integer | Average Response Time (ms) for this call
 Calls | Integer | Total Calls for this call
 CPM | Integer | Calls per Minute for Entity
@@ -237,6 +241,7 @@ FromEntityID | Integer | ID of the Entity making the call
 ToName | String | Name of the Entity being called
 ToType | String | Type of the Entity being called
 ToEntityID | Integer | ID of the Entity being called
+IsCrossApplication | Boolean | Is this call reaching to another Application
 ART | Integer | Average Response Time (ms) for this call
 Calls | Integer | Total Calls for this call
 CPM | Integer | Calls per Minute for Entity
