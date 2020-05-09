@@ -19,8 +19,8 @@ Data | Pivot
 [Snaps 10 - Duration Histogram](#snaps-10---duration-histogram) | 
 
 # Dash 1 - Totals and Frequency
-![Report Image](../blob/master/docs/tableau/Snapshots/Dash 1+-+Totals+and+Frequency.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Dash 1+-+Totals+and+Frequency.png?raw=true)
+![Report Image](../blob/master/docs/tableau/Snapshots/Dash+1+-+Totals+and+Frequency.png?raw=true)
+[Full Size](../blob/master/docs/tableau/Snapshots/Dash+1+-+Totals+and+Frequency.png?raw=true)
 
 # Snaps 1 - Counts Matrix 1
 ![Report Image](../blob/master/docs/tableau/Snapshots/Snaps 1 - Counts Matrix 1.png?raw=true)
