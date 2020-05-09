@@ -20,7 +20,7 @@ Data | Pivot
 
 # Dash 1 - Totals and Frequency
 ![Report Image](../blob/master/docs/tableau/Snapshots/Dash%201%20-%20Totals%20and%20Frequency.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Dash+1+-+Totals+and+Frequency.png?raw=true)
+[Full Size](../blob/master/docs/tableau/Snapshots/Dash%201%20-%20Totals%20and%20Frequency.png?raw=true)
 
 # Snaps 1 - Counts Matrix 1
 ![Report Image](../blob/master/docs/tableau/Snapshots/Snaps 1 - Counts Matrix 1.png?raw=true)
