@@ -41,9 +41,9 @@ Section | Element | Purpose
  | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) |  Works with Metrics
  | | [Flowmaps](#flowmaps-boolean) | 
  | | [EntityDashboards](#entitydashboards-boolean) | 
- | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#entitydashboardselectioncriteriatiertype-array-of-strings) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#entitydashboardselectioncriteriabusinesstransactiontype-array-of-strings) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Type](#entitydashboardselectioncriterianodetype-array-of-strings) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Type](#entitydashboardselectioncriteriabackendtype-array-of-strings)
+ | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#entitydashboardselectioncriteriatiertypes-array-of-strings) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#entitydashboardselectioncriteriabusinesstransactiontypes-array-of-strings) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Type](#entitydashboardselectioncriterianodetypes-array-of-strings) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Type](#entitydashboardselectioncriteriabackendtypes-array-of-strings)
  | | [Snapshots](#snapshots-boolean) | 
- | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers) | Works with Snapshots <br/>[Tiers](#snapshotselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#snapshotselectioncriteriatiertype-array-of-strings) <br/>[Business Transactions](#snapshotselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#snapshotselectioncriteriabusinesstransactiontype-array-of-strings) <br/>[User Experience](#snapshotselectioncriteriauserexperiencesetting-boolean) <br/>[Snapshot Type](#snapshotselectioncriteriasnapshottypesetting-boolean)
+ | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers) | Works with Snapshots <br/>[Tiers](#snapshotselectioncriteriatiers-array-of-strings) <br/>[Tier Type](#snapshotselectioncriteriatiertypes-array-of-strings) <br/>[Business Transactions](#snapshotselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Type](#snapshotselectioncriteriabusinesstransactiontypes-array-of-strings) <br/>[User Experience](#snapshotselectioncriteriauserexperiencesetting-boolean) <br/>[Snapshot Type](#snapshotselectioncriteriasnapshottypesetting-boolean)
 [Output](#output-section) | | What reports to produce using input data
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean-1) | 
  | | [Dashboards](#dashboards-boolean-1) | 
@@ -210,19 +210,19 @@ Input section is a JSON object specifying what to extract (Logical Model - Entit
         "EntityDashboards": true,
         "EntityDashboardSelectionCriteria": {
             "Tiers": [],
-            "TierType": [ " All" ],
+            "TierTypes": [ " All" ],
             "BusinessTransactions": [],
-            "BusinessTransactionType": [ " All" ],
+            "BusinessTransactionTypes": [ " All" ],
             "Nodes": [],
-            "NodeType": [ " All" ],
+            "NodeTypes": [ " All" ],
             "Backends": [],
-            "BackendType": [ " All" ]
+            "BackendTypes": [ " All" ]
         },
         "SnapshotSelectionCriteria": {
             "Tiers": [],
-            "TierType": [ " All" ],
+            "TierTypes": [ " All" ],
             "BusinessTransactions": [],
-            "BusinessTransactionType": [ " All" ],
+            "BusinessTransactionTypes": [ " All" ],
             "UserExperience": {
                 "Normal": true, 
                 "Slow": true, 
@@ -578,7 +578,7 @@ Filters screenshot taking to only ones these Tiers.
 
 Regular expressions are supported.
 
-## EntityDashboardSelectionCriteria\TierType (Array of Strings)
+## EntityDashboardSelectionCriteria\TierTypes (Array of Strings)
 Selects which Tier types to include for screnshots.
 
 Empty array `[]` means no Tiers will be processed.
@@ -601,7 +601,7 @@ Valid values:
 For example, to extract just a few types of Tiers, specify this array:
 
 ```
-    "TierType": [
+    "TierTypes": [
       "APP_AGENT",
       "NODEJS_APP_AGENT"
     ]
@@ -617,7 +617,7 @@ Regular expressions are supported.
 * `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
 * `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
 
-## EntityDashboardSelectionCriteria\BusinessTransactionType (Array of Strings)
+## EntityDashboardSelectionCriteria\BusinessTransactionTypes (Array of Strings)
 Selects which Business Transaction types to include for screnshots.
 
 Empty array `[]` means no Business Transactions will be processed.
@@ -657,7 +657,7 @@ Valid values:
 For example, to extract just a few types of Business Transactions, specify this array:
 
 ```
-    "BusinessTransactionType": [
+    "BusinessTransactionTypes": [
       "SERVLET",
       "ASP_DOTNET"
     ]
@@ -668,7 +668,7 @@ Filters screenshot taking to only ones these Nodes.
 
 Regular expressions are supported.
 
-## EntityDashboardSelectionCriteria\NodeType (Array of Strings)
+## EntityDashboardSelectionCriteria\NodeTypes (Array of Strings)
 Selects which Node types to include for screnshots.
 
 Empty array `[]` means no Nodes will be processed.
@@ -691,7 +691,7 @@ Valid values:
 For example, to extract just a few types of Nodes, specify this array:
 
 ```
-    "NodeType": [
+    "NodeTypes": [
       "APP_AGENT",
       "NODEJS_APP_AGENT"
     ]
@@ -702,7 +702,7 @@ Filters screenshot taking to only ones these Backends.
 
 Regular expressions are supported.
 
-## EntityDashboardSelectionCriteria\BackendType (Array of Strings)
+## EntityDashboardSelectionCriteria\BackendTypes (Array of Strings)
 Selects which Backend types to include for screnshots.
 
 Empty array `[]` means no Backends will be processed.
@@ -749,7 +749,7 @@ Valid values:
 For example, to extract just a few types of Backends, specify this array:
 
 ```
-    "BackendType": [
+    "BackendTypes": [
       "HTTP",
       "WEB_SERVICE"
     ]
@@ -773,7 +773,7 @@ Regular expressions are supported.
 * `["ECommerce.*"]` - specifies that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
 * `["Web", "App", "Middle.*"]` – array of settings mixing exact match and Regex match, such as Web, App and Middleware
 
-## SnapshotSelectionCriteria\TierType (Array of Strings)
+## SnapshotSelectionCriteria\TierTypes (Array of Strings)
 Selects which Tier types to include for snapshot extraction.
 
 Empty array `[]` means no Tiers will be processed.
@@ -796,7 +796,7 @@ Valid values:
 For example, to extract just a few types of Tiers, specify this array:
 
 ```
-    "TierType": [
+    "TierTypes": [
       "APP_AGENT",
       "NODEJS_APP_AGENT"
     ]
@@ -812,7 +812,7 @@ Regular expressions are supported.
 * `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
 * `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
 
-## SnapshotSelectionCriteria\BusinessTransactionType (Array of Strings)
+## SnapshotSelectionCriteria\BusinessTransactionTypes (Array of Strings)
 Selects which Business Transaction types to include for snapshot extraction.
 
 Empty array `[]` means no Business Transactions will be processed.
@@ -852,7 +852,7 @@ Valid values:
 For example, to extract just a few types of Business Transactions, specify this array:
 
 ```
-    "BusinessTransactionType": [
+    "BusinessTransactionTypes": [
       "SERVLET",
       "ASP_DOTNET"
     ]
