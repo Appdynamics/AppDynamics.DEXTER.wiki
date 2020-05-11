@@ -1,5 +1,5 @@
 # Overview
-APM Entity Dashboard report shows Flowmap dashboard screenshot about each and every detected Entity in APM applications (Applications, Tiers, Nodes, Business Transactions, Backends, Mapped Backends, Service Endpoints, Errors and Information Points).
+APM Entity Dashboard report shows Flowmap dashboard screenshot about each and every detected Entity in APM applications (Applications, Tiers, Nodes, Business Transactions, Backends).
 
 APM Entity Dashboards report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
