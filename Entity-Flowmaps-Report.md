@@ -1,5 +1,5 @@
 # Overview
-Entity Flowmaps report shows activity flow for allApplications, Tiers, Nodes, Business Transactions and Backends for APM Applications.
+Entity Flowmaps report shows activity flow for all Applications, Tiers, Nodes, Business Transactions and Backends for APM Applications.
 
 Entity Flowmaps report is produced when:
 * Job file included at least one APM application [Target.Type](Job-File#type-string)=`APM`
