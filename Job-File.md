@@ -29,6 +29,7 @@ Section | Element | Purpose
  | | [TimeRange](#timerange) | From and To to specify explicit range of time
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean) | 
  | | [Dashboards](#dashboards-boolean) | 
+ | | [Licenses](#licenses-boolean) | 
  | | [Events](#events-boolean) | 
  | | [EventSelectionCriteria](#eventsselectioncriteria-array-of-strings) | Works with Events
  | | [Configuration](#configuration-boolean) | 
@@ -47,6 +48,7 @@ Section | Element | Purpose
 [Output](#output-section) | | What reports to produce using input data
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean-1) | 
  | | [Dashboards](#dashboards-boolean-1) | 
+ | | [Licenses](#licenses-boolean-1) | 
  | | [Events](#events-boolean-1) | 
  | | [Configuration](#configuration-boolean-1) | 
  | | [DetectedEntities](#detectedentities-boolean-1) | 
@@ -501,6 +503,9 @@ Specifies whether to extract and index Users, Groups, Roles and Permissions for 
 ## Dashboards (Boolean)
 Specifies whether to extract and index Dashboards, Widgets and Time Series used by Widgets for the Controller.
 
+## Licenses (Boolean)
+Specifies whether to extract and index informaiton about global account and license rule configuration and consumption for Controller.
+
 ## Events (Boolean)
 Specifies whether to extract and index Events and Health Rule Violations for All Applications, Controller Notifications and Controller Audit Events.
 
@@ -902,6 +907,9 @@ Specifies whether to render [Users and Permissions](Users-and-Permissions-Report
 
 ## Dashboards (Boolean)
 Specifies whether to render [Dashboards Report](Dashboards-Report) report for Controller Dashboards, Widgets and Time Series used by Widgets.
+
+## Licenses (Boolean)
+Specifies whether to render  [Licenses Reprot](Licenses-Report) report for global account and license rule configuration and consumption for Controller.
 
 ## Events (Boolean)
 Specifies whether to render [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report.
