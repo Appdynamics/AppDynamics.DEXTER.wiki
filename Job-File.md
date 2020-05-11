@@ -909,7 +909,7 @@ Specifies whether to render [Users and Permissions](Users-and-Permissions-Report
 Specifies whether to render [Dashboards Report](Dashboards-Report) report for Controller Dashboards, Widgets and Time Series used by Widgets.
 
 ## Licenses (Boolean)
-Specifies whether to render  [Licenses Reprot](Licenses-Report) report for global account and license rule configuration and consumption for Controller.
+Specifies whether to render  [Licenses Report](Licenses-Report) report for global account and license rule configuration and consumption for Controller.
 
 ## Events (Boolean)
 Specifies whether to render [Events and Health Rule Violations](Events-and-Health-Rule-Violations-Report) report.
