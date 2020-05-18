@@ -57,7 +57,6 @@ Data | Pivot
 [4.Applications](#4applications), [4.Applications.Hourly](#4applicationshourly) | [4.Applications.Pivot](#4applicationspivot)
 [5.Tiers](#5tiers), [5.Tiers.Hourly](#5tiershourly) | [5.Tiers.Pivot](#5tierspivot), [5.Tiers.Availability](#5tiersavailability)
 [6.Nodes](#6nodes), [6.Nodes.Hourly](#6nodeshourly) | [6.Nodes.Pivot](#6nodespivot), [6.Nodes.Availability](#6nodesavailability)
-[6.Nodes.Activity Flow](#6nodesactivity-flow) | 
 [7.Backends](#7backends), [7.Backends.Hourly](#7backendshourly) | [7.Backends.Pivot](#7backendspivot)
 [8.BTs](#8bts), [8.BTs.Hourly](#8btshourly) | [8.BTs.Pivot](#8btspivot)
 [9.SEPs](#9seps), [9.SEPs.Hourly](#9sepshourly) | [9.SEPs.Pivot](#9sepspivot)
