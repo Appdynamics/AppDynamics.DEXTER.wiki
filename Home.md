@@ -176,7 +176,6 @@ Google Sheets can handle these Excel Reports although some displays in Pivots is
 Libre Office struggles with rendering of some tables but it gets full grades for trying. You can easily load CSV files instead.
 
 # Excel Report Descriptions
-
 Report | Image | Purpose
 -- | -- | -- 
 [Detected APM Entities](Detected-APM-Entities-Report) | ![](../blob/master/docs/reports/DetectedEntitiesAPM/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Detected APM Entities](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/cCcpZzUZMns "AppDynamics DEXTER - Detected APM Entities")| Detected APM Entities report shows information about each and every detected Entity (Application, Tier, Node, Business Transaction, Backend, Service Endpoint, Errors and Information Point) in APM Applications
@@ -197,7 +196,7 @@ Report | Image | Purpose
 [Health Check](Health-Check-Report) | ![](../blob/master/docs/reports/HealthCheck/ReportThumbnail.png?raw=true) | The Health Check report provides a health grade of key application configurations
 
 # Power BI Reports
-AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com/), which is a great visual analytics tool that is free for local desktop use on Windows workstations.
+AppDynamics DEXTER includes templates for [Microsoft PowerBI](https://powerbi.microsoft.com), which is a great visual analytics tool that is free for local desktop use on Windows workstations.
 
 ## Using Power BI Templates to Create Reports
 PowerBI report templates are provided with AppDynamics DEXTER in `PowerBITemplates` folder.
@@ -225,7 +224,6 @@ Perform these steps to correct these load errors:
 * Re-run all the queries using `Refresh all data sources` command
 
 ## Power BI Report Descriptions
-
 Report | Image | Purpose
 -- | -- | -- 
 [Detected APM Entities](Detected-APM-Entities-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/DetectedEntitiesAPM/ReportThumbnail.png?raw=true) | Detected Entities report offers interactive visual exploration of detected entity data
@@ -237,10 +235,9 @@ Report | Image | Purpose
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI) | ![](../blob/master/docs/powerbi/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 
 # Tableau Reports
-AppDynamics DEXTER includes templates for [Tableau](https://www.tableau.com/), which is a really powerful visual analytics tool.
+AppDynamics DEXTER includes templates for [Tableau](https://www.tableau.com), which is a really powerful visual analytics tool.
 
 ## Using Tableau Templates to Create Reports
-
 Tableau report templates are provided with AppDynamics DEXTER in `TableauTemplates` folder.
 
 ![Available Tableau Templates](../blob/master/docs/tableau/ListOfAvailableTempates.png?raw=true)
@@ -270,11 +267,11 @@ Perform these steps to correct these load errors:
 * Click `Data\Refresh All Extracts` command
 
 ## Tableau Report Descriptions
-
 Report | Image | Purpose
 -- | -- | -- 
+[Entity Metrics](Entity-Metrics-Report-in-Tableau) | ![](../blob/master/docs/tableau/EntityMetrics/ReportThumbnail.png?raw=true) | Entity Metrics report offers interactive visual exploration of performance metrics
 [Snapshots](Snapshots-Report-in-Tableau) | ![](../blob/master/docs/tableau/Snapshots/ReportThumbnail.png?raw=true) | Snapshots report offers interactive visual exploration of all Snapshot data
-[Snapshot Exits](Snapshot-Exits-Report-in-Tableau) | ![](../blob/master/docs/tableau/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
+[Snapshot Exits](Snapshot-Exits-Report-in-Tableau) | ![](../blob/master/docs/tableau/SnapshotExits/ReportThumbnail.png?raw=true) | Snapshot Exits report offers interactive visual exploration of Snapshot Exit data
 [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-Tableau) | ![](../blob/master/docs/tableau/SnapshotMethodCalls/ReportThumbnail.png?raw=true) | Snapshot Method Calls report offers interactive visual exploration of all Snapshot Call Graphs
 
 # Browser Reports
