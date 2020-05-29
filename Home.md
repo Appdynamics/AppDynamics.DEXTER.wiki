@@ -307,5 +307,5 @@ Here are the things I am planning on adding to future versions of AppDynamics DE
 * ~~Reports on Deployed Licenses and License Keys~~ - completed in 1.2.39.0, removed in 1.2.41.x 
 * ~~Agent availability report~~ - completed in 1.2.39.0
 * ~~Health check details report including assessment of entities metrics and configuration in single document~~ - completed in 1.2.47.0
-* Tableau visual analytics reports, similar to those already available for PowerBI - released some in 20.5.0.0
+* ~~Tableau visual analytics reports, similar to those already available for PowerBI~~ - released some in 20.5.0.0, completed the rest in 20.6.0.0
 * Compare states report - comparing two exports of data and showing differences in Configuration and Performance
