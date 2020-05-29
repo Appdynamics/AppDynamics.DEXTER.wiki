@@ -7,20 +7,20 @@ This Tableau report provides visual exploration tools for navigating the same da
 Data | Pivot
 -- | -- 
 [Dash 1 - Totals and Frequency](#dash-1---totals-and-frequency) | 
-[Exits 1 - Counts Matrix 1](#snaps-1---counts-matrix-1) | 
-[Exits 2 - Counts Matrix 2](#snaps-2---counts-matrix-2) | 
-[Exits 3 - Timeline of Counts](#snaps-3---timeline-of-counts) | 
-[Exits 4 - Gantt of Counts](#snaps-4---gantt-of-counts) | 
-[Exits 5 - Timeline of Durations](#snaps-5---timeline-of-durations) | 
-[Exits 6 - Timeline of Durations 2](#snaps-6---timeline-of-durations-2) | 
-[Exits 7 - Timeline Counts and Durations](#snaps-7---timeline-counts-and-durations) | 
-[Exits 8 - Calls vs Response 1 (All)](#snaps-8---calls-vs-response) | 
-[Exits 8 - Calls vs Response 2 (DB Clause vs Entity)](#snaps-9---pie-duration) | 
-[Exits 8 - Calls vs Response 3 (DB Clause vs Table)](#snaps-10---duration-histogram) | 
-[Exits 8 - Calls vs Response 4 (Web Host vs Entity)](#snaps-11---duration-distribution) | 
-[Exits 9 - Pie Durations](#snaps-11---duration-distribution) | 
-[Exits 10 - Duration Histogram](#snaps-11---duration-distribution) | 
-[Exits 11 - Duration Distribution](#snaps-11---duration-distribution) | 
+[Exits 1 - Counts Matrix 1](#exits-1---counts-matrix-1) | 
+[Exits 2 - Counts Matrix 2](#exits-2---counts-matrix-2) | 
+[Exits 3 - Timeline of Counts](#exits-3---timeline-of-counts) | 
+[Exits 4 - Gantt of Counts](#exits-4---gantt-of-counts) | 
+[Exits 5 - Timeline of Durations](#exits-5---timeline-of-durations) | 
+[Exits 6 - Timeline of Durations 2](#exits-6---timeline-of-durations-2) | 
+[Exits 7 - Timeline Counts and Durations](#exits-7---timeline-counts-and-durations) | 
+[Exits 8 - Calls vs Response 1 (All)](#exits-8---calls-vs-response-1-all) | 
+[Exits 8 - Calls vs Response 2 (DB Clause vs Entity)](#exits-8---calls-vs-response-2-db-clause-vs-entity) | 
+[Exits 8 - Calls vs Response 3 (DB Clause vs Table)](#exits-8---calls-vs-response-3-db-clause-vs-table) | 
+[Exits 8 - Calls vs Response 4 (Web Host vs Entity)](#exits-8---calls-vs-response-4-web-host-vs-entity) | 
+[Exits 9 - Pie Durations](#exits-9---pie-durations) | 
+[Exits 10 - Duration Histogram](#exits-10---duration-histogram) | 
+[Exits 11 - Duration Distribution](#exits-11---duration-distribution) | 
 
 # Dash 1 - Totals and Frequency
 ![Report Image](../blob/master/docs/tableau/SnapshotExits/Dash1-TotalsandFrequency.png?raw=true)
