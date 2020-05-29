@@ -22,8 +22,8 @@ Data | Notes
 [Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics1-App-Graph.png?raw=true)
 
 # Metrics 1 - App - Matrix
-![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics2-App-Matrix.png?raw=true)
-[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics2-App-Matrix.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics1-App-Matrix.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics1-App-Matrix.png?raw=true)
 
 # Metrics 2 - Tier - Graph
 ![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics2-Tier-Graph.png?raw=true)
