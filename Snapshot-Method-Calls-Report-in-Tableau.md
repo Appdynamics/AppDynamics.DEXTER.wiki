@@ -7,15 +7,15 @@ This Tableau report provides visual exploration tools for navigating the same da
 Data | Pivot
 -- | -- 
 [Dash 1 - Totals and Frequency](#dash-1---totals-and-frequency) | 
-[Calls 1 - Counts Matrix 1](#todo) | 
-[Calls 2 - Counts Matrix 2](#todo) | 
-[Calls 3 - Counts Matrix 3](#todo) | 
-[Calls 4 - Durations Matrix 1](#todo) | 
-[Calls 5 - Durations Matrix 2](#todo) | 
-[Calls 6 - Timeline of Counts](#todo) | 
-[Calls 7 - Timeline of Durations](#todo) | 
-[Calls 8 - Timeline Counts and Durations](#todo) | 
-[Calls 9 - Calls vs Response](#todo) | 
+[Calls 1 - Counts Matrix 1](#calls-1---counts-matrix-1) | 
+[Calls 2 - Counts Matrix 2](#calls-2---counts-matrix-2) | 
+[Calls 3 - Counts Matrix 3](#calls-3---counts-matrix-3) | 
+[Calls 4 - Durations Matrix 1](#calls-4---durations-matrix-1) | 
+[Calls 5 - Durations Matrix 2](#calls-5---durations-matrix-2) | 
+[Calls 6 - Timeline of Counts](#calls-6---timeline-of-counts) | 
+[Calls 7 - Timeline of Durations](#calls-7---timeline-of-durations) | 
+[Calls 8 - Timeline Counts and Durations](#calls-8---timeline-counts-and-durations) | 
+[Calls 9 - Calls vs Response](#calls-9---calls-vs-response) | 
 
 # Dash 1 - Totals and Frequency
 ![Report Image](../blob/master/docs/tableau/SnapshotMethodCalls/Dash1-TotalsandFrequency.png?raw=true)
