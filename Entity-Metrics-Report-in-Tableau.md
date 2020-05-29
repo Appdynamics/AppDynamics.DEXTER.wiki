@@ -18,42 +18,42 @@ Data | Notes
 [Metrics 5 - Backend - Matrix](#todo) | 
     
 # Metrics 1 - App - Graph
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics1-App-Graph.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics1-App-Graph.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics1-App-Graph.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics1-App-Graph.png?raw=true)
 
 # Metrics 2 - App - Matrix
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics2-App-Matrix.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics2-App-Matrix.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics2-App-Matrix.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics2-App-Matrix.png?raw=true)
 
 # Metrics 2 - Tier - Graph
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics2-Tier-Graph.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics2-Tier-Graph.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics2-Tier-Graph.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics2-Tier-Graph.png?raw=true)
 
 # Metrics 2 - Tier - Matrix
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics2-Tier-Matrix.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics2-Tier-Matrix.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics2-Tier-Matrix.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics2-Tier-Matrix.png?raw=true)
 
 # Metrics 3 - Node - Graph
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics3-Node-Graph.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics3-Node-Graph.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics3-Node-Graph.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics3-Node-Graph.png?raw=true)
 
 # Metrics 3 - Node - Matrix
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics3-Node-Matrix.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics3-Node-Matrix.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics3-Node-Matrix.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics3-Node-Matrix.png?raw=true)
 
 # Metrics 4 - BT - Graph
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics4-BT-Graph.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics4-BT-Graph.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics4-BT-Graph.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics4-BT-Graph.png?raw=true)
 
 # Metrics 4 - BT - Matrix
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics4-BT-Matrix.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics4-BT-Matrix.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics4-BT-Matrix.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics4-BT-Matrix.png?raw=true)
 
 # Metrics 5 - Backend - Graph
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics5-Backend-Graph.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics5-Backend-Graph.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics5-Backend-Graph.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics5-Backend-Graph.png?raw=true)
 
 # Metrics 5 - Backend - Matrix
-![Report Image](../blob/master/docs/powerbi/EntityMetrics/Metrics5-Backend-Matrix.png?raw=true)
-[Full Size](../blob/master/docs/powerbi/EntityMetrics/Metrics5-Backend-Matrix.png?raw=true)
+![Report Image](../blob/master/docs/tableau/EntityMetrics/Metrics5-Backend-Matrix.png?raw=true)
+[Full Size](../blob/master/docs/tableau/EntityMetrics/Metrics5-Backend-Matrix.png?raw=true)
 

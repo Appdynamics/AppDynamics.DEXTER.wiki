@@ -23,61 +23,61 @@ Data | Pivot
 [Exits 11 - Duration Distribution](#snaps-11---duration-distribution) | 
 
 # Dash 1 - Totals and Frequency
-![Report Image](../blob/master/docs/tableau/Snapshots/Dash1-TotalsandFrequency.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Dash1-TotalsandFrequency.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Dash1-TotalsandFrequency.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Dash1-TotalsandFrequency.png?raw=true)
 
 # Exits 1 - Counts Matrix 1
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits1-CountsMatrix1.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits1-CountsMatrix1.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits1-CountsMatrix1.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits1-CountsMatrix1.png?raw=true)
 
 # Exits 2 - Counts Matrix 2
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits2-CountsMatrix2.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits2-CountsMatrix2.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits2-CountsMatrix2.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits2-CountsMatrix2.png?raw=true)
 
 # Exits 3 - Timeline of Counts
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits3-TimelineofCounts.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits3-TimelineofCounts.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits3-TimelineofCounts.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits3-TimelineofCounts.png?raw=true)
 
 # Exits 4 - Gantt of Counts
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits4-GanttofCounts.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits4-GanttofCounts.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits4-GanttofCounts.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits4-GanttofCounts.png?raw=true)
 
 # Exits 5 - Timeline of Durations
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits5-TimelineofDurations.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits5-TimelineofDurations.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits5-TimelineofDurations.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits5-TimelineofDurations.png?raw=true)
 
 # Exits 6 - Timeline of Durations 2
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits6-TimelineofDurations2.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits6-TimelineofDurations2.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits6-TimelineofDurations2.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits6-TimelineofDurations2.png?raw=true)
 
 # Exits 7 - Timeline Counts and Durations
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits7-TimelineCountsandDurations.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits7-TimelineCountsandDurations.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits7-TimelineCountsandDurations.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits7-TimelineCountsandDurations.png?raw=true)
 
 # Exits 8 - Calls vs Response 1 (All)
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse1(All).png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse1(All).png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse1(All).png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse1(All).png?raw=true)
 
 # Exits 8 - Calls vs Response 2 (DB Clause vs Entity)
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse2(DBClausevsEntity).png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse2(DBClausevsEntity).png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse2(DBClausevsEntity).png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse2(DBClausevsEntity).png?raw=true)
 
 # Exits 8 - Calls vs Response 3 (DB Clause vs Table)
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse3(DBClausevsTable).png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse3(DBClausevsTable).png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse3(DBClausevsTable).png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse3(DBClausevsTable).png?raw=true)
 
 # Exits 8 - Calls vs Response 4 (Web Host vs Entity)
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse4(WebHostvsEntity).png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits8-CallsvsResponse4(WebHostvsEntity).png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse4(WebHostvsEntity).png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits8-CallsvsResponse4(WebHostvsEntity).png?raw=true)
 
 # Exits 9 - Pie Durations
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits9-PieDurations.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits9-PieDurations.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits9-PieDurations.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits9-PieDurations.png?raw=true)
 
 # Exits 10 - Duration Histogram
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits10-DurationHistogram.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits10-DurationHistogram.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits10-DurationHistogram.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits10-DurationHistogram.png?raw=true)
 
 # Exits 11 - Duration Distribution
-![Report Image](../blob/master/docs/tableau/Snapshots/Exits11-DurationDistribution.png?raw=true)
-[Full Size](../blob/master/docs/tableau/Snapshots/Exits11-DurationDistribution.png?raw=true)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits11-DurationDistribution.png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits11-DurationDistribution.png?raw=true)
