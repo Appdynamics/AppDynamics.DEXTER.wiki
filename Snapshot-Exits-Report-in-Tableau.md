@@ -21,6 +21,9 @@ Data | Pivot
 [Exits 9 - Pie Durations](#exits-9---pie-durations) | 
 [Exits 10 - Duration Histogram](#exits-10---duration-histogram) | 
 [Exits 11 - Duration Distribution](#exits-11---duration-distribution) | 
+[Exits 12 - Call Type Matrix 1 (All)](#TODO) | 
+[Exits 12 - Call Type Matrix 2 (DB)](#TODO) | 
+[Exits 12 - Call Type Matrix 3 (Web)](#TODO) | 
 
 # Dash 1 - Totals and Frequency
 ![Report Image](../blob/master/docs/tableau/SnapshotExits/Dash1-TotalsandFrequency.png?raw=true)
@@ -81,3 +84,15 @@ Data | Pivot
 # Exits 11 - Duration Distribution
 ![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits11-DurationDistribution.png?raw=true)
 [Full Size](../blob/master/docs/tableau/SnapshotExits/Exits11-DurationDistribution.png?raw=true)
+
+# Exits 12 - Call Type Matrix 1 (All)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits12-CallTypeMatrix1(All).png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits12-CallTypeMatrix1(All).png?raw=true)
+
+# Exits 12 - Call Type Matrix 2 (DB)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits12-CallTypeMatrix2(DB).png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits12-CallTypeMatrix2(DB).png?raw=true)
+
+# Exits 12 - Call Type Matrix 3 (Web)
+![Report Image](../blob/master/docs/tableau/SnapshotExits/Exits12-CallTypeMatrix3(Web).png?raw=true)
+[Full Size](../blob/master/docs/tableau/SnapshotExits/Exits12-CallTypeMatrix3(Web).png?raw=true)
