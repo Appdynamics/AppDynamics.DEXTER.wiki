@@ -21,9 +21,9 @@ Data | Pivot
 [Exits 9 - Pie Durations](#exits-9---pie-durations) | 
 [Exits 10 - Duration Histogram](#exits-10---duration-histogram) | 
 [Exits 11 - Duration Distribution](#exits-11---duration-distribution) | 
-[Exits 12 - Call Type Matrix 1 (All)](#TODO) | 
-[Exits 12 - Call Type Matrix 2 (DB)](#TODO) | 
-[Exits 12 - Call Type Matrix 3 (Web)](#TODO) | 
+[Exits 12 - Call Type Matrix 1 (All)](#exits-12---call-type-matrix-1-all) | 
+[Exits 12 - Call Type Matrix 2 (DB)](#exits-12---call-type-matrix-2-db) | 
+[Exits 12 - Call Type Matrix 3 (Web)](#exits-12---call-type-matrix-3-web) | 
 
 # Dash 1 - Totals and Frequency
 ![Report Image](../blob/master/docs/tableau/SnapshotExits/Dash1-TotalsandFrequency.png?raw=true)
