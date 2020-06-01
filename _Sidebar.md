@@ -41,6 +41,7 @@
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-PowerBI)
   * [Detected DB Entities](Detected-DB-Entities-Report-in-PowerBI)
 * [Tableau Reports](Home#tableau-reports)
+  * [Entity Metrics](Entity-Metrics-Report-in-Tableau)
   * [Snapshots](Snapshots-Report-in-Tableau)
   * [Snapshot Exits](Snapshot-Exits-Report-in-Tableau)
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report-in-Tableau)
