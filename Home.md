@@ -109,7 +109,7 @@ To counteract it, remove "com.apple.quarantine" attribute from the downloaded ZI
 
 `xattr -d com.apple.quarantine AppDynamics.DEXTER.*.zip`
 
-### Set Execute Permissions on Mac
+#### Set Execute Permissions on Mac
 After extracting the binaries, you must mark `AppDynamics.Dexter` as executable by running the following command:
 
 `chmod 755 AppDynamics.Dexter`
