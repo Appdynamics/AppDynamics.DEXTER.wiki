@@ -6,7 +6,7 @@ APM Entity Dashboards report is produced when:
 * Metadata is extracted via [Input.DetectedEntities](Job-File#detectedentities-boolean)=`true`
 * Screenshots are extracted via [Input.EntityDashboards](Job-File#entitydashboards-boolean)=`true`
 * Report is requested via [Output.EntityDashboards](Job-File#entitydashboards-boolean-1)=`true`
-* Chrome is installed on the machine running the job
+* Chrome is installed on the machine running the extraction
 
 # Report File Locations
 Detected APM Entities report has the following file name:
