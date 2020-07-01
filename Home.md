@@ -57,7 +57,7 @@ Only AppDynamics authentication is supported. LDAP or SAML credentials can not b
 
 The account must have at least READ-level access to the APM Applications and other components that you need. 
 
-For Configuration, Controller Settings and User RBAC inventory reports, you will need Account Owner higher-level permissions to retrieve that data. 
+For Configuration, Controller Settings and User RBAC inventory reports, you will need Account Owner higher-level permissions to retrieve that data.
 
 If the user you choose does not have required rights, AppDynamics DEXTER will simply not render those reports but should continue to run.
 
@@ -190,6 +190,7 @@ Report | Image | Purpose
 [Entity Details](Entity-Details-Report) | ![](../blob/master/docs/reports/EntityDetails/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Entity Details](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/gcIa9D55ZfM "AppDynamics DEXTER - Entity Details") | Entity Details report provides summary view into all activity that affected this Entity, including Timeline view
 [Snapshots](Snapshots-Report) | ![](../blob/master/docs/reports/Snapshots/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Snapshots](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/O6Uh6SKFZvY "AppDynamics DEXTER - Snapshots") | Snapshots report provides information about Snapshots, Segments, Exit Calls, traversed Service Endpoints and Business Data for all Snapshots
 [Snapshot Method Calls](Snapshot-Method-Calls-Report) | ![](../blob/master/docs/reports/SnapshotMethodCalls/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Snapshot Method Calls](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/05gRnDrfxOg "AppDynamics DEXTER - Snapshot Method Calls") | Snapshot Method Calls report provides information about Snapshot Call Graphs for all Snapshots
+[Individual Snapshots](Individual-Snapshots-Report) | ![](../blob/master/docs/reports/Snapshots/ReportThumbnail.png?raw=true) | Individual Snapshots report provides information about single Snapshot
 [Configuration](Configuration-Report) | ![](../blob/master/docs/reports/Configuration/ReportThumbnail.png?raw=true)<br/>Click to View Video<br/>[![AppDynamics DEXTER - Configuration](../blob/master/docs/video/VideoThumbnail.png?raw=true)](https://youtu.be/U4C0o2dFDXo "AppDynamics DEXTER - Configuration")  | Configuration report provides information about Controller Settings and Application configuration, as well as comparison between each of the rules in all Applications
 [Users and Permissions](Users-and-Permissions-Report) | ![](../blob/master/docs/reports/UsersGroupsRolesPermissions/ReportThumbnail.png?raw=true) | Users, Groups, Roles and Permissions report shows information about each and every security entity (User, Group, Role and Permission) and their relationship in Controller
 [Dashboards](Dashboards-Report) | ![](../blob/master/docs/reports/Dashboards/ReportThumbnail.png?raw=true) | Dashboards report provides information about Dashboard, their Widgets and Time Series in Controller

@@ -44,7 +44,10 @@ ECommerce APM Application from demo1 Controller, taking every type of data for 1
         "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
+        "MetricsSelectionCriteria": {
+            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles" ],
+            "IncludeHourAndMinuteDetail": true
+        },
         "Flowmaps": true,
         "EntityDashboards": true,
         "EntityDashboardSelectionCriteria": {
@@ -63,6 +66,7 @@ ECommerce APM Application from demo1 Controller, taking every type of data for 1
             "TierTypes": [ "All" ],
             "BusinessTransactions": [],
             "BusinessTransactionTypes": [ "All" ],
+            "RequestIDs": [],
             "UserExperience": {
                 "Normal": true,
                 "Slow": true,
@@ -89,6 +93,7 @@ ECommerce APM Application from demo1 Controller, taking every type of data for 1
         "EntityDashboards": true,
         "EntityDetails": true,
         "Snapshots": true,
+        "IndividualSnapshots": false,
         "FlameGraphs": true,
         "ApplicationSummary": true
     }
@@ -136,7 +141,10 @@ ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taki
         "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
+        "MetricsSelectionCriteria": {
+            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles" ],
+            "IncludeHourAndMinuteDetail": true
+        },
         "Flowmaps": true,
         "EntityDashboards": true,
         "EntityDashboardSelectionCriteria": {
@@ -155,6 +163,7 @@ ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taki
             "TierTypes": [ "All" ],
             "BusinessTransactions": [],
             "BusinessTransactionTypes": [ "All" ],
+            "RequestIDs": [],
             "UserExperience": {
                 "Normal": true,
                 "Slow": true,
@@ -181,6 +190,7 @@ ECommerce and ECommerce-Fulfillment APM Applications from demo1 Controller, taki
         "EntityDashboards": true,
         "EntityDetails": true,
         "Snapshots": true,
+        "IndividualSnapshots": false,
         "FlameGraphs": true,
         "ApplicationSummary": true
     }
@@ -220,7 +230,10 @@ All APM Applications from demo1 Controller, taking every type of data out and bu
         "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
+        "MetricsSelectionCriteria": {
+            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles" ],
+            "IncludeHourAndMinuteDetail": true
+        },
         "Flowmaps": true,
         "EntityDashboards": true,
         "EntityDashboardSelectionCriteria": {
@@ -239,6 +252,7 @@ All APM Applications from demo1 Controller, taking every type of data out and bu
             "TierTypes": [ "All" ],
             "BusinessTransactions": [],
             "BusinessTransactionTypes": [ "All" ],
+            "RequestIDs": [],
             "UserExperience": {
                 "Normal": true,
                 "Slow": true,
@@ -265,6 +279,7 @@ All APM Applications from demo1 Controller, taking every type of data out and bu
         "EntityDashboards": true,
         "EntityDetails": true,
         "Snapshots": true,
+        "IndividualSnapshots": false,
         "FlameGraphs": true,
         "ApplicationSummary": true
     }
@@ -312,7 +327,10 @@ All Applications from demo1 and demo2 Controllers, taking every type of data out
         "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
+        "MetricsSelectionCriteria": {
+            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles" ],
+            "IncludeHourAndMinuteDetail": true
+        },
         "Flowmaps": true,
         "EntityDashboards": true,
         "EntityDashboardSelectionCriteria": {
@@ -331,6 +349,7 @@ All Applications from demo1 and demo2 Controllers, taking every type of data out
             "TierTypes": [ "All" ],
             "BusinessTransactions": [],
             "BusinessTransactionTypes": [ "All" ],
+            "RequestIDs": [],
             "UserExperience": {
                 "Normal": true,
                 "Slow": true,
@@ -357,6 +376,7 @@ All Applications from demo1 and demo2 Controllers, taking every type of data out
         "EntityDashboards": true,
         "EntityDetails": true,
         "Snapshots": true,
+        "IndividualSnapshots": false,
         "FlameGraphs": true,
         "ApplicationSummary": true
     }
@@ -403,6 +423,7 @@ Use the following example to retrieve only Snapshots that match the following cr
                  "Web-List-.*", 
                  "Async-Svc.SendEmailActivityService" ],
             "BusinessTransactionTypes": [ "ASP_DOTNET", "WCF" ],
+            "RequestIDs": [],
             "UserExperience": {
                 "Normal": false,
                 "Slow": true,
@@ -499,7 +520,10 @@ Extracting all Application Types, not just APM:
         "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "BusinessTransactionPercentiles" ],
+        "MetricsSelectionCriteria": {
+            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles" ],
+            "IncludeHourAndMinuteDetail": true
+        },
         "Flowmaps": true,
         "Snapshots": true,
         "EntityDashboards": true,
@@ -519,6 +543,7 @@ Extracting all Application Types, not just APM:
             "TierTypes": [ "All" ],
             "BusinessTransactions": [],
             "BusinessTransactionTypes": [ "All" ],
+            "RequestIDs": [],
             "UserExperience": {
                 "Normal": true,
                 "Slow": true,
@@ -545,6 +570,7 @@ Extracting all Application Types, not just APM:
         "EntityDashboards": true,
         "EntityDetails": true,
         "Snapshots": true,
+        "IndividualSnapshots": false,
         "FlameGraphs": true,
         "ApplicationSummary": true
     }
@@ -644,7 +670,10 @@ ECommerce APM Applications from demo1 and demo2 Controllers, producing full cont
         "Licenses": true,
         "DetectedEntities": true,
         "Metrics": true,
-        "MetricsSelectionCriteria": [ "AgentStats"]
+        "MetricsSelectionCriteria": {
+            "MetricSets": [ "AgentStats" ],
+            "IncludeHourAndMinuteDetail": true
+        },
     },
     "Output": {
         "DetectedEntities": true,
@@ -668,16 +697,19 @@ ECommerce APM Application from demo1 Controller, taking only the items necessary
         },
         "Configuration": true,
         "Metrics": true,
-        "MetricsSelectionCriteria":
-        [
-            "TransactionApplication",
-            "TransactionTier",
-            "TransactionNode",
-            "TransactionBackend",
-            "TransactionBT",
-            "TransactionSEP",
-            "TransactionError"
-        ],
+        "MetricsSelectionCriteria": {
+            "MetricSets":
+            [
+                "TransactionApplication",
+                "TransactionTier",
+                "TransactionNode",
+                "TransactionBackend",
+                "TransactionBT",
+                "TransactionSEP",
+                "TransactionError"
+            ],
+            "IncludeHourAndMinuteDetail": true
+        },
         "DetectedEntities": true
     },
     "Output":
@@ -699,5 +731,3 @@ ECommerce APM Application from demo1 Controller, taking only the items necessary
     ]
 }
 ```
-
-
