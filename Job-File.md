@@ -39,12 +39,12 @@ Section | Element | Purpose
  | | [ConfigurationComparisonReferenceDB](#configurationcomparisonreferencedbcontroller-and-configurationcomparisonreferencedbapplication-string) | Works with Configuration
  | | [DetectedEntities](#detectedentities-boolean) | 
  | | [Metrics](#metrics-boolean) | 
- | | [MetricsSelectionCriteria](#metricsselectioncriteria-array-of-strings) |  Works with Metrics
+ | | [MetricsSelectionCriteria](#metricsselectioncriteria) |  Works with [MetricsSets](#metricssets-array-of-strings) and [IncludeHourAndMinuteDetail](#includehourandminutedetail-boolean)
  | | [Flowmaps](#flowmaps-boolean) | 
  | | [EntityDashboards](#entitydashboards-boolean) | 
  | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Types](#entitydashboardselectioncriteriatiertypes-array-of-strings) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Types](#entitydashboardselectioncriteriabusinesstransactiontypes-array-of-strings) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Types](#entitydashboardselectioncriterianodetypes-array-of-strings) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Types](#entitydashboardselectioncriteriabackendtypes-array-of-strings)
  | | [Snapshots](#snapshots-boolean) | 
- | | [SnapshotSelectionCriteria](#snapshotselectioncriteriatiers) | Works with Snapshots <br/>[Tiers](#snapshotselectioncriteriatiers-array-of-strings) <br/>[Tier Types](#snapshotselectioncriteriatiertypes-array-of-strings) <br/>[Business Transactions](#snapshotselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Types](#snapshotselectioncriteriabusinesstransactiontypes-array-of-strings) <br/>[User Experience](#snapshotselectioncriteriauserexperiencesetting-boolean) <br/>[Snapshot Type](#snapshotselectioncriteriasnapshottypesetting-boolean)
+ | | [SnapshotSelectionCriteria](#snapshotselectioncriteria) | Works with Snapshots <br/>[Tiers](#snapshotselectioncriteriatiers-array-of-strings) <br/>[Tier Types](#snapshotselectioncriteriatiertypes-array-of-strings) <br/>[Business Transactions](#snapshotselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Types](#snapshotselectioncriteriabusinesstransactiontypes-array-of-strings) <br/>[User Experience](#snapshotselectioncriteriauserexperiencesetting-boolean) <br/>[Snapshot Type](#snapshotselectioncriteriasnapshottypesetting-boolean)
 [Output](#output-section) | | What reports to produce using input data
  | | [UsersGroupsRolesPermissions](#usersgroupsrolespermissions-boolean-1) | 
  | | [Dashboards](#dashboards-boolean-1) | 
@@ -206,7 +206,10 @@ Input section is a JSON object specifying what to extract (Logical Model - Entit
         "ConfigurationComparisonReferenceDB": { "Controller": "", "Application": "" },
         "DetectedEntities": true,
         "Metrics": true,
-        "MetricsSelectionCriteria": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "JVMStats", "BusinessTransactionPercentiles" ],
+        "MetricsSelectionCriteria": {
+            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles" ],
+            "IncludeHourAndMinuteDetail": true
+        },
         "Flowmaps": true,
         "Snapshots": true,
         "EntityDashboards": true,
@@ -562,12 +565,18 @@ Specified whether to extract and index summary and detail metrics for all APM En
 
 Used in conjunction with MetricsSelectionCriteria.
 
-## MetricsSelectionCriteria (Array of Strings)
+## MetricsSelectionCriteria
+Provides filtering abilities for the metric extraction.
+
+### MetricSets (Array of Strings)
 Selects which sets of metrics export for APM Entities.
 
 Empty array `[]` means no metrics will be extracted.
 
 Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". See [Metric Sets](Metric-Sets) for details on how to add your own metrics and customize graphs.
+
+### IncludeHourAndMinuteDetail (Boolean)
+Specifies whether to extract granular metric detail.
 
 ## Flowmaps (Boolean)
 Specifies whether to extract and index flow maps for APM Entities (Application, Tier, Node, Business Transaction and Backend).
@@ -578,12 +587,12 @@ Specifies whether to take screenshots of the main screen for APM Entities (Appli
 ## EntityDashboardSelectionCriteria
 Provides filtering abilities for the taking screenshots of dashboards.
 
-## EntityDashboardSelectionCriteria\Tiers (Array of Strings)
+### EntityDashboardSelectionCriteria\Tiers (Array of Strings)
 Filters screenshot taking to only ones these Tiers.
 
 Regular expressions are supported.
 
-## EntityDashboardSelectionCriteria\TierTypes (Array of Strings)
+### EntityDashboardSelectionCriteria\TierTypes (Array of Strings)
 Selects which Tier types to include for screnshots.
 
 Empty array `[]` means no Tiers will be processed.
@@ -612,7 +621,7 @@ For example, to extract just a few types of Tiers, specify this array:
     ]
 ```
 
-## EntityDashboardSelectionCriteria\BusinessTransactions (Array of Strings)
+### EntityDashboardSelectionCriteria\BusinessTransactions (Array of Strings)
 Filters screenshot taking to only ones these Business Transactions.
 
 Regular expressions are supported.
@@ -622,7 +631,7 @@ Regular expressions are supported.
 * `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
 * `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
 
-## EntityDashboardSelectionCriteria\BusinessTransactionTypes (Array of Strings)
+### EntityDashboardSelectionCriteria\BusinessTransactionTypes (Array of Strings)
 Selects which Business Transaction types to include for screnshots.
 
 Empty array `[]` means no Business Transactions will be processed.
@@ -668,12 +677,12 @@ For example, to extract just a few types of Business Transactions, specify this 
     ]
 ```
 
-## EntityDashboardSelectionCriteria\Nodes (Array of Strings)
+### EntityDashboardSelectionCriteria\Nodes (Array of Strings)
 Filters screenshot taking to only ones these Nodes.
 
 Regular expressions are supported.
 
-## EntityDashboardSelectionCriteria\NodeTypes (Array of Strings)
+### EntityDashboardSelectionCriteria\NodeTypes (Array of Strings)
 Selects which Node types to include for screnshots.
 
 Empty array `[]` means no Nodes will be processed.
@@ -702,12 +711,12 @@ For example, to extract just a few types of Nodes, specify this array:
     ]
 ```
 
-## EntityDashboardSelectionCriteria\Backends (Array of Strings)
+### EntityDashboardSelectionCriteria\Backends (Array of Strings)
 Filters screenshot taking to only ones these Backends.
 
 Regular expressions are supported.
 
-## EntityDashboardSelectionCriteria\BackendTypes (Array of Strings)
+### EntityDashboardSelectionCriteria\BackendTypes (Array of Strings)
 Selects which Backend types to include for screnshots.
 
 Empty array `[]` means no Backends will be processed.
@@ -768,7 +777,7 @@ Used in conjunction with all settings in SnapshotSelectionCriteria.
 ## SnapshotSelectionCriteria
 Provides filtering abilities for the snapshot extraction.
 
-## SnapshotSelectionCriteria\Tiers (Array of Strings)
+### SnapshotSelectionCriteria\Tiers (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Tiers.
 
 Regular expressions are supported.
@@ -778,7 +787,7 @@ Regular expressions are supported.
 * `["ECommerce.*"]` - specifies that any Tiers that match specified Regex will match, such as ECommerce and ECommerce-Inventory
 * `["Web", "App", "Middle.*"]` – array of settings mixing exact match and Regex match, such as Web, App and Middleware
 
-## SnapshotSelectionCriteria\TierTypes (Array of Strings)
+### SnapshotSelectionCriteria\TierTypes (Array of Strings)
 Selects which Tier types to include for snapshot extraction.
 
 Empty array `[]` means no Tiers will be processed.
@@ -807,7 +816,7 @@ For example, to extract just a few types of Tiers, specify this array:
     ]
 ```
 
-## SnapshotSelectionCriteria\BusinessTransactions (Array of Strings)
+### SnapshotSelectionCriteria\BusinessTransactions (Array of Strings)
 Filters Snapshots to be extracted to only ones originating from these Business Transactions.
 
 Regular expressions are supported.
@@ -817,7 +826,7 @@ Regular expressions are supported.
 * `["Web-.*"]` – specified that any Business Transactions that match specified Regex will match
 * `["Web.*", "SomeService", "XYX.*"]` – array of settings mixing exact match and Regex match
 
-## SnapshotSelectionCriteria\BusinessTransactionTypes (Array of Strings)
+### SnapshotSelectionCriteria\BusinessTransactionTypes (Array of Strings)
 Selects which Business Transaction types to include for snapshot extraction.
 
 Empty array `[]` means no Business Transactions will be processed.
@@ -863,7 +872,12 @@ For example, to extract just a few types of Business Transactions, specify this 
     ]
 ```
 
-## SnapshotSelectionCriteria\UserExperience\[Setting] (Boolean)
+### SnapshotSelectionCriteria\RequestIDs (Array of Strings)
+Selects which Business Transaction snapshots identified by the RequestID GUID to extract.
+
+Empty array `[]` means all Business Transactions will be processed.
+
+### SnapshotSelectionCriteria\UserExperience\[Setting] (Boolean)
 Contains settings for filtering by Snapshot User Experience:
 
 * Normal
@@ -872,7 +886,7 @@ Contains settings for filtering by Snapshot User Experience:
 * Stall
 * Error
 
-## SnapshotSelectionCriteria\SnapshotType\[Setting] (Boolean)
+### SnapshotSelectionCriteria\SnapshotType\[Setting] (Boolean)
 Contains settings for filtering by Snapshot Type:
 
 * Full
@@ -944,6 +958,11 @@ Specifies whether to render [Entity Details](Entity-Details-Report) report for E
 
 ## Snapshots (Boolean)
 Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method Calls](Snapshot-Method-Calls-Report) reports.
+
+## IndividualSnapshots (Boolean)
+Specifies whether to render [Individual Snapshot](Individual-Snapshot-Report) report for Snapshots specified in [SnapshotSelectionCriteria\RequestIDs](#TODO).
+
+Also see 
 
 ## FlameGraphs (Boolean)
 Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for APM Applications, Tiers, Nodes and Business Transactions.
