@@ -11,7 +11,7 @@ Individual Snapshot report is produced when:
 OR
 
 * Previous Extract is available
-* Application is invoked with the [--request-ids and --report-folder](Command-Line-Parameters#TODO)
+* Application is invoked with the [--request-ids and --report-folder](Command-Line-Parameters#-i---request-ids-individual-snapshots-mandatory-array-of-strings)
 
 # Report File Locations
 Individual Snapshot report has the following file name:

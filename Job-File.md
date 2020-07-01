@@ -39,7 +39,7 @@ Section | Element | Purpose
  | | [ConfigurationComparisonReferenceDB](#configurationcomparisonreferencedbcontroller-and-configurationcomparisonreferencedbapplication-string) | Works with Configuration
  | | [DetectedEntities](#detectedentities-boolean) | 
  | | [Metrics](#metrics-boolean) | 
- | | [MetricsSelectionCriteria](#metricsselectioncriteria) |  Works with [MetricsSets](#metricssets-array-of-strings) and [IncludeHourAndMinuteDetail](#includehourandminutedetail-boolean)
+ | | [MetricsSelectionCriteria](#metricsselectioncriteria) |  Works with [MetricsSets](#metricsets-array-of-strings) and [IncludeHourAndMinuteDetail](#includehourandminutedetail-boolean-boolean)
  | | [Flowmaps](#flowmaps-boolean) | 
  | | [EntityDashboards](#entitydashboards-boolean) | 
  | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Types](#entitydashboardselectioncriteriatiertypes-array-of-strings) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Types](#entitydashboardselectioncriteriabusinesstransactiontypes-array-of-strings) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Types](#entitydashboardselectioncriterianodetypes-array-of-strings) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Types](#entitydashboardselectioncriteriabackendtypes-array-of-strings)
@@ -962,7 +962,7 @@ Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method 
 ## IndividualSnapshots (Boolean)
 Specifies whether to render [Individual Snapshot](Individual-Snapshot-Report) report for Snapshots specified in [SnapshotSelectionCriteria\RequestIDs](#TODO).
 
-Also see 
+Works on the [SnapshotSelectionCriteria\RequestIDs](#snapshotselectioncriteriarequestids-array-of-strings) or on list of requests specified in [--request-ids and --report-folder](Command-Line-Parameters#-i---request-ids-individual-snapshots-mandatory-array-of-strings)
 
 ## FlameGraphs (Boolean)
 Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for APM Applications, Tiers, Nodes and Business Transactions.

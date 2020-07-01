@@ -29,7 +29,7 @@
   * [Entity Details](Entity-Details-Report) 
   * [Snapshots](Snapshots-Report)
   * [Snapshot Method Calls](Snapshot-Method-Calls-Report)
-  * [Individual Snapshots](Individual-Snapshots-Report)
+  * [Individual Snapshot](Individual-Snapshot-Report)
   * [Users and Permissions](Users-and-Permissions-Report)
   * [Dashboards](Dashboards-Report)
   * [Health Check](Health-Check-Report)

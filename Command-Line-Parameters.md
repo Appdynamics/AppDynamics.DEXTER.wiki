@@ -54,6 +54,7 @@ The values can be in quotes.
 For example:
 
 `-i 9c50d18e-27e6-47ed-8aeb-9088bacdad92`
+
 `-i "9c50d18e-27e6-47ed-8aeb-9088bacdad92"`
 
 Specifies that snapshot with ID 9c50d18e-27e6-47ed-8aeb-9088bacdad92 should be extracted from list of snapshots and rendered as [Individual Snapshot](Individual-Snapshot-Report) report.
