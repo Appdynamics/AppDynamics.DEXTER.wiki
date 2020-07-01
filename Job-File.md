@@ -961,9 +961,9 @@ Specifies whether to render [Entity Details](Entity-Details-Report) report for E
 Specifies whether to render [Snapshots](Snapshots-Report) and [Snapshots Method Calls](Snapshot-Method-Calls-Report) reports.
 
 ## IndividualSnapshots (Boolean)
-Specifies whether to render [Individual Snapshot](Individual-Snapshot-Report) report for Snapshots specified in [SnapshotSelectionCriteria\RequestIDs](#snapshotselectioncriteriarequestids-array-of-strings).
+Specifies whether to render [Individual Snapshot](Individual-Snapshot-Report) report.
 
-Works on the [SnapshotSelectionCriteria\RequestIDs](#snapshotselectioncriteriarequestids-array-of-strings) or on list of requests specified in [--request-ids and --report-folder](Command-Line-Parameters#-i---request-ids-individual-snapshots-mandatory-array-of-strings)
+Works on the [SnapshotSelectionCriteria\RequestIDs](#snapshotselectioncriteriarequestids-array-of-strings) or on list of requests specified in [--request-ids and --report-folder](Command-Line-Parameters#-i---request-ids-individual-snapshots-mandatory-array-of-strings) command line.
 
 ## FlameGraphs (Boolean)
 Specifies whether to render [Flame Graphs and Flame Charts](Flame-Graph-Report) reports for APM Applications, Tiers, Nodes and Business Transactions.
