@@ -211,6 +211,35 @@ InstallTime | DateTime | Datetime of the installation
 LastStartTime | DateTime | Datetime of last agent start
 IsDisabled | Boolean | Whether the agent is disabled. Never seen it true. Not sure if used.
 IsMonitoringDisabled | Boolean | Whether the agent monitoring is disabled. Never seen it true. Not sure if used.
+WebHostContainerType | String | Type of the executable host (Tomcat, JBoss, WebLogic)
+CloudHostType | String | Type of the Cloud (AWS, Azure, GCP)
+CloudRegion | String | Region of the Cloud
+ContainerRuntimeType | String | Type of the container runtime (Pivotal, Kubernetes)
+HeapInitialSizeMB | Integer | Value of Xms in Megabytes. Java Agents only
+HeapMaxSizeMB | Integer | Value of Xmx in Megabytes. Java Agents only
+HeapYoungInitialSizeMB | Integer |  Value of Xmn or XX:NewSize in Megabytes. Java Agents only
+HeapYoungMaxSizeMB | Integer | Value of XX:MaxNewSize in Megabytes. Java Agents Only
+ClassPath | String | Value of java.class.path JVM property. Java Agents Only
+ClassVersion | String | Value of java.class.version JVM property. Java Agents Only
+Home | String | Value of java.class.home JVM property. Java Agents Only
+RuntimeName | String | Value of java.runtime.name JVM property for Java Agent or Common Language Runtime for .NET Agent
+RuntimeVersion | String | Value of java.runtime.version JVM property for Java Agent or version of CLR for .NET Agent
+Vendor | String | Value of java.vendor JVM property for Java Agent or Microsoft for .NET Agent
+VendorVersion | String | Value of java.vendor.version JVM property. Java Agents Only
+Version | String | Value of java.version JVM property for Java Agent or version of .NET Framework for .NET Agent
+VMInfo | String | Value of java.vm.info JVM property. Java Agents Only
+VMName | String | Value of java.vm.name JVM property. Java Agents Only
+VMVendor | String | Value of java.vm.vendor JVM property for Java Agent or Microsoft for .NET Agent
+VMVersion | String | Value of java.vm.version JVM property for Java Agent or 2.0, 3.0, 3.5, 4.0 or 5.0 for .NET Agent
+OSArchitecture | String | Value of os.arch JVM property for Java Agent PROCESSOR_ARCHITECTURE environment variable
+OSName | String | Value of os.name JVM property for Java Agent, Windows if dotnet-os-ver agent property contains that for .NET Agent or OS environment variable
+OSVersion | String | Value of os.version JVM property for Java Agent or dotnet-os-ver agent property for .NET Agent
+OSComputerName | String | Value of COMPUTERNAME, HOSTNAME or HOST_NAME environment variable
+OSProcessorType | String | Value of PROCESSOR_IDENTIFIER environment variable
+OSProcessorRevision | String | Value of PROCESSOR_REVISION environment variable
+OSNumberOfProcs | Integer | Value of NUMBER_OF_PROCESSORS environment variable
+UserName | String | Value of process-identity agent property for .NET Agent, USER or USERNAME environment variable
+Domain | String | Value of DOMAIN or USERDOMAIN environment variable
 NumStartupOptions | Integer | Number of JVM startup options for this node
 NumProperties | Integer | Number of JVM options for this node
 NumEnvVariables | Integer | Number of environment variables for this node
