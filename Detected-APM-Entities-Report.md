@@ -364,8 +364,8 @@ Columns | Rows | Values | Filters
 
 Example report showing Java and .NET nodes by their version:
 
-![](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Runtime.Version?raw=true)
-[Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Runtime.Version?raw=true)
+![](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Runtime.Version.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Runtime.Version.png?raw=true)
 
 # 8.Node Startup Options
 This sheet provides information about all startup options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
