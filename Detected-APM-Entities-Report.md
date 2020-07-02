@@ -52,7 +52,7 @@ Data | Pivot
 [4.Applications.All](#4applicationsall) | 
 [5.Applications.APM](#5applicationsapm) | 
 [6.Tiers](#6tiers) | [6.Tiers.Type](#6tierstype)
-[7.Nodes](#7nodes) | [7.Nodes.Type.AppAgent](#7nodestypeappagent), [7.Nodes.Type.MachineAgent](#7nodestypemachineagent)
+[7.Nodes](#7nodes) | [7.Nodes.Type.AppAgent](#7nodestypeappagent), [7.Nodes.Type.MachineAgent](#7nodestypemachineagent), [7.Nodes.Host.Type](#7nodeshosttype), [7.Nodes.Heap.Size](#7nodesheapsize), [7.Nodes.Runtime.Version](#7nodesruntimeversion)
 [8.Node Startup Options](#8node-startup-options) | [8.Node Startup Options.Type](#8node-startup-optionstype), [8.Node Startup Options.Location](#8node-startup-optionslocation)
 [8.Node VM Properties](#8node-vm-properties) | [8.Node VM Properties.Type](#8node-vm-propertiestype), [8.Node VM Properties.Location](#8node-vm-propertieslocation)
 [8.Node Env Variables](#8node-env-variables) | [8.Node Env Variables.Type](#8node-env-variablestype), [8.Node Env Variables.Location](#8node-env-variableslocation)
@@ -297,6 +297,75 @@ Example report showing Application with Machine Agents of various ages:
 
 ![](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Type.MachineAgent.png?raw=true)
 [Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Type.MachineAgent.png?raw=true)
+
+# 7.Nodes.Host.Type
+This sheet uses data in 7.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of APM Agents by Cloud Host, Region and Container type.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ AgentType | | | 
+ | | CloudHostType | | 
+ | | CloudRegion | | 
+ | | ContainerRuntimeType | | 
+ | | WebHostContainerType | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | NodeName | | 
+ | | | NodeName (Count) | 
+ | | | | AgentPresent
+
+Example report showing :
+
+![](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Host.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Host.Type.png?raw=true)
+
+# 7.Nodes.Heap.Size
+This sheet uses data in 7.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of Java Min and Max Heap Size for Java Agents only.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | NodeName | | 
+ | | | HeapInitialSizeMB (Average) | 
+ | | | HeapMaxSizeMB (Average) | 
+ | | | | AgentPresent
+ | | | | HeapInitialSizeMB
+ | | | | HeapMaxSizeMB
+
+Example report showing Java nodes in application with their heap sizes:
+
+![](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Heap.Size.png?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Heap.Size.png?raw=true)
+
+# 7.Nodes.Runtime.Version
+This sheet uses data in 7.Nodes sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of JVMs and CLR versions by VM Name and Vendor.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | VMName | | 
+ | | VMVendor | | 
+ | | Version | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | TierName | | 
+ | | NodeName | | 
+ | | | NodeName (Count) | 
+ | | | | AgentPresent
+ | | | | AgentType
+
+Example report showing Java and .NET nodes by their version:
+
+![](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Runtime.Version?raw=true)
+[Full Size](../blob/master/docs/reports/DetectedEntitiesAPM/7.Nodes.Runtime.Version?raw=true)
 
 # 8.Node Startup Options
 This sheet provides information about all startup options for Nodes in all Tiers in all Applications in all Controllers covered by this report.
