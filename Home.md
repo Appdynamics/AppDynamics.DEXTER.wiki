@@ -107,7 +107,7 @@ NOTE: If you are running on Mac Catalina, the Gatekeeper application will compla
 
 To counteract it, remove "com.apple.quarantine" attribute from the downloaded ZIP file **before extracting it** by running the following command:
 
-`xattr -d com.apple.quarantine AppDynamics.DEXTER.*.zip`
+`xattr -d com.apple.quarantine AppDynamics.DEXTER*.zip`
 
 #### Set Execute Permissions on Mac
 After extracting the binaries, you must mark `AppDynamics.Dexter` as executable by running the following command:
