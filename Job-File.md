@@ -539,22 +539,22 @@ Health Rule violations, Controller Audit and Controller Notifications events are
 Specifies whether to extract and index configuration (BT rules, Backend rules, Data Collectors for APM, Web Page Rules for Web, and so on).
 
 ## ConfigurationComparisonReferenceAPM\Controller and ConfigurationComparisonReferenceAPM\Application (String)
-Specifies which APM Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
+Specifies which APM Application to use as reference during configuration comparison. This Application must also be specified as a valid Target.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
 ## ConfigurationComparisonReferenceWEB\Controller and ConfigurationComparisonReferenceWEB\Application (String)
-Specifies which WEB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
+Specifies which WEB Application to use as reference during configuration comparison. This Application must also be specified as a valid Target.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
 ## ConfigurationComparisonReferenceMOBILE\Controller and ConfigurationComparisonReferenceMOBILE\Application (String)
-Specifies which MOBILE Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
+Specifies which MOBILE Application to use as reference during configuration comparison. This Application must also specified as a valid Target.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
 ## ConfigurationComparisonReferenceDB\Controller and ConfigurationComparisonReferenceDB\Application (String)
-Specifies which DB Application to use as reference during configuration comparison. This Application must also be specified in Input criteria.
+Specifies which DB Application to use as reference during configuration comparison. This Application must also be specified as a valid Target.
 
 If Controller and Application are blank, then configuration comparison is performed against a blank template application.
 
