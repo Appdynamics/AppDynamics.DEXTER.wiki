@@ -1,5 +1,7 @@
 If your Controller is behind some sort of proxy, you may need to configure those settings.
 
+How you do so differs between type of .NET Framework and OS.
+
 # .NET Full Framework on Windows
 Proxy settings are stored in `net472\AppDynamics.Dexter.exe.config`.
 
