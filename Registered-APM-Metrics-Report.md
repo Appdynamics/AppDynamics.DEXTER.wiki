@@ -101,10 +101,37 @@ ApplicationID | Integer | ID of Application in Controller
 ParentApplicationID | Integer | ID of Parent Application. Used by MOBILE Applications
 
 # 5.Metrics.Summary
-TODO
+This sheet lists numbers of metrics under top level part of hierarchy for all Applications.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+MetricPrefix | String | First segment of the metric path
+NumAll | Integer | Number of metrics registered under this MetricPrefix, total
+NumActivity | Integer | Number of metrics registered under this MetricPrefix with activity
+NumNoActivity | Integer | Number of metrics registered under this MetricPrefix without activity
+ApplicationID | Integer | ID of Application in Controller
+MetricsListLink | Hyperlink | Link to the Metrics List report for this Application
 
 # 5.Metrics.Summary.Type
-TODO
+This sheet uses data in 5.Metrics.Summary sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | MetricPrefix | | 
+ | | | All (Sum) | 
+ | | | Activity (Sum) | 
+ | | | NoActivity (Sum) | 
+
+Example report:
+
+![](../blob/master/docs/reports/RegisteredMetricsAPM/5.Metrics.Summary.Type?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/5.Metrics.Summary.Type?raw=true)
 
 # 6.Metrics
 TODO
