@@ -208,9 +208,15 @@ Input section is a JSON object specifying what to extract (Logical Model - Entit
         "DetectedEntities": true,
         "Metrics": true,
         "MetricsSelectionCriteria": {
-            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles" ],
+            "MetricSets": [ "TransactionApplication", "TransactionTier", "TransactionNode", "TransactionBackend", "TransactionBT", "TransactionSEP", "TransactionError", "TransactionIP", "AgentStats", "OSHardware", "CLRStats", "IISStats", "IISReqCounts", "IISReqPerf", "JVMStats", "JMXDBConnStats", "JMXWebContainerStats", "BusinessTransactionPercentiles", 
+            "BIQMetric", "BIQBizJourney",
+            "DBKPI", "DBServerStats", "DBIO", "DBEngineStats",
+            "WEBTransactionApplication", "WEBTransactionPage", "WEBTransactionAJAX", "WEBTransactionVirtualPage",
+            "MOBILETransactionApplication", "MOBILETransactionNetworkRequest",
+            "SIMHardware" ],
             "IncludeHourAndMinuteDetail": true
         },
+        "MetricsList": true,
         "Flowmaps": true,
         "Snapshots": true,
         "EntityDashboards": true,
@@ -579,6 +585,9 @@ Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". 
 ### IncludeHourAndMinuteDetail (Boolean)
 Specifies whether to extract granular metric detail.
 
+## MetricsList
+Specifies whether to extract and index list of registered and reporting metrics for APM Applications.
+
 ## Flowmaps (Boolean)
 Specifies whether to extract and index flow maps for APM Entities (Application, Tier, Node, Business Transaction and Backend).
 
@@ -907,6 +916,7 @@ Output section is a JSON object specifying what reports to render (logical model
         "DetectedEntities": true,
         "EntityMetrics": true,
         "EntityMetricGraphs": true,
+        "MetricsList": true,
         "Flowmaps": true,
         "EntityDashboards": true,
         "EntityDetails": true,
@@ -947,6 +957,9 @@ Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
 
 ## EntityMetricGraphs (Boolean)
 Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
+
+## MetricsList
+Specifies whether to render [Registered APM Metrics](Registered-APM-Metrics-Report) report for APM Applications.
 
 ## Flowmaps (Boolean)
 Specifies whether to render [Entity Flowmaps](Entity-Flowmaps-Report) report.
