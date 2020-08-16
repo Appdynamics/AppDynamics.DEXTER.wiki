@@ -40,6 +40,7 @@ Section | Element | Purpose
  | | [DetectedEntities](#detectedentities-boolean) | 
  | | [Metrics](#metrics-boolean) | 
  | | [MetricsSelectionCriteria](#metricsselectioncriteria) |  Works with [MetricsSets](#metricsets-array-of-strings) and [IncludeHourAndMinuteDetail](#includehourandminutedetail-boolean)
+ | | [MetricsList](#metricslist-boolean) | 
  | | [Flowmaps](#flowmaps-boolean) | 
  | | [EntityDashboards](#entitydashboards-boolean) | 
  | | [EntityDashboardSelectionCriteria](#entitydashboardselectioncriteria) | Works with EntityDashboards <br/>[Tiers](#entitydashboardselectioncriteriatiers-array-of-strings) <br/>[Tier Types](#entitydashboardselectioncriteriatiertypes-array-of-strings) <br/>[Business Transactions](#entitydashboardselectioncriteriabusinesstransactions-array-of-strings) <br/>[Business Transaction Types](#entitydashboardselectioncriteriabusinesstransactiontypes-array-of-strings) <br/>[Nodes](#entitydashboardselectioncriterianodes-array-of-strings) <br/>[Node Types](#entitydashboardselectioncriterianodetypes-array-of-strings) <br/>[Backends](#entitydashboardselectioncriteriabackends-array-of-strings) <br/>[Backend Types](#entitydashboardselectioncriteriabackendtypes-array-of-strings)
@@ -54,6 +55,7 @@ Section | Element | Purpose
  | | [DetectedEntities](#detectedentities-boolean-1) | 
  | | [EntityMetrics](#entitymetrics-boolean) | 
  | | [EntityMetricGraphs](#entitymetricgraphs-boolean) | 
+ | | [MetricsList](#metricslist-boolean-1) | 
  | | [Flowmaps](#flowmaps-boolean-1) | 
  | | [EntityDashboards](#entitydashboards-boolean-1) | 
  | | [EntityDetails](#entitydetails-boolean) | 
@@ -585,7 +587,7 @@ Metric sets are defined in EntityMetricsExtractMapping.csv, column "MetricSet". 
 ### IncludeHourAndMinuteDetail (Boolean)
 Specifies whether to extract granular metric detail.
 
-## MetricsList
+## MetricsList (Boolean)
 Specifies whether to extract and index list of registered and reporting metrics for APM Applications.
 
 ## Flowmaps (Boolean)
@@ -958,7 +960,7 @@ Specifies whether to render [Entity Metrics](Entity-Metrics-Report) report.
 ## EntityMetricGraphs (Boolean)
 Specifies whether to render [Entity Metrics Graphs](Entity-Metric-Graphs-Report) report.
 
-## MetricsList
+## MetricsList (Boolean)
 Specifies whether to render [Registered APM Metrics](Registered-APM-Metrics-Report) report for APM Applications.
 
 ## Flowmaps (Boolean)
