@@ -33,8 +33,8 @@ Phase | Step | Purpose
  | | [ExtractBIQEntities (25)](#extractbiqentities-25) | 
  | | [ExtractAPMMetrics (30)](#extractapmmetrics-30) | 
  | | [ExtractSIMMetrics (31)](#extractsimmetrics-31) | 
- | | [ExtractDBMetrics (32)](#extractdbmetrics-30) | 
- | | [ExtractWEBMetrics (33)](#extractwebmetrics-30) | 
+ | | [ExtractDBMetrics (32)](#extractdbmetrics-32) | 
+ | | [ExtractWEBMetrics (33)](#extractwebmetrics-33) | 
  | | [ExtractMOBILEMetrics (34)](#extractmobilemetrics-34) | 
  | | [ExtractBIQMetrics (35)](#extractbiqmetrics-35) | 
  | | [ExtractAPMMetricsList (36)](#extractapmmetricslist-36) | 
@@ -63,8 +63,13 @@ Phase | Step | Purpose
  | | [IndexBIQConfiguration (75)](#indexbiqconfiguration-75) | 
  | | [IndexApplicationConfigurationDifferences (76)](#IndexApplicationConfigurationDifferences-76) | 
  | | [IndexAPMMetrics (80)](#indexapmmetrics-80) | 
- | | [IndexAPMFlowmaps (81)](#indexapmflowmaps-81) | 
- | | [IndexAPMSnapshots (82)](#indexapmsnapshots-82) | 
+ | | [IndexSIMMetrics (81)](#indexsimmetrics-81) | 
+ | | [IndexDBMetrics (82)](#indexdbmetrics-82) | 
+ | | [IndexWEBMetrics (83)](#indexwebmetrics-83) | 
+ | | [IndexMOBILEMetrics (84)](#indexmobilemetrics-84) | 
+ | | [IndexBIQMetrics (85)](#indexbiqmetrics-85) | 
+ | | [IndexAPMFlowmaps (88)](#indexapmflowmaps-88) | 
+ | | [IndexAPMSnapshots (89)](#indexapmsnapshots-89) | 
  | | [IndexControllerHealthCheck (90)](#indexcontrollerhealthcheck-90) | 
  | | [IndexAPMHealthCheck (91)](#indexapmhealthcheck-91) | 
 [Report](#report-phase) | | Excel and Flame Graph are generated using CSV files
@@ -81,13 +86,16 @@ Phase | Step | Purpose
  | | [ReportBIQEntities (115)](#reportbiqentities-115) | 
  | | [ReportAPMMetrics (120)](#reportapmmetrics-120) | 
  | | [ReportAPMMetricGraphs (121)](#reportapmmetricgraphs-121) | 
+ | | [ReportAPMFlowmaps (122)](#reportapmflowmaps-122) | 
+ | | [ReportAPMMetricsList (125)](#reportapmmetricslist-125) | 
  | | [ReportAPMSnapshots (130)](#reportapmsnapshots-130) | 
  | | [ReportAPMSnapshotsMethodCallLines (131)](#reportapmsnapshotsmethodcalllines-131) | 
  | | [ReportAPMFlameGraphs (132)](#reportapmflamegraphs-132) | 
- | | [ReportAPMEntityDetails (133)](#reportapmentitydetails-133) | 
+ | | [ReportAPMEntityDetails (135)](#reportapmentitydetails-135) | 
  | | [ReportHealthCheck (140)](#reporthealthcheck-140) | 
  | | [ReportAPMApplicationSummary (141)](#reportapmapplicationsummary-141) | 
  | | [ReportAPMEntityDashboardScreenshots (150)](#reportapmentitydashboardscreenshots-150) |
+ | | [ReportAPMIndividualSnapshots (160)](#reportapmindividualsnapshots-160) |
 [End](#end-phase) | | End phase
  | | [Done](#done-500) | Successful completion
  | | [Error](#error--1) | Error completion
@@ -752,7 +760,61 @@ Runs only for applications of Type="APM".
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
-## IndexAPMFlowmaps (81)
+## IndexSIMMetrics (81)
+Converts Metric data for all SIM Machines into CSV format.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="SIM".
+
+Runs parallel with 2 threads.
+
+## IndexDBMetrics (82)
+Converts Metric data for all DB Collectors into CSV format.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="DB".
+
+Runs sequential.
+
+## IndexWEBMetrics (83)
+Converts Metric data for all WEB Entities into CSV format.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="WEB".
+
+Runs parallel with 1 thread per entity type, 5 threads total.
+
+## IndexMOBILEMetrics (84)
+Converts Metric data for all MOBILE Entities into CSV format.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="MOBILE".
+
+Runs parallel with 1 thread per entity type, 2 threads total.
+
+## IndexBIQMetrics (85)
+Converts Metric data for all BIQ Entities into CSV format.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="BIQ".
+
+Runs parallel with 1 thread per entity type, 2 threads total.
+
+## IndexAPMMetricsList (86)
+Converts list of metrics in APM application into CSV format.
+
+Runs only if Input\MetricsList=true.
+
+Runs only for applications of Type="APM".
+
+Runs sequential.
+
+## IndexAPMFlowmaps (88)
 Converts Flowmap data for all APM Entities into CSV format.
 
 Runs only if Input\Flowmaps=true.
@@ -761,7 +823,7 @@ Runs only for applications of Type="APM".
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
-## IndexAPMSnapshots (82)
+## IndexAPMSnapshots (89)
 Converts Snapshot data (Segments, Exits, Backends, Business Data Collectors, Errors, Service Endpoints, Method Calls) for all Snapshots into CSV format, enriching data along the way.
 
 Runs only if Input\Snapshot=true.
@@ -878,6 +940,20 @@ Runs only if Input\Metrics=true and Output\EntityMetricGraphs=true
 
 Runs parallel with 1 thread per entity type, 8 threads total.
 
+## ReportAPMFlowmaps (122)
+Creates [Entity Flowmaps](Entity-Flowmaps-Report) report for all Flowmaps in each Application of Type="APM".
+
+Runs only if Input\Flowmaps=true and Output\Flowmaps=true.
+
+Runs sequentially on 1 thread.
+
+## ReportAPMMetricsList (125)
+Creates [Registered APM Metrics](Registered-APM-Metrics-Report) report in each Application of Type="APM".
+
+Runs only if Input\MetricsList=true and Output\MetricsList=true.
+
+Runs parallel for all APM applications to the max degree of parallelism supported by your system.
+
 ## ReportAPMSnapshots (130)
 Creates [Snapshots](Snapshots-Report) report for all APM Applications, including Snapshot, Segment, Exit Call, Service Endpoint, Business Data and Error data.
 
@@ -899,7 +975,7 @@ Runs only if Input\Snapshots=true and Output\FlameGraphs=true
 
 Runs parallel with 1 thread per entity type, 5 threads total.
 
-## ReportAPMEntityDetails (133)
+## ReportAPMEntityDetails (135)
 Creates [Entity Details](Entity-Details-Report) Report for each Entity in each APM Application.
 
 Runs only if (Input\Flowmaps=true or Input\Metrics=true or Input\Snapshots or Input\Events=true) and Output\EntityDetails=true.
@@ -924,6 +1000,11 @@ Runs sequentially on 1 thread.
 Creates [Entity Dashboards](APM-Entity-Dashboards-Report) Report.
 
 Runs only if Input\EntityDashboards=true and Output\EntityDashboards=true
+
+Runs sequentially on 1 thread.
+
+## ReportAPMIndividualSnapshots (160)
+Creates [Individual Snapshot](Individual-Snapshot-Report) Report.
 
 Runs sequentially on 1 thread.
 
