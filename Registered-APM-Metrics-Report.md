@@ -31,7 +31,7 @@ The data for the report is in the following files:
 * Report\ENT\controllers.csv
 * Report\METRLISTAPM\metricslist.csv
 * Report\METRLISTAPM\metricssummary.csv (Full list)
-* Report\<Controller>\<Application>\METRLIST\metricslist.csv (List for specific application)
+* Report\\<Controller>\\<Application>\METRLIST\metricslist.csv (List for specific application)
 
 # Report Contents
 Data | Pivot
@@ -40,7 +40,7 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Applications.All](#4applicationsall) | 
-[5.Metrics.Summary](#55metricssummary) | [5.Metrics.Summary.Type](#5metricssummarytype)
+[5.Metrics.Summary](#5metricssummary) | [5.Metrics.Summary.Type](#5metricssummarytype)
 [6.Metrics](#6metrics) | [6.Metrics.Type](#6metricstype), [6.Metrics.BT](#6metricsbt), [6.Metrics.Tier](#6metricstier), [6.Metrics.Node](#6metricsnode)
 
 # 1.Parameters
