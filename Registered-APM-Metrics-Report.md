@@ -40,8 +40,8 @@ Data | Pivot
 [2.Contents](#2contents) | 
 [3.Controllers](#3controllers) | 
 [4.Applications.All](#4applicationsall) | 
-[5.Metrics.Summary](#TODO) | [5.Metrics.Summary.Type](#TODO)
-[6.Metrics](#TODO) | [6.Metrics.Type](#TODO), [6.Metrics.BT](#TODO), [6.Metrics.Tier](#TODO), [6.Metrics.Node](#TODO)
+[5.Metrics.Summary](#55metricssummary) | [5.Metrics.Summary.Type](#5metricssummarytype)
+[6.Metrics](#6metrics) | [6.Metrics.Type](#6metricstype), [6.Metrics.BT](#6metricsbt), [6.Metrics.Tier](#6metricstier), [6.Metrics.Node](#6metricsnode)
 
 # 1.Parameters
 This sheet describes the parameters of the extraction and reporting job that produced this report.
