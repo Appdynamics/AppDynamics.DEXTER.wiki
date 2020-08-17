@@ -130,8 +130,8 @@ Columns | Rows | Values | Filters
 
 Example report:
 
-![](../blob/master/docs/reports/RegisteredMetricsAPM/5.Metrics.Summary.Type?raw=true)
-[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/5.Metrics.Summary.Type?raw=true)
+![](../blob/master/docs/reports/RegisteredMetricsAPM/5.Metrics.Summary.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/5.Metrics.Summary.Type.png?raw=true)
 
 # 6.Metrics
 This sheet lists metrics in single APM Application.
@@ -200,8 +200,8 @@ Columns | Rows | Values | Filters
 
 Example report:
 
-![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Type?raw=true)
-[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Type?raw=true)
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Type.png?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Type.png?raw=true)
 
 # 6.Metrics.BT
 This sheet uses data in 6.Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -218,8 +218,8 @@ Columns | Rows | Values | Filters
 
 Example report:
 
-![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.BT?raw=true)
-[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.BT?raw=true)
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.BT.png?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.BT.png?raw=true)
 
 # 6.Metrics.Tier
 This sheet uses data in 6.Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -236,8 +236,8 @@ Columns | Rows | Values | Filters
 
 Example report:
 
-![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Tier?raw=true)
-[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Tier?raw=true)
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Tier.png?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Tier.png?raw=true)
 
 # 6.Metrics.Node
 This sheet uses data in 6.Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
@@ -254,5 +254,5 @@ Columns | Rows | Values | Filters
 
 Example report:
 
-![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Node?raw=true)
-[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Node?raw=true)
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Node.png?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Node.png?raw=true)
