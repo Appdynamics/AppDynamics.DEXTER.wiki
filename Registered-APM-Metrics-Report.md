@@ -117,7 +117,7 @@ MetricsListLink | Hyperlink | Link to the Metrics List report for this Applicati
 # 5.Metrics.Summary.Type
 This sheet uses data in 5.Metrics.Summary sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
 
-Default configuration provides breakdown of APM Agents by AgentType in all Controllers, Applications and Tiers.
+Default configuration provides sums of the detected metrics by the first segment of the metric path.
 
 Columns | Rows | Values | Filters
 -- | -- | -- | --
@@ -134,16 +134,125 @@ Example report:
 [Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/5.Metrics.Summary.Type?raw=true)
 
 # 6.Metrics
-TODO
+This sheet lists metrics in single APM Application.
+
+Column | Data Type | Purpose
+-- | -- | -- 
+Controller | URL | Controller that was queried
+ApplicationName | String | Name of Application
+TierName | String | Name of Tier that registered this metric
+TierAgentType | String | Type of APM Agent for Tier that registered this metric
+NodeName | String | Name of Node that registered this metric
+NodeAgentType | String | Type of APM Agent for Node that registered this metric
+BTName | String | Name of Business Transaction that registered this metric
+BTType | String | Type of Business Transaction that registered this metric
+SEPName | String | Name of Service Endpoint that registered this metric
+SEPType | String | Type of Service Endpoint that registered this metric
+IPName | String | Name of Information Point that registered this metric
+IPType | String | Type of Information Point (Java, .NET) that registered this metric
+BackendName | String | Name of Backend that registered this metric
+BackendType | String | Type of Backend that registered this metric
+ErrorName | String | Name of Error that registered this metric
+ErrorType | String | Type of error (Error, Exception, HTTP)
+EntityName | String | Name of Entity that registered this metric
+EntityType | String | Type Entity that registered this metric
+MetricName | String | Name of the metric
+NumSegments | Integer | Number of segments in the metric path
+HasActivity	| Boolean | True if the metric has activity in the last hour of the reporting interval
+Segment 1..22 | String | Individual segment of the metric path, up to 22 deep
+MetricPath | String | Full path of the metric
+ApplicationID | Integer | ID of Application in Controller
+TierID | Integer | ID of Tier in Application
+NodeID | Integer | ID of APM Agent in Application
+BTID | Integer | ID of Business Transaction in Application
+SEPID | Integer | ID of Service Endpoint in Application
+BackendID | Integer | ID of Backend in Application
+ErrorID | Integer | ID of Error in Application
+IPID | Integer | ID of Information Point in Application
+EntityID | Integer | ID of Entity in Application
+MetricID | Integer | ID of Metric in Application
 
 # 6.Metrics.Type
-TODO
+This sheet uses data in 6.Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides for metric drilldown up to 10 segments deep.
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | HasActivity | | | 
+ | | Controller | | 
+ | | ApplicationName | | 
+ | | Segment1 | | 
+ | | --//-- | | 
+ | | Segment10 | | 
+ | | | All (Sum) | 
+ | | | Activity (Sum) | 
+ | | | NoActivity (Sum) | 
+ | | | | NumSegments
+ | | | | EntityName
+ | | | | EntityType
+ | | | | TierName
+ | | | | TierAgentType
+ | | | | BTName
+ | | | | BTType
+ | | | | BackendName
+ | | | | BackendType
+
+Example report:
+
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Type?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Type?raw=true)
 
 # 6.Metrics.BT
-TODO
+This sheet uses data in 6.Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides for summary of registered metrics for the types of Business Transactions:
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | HasActivity | | | 
+ | | BTType | | 
+ | | BTName | | 
+ | | | MetricID (Count) | 
+ | | | | NumSegments
+
+Example report:
+
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.BT?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.BT?raw=true)
 
 # 6.Metrics.Tier
-TODO
+This sheet uses data in 6.Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides for summary of registered metrics for the types of Tiers:
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | HasActivity | | | 
+ | | TierAgentType | | 
+ | | TierName | | 
+ | | | MetricID (Count) | 
+ | | | | NumSegments
+
+Example report:
+
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Tier?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Tier?raw=true)
 
 # 6.Metrics.Node
-TODO
+This sheet uses data in 6.Metrics sheet as source for pivot table to enable summary reporting and ad-hoc drill-down.
+
+Default configuration provides for summary of registered metrics for the types of Nodes:
+
+Columns | Rows | Values | Filters
+-- | -- | -- | --
+ | HasActivity | | | 
+ | | NodeAgentType | | 
+ | | NodeName | | 
+ | | | MetricID (Count) | 
+ | | | | NumSegments
+
+Example report:
+
+![](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Node?raw=true)
+[Full Size](../blob/master/docs/reports/RegisteredMetricsAPM/6.Metrics.Node?raw=true)
