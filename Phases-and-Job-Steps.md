@@ -32,9 +32,15 @@ Phase | Step | Purpose
  | | [ExtractMOBILEEntities (24)](#extractmobileentities-24) | 
  | | [ExtractBIQEntities (25)](#extractbiqentities-25) | 
  | | [ExtractAPMMetrics (30)](#extractapmmetrics-30) | 
- | | [ExtractAPMFlowmaps (31)](#extractapmflowmaps-31) | 
- | | [ExtractAPMEntityDashboardScreenshots (32)](#extractapmentitydashboardscreenshots-32) | 
- | | [ExtractAPMSnapshots (33)](#extractapmsnapshots-33) | 
+ | | [ExtractSIMMetrics (31)](#extractsimmetrics-31) | 
+ | | [ExtractDBMetrics (32)](#extractdbmetrics-30) | 
+ | | [ExtractWEBMetrics (33)](#extractwebmetrics-30) | 
+ | | [ExtractMOBILEMetrics (34)](#extractmobilemetrics-34) | 
+ | | [ExtractBIQMetrics (35)](#extractbiqmetrics-35) | 
+ | | [ExtractAPMMetricsList (36)](#extractapmmetricslist-36) | 
+ | | [ExtractAPMFlowmaps (40)](#extractapmflowmaps-40) | 
+ | | [ExtractAPMEntityDashboardScreenshots (42)](#extractapmentitydashboardscreenshots-42) | 
+ | | [ExtractAPMSnapshots (43)](#extractapmsnapshots-43) | 
 [Index](#index-phase) | | Data is converted into data warehouse format (CSV files)
  | | [IndexControllerVersionAndApplications (50)](#indexcontrollerversionandapplications-50) | 
  | | [IndexControllerConfiguration (51)](#indexcontrollerconfiguration-51) | 
@@ -460,7 +466,83 @@ REST API used:
 
     controller/rest/applications/{0}/metric-data
 
-## ExtractAPMFlowmaps (31)
+## ExtractSIMMetrics (31)
+Extracts metric values for SIM entities.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="SIM".
+
+Runs parallel with 1 thread per entity type, 2 threads total.
+
+REST API used:
+
+    controller/rest/applications/{0}/metric-data
+
+## ExtractDBMetrics (32)
+Extracts metric values for DB entities.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="DB".
+
+Runs sequential.
+
+REST API used:
+
+    controller/rest/applications/{0}/metric-data
+
+## ExtractWEBMetrics (33)
+Extracts metric values for WEB entities.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="WEB".
+
+Runs parallel with 1 thread per entity type, 5 threads total.
+
+REST API used:
+
+    controller/rest/applications/{0}/metric-data
+
+## ExtractMOBILEMetrics (34)
+Extracts metric values for MOBILE entities.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="MOBILE".
+
+Runs parallel with 1 thread per entity type, 2 threads total.
+
+REST API used:
+
+    controller/rest/applications/{0}/metric-data
+
+## ExtractBIQMetrics (35)
+Extracts metric values for BIQ entities.
+
+Runs only if Input\Metrics=true.
+
+Runs only for applications of Type="BIQ".
+
+Runs parallel with 1 thread per entity type, 2 threads total.
+
+REST API used:
+
+    controller/rest/applications/{0}/metric-data
+
+## ExtractAPMMetricsList (36) 
+Extracts list of APM metrics.
+
+Runs only if Input\MetricsList=true.
+
+Runs parallel with 9 threads.
+
+REST API used:
+
+    controller/rest/applications/{0}/metric-data
+
+## ExtractAPMFlowmaps (40)
 Extracts Flowmaps for each APM Entity.
 
 Runs only if Input\Flowmaps=true.
@@ -477,12 +559,12 @@ RESTUI API used:
     controller/restui/btFlowMapUiService/businessTransaction/{0}
     controller/restui/backendFlowMapUiService/backend/{0}
 
-## ExtractAPMEntityDashboardScreenshots (32)
+## ExtractAPMEntityDashboardScreenshots (42)
 Extracts all screenshots of entities in APM Applications.
 
 Runs only if Input\EntityDashboards=true.
 
-## ExtractAPMSnapshots (33)
+## ExtractAPMSnapshots (43)
 Extracts all Snapshots in each APM Application.
 
 Runs only if Input\Snapshots=true.
