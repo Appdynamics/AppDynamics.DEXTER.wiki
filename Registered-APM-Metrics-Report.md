@@ -31,7 +31,7 @@ The data for the report is in the following files:
 * Report\ENT\controllers.csv
 * Report\METRLISTAPM\metricslist.csv
 * Report\METRLISTAPM\metricssummary.csv (Full list)
-* Report \ <Controller> \ <Application>\METRLIST\metricslist.csv (List for specific application)
+* Report\\[Controller]\\[Application]\METRLIST\metricslist.csv (List for specific application)
 
 # Report Contents
 Data | Pivot
