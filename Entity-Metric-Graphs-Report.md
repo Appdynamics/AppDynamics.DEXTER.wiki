@@ -28,14 +28,50 @@ For example:
 # Data File Locations
 The data for the report is in the following files:
 
-* Report\METR\APP.\<Metric Folder Name\>.metricvalues.csv
-* Report\METR\TIER.\<Metric Folder Name\>.metricvalues.csv
-* Report\METR\NODE.\<Metric Folder Name\>.metricvalues.csv
-* Report\METR\BT.\<Metric Folder Name\>.metricvalues.csv
-* Report\METR\BACK.\<Metric Folder Name\>.metricvalues.csv
-* Report\METR\ERR.\<Metric Folder Name\>.metricvalues.csv
-* Report\METR\SEP.\<Metric Folder Name\>.metricvalues.csv
-* Report\METR\IP.\<Metric Folder Name\>.metricvalues.csv
+## APM
+For APM Applications:
+
+* Report\METRAPM\APP.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\TIER.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\NODE.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\BT.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\BACK.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\ERR.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\SEP.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\IP.\<Metric Folder Name\>.metricvalues.csv
+* Report\METRAPM\IP.\<Metric Folder Name\>.metricvalues.csv
+
+## SIM
+For SIM Machines: 
+
+* METRSIM\MACHINE.*.metricvalues.csv"
+* METRSIM\NIC.*.metricvalues.csv"
+
+## DB
+For databases: 
+
+* Report\METRDB\STAT.*.metricvalues.csv
+
+## BIQ
+For BIQ metrics and business journeys:
+
+* METRBIQ\BIZJOURN.*.metricvalues.csv
+* SAVEDSRCH.BIQMETRALL.metricvalues.csv
+
+
+## WEB
+For Web pages and ajax requests:
+
+* METRWEB\PAGE.*.metricvalues.csv
+* METRWEB\VIRTPAGE.*.metricvalues.csv
+* METRWEB\WEBAPP.*.metricvalues.csv
+* METRWEB\IFRAME.*.metricvalues.csv
+
+## MOBILE
+For Network Requests:
+
+* Report\METRMOBILE\MOBILEAPP.*.metricvalues.csv
+* Report\METRMOBILE\NR.*.metricvalues.csv
 
 # Data Schema
 ![](../blob/master/docs/reports/Schema/APMMetricsAndFlowmaps.png?raw=true)
