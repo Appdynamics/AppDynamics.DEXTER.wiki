@@ -287,7 +287,6 @@ Report | Image | Purpose
 You can create a new support issue by:
 
 * Create a new Issue in [Issues](https://github.com/Appdynamics/AppDynamics.DEXTER/issues) area
-* File support issue at [Help@AppDynamics](https://help.appdynamics.com)
 
 Please provide your job file and the [Log Files](Log-Files) when requesting support.
 
