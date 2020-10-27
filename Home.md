@@ -287,8 +287,6 @@ Report | Image | Purpose
 At the moment Dexter is **Community Supported** only.
 If you have a problem you could create a new Issue in [Issues](https://github.com/Appdynamics/AppDynamics.DEXTER/issues) area and hopefully a knowledgeable community member will help out if they can.
 
-Please provide your job file and the [Log Files](Log-Files) when requesting support.
-
 # Future Roadmap
 Here are the things I am planning on adding to future versions of AppDynamics DEXTER:
 * ~~Node JVM properties extract (4.4 only because before that it was all in Flash)~~ Completed in 1.0.0.27
